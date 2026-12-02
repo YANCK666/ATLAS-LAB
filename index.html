@@ -1457,6 +1457,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
     syncClockLockButton();
     clockLocked = clockLockCheckbox.checked;
     rotateEnabled = !clockLocked;
+    if(!clockLocked){stopRealTimeForEditing();update();}
     mapWrap.style.cursor = rotateEnabled ? "grab" : "default";
   });
   clockLocked = clockLockCheckbox.checked;
@@ -1509,7 +1510,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
     setCamera(true);
     clockLockCheckbox.checked = true; clockLocked = true; rotateEnabled = false; syncClockLockButton();
     mapWrap.style.cursor = "default";
-    isRealTime = true;
+    stopPlayback();isRealTime = true;sunMoveCheckbox.checked=true;playbackStatus.textContent="Tempo real";
     const now = new Date();
     inputYear.value = now.getFullYear();
     inputMonth.value = now.getMonth() + 1;
@@ -1524,6 +1525,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
     isRealTime = true;
     sunMoveCheckbox.checked=true;
     playbackStatus.textContent="Tempo real";
+    clockLockCheckbox.checked=true;clockLocked=true;rotateEnabled=false;syncClockLockButton();mapWrap.style.cursor="default";
     const now = new Date();
     inputYear.value = now.getFullYear();
     inputMonth.value = now.getMonth() + 1;
@@ -1567,7 +1569,11 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
     update();
   });
   
-  inputYear.addEventListener("change", () => { stopPlayback(); isRealTime = false; sunMoveCheckbox.checked = false; updateDaysInSelect(); update(); });
+  let yearDraft=null;
+  inputYear.addEventListener("focus",()=>{yearDraft=inputYear.value;stopRealTimeForEditing();});
+  inputYear.addEventListener("change",()=>{stopRealTimeForEditing();const raw=inputYear.value.trim(),y=Number(raw);if(!/^-?\d+$/.test(raw)||!Number.isInteger(y)||y< -9999||y>9999)inputYear.value=yearDraft??new Date().getFullYear();updateDaysInSelect();update();});
+  inputYear.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();inputYear.blur();}if(e.key==="Escape"){inputYear.value=yearDraft??inputYear.value;inputYear.blur();}});
+  inputYear.addEventListener("blur",()=>{if(!inputYear.value.trim())inputYear.value=yearDraft??new Date().getFullYear();yearDraft=null;updateDaysInSelect();update();});
   inputMonth.addEventListener("change", () => { stopPlayback(); isRealTime = false; sunMoveCheckbox.checked = false; updateDaysInSelect(); update(); });
   inputDay.addEventListener("change", () => { stopPlayback(); isRealTime = false; sunMoveCheckbox.checked = false; update(); });
 
@@ -1634,7 +1640,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   }
   document.getElementById('atlasForward').onclick=()=>startPlayback(1);
   document.getElementById('atlasReverse').onclick=()=>startPlayback(-1);
-  document.getElementById('atlasPause').onclick=()=>{playbackTick();playbackDirection=0;isRealTime=false;sunMoveCheckbox.checked=false;playbackStatus.textContent='Pausado';};
+  document.getElementById('atlasPause').onclick=()=>{playbackTick();playbackDirection=0;isRealTime=false;sunMoveCheckbox.checked=false;playbackStatus.textContent='Pausado';playbackInstant=null;update();};
   playbackRate.addEventListener('change',()=>{if(playbackDirection){playbackAnchor=getSimulatedDate().getTime();playbackWall=performance.now();}});
   setInterval(playbackTick,500);
 

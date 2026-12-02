@@ -2096,7 +2096,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   const rfOpt=document.createElement('label');rfOpt.innerHTML='<input type="checkbox" id="rfRays" checked> Raios ópticos (somente atmosfera)';rdGet('reLight').parentElement.after(rfOpt);rdGet('rfRays').onchange=update;
   const rfDefs=svg.querySelector('defs');const rfPattern=document.createElementNS(ns3,'pattern');rfPattern.id='rfMoonTexture';rfPattern.setAttribute('patternUnits','userSpaceOnUse');rfPattern.setAttribute('width','24');rfPattern.setAttribute('height','24');rfPattern.innerHTML='<rect width="24" height="24" fill="#e4e1d5"/><g fill="#777a80" opacity=".34"><ellipse cx="7" cy="8" rx="4" ry="3"/><ellipse cx="15" cy="13" rx="5" ry="3"/><circle cx="5" cy="18" r="2"/><circle cx="18" cy="5" r="2"/></g>';rfDefs.append(rfPattern);
   const rfGlow=document.createElementNS(ns3,'g');rfGlow.setAttribute('pointer-events','none');rfGlow.id='rfGlow';solarLight.after(rfGlow);
-  function rfOptics(){rfGlow.replaceChildren();if(moonPhase.getAttribute('fill')==='#f4f1df')moonPhase.setAttribute('fill','url(#rfMoonTexture)');if(!rdGet('rfRays').checked||!rgAtmosActive()||!rdGet('reLight').checked)return;const x=+sunIcon.getAttribute('cx'),y=+sunIcon.getAttribute('cy');if(!Number.isFinite(x+y))return;for(const [angle,len] of [[0,25],[90,16],[45,12],[135,12]]){const a=angle*Math.PI/180,dx=Math.cos(a)*len,dy=Math.sin(a)*len;rbNode(rfGlow,'line',{x1:x-dx,y1:y-dy,x2:x+dx,y2:y+dy,stroke:'#fff8e7','stroke-width':1.2,'stroke-opacity':.42});}}
+  function rfOptics(){rfGlow.replaceChildren();if(moonPhase.getAttribute('fill')==='#f4f1df')moonPhase.setAttribute('fill','url(#rfMoonTexture)');}
   rdGet('rcAtmos').addEventListener('change',update);
 
 

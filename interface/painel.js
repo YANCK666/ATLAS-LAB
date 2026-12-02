@@ -488,7 +488,7 @@
     ]){
       const a=el("a","",name+" — "+description);a.href=url;a.target="_blank";a.rel="noopener";geology.append(a);
     }
-    geology.append(el("p","a83-future","Catálogo de fontes. Dados ainda não importados; nenhuma formação ou profundidade será presumida."));
+    const geoPanel=document.getElementById("atlasGeology33");if(geoPanel)geology.prepend(geoPanel);geology.append(el("p","a83-future","Litologia superficial; aquíferos e profundidades ainda não integrados."));for(const link of geology.querySelectorAll("a")){link.style.color="inherit";link.style.textDecoration="underline";link.style.display="block";}
 
   }
 

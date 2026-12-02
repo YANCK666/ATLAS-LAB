@@ -20,35 +20,6 @@
     .trim()
     .toLowerCase();
 
-  const definitions = [
-    ["Continentes e países", () => layer("borders")],
-    ["Latitude e longitude", () => layer("graticule")],
-    ["Trópicos", () => layer("tropics")],
-    ["Visual", () => layer("visual")],
-    ["Estrelas e constelações", () => layer("stars")],
-    ["Sol", () => layer("light")],
-    ["Lua", () => layer("moon")],
-    ["Atmosfera", () => layer("dark")],
-    ["Fusos horários", () => layer("timezones")],
-    ["Planetas", () => $("showPlanets")],
-    ["Nomes dos planetas", () => $("showPlanetNames")],
-    ["Pontos estelares", () => $("atlasStarDots")],
-    ["Limites celestes", () => $("zBounds")],
-    ["Traçados das constelações", () => $("zLines")],
-    ["Nomes das constelações", () => $("zNames")],
-    ["Símbolos zodiacais", () => $("zArt")],
-    ["Nomes das estrelas", () => $("starNames")],
-    ["Fronteiras estaduais", () => $("stateToggle")],
-    ["Nomes estaduais", () => $("stateNameToggle")],
-    ["Divisões administrativas", () => $("atlasAdmin")]
-  ];
-
-  const controls = new Map(
-    definitions.map(([name, getter]) => [
-      normalize(name), getter
-    ])
-  );
-
   let host;
   let mirror;
   let running = false;
@@ -74,12 +45,10 @@
   }
 
   function sourceFor(row) {
-    const name = normalize(
-      row.querySelector(".a842-layer-name")
-        ?.textContent || row.textContent
-    );
-
-    return controls.get(name)?.() || null;
+    const id = row.querySelector("input")?.dataset.atlasControl || "";
+    if (id.startsWith("layer.")) return layer(id.slice(6));
+    if (id.startsWith("control.")) return $(id.slice(8));
+    return null;
   }
 
   function synchronizeRows() {
@@ -138,9 +107,7 @@
     running = true;
 
     try {
-      const next = !(
-        source ? source.checked : input.checked
-      );
+      const next = !input.checked;
 
       // O espelho nativo ja possui a ligacao exata com seu controle.
       dispatch(input, next);

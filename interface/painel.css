@@ -1,0 +1,259 @@
+
+/* ATLAS — RevG8.4 */
+
+#mapwrap {
+  --a84-bg: #101319;
+  --a84-panel: #1c212a;
+  --a84-text: #dce0e7;
+  --a84-border: #353b45;
+  --a84-font: 12px;
+  --a84-opacity: 100%;
+}
+
+#mapwrap.a84-light {
+  --a84-bg: #e5e8ed;
+  --a84-panel: #f2f4f7;
+  --a84-text: #252b35;
+  --a84-border: #bfc5ce;
+}
+
+#atlas83 {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 90px);
+  z-index: 3900;
+  font-family: system-ui, sans-serif;
+  font-size: var(--a84-font);
+  color: var(--a84-text);
+}
+
+#atlas83 *,
+.a84-window *,
+.a84-tools * {
+  box-sizing: border-box;
+}
+
+#atlas83 .a83-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  padding: 5px;
+  border: 1px solid var(--a84-border);
+  border-radius: 7px;
+  background: var(--a84-bg);
+}
+
+#atlas83 .a83-tab {
+  --cor: #b7bdc7;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 7px 9px;
+  font: inherit;
+  color: var(--a84-text);
+  background: var(--a84-panel);
+  border: 1px solid transparent;
+  border-bottom: 2px solid var(--cor);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#atlas83 .a83-tab:hover,
+#atlas83 .a83-tab[aria-expanded="true"] {
+  border-color: var(--cor);
+}
+
+#atlas83 [data-level="profundezas"] {
+  --cor: #e35b60;
+}
+
+#atlas83 [data-level="subsolo"] {
+  --cor: #db925b;
+}
+
+#atlas83 [data-level="superficie"] {
+  --cor: #d8c36b;
+}
+
+#atlas83 [data-level="atmosfera"] {
+  --cor: #78bc91;
+}
+
+#atlas83 [data-level="ceu"] {
+  --cor: #779ce0;
+}
+
+#atlas83 [data-level="referencia"] {
+  --cor: #b298d9;
+}
+
+#atlas83 .a83-icon {
+  color: var(--cor);
+  font-size: 15px;
+}
+
+#atlas83.a83-compact .a83-name {
+  display: none;
+}
+
+#mapwrap .a84-window {
+  position: absolute;
+  top: 65px;
+  left: 12px;
+  right: auto;
+  width: 320px;
+  max-width: calc(100% - 75px);
+  max-height: calc(100% - 80px);
+  min-width: 210px;
+  padding: 10px;
+
+  background: color-mix(
+    in srgb,
+    var(--a84-panel) var(--a84-opacity),
+    transparent
+  ) !important;
+
+  color: var(--a84-text) !important;
+  border: 1px solid var(--a84-border) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 16px #0004 !important;
+
+  font-family: system-ui, sans-serif;
+  font-size: var(--a84-font);
+  overflow: auto;
+  resize: both;
+  scrollbar-width: thin;
+  scrollbar-color: #59616d transparent;
+  z-index: 4000;
+
+  --bg: var(--a84-bg);
+  --panel: var(--a84-panel);
+  --ink: var(--a84-text);
+  --line: var(--a84-border);
+  --muted: #939ba8;
+}
+
+#mapwrap #timeOverlay.a84-window {
+  left: auto;
+  right: 60px;
+}
+
+#mapwrap .a84-window[hidden] {
+  display: none !important;
+}
+
+#mapwrap .a84-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--a84-border);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.a84-header strong {
+  flex: 1;
+}
+
+#mapwrap .a84-header:active {
+  cursor: grabbing;
+}
+
+#mapwrap .a84-window button,
+#mapwrap .a84-tools button {
+  background: var(--a84-panel) !important;
+  color: var(--a84-text) !important;
+  border: 1px solid var(--a84-border) !important;
+  border-radius: 5px;
+  padding: 7px 9px;
+  font: inherit;
+  cursor: pointer;
+}
+
+#mapwrap .a84-window input,
+#mapwrap .a84-window select {
+  accent-color: #89919d;
+  color-scheme: dark;
+}
+
+#mapwrap.a84-light .a84-window input,
+#mapwrap.a84-light .a84-window select {
+  color-scheme: light;
+}
+
+.a84-body {
+  display: grid;
+  gap: 7px;
+  padding: 5px 0;
+}
+
+.a84-window details {
+  padding: 7px;
+  border: 1px solid var(--a84-border);
+  border-radius: 5px;
+}
+
+.a84-window summary {
+  cursor: pointer;
+}
+
+.a84-window .a83-control {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+#mapwrap .a84-window.a84-minimized {
+  height: auto !important;
+  min-height: 0;
+  resize: none;
+}
+
+#mapwrap .a84-minimized > :not(.a84-header) {
+  display: none !important;
+}
+
+.a84-tools {
+  position: absolute;
+  bottom: 15px;
+  right: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 3900;
+}
+
+.a84-tools button {
+  min-width: 32px;
+  min-height: 32px;
+}
+
+#mapwrap.a84-clean #atlas83,
+#mapwrap.a84-clean .map-controls,
+#mapwrap.a84-clean .a84-window,
+#mapwrap.a84-clean #rg71Toolbar,
+#mapwrap.a84-clean .a84-tools button:not(#a84-clean-button) {
+  visibility: hidden !important;
+}
+
+@media (max-width: 900px) {
+  #atlas83 .a83-name {
+    display: none;
+  }
+
+  #atlas83 .a83-tab {
+    min-width: 32px;
+    padding: 6px;
+  }
+}

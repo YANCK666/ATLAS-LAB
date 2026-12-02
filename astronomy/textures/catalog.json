@@ -1,0 +1,46 @@
+{
+  "Mercury": {
+    "file": "astronomy/textures/Mercury.jpg",
+    "source": "Solar System Scope"
+  },
+  "Venus": {
+    "file": "astronomy/textures/Venus.jpg",
+    "source": "Solar System Scope"
+  },
+  "Mars": {
+    "file": "astronomy/textures/Mars.jpg",
+    "source": "Solar System Scope"
+  },
+  "Jupiter": {
+    "file": "astronomy/textures/Jupiter.jpg",
+    "source": "Solar System Scope"
+  },
+  "Saturn": {
+    "file": "astronomy/textures/Saturn.jpg",
+    "source": "Solar System Scope"
+  },
+  "Uranus": {
+    "file": "astronomy/textures/Uranus.jpg",
+    "source": "Solar System Scope"
+  },
+  "Neptune": {
+    "file": "astronomy/textures/Neptune.jpg",
+    "source": "Solar System Scope"
+  },
+  "Moon": {
+    "file": "astronomy/textures/Moon.jpg",
+    "source": "Solar System Scope"
+  },
+  "Sun": {
+    "file": "astronomy/textures/Sun.png",
+    "source": "Imagem ilustrativa gerada"
+  },
+  "Rings": {
+    "file": "astronomy/textures/Rings.jpg",
+    "source": "Solar System Scope"
+  },
+  "VenusSurface": {
+    "file": "astronomy/textures/VenusSurface.jpg",
+    "source": "Solar System Scope"
+  }
+}

@@ -5754,6 +5754,29 @@ sunMoveCheckbox.addEventListener("change", () => {
   console.log('ATLAS RevG7.9 carregada');
 
 
+
+  // LAB 3.0: bussola geografica relativa ao observador.
+  const compass30=document.createElement('div');
+  compass30.style.cssText='position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:90;background:rgba(8,15,25,.85);color:white;border:1px solid #789;border-radius:8px;padding:5px 12px;text-align:center;pointer-events:none;font:13px system-ui';
+  compass30.hidden=true;
+  compass30.innerHTML='<svg width="88" height="88" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#789"/><path d="M46 8 L50 1 L54 8" fill="#fff"/><g id="compassRose30"><text x="50" y="19" fill="#ff7777" text-anchor="middle">N</text><text x="50" y="89" fill="white" text-anchor="middle">S</text><text x="85" y="54" fill="white" text-anchor="middle">L</text><text x="15" y="54" fill="white" text-anchor="middle">O</text><path d="M50 24 L43 50 L50 46 L57 50 Z" fill="#ff7777"/><path d="M50 76 L43 50 L50 54 L57 50 Z" fill="#dce5ed"/></g></svg><div id="compassText30"></div>';
+  mapWrap.append(compass30);
+  function compassUpdate30(){
+    compass30.hidden=!(mode3&&rfFirst);
+    if(compass30.hidden)return;
+    const dx=400-rfCam.x,dy=400-rfCam.y;
+    if(Math.hypot(dx,dy)<.00001||Math.abs(Math.hypot(dx,dy)-R)<.00001){rdGet('compassRose30').style.visibility='hidden';rdGet('compassText30').textContent='Polo: norte local indefinido';return;}
+    rdGet('compassRose30').style.visibility='';
+    const north=Math.atan2(dx,-dy)*180/Math.PI;
+    const heading=((rfCam.yaw-north)%360+360)%360;
+    rdGet('compassRose30').setAttribute('transform','rotate('+(-heading)+' 50 50)');
+    rdGet('compassText30').textContent=(Math.round(heading)%360)+'° · '+['N','NE','L','SE','S','SO','O','NO'][Math.round(heading/45)%8];
+  }
+  const compassLayout30=rfLayout;
+  rfLayout=function(){compassLayout30();compassUpdate30();};
+  const compassStop30=rfStop;
+  rfStop=function(){compassStop30();compass30.hidden=true;};
+  setInterval(compassUpdate30,250);
   syncCountry21();
   const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
   loadElevation20();

@@ -1,0 +1,5 @@
+/* Historical BRL exchange rates, Banco Central PTAX. */
+(function(g){"use strict";
+async function quote(currency,day){currency=String(currency).toUpperCase();if(!/^[A-Z]{3}$/.test(currency)||!/^\d{4}-\d{2}-\d{2}$/.test(day))throw Error("Moeda ou data inválida");if(currency==="BRL")return {currency,day,buy:1,sell:1,source:"Identidade monetária"};const date=day.slice(5,7)+"-"+day.slice(8,10)+"-"+day.slice(0,4);const url="https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaDia(moeda=@moeda,dataCotacao=@dataCotacao)?"+new URLSearchParams({"@moeda":"'"+currency+"'","@dataCotacao":"'"+date+"'","$format":"json"});const r=await fetch(url);if(!r.ok)throw Error("BCB HTTP "+r.status);const d=await r.json();const row=(d.value||[]).filter(x=>x.tipoBoletim==="Fechamento").at(-1);return {currency,day,buy:row?.cotacaoCompra??null,sell:row?.cotacaoVenda??null,source:url};}
+g.AtlasCurrency=Object.freeze({quote});
+})(window);

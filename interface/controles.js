@@ -45,7 +45,7 @@
   }
 
   function sourceFor(row) {
-    const id = row.querySelector("input")?.dataset.atlasControl || "";
+    const box=row.querySelector("input"); if(box?._atlasSource)return box._atlasSource; const id = box?.dataset.atlasControl || "";
     if (id.startsWith("layer.")) return layer(id.slice(6));
     if (id.startsWith("control.")) return $(id.slice(8));
     return null;
@@ -107,10 +107,10 @@
     running = true;
 
     try {
-      const next = !input.checked;
+      const next = !(source||input).checked;
 
       // O espelho nativo ja possui a ligacao exata com seu controle.
-      dispatch(input, next);
+      if(source){dispatch(source,next);}else{dispatch(input,next);}
 
       synchronizeRows();
 

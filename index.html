@@ -337,7 +337,14 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 
 </style>
 
-</head>
+<style>
+#atlasSkyMini{left:auto;right:76px;top:72px;width:min(150px,28%);z-index:3500}
+#atlasSkyMini header{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#atlasSkyMini header button{width:auto;flex:none}
+.atlas-extra-panel:not(#atlasInvestigationPanel)>header,#universalSearch>div:first-child,#timeOverlay>div:first-child{position:sticky;top:0;z-index:2;background:var(--panel,#151920)}
+#btnFullscreen{position:relative;z-index:3600}
+#atlasInvestigationPanel input{box-sizing:border-box;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:8px;border-radius:5px}
+</style></head>
 <body>
 <div class="wrap">
   <header class="top">
@@ -1827,10 +1834,10 @@ sunMoveCheckbox.addEventListener("change", () => {
   document.addEventListener('fullscreenchange',()=>{if(mode3)requestAnimationFrame(layout3);});window.addEventListener('resize',()=>{if(mode3)layout3();});
   const oldLock3=document.getElementById('cameraLock').onclick;document.getElementById('cameraLock').onclick=()=>{oldLock3();if(mode3&&cameraLocked)reset3();};
   for(const [id,f] of [['btnZoomIn',1.25],['btnZoomOut',.8]]){const b=document.getElementById(id),old=b.onclick;b.onclick=()=>{if(!mode3)return old();if(cameraLocked)setCamera(false);scale3=clamp(scale3*f,.2,15);layout3();};}
-  mapWrap.addEventListener('pointerdown',e=>{if(!mode3||rfFirst||cameraLocked||e.button!==0||e.target.closest('.atlas-volume15 i,button,input,select,#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel'))return;drag3={id:e.pointerId,x:e.clientX,y:e.clientY};mapWrap.setPointerCapture(e.pointerId);e.preventDefault();});
+  mapWrap.addEventListener('pointerdown',e=>{if(!mode3||rfFirst||cameraLocked||e.button!==0||e.target.closest('.atlas-volume15 i,button,input,select,#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel,#atlasInvestigationPanel'))return;drag3={id:e.pointerId,x:e.clientX,y:e.clientY};mapWrap.setPointerCapture(e.pointerId);e.preventDefault();});
   mapWrap.addEventListener('pointermove',e=>{if(!drag3||drag3.id!==e.pointerId)return;const x=e.clientX-drag3.x,y=e.clientY-drag3.y;if(e.shiftKey){dx3+=x;dy3+=y;}else{yaw3+=x*.35;tilt3=clamp(tilt3-y*.35,-175,175);}drag3.x=e.clientX;drag3.y=e.clientY;layout3();});
   for(const ev of ['pointerup','pointercancel','lostpointercapture'])mapWrap.addEventListener(ev,()=>drag3=null);
-  mapWrap.addEventListener('wheel',e=>{if(!mode3||rfFirst||e.target.closest('#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel'))return;e.preventDefault();if(!cameraLocked){scale3=clamp(scale3*(e.deltaY<0?1.12:.89),.2,15);layout3();}},{passive:false});
+  mapWrap.addEventListener('wheel',e=>{if(!mode3||rfFirst||e.target.closest('#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel,#atlasInvestigationPanel'))return;e.preventDefault();if(!cameraLocked){scale3=clamp(scale3*(e.deltaY<0?1.12:.89),.2,15);layout3();}},{passive:false});
 
   // Teste 12: dados locais opcionais, sem substituir o mapa base.
   const adminRows=[];
@@ -2027,7 +2034,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   document.addEventListener('mousemove',e=>{if(!rfFirst||document.pointerLockElement!==mapWrap)return;rfCam.yaw-=e.movementX*.15;rfCam.pitch=clamp(rfCam.pitch+e.movementY*.15,-89,89);rfLayout();});
   const rfEditable=e=>e.target.closest?.('input,textarea,select,[contenteditable=true]');
   document.addEventListener('keydown',e=>{if(!mode3||!rfFirst||rfEditable(e)||e.ctrlKey||e.metaKey||e.altKey)return;if(['KeyW','KeyA','KeyS','KeyD','Space','ShiftLeft','ShiftRight'].includes(e.code)){e.preventDefault();rfKeys.add(e.code);}});document.addEventListener('keyup',e=>rfKeys.delete(e.code));window.addEventListener('blur',()=>rfKeys.clear());document.addEventListener('focusin',e=>{if(rfEditable(e))rfKeys.clear();});
-  mapWrap.addEventListener('wheel',e=>{if(!rfFirst||!mode3||e.target.closest('input,select,button,#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel'))return;e.preventDefault();rfCam.speed=clamp(rfCam.speed*Math.exp(-e.deltaY*.002),.001,10000);rfLayout();},{passive:false});
+  mapWrap.addEventListener('wheel',e=>{if(!rfFirst||!mode3||e.target.closest('input,select,button,#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel,#atlasInvestigationPanel'))return;e.preventDefault();rfCam.speed=clamp(rfCam.speed*Math.exp(-e.deltaY*.002),.001,10000);rfLayout();},{passive:false});
   function rfFrame(t){const dt=Math.min(.05,(t-rfLast)/1000);rfLast=t;if(mode3&&rfFirst&&rfKeys.size){const a=rfCam.yaw*Math.PI/180,v=rfCam.speed*dt*372/20015,forward=Number(rfKeys.has('KeyW'))-Number(rfKeys.has('KeyS')),side=Number(rfKeys.has('KeyD'))-Number(rfKeys.has('KeyA'));rfCam.x+=v*(side*Math.cos(a)+forward*Math.sin(a));rfCam.y+=v*(side*Math.sin(a)-forward*Math.cos(a));const r=Math.hypot(rfCam.x-400,rfCam.y-400);if(r>R){rfCam.x=400+(rfCam.x-400)*R/r;rfCam.y=400+(rfCam.y-400)*R/r;}rfCam.h=Math.max(-11,rfCam.h+rfCam.speed*dt*(Number(rfKeys.has('Space'))-Number(rfKeys.has('ShiftLeft')||rfKeys.has('ShiftRight'))));rfLayout();}requestAnimationFrame(rfFrame);}requestAnimationFrame(rfFrame);
   function rfStars(date){const active=rgAtmosActive();for(const group of [starsGroup,labelsGroup])for(const el of group.children){const x=Number(el.getAttribute(el.tagName.toLowerCase()==='circle'?'cx':'x')),y=Number(el.getAttribute(el.tagName.toLowerCase()==='circle'?'cy':'y'));if(!active){el.style.opacity='';continue;}const geo=proj.invert([x,y]);if(!geo||!geo.every(Number.isFinite))continue;const a=SunCalc.getPosition(date,geo[1],geo[0]).altitude*180/Math.PI;el.style.opacity=String(.65*(1-smoothstep(-18,0,a))*(1-rgPollution(x,y)));}}
   const rfOpt=document.createElement('label');rfOpt.innerHTML='<input type="checkbox" id="rfRays" checked> Raios ópticos (somente atmosfera)';rdGet('reLight').parentElement.after(rfOpt);rdGet('rfRays').onchange=update;
@@ -5688,7 +5695,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 }
 </script>
 <link rel="stylesheet" href="interface/painel.css?v=84">
-<script src="interface/painel.js?v=lab02"></script>
+<script src="interface/painel.js?v=lab11"></script>
 <script src="interface/hierarquia.js?v=842"></script>
 <script src="interface/controles.js?v=lab04"></script>
 </body>

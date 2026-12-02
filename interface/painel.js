@@ -217,7 +217,7 @@
       minimize.title = "Minimizar janela";
       minimize.classList.add("a84-minimize");
 
-      header.append(minimize);
+      const close=[...header.querySelectorAll("button")].find(b=>/^[×✕X]$/i.test(b.textContent.trim()));if(close){header.insertBefore(minimize,close);close.style.order="99";close.style.marginLeft="4px";}else header.append(minimize);header.style.position="sticky";header.style.top="0";header.style.zIndex="2";header.style.background="var(--panel,#151920)";
     }
 
     panel.addEventListener(

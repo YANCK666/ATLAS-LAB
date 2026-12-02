@@ -355,6 +355,18 @@
     shortcut(surface, "Territórios e bandeiras", "territorio");
     shortcut(surface, "Camadas territoriais", "camadas");
     shortcut(surface, "Pesquisa universal", "pesquisa");
+    const relief = createWindow("relevo", "Relevo e satélite");
+    shortcut(surface, "Relevo 3D e satélite", "relevo");
+    const nativeMesh = $("meshOn31")?.closest("details");
+    if(nativeMesh){relief.append(nativeMesh);nativeMesh.open=true;}
+    else relief.append(el("p","","Controles de relevo indisponíveis nesta versão."));
+    shortcut(relief,"Base cartográfica e satélite","territorio");
+    action(relief,"Alternar 2D / 3D","atlas3dToggle");
+    relief.append(el("p","","ETOPO 2022 · altitude em metros · nível médio do mar como referência aproximada."));
+    const hydro = createWindow("hidrografia","Hidrografia");
+    shortcut(surface,"Hidrografia","hidrografia");
+    hydro.append(el("p","","Rios, lagos e bacias: bases ainda não importadas."));
+
 
     const atmosphere = createWindow(
       "atmosfera", "Atmosfera"
@@ -464,9 +476,20 @@
       "subsolo", "Subsolo"
     );
 
-    underground.append(
-      el("p", "a83-future", "Geologia e batimetria em desenvolvimento.")
-    );
+
+    shortcut(underground,"Relevo e profundidade oceânica","relevo");
+    const geology=createWindow("geologia","Geologia e águas subterrâneas");
+    shortcut(underground,"Geologia e aquíferos","geologia");
+    for(const [name,url,description] of [
+      ["GLiM","https://doi.org/10.1029/2012GC004370","Litologia mundial"],
+      ["WHYMAP","https://www.whymap.org/","Aquíferos e recursos subterrâneos"],
+      ["SoilGrids","https://soilgrids.org/","Propriedades dos solos"],
+      ["GeoSGB","https://geosgb.sgb.gov.br/","Geologia brasileira"]
+    ]){
+      const a=el("a","",name+" — "+description);a.href=url;a.target="_blank";a.rel="noopener";geology.append(a);
+    }
+    geology.append(el("p","a83-future","Catálogo de fontes. Dados ainda não importados; nenhuma formação ou profundidade será presumida."));
+
   }
 
   function cleanMode() {

@@ -17,7 +17,7 @@
   let bar;
   let zIndex = 4000;
 
-  const storageKey = "atlas-interface-84";
+  const storageKey = "atlas-lab-interface-84";
 
   const defaults = {
     compact: false,
@@ -453,11 +453,11 @@
     );
 
     const deep = createWindow(
-      "profundezas", "Profundezas"
+      "profundezas", "Sheol"
     );
 
     deep.append(
-      el("p", "a83-future", "Camadas em desenvolvimento.")
+      el("p", "a83-future", "Sheol — referência simbólica para as profundezas. Observações, evidências indiretas, modelos e hipóteses serão distinguidos; dados ausentes não serão inventados.")
     );
 
     const underground = createWindow(
@@ -517,7 +517,7 @@
     createMenus();
 
     const groups = [
-      ["profundezas", "◉", "Profundezas"],
+      ["profundezas", "◉", "Sheol"],
       ["subsolo", "▱", "Subsolo"],
       ["superficie", "◎", "Superfície"],
       ["atmosfera", "◒", "Atmosfera"],

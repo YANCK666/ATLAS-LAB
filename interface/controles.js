@@ -142,14 +142,8 @@
         source ? source.checked : input.checked
       );
 
-      if (source) {
-        dispatch(source, next);
-      } else {
-        /* Polaris e outros controles internos
-           preservam seu encaminhamento original. */
-
-        dispatch(input, next);
-      }
+      // O espelho nativo ja possui a ligacao exata com seu controle.
+      dispatch(input, next);
 
       synchronizeRows();
 
@@ -316,7 +310,8 @@
       subtree: true
     });
 
-    setInterval(synchronize, 250);
+    // A hierarquia existente conserva sua rotina de sincronizacao.
+    // Este modulo reage aos eventos e a mudancas estruturais.
 
     synchronize();
 

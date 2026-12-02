@@ -5777,6 +5777,64 @@ sunMoveCheckbox.addEventListener("change", () => {
   const compassStop30=rfStop;
   rfStop=function(){compassStop30();compass30.hidden=true;};
   setInterval(compassUpdate30,250);
+
+  // LAB 3.1: malha triangular CSS 3D no mesmo referencial do mapa.
+  const mesh31=document.createElement('div');
+  mesh31.style.cssText='position:absolute;inset:0;transform-style:preserve-3d;pointer-events:none;display:none';
+  scene3.append(mesh31);
+  const controls31=document.createElement('details');
+  controls31.innerHTML='<summary>Relevo integrado 3D (experimental)</summary><label><input id="meshOn31" type="checkbox"> Elevar superfície no mapa 3D</label><label>Exagero vertical <input id="meshEx31" type="range" min="1" max="100" value="30"><output id="meshVal31">30×</output></label><label>Detalhe <select id="meshDetail31"><option value="16">Leve</option><option value="24" selected>Normal</option><option value="36">Alto</option></select></label><label><input id="meshSat31" type="checkbox" checked> Textura de satélite</label><small id="meshStatus31"></small>';
+  rdGet('layerControls').append(controls31);
+  let meshKey31='';
+  function meshUpdate31(){
+    const active=mode3&&rdGet('meshOn31').checked;
+    mesh31.style.display=active?'block':'none';
+    if(!active)return;
+    const status=rdGet('meshStatus31');
+    if(!elevation20){status.textContent='Aguardando dados ETOPO';return;}
+    const size=Math.min(mapWrap.clientWidth,mapWrap.clientHeight)*.78;
+    if(!size)return;
+    const n=Number(rdGet('meshDetail31').value),ex=Number(rdGet('meshEx31').value);
+    const asset=visualAssets.satellite,src=rdGet('meshSat31').checked&&asset?.projection==='atlas-azimuthal-45'?asset.src:'';
+    const ground=-heights3.Território*size*.15;
+    const key=[size,n,ex,src,ground].join('|');
+    if(key===meshKey31)return;
+    meshKey31=key;mesh31.replaceChildren();
+    const step=2*R/n,k=size/800,w=step*k;
+    const vertices=Array.from({length:n+1},(_,y)=>Array.from({length:n+1},(_,x)=>{
+      const px=CX-R+x*step,py=CY-R+y*step;
+      if(Math.hypot(px-CX,py-CY)>=R)return null;
+      const geo=proj.invert([px,py]),z=geo&&elevationAt20(geo);
+      return Number.isFinite(z)?z:null;
+    }));
+    const frag=document.createDocumentFragment();
+    function tri(x,y,a,b,c,lower){
+      if(![a,b,c].every(Number.isFinite))return;
+      const scale=ex*k*R/20015000;
+      const dx=(b-a)*scale/w,dy=(c-a)*scale/w;
+      const el=document.createElement('div');
+      const avg=(a+b+c)/3;
+      el.style.cssText='position:absolute;pointer-events:none;transform-origin:0 0;backface-visibility:visible';
+      el.style.left=(CX-R+x*step)*k+'px';el.style.top=(CY-R+y*step)*k+'px';
+      el.style.width=w+'px';el.style.height=w+'px';
+      el.style.clipPath=lower?'polygon(100% 0,100% 100%,0 100%)':'polygon(0 0,100% 0,0 100%)';
+      el.style.transform='matrix3d(1,0,'+dx+',0,0,1,'+dy+',0,0,0,1,0,0,0,'+(ground+a*scale)+',1)';
+      el.style.backgroundColor=avg<0?'hsl(210 55% '+Math.max(12,42+avg/400)+'%)':'hsl(95 25% '+Math.max(20,55-avg/160)+'%)';
+      if(src){el.style.backgroundImage='url('+JSON.stringify(src)+')';el.style.backgroundSize=(2*R*k)+'px '+(2*R*k)+'px';el.style.backgroundPosition=(-x*w)+'px '+(-y*w)+'px';}
+      frag.append(el);
+    }
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+      const a=vertices[y][x],b=vertices[y][x+1],c=vertices[y+1][x],d=vertices[y+1][x+1];
+      tri(x,y,a,b,c,false);
+      if([b,c,d].every(Number.isFinite))tri(x,y,b+c-d,b,c,true);
+    }
+    mesh31.append(frag);
+    status.textContent='ETOPO 2022 · '+mesh31.children.length+' triângulos · '+ex+'× · '+(src?'satélite':'cores de altitude')+' · fronteiras ainda planas';
+  }
+  controls31.addEventListener('input',()=>{rdGet('meshVal31').value=rdGet('meshEx31').value+'×';meshUpdate31();});
+  const meshLayout31=layout3;
+  layout3=function(){meshLayout31();meshUpdate31();};
+  setInterval(meshUpdate31,500);
   syncCountry21();
   const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
   loadElevation20();

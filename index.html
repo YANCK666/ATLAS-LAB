@@ -2275,14 +2275,14 @@ sunMoveCheckbox.addEventListener("change", () => {
   const rgNav=document.createElement('details');
   rgNav.style.cssText='padding:8px;max-width:290px;';
   rgNav.innerHTML=`
-    <summary>Coordenadas e velocidade</summary>
+    <summary>Coordenadas e velocidade</summary><div style="display:grid;gap:5px"><label>Localidade ou endereço <input id="rgPlace30" type="search" placeholder="Itanhaém, SP"></label><button type="button" id="rgFind30">Buscar endereço</button><div id="rgResults30" role="status"></div></div>
     <div style="display:grid;gap:6px;padding-top:8px">
       <label>Latitude
-        <input id="rgLat" type="number" min="-90"
+        <input id="rgLat" type="text" inputmode="decimal" min="-90"
           max="90" step="any" value="0">
       </label>
       <label>Longitude
-        <input id="rgLon" type="number" min="-180"
+        <input id="rgLon" type="text" inputmode="decimal" min="-180"
           max="180" step="any" value="0">
       </label>
       <label>Altitude (m)
@@ -2316,6 +2316,18 @@ sunMoveCheckbox.addEventListener("change", () => {
   }
 
   rdGet('rgHere').onclick=rgCurrent;
+  let rgLastLookup30=0;
+  rdGet('rgFind30').onclick=async()=>{
+    const q=rdGet('rgPlace30').value.trim(),out=rdGet('rgResults30'),btn=rdGet('rgFind30');
+    if(!q||Date.now()-rgLastLookup30<1000)return;
+    rgLastLookup30=Date.now();btn.disabled=true;out.textContent='Consultando OpenStreetMap…';
+    try{const rows=await fetchJSON('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&q='+encodeURIComponent(q));out.replaceChildren();
+      for(const row of rows){const lat=Number(row.lat),lon=Number(row.lon);if(!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180)continue;const b=document.createElement('button');b.type='button';b.textContent=row.display_name;b.style.cssText='display:block;width:100%;white-space:normal;margin:4px 0';b.onclick=()=>{rdGet('rgLat').value=lat;rdGet('rgLon').value=lon;const z=elevationAt20([lon,lat]);rdGet('rgAlt').value=Math.round(Math.max(0,z??0)+1000);rdGet('rgGo').click();out.textContent=row.display_name+' · OpenStreetMap · '+(z==null?'elevação indisponível; altitude de referência 1000 m':'elevação aproximada ETOPO '+Math.round(z)+' m; câmera 1000 m acima da referência terrestre ou marinha');};out.append(b);}
+      if(!out.children.length)out.textContent='Nenhum resultado.';
+    }catch(e){out.textContent='Consulta indisponível: '+e.message;}finally{btn.disabled=false;}
+  };
+  rdGet('rgPlace30').addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'){e.preventDefault();rdGet('rgFind30').click();}});
+
 
   rdGet('rgCopy').onclick=()=>{
     rgCurrent();
@@ -2340,7 +2352,7 @@ sunMoveCheckbox.addEventListener("change", () => {
       alert('Preencha as tres coordenadas.');
       return;
     }
-    const [lat,lon,alt]=fields.map(e=>Number(e.value));
+    const [lat,lon,alt]=fields.map(e=>Number(e.value.trim().replace(",",".")));
     if(![lat,lon,alt].every(Number.isFinite) ||
        Math.abs(lat)>90 || Math.abs(lon)>180 || alt< -11000){
       alert('Coordenadas invalidas.');

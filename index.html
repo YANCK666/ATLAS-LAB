@@ -414,7 +414,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
           <g id="wholeMap" transform="translate(0,0) scale(1)">
             <circle class="sea" cx="400" cy="400" r="372" />
             
-            <g id="landGroup" clip-path="url(#mapclip)"></g><g id="atlasTerritoryVisual" clip-path="url(#mapclip)" pointer-events="none"></g><g id="stateBorders"></g><g id="stateLabels"></g><path id="searchHighlight"/>
+            <g id="landGroup" clip-path="url(#mapclip)"></g><g id="atlasTerritoryVisual" clip-path="url(#mapclip)" pointer-events="none"></g><g id="atlasGeologyLayer33" clip-path="url(#mapclip)" pointer-events="none"></g><g id="stateBorders"></g><g id="stateLabels"></g><path id="searchHighlight"/>
 
             <g id="skyGroup" clip-path="url(#mapclip)" pointer-events="none">
               <image id="solarLight" x="0" y="0" width="800" height="800" preserveAspectRatio="none" style="pointer-events:none" />
@@ -662,6 +662,8 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/sources.js?v=lab27"></script>
 <script src="./core/pvi.js"></script>
 <script src="./core/terrain.js"></script>
+<script src="./core/geology.js"></script>
+<script src="./interface/geology.js"></script>
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
@@ -1778,6 +1780,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   function refreshAtlasSelection(date){
     if(!atlasSelected)return;const {geo,hits,country}=atlasSelected;const out=document.getElementById("atlasSelection");
     const lines=[...hits,country?countryName(country):"Ponto geográfico",`${geo[1].toFixed(4)}°, ${geo[0].toFixed(4)}°`,`Hora solar: ${solarTimeAt(date,geo[0])}`,date.toISOString()];
+    const lith=window.AtlasGeology?.inspect(geo);if(lith)lines.push("GLiM 0,5°: "+lith.name+(lith.code?" ("+lith.code+")":"")+" · litologia superficial");
     const elev=elevationAt20(geo);const physical=window.AtlasTerrain?.inspect(geo);if(physical){lines.push("Topografia continental aproximada · amostragem "+Math.round(physical.step/1000)+" km");if(physical.down)lines.push("Declividade descendente: "+physical.slope.toFixed(2)+"° · direção "+physical.down.bearing+"°");else lines.push(physical.depression?"Depressão na amostragem":"Sem descida identificada na amostragem");}if(elev!==null)lines.push(`Elevação NOAA ETOPO 2022: ${Math.round(elev).toLocaleString("pt-BR")} m`);
     const lib=window.Astronomy;
     if(lib)for(const name of hits){const body=Object.keys(PLANET_NAMES).find(k=>PLANET_NAMES[k]===name)||({Sol:"Sun",Lua:"Moon"})[name];if(!body)continue;try{const eq=lib.Equator(body,date,new lib.Observer(geo[1],geo[0],0),true,true);lines.push(`${name}: ${(eq.dist*149597870.7).toLocaleString("pt-BR",{maximumFractionDigits:0})} km`);if(body!=="Sun"){const i=lib.Illumination(body,date);lines.push(`Magnitude: ${i.mag.toFixed(2)}`);}}catch(e){lines.push(`${name}: dados adicionais indisponíveis`);}}
@@ -5836,6 +5839,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   layout3=function(){meshLayout31();meshUpdate31();};
   setInterval(meshUpdate31,500);
   syncCountry21();
+  const geologyPanel33=window.AtlasGeologyView.mount({proj,group:document.getElementById("atlasGeologyLayer33"),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});document.getElementById("layerControls").append(geologyPanel33);
   const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
   loadElevation20();
   loadStarCatalog();
@@ -5849,7 +5853,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 }
 </script>
 <link rel="stylesheet" href="interface/painel.css?v=84">
-<script src="interface/painel.js?v=lab32"></script>
+<script src="interface/painel.js?v=lab33"></script>
 <script src="interface/hierarquia.js?v=842"></script>
 <script src="interface/controles.js?v=lab26"></script>
 </body>

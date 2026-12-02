@@ -661,6 +661,8 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/time.js"></script>
 <script src="./core/sources.js?v=lab27"></script>
 <script src="./core/pvi.js"></script>
+<script src="./core/terrain.js"></script>
+<script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
 <script src="./core/investigation.js?v=lab28"></script>
@@ -1776,7 +1778,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   function refreshAtlasSelection(date){
     if(!atlasSelected)return;const {geo,hits,country}=atlasSelected;const out=document.getElementById("atlasSelection");
     const lines=[...hits,country?countryName(country):"Ponto geográfico",`${geo[1].toFixed(4)}°, ${geo[0].toFixed(4)}°`,`Hora solar: ${solarTimeAt(date,geo[0])}`,date.toISOString()];
-    const elev=elevationAt20(geo);if(elev!==null)lines.push(`Elevação NOAA ETOPO 2022: ${Math.round(elev).toLocaleString("pt-BR")} m`);
+    const elev=elevationAt20(geo);const physical=window.AtlasTerrain?.inspect(geo);if(physical){lines.push("Topografia continental aproximada · amostragem "+Math.round(physical.step/1000)+" km");if(physical.down)lines.push("Declividade descendente: "+physical.slope.toFixed(2)+"° · direção "+physical.down.bearing+"°");else lines.push(physical.depression?"Depressão na amostragem":"Sem descida identificada na amostragem");}if(elev!==null)lines.push(`Elevação NOAA ETOPO 2022: ${Math.round(elev).toLocaleString("pt-BR")} m`);
     const lib=window.Astronomy;
     if(lib)for(const name of hits){const body=Object.keys(PLANET_NAMES).find(k=>PLANET_NAMES[k]===name)||({Sol:"Sun",Lua:"Moon"})[name];if(!body)continue;try{const eq=lib.Equator(body,date,new lib.Observer(geo[1],geo[0],0),true,true);lines.push(`${name}: ${(eq.dist*149597870.7).toLocaleString("pt-BR",{maximumFractionDigits:0})} km`);if(body!=="Sun"){const i=lib.Illumination(body,date);lines.push(`Magnitude: ${i.mag.toFixed(2)}`);}}catch(e){lines.push(`${name}: dados adicionais indisponíveis`);}}
     out.style.whiteSpace="pre-wrap";out.textContent=lines.join("\n");
@@ -2014,7 +2016,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   // Teste 20: grade de elevação local, sem confundir profundidade com altitude estrutural.
   let elevation20=null;
   function elevationAt20(geo){if(!elevation20)return null;const p=proj(geo);if(!p)return null;const {view,w,h}=elevation20;const x=Math.floor((p[0]-CX+R)/(2*R)*w),y=Math.floor((p[1]-CY+R)/(2*R)*h);if(x<0||y<0||x>=w||y>=h)return null;const v=view.getFloat32((y*w+x)*4,true);return Number.isFinite(v)?v:null;}
-  async function loadElevation20(){try{const m=await fetchJSON('terrain/elevation.json');if(m.format!=='float32'||m.byteOrder!=='little-endian'||m.projection!=='azimuthal-equidistant'||m.centerLatitude!==90||m.angle!==45||m.layout!=='row-major'||m.unit!=='meters'||!Number.isInteger(m.width)||!Number.isInteger(m.height)||m.width<=0||m.height<=0)throw Error('Metadados incompatíveis');const r=await fetch('terrain/elevation.bin');if(!r.ok)throw Error('HTTP '+r.status);const b=await r.arrayBuffer();if(b.byteLength!==m.width*m.height*4)throw Error('Tamanho incompatível');elevation20={view:new DataView(b),w:m.width,h:m.height};refreshAtlasSelection(getSimulatedDate());}catch(e){console.warn('Elevação local indisponível:',e);}}
+  async function loadElevation20(){try{const m=await fetchJSON('terrain/elevation.json');if(m.format!=='float32'||m.byteOrder!=='little-endian'||m.projection!=='azimuthal-equidistant'||m.centerLatitude!==90||m.angle!==45||m.layout!=='row-major'||m.unit!=='meters'||!Number.isInteger(m.width)||!Number.isInteger(m.height)||m.width<=0||m.height<=0)throw Error('Metadados incompatíveis');const r=await fetch('terrain/elevation.bin');if(!r.ok)throw Error('HTTP '+r.status);const b=await r.arrayBuffer();if(b.byteLength!==m.width*m.height*4)throw Error('Tamanho incompatível');elevation20={view:new DataView(b),w:m.width,h:m.height};window.AtlasTerrain.configure(elevationAt20,m);terrainDraw29();refreshAtlasSelection(getSimulatedDate());}catch(e){console.warn('Elevação local indisponível:',e);}}
   function syncCountry21(){const f=selectedCountryFeature,q=vq('q'),iso=f?String(countryIso(f)).toUpperCase():'';q.value=f?countryName(f):'';q.readOnly=!!f;const k=regionIndex.find(r=>r.iso===iso)?.key||'';vq('atlasCountry').value=k;vq('atlasScope').value=f?'country':'world';regionOptions();if(!f&&!vq('atlasAll').checked&&vq('atlasFlags').value==='state')vq('atlasFlags').value='country';for(const id of ['stateToggle','stateNameToggle']){const el=vq(id);el.disabled=!f&&!vq('atlasAll').checked;el.closest('label').hidden=el.disabled;if(!f)el.checked=false;}regionSignature='';scheduleRegions();}
   function mountStateControls(){
     const box=vq('countryInfo');if(!box||!selectedCountryFeature)return;
@@ -5741,6 +5743,7 @@ sunMoveCheckbox.addEventListener("change", () => {
 
 
   syncCountry21();
+  const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
   loadElevation20();
   loadStarCatalog();
   loadVisualCatalog();

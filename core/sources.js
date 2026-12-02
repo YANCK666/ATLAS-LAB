@@ -1,0 +1,17 @@
+/* LAB 0.8 — public, keyless sources; requests only on explicit action. */
+(function(g){
+"use strict";
+const cache=new Map(), TTL=300000, MAX=80;
+async function json(url){const hit=cache.get(url);if(hit&&Date.now()-hit.at<TTL)return hit.data;const c=new AbortController(),timer=setTimeout(()=>c.abort(),12000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw Error("HTTP "+r.status);const data=await r.json();cache.set(url,{at:Date.now(),data});if(cache.size>MAX)cache.delete(cache.keys().next().value);return data;}finally{clearTimeout(timer);}}
+const wiki=(params)=>"https://www.wikidata.org/w/api.php?"+new URLSearchParams({...params,format:"json",origin:"*"});
+async function search(q,lang="pt"){const languages=[...new Set([lang,"en","es"])];const results=await Promise.allSettled(languages.map(language=>json(wiki({action:"wbsearchentities",search:q,language,uselang:lang,limit:12,type:"item"}))));if(results.every(x=>x.status==="rejected"))throw Error("Wikidata indisponível");const rows=new Map();for(const r of results)if(r.status==="fulfilled")for(const x of r.value.search||[])if(/^Q\d+$/.test(x.id)&&!rows.has(x.id))rows.set(x.id,{id:x.id,name:x.label||x.id,description:x.description||"",source:"Wikidata"});return [...rows.values()];}
+async function entity(id){if(!/^Q\d+$/.test(id))throw Error("ID inválido");const d=await json(wiki({action:"wbgetentities",ids:id,props:"labels|descriptions|aliases|claims|sitelinks",languages:"pt|en|es|la|he|grc",languagefallback:1}));const e=d.entities?.[id];if(!e||e.missing!==undefined)throw Error("Entidade indisponível");return e;}
+async function labels(ids){const valid=[...new Set(ids)].filter(x=>/^[QP]\d+$/.test(x)).slice(0,50);if(!valid.length)return {};const d=await json(wiki({action:"wbgetentities",ids:valid.join("|"),props:"labels",languages:"pt|en",languagefallback:1}));return Object.fromEntries(Object.entries(d.entities||{}).map(([id,e])=>[id,e.labels?.pt?.value||e.labels?.en?.value||id]));}
+const camara="https://dadosabertos.camara.leg.br/api/v2";
+async function deputies(q){const d=await json(camara+"/deputados?"+new URLSearchParams({nome:q,itens:"15"}));return d.dados||[];}
+async function deputy(id){if(!/^\d+$/.test(String(id)))throw Error("ID inválido");return (await json(camara+"/deputados/"+id)).dados;}
+async function expenses(id,year){if(!/^\d+$/.test(String(id))||!Number.isInteger(year)||year<1900||year>2100)throw Error("Consulta inválida");const url=camara+"/deputados/"+id+"/despesas?"+new URLSearchParams({ano:String(year),itens:"100",pagina:"1"});const d=await json(url);return {rows:d.dados||[],partial:(d.links||[]).some(x=>x.rel==="next"),url};}
+async function economy(iso){if(!/^[A-Z]{2,3}$/i.test(iso))throw Error("Código inválido");const base="https://api.worldbank.org/v2/country/"+iso+"/indicator/";const indicators={gdp:"NY.GDP.MKTP.CD",perCapita:"NY.GDP.PCAP.CD",population:"SP.POP.TOTL",growth:"NY.GDP.MKTP.KD.ZG"};const results=await Promise.allSettled(Object.entries(indicators).map(async ([k,v])=>{const url=base+v+"?format=json&per_page=20";const d=await json(url);return [k,{url,values:(d[1]||[]).filter(x=>x.value!==null).map(x=>({year:x.date,value:x.value}))}];}));return Object.fromEntries(results.filter(x=>x.status==="fulfilled").map(x=>x.value));}
+g.AtlasSources=Object.freeze({search,entity,labels,deputies,deputy,expenses,economy});
+if(g.AtlasIdentity){g.AtlasIdentity.registerAdapter("wikidata",{lookup:search});g.AtlasIdentity.registerAdapter("camara",{lookup:deputies});}
+})(window);

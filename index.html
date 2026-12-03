@@ -1895,11 +1895,11 @@ sunMoveCheckbox.addEventListener("change", () => {
   heightPanel.querySelector('#closeHeight3').onclick=()=>heightPanel.hidden=true;
   document.addEventListener('fullscreenchange',()=>{if(mode3)requestAnimationFrame(layout3);});window.addEventListener('resize',()=>{if(mode3)layout3();});
   const oldLock3=document.getElementById('cameraLock').onclick;document.getElementById('cameraLock').onclick=()=>{oldLock3();if(mode3&&cameraLocked)reset3();};
-  for(const [id,f] of [['btnZoomIn',1.25],['btnZoomOut',.8]]){const b=document.getElementById(id),old=b.onclick;b.onclick=()=>{if(!mode3)return old();if(cameraLocked)setCamera(false);scale3=clamp(scale3*f,.2,15);layout3();};}
+  for(const [id,f] of [['btnZoomIn',1.25],['btnZoomOut',.8]]){const b=document.getElementById(id),old=b.onclick;b.onclick=()=>{if(!mode3)return old();if(cameraLocked)setCamera(false);scale3=clamp(scale3*f,.025,15);layout3();};}
   mapWrap.addEventListener('pointerdown',e=>{if(!mode3||rfFirst||cameraLocked||e.button!==0||e.target.closest('.atlas-volume15 i,button,input,select,#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel,#atlasInvestigationPanel'))return;drag3={id:e.pointerId,x:e.clientX,y:e.clientY};mapWrap.setPointerCapture(e.pointerId);e.preventDefault();});
-  mapWrap.addEventListener('pointermove',e=>{if(!drag3||drag3.id!==e.pointerId)return;const x=e.clientX-drag3.x,y=e.clientY-drag3.y;if(e.shiftKey){dx3+=x;dy3+=y;}else{yaw3+=x*.35;tilt3=clamp(tilt3-y*.35,-175,175);}drag3.x=e.clientX;drag3.y=e.clientY;layout3();});
+  mapWrap.addEventListener('pointermove',e=>{if(!drag3||drag3.id!==e.pointerId)return;const x=e.clientX-drag3.x,y=e.clientY-drag3.y;if(e.shiftKey){dx3+=x;dy3+=y;}else{yaw3+=x*.35;tilt3=(tilt3-y*.35)%360;}drag3.x=e.clientX;drag3.y=e.clientY;layout3();});
   for(const ev of ['pointerup','pointercancel','lostpointercapture'])mapWrap.addEventListener(ev,()=>drag3=null);
-  mapWrap.addEventListener('wheel',e=>{if(!mode3||rfFirst||e.target.closest('#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel,#atlasInvestigationPanel'))return;e.preventDefault();if(!cameraLocked){scale3=clamp(scale3*(e.deltaY<0?1.12:.89),.2,15);layout3();}},{passive:false});
+  mapWrap.addEventListener('wheel',e=>{if(!mode3||rfFirst||e.target.closest('#universalSearch,#timeOverlay,#atlasHeightPanel,#atlasVisualPanel,#atlasObjectPanel,#atlasLayerPanel,#atlasInvestigationPanel'))return;e.preventDefault();if(!cameraLocked){scale3=clamp(scale3*(e.deltaY<0?1.12:.89),.025,15);layout3();}},{passive:false});
 
   // Teste 12: dados locais opcionais, sem substituir o mapa base.
   const adminRows=[];
@@ -5852,6 +5852,20 @@ sunMoveCheckbox.addEventListener("change", () => {
   const geologyPanel33=window.AtlasGeologyView.mount({proj,group:document.getElementById("atlasGeologyLayer33"),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});document.getElementById("layerControls").append(geologyPanel33);
   const hydroPanel34=window.AtlasHydrology.mount({proj,group:document.getElementById("atlasHydrology34"),dateNow:()=>getSimulatedDate(),clockActive:()=>isRealTime||playbackDirection!==0,centerNow:()=>proj.invert([CX-panX/zoom,CY-panY/zoom]),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});hydroPanel34.id="atlasHydroPanel34";document.getElementById("layerControls").append(hydroPanel34);
   const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
+  window.AtlasPerspective=Object.freeze({
+    get mode(){return !mode3?'ra':rfFirst?'horus':'third';},
+    set(mode){
+      if(!['ra','horus','third'].includes(mode))throw Error('Perspectiva inválida');
+      if(mode==='ra'){if(mode3)set3(false);}
+      else {if(!mode3)set3(true);
+        if(mode==='third'){if(rfFirst)rdGet('rfStructural').click();setCamera(false);rfBack.hidden=true;}
+        else if(!rfFirst)rfBack.click();
+      }
+      mapWrap.dataset.perspective=this.mode;
+      return this.mode;
+    },
+    reset(){if(mode3&&!rfFirst){reset3();setCamera(false);}else if(!mode3){zoom=1;panX=panY=0;applyMapTransform();}}
+  });
   loadElevation20();
   loadStarCatalog();
   loadVisualCatalog();
@@ -5864,7 +5878,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 }
 </script>
 <link rel="stylesheet" href="interface/painel.css?v=lab34">
-<script src="interface/painel.js?v=lab44"></script>
+<script src="interface/painel.js?v=lab63"></script>
 <script src="interface/hierarquia.js?v=lab60"></script>
 <script src="interface/controles.js?v=lab26"></script>
 </body>

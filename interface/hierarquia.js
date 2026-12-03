@@ -413,6 +413,7 @@
   }
 
   function moveLocalSurface665(mirror){const target=mirror.querySelector('.a842-layer-group:has([data-layer-group="surface"])');if(!target)return;const names=['ruas · osm','edificacoes · osm','cursos de agua locais · osm','lagos e represas locais · osm'];for(const row of mirror.querySelectorAll('label')){if(!names.includes(normalize(row.textContent)))continue;if(row.parentElement!==target){row.classList.add('a842-layer-row');row.dataset.layerGroup='surface';target.append(row);}}}
+  const defaults69=new WeakMap(),closed69=new Map();function accordion69(mirror){const sections=[...mirror.querySelectorAll('section.a842-layer-group')];for(const section of sections){const heading=section.querySelector('h4');if(!heading)continue;const name=heading.dataset.name69||heading.textContent;heading.dataset.name69=name;const canonical=sections.find(x=>x!==section&&x.querySelector('h4')?.dataset.name69===name);if(canonical&&sections.indexOf(canonical)<sections.indexOf(section)){for(const row of [...section.children])if(row!==heading)canonical.append(row);section.remove();continue;}const inputs=[...section.querySelectorAll('label input[type=checkbox]')];for(const c of inputs)if(!defaults69.has(c))defaults69.set(c,c.checked);if(!heading.dataset.ready69){heading.dataset.ready69='1';heading.replaceChildren();const b=document.createElement('button'),eye=document.createElement('button');b.type=eye.type='button';b.className='a69-expand';eye.className='a69-eye';b.onclick=()=>{closed69.set(name,!(closed69.get(name)??true));accordion69(mirror);};eye.onclick=()=>{const rows=[...section.querySelectorAll('label input[type=checkbox]')].filter(c=>!c.disabled);const on=!rows.some(c=>c.checked);for(const c of rows)if(c.checked!==on)c.click();accordion69(mirror);};heading.append(b,eye);}const closed=closed69.get(name)??true;section.dataset.closed69=String(closed);const n=inputs.filter(c=>c.checked).length;heading.firstChild.textContent=(closed?'▸ ':'▾ ')+name+' · '+n+'/'+inputs.length;heading.firstChild.setAttribute('aria-expanded',String(!closed));heading.lastChild.textContent=n?'◉':'○';heading.lastChild.title=n?'Desativar categoria':'Ativar categoria';}if(!mirror.querySelector('.a69-global')){const bar=document.createElement('div');bar.className='a69-global';for(const [name,fn] of [['Expandir',()=>{for(const x of mirror.querySelectorAll('h4[data-name69]'))closed69.set(x.dataset.name69,false);}],['Recolher',()=>closed69.clear()],['Restaurar padrão',()=>{for(const c of mirror.querySelectorAll('label input[type=checkbox]'))if(!c.disabled&&defaults69.has(c)&&c.checked!==defaults69.get(c))c.click();}]]){const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>{fn();accordion69(mirror);};bar.append(b);}mirror.prepend(bar);}}
   function synchronize() {
     pending = false;
 
@@ -428,7 +429,7 @@
     const mirror = $("atlasLayerMirror");
 
     if (!mirror) return;
-    moveLocalSurface665(mirror);decorateOptions(mirror);
+    moveLocalSurface665(mirror);decorateOptions(mirror);accordion69(mirror);
 
     for (const label of mirror.querySelectorAll(
       ".a842-layer-row"
@@ -475,6 +476,10 @@
     style.id = "atlas-interface-842";
 
     style.textContent = `
+      #atlasLayerMirror section[data-closed69="true"] > :not(h4){display:none!important}
+      #atlasLayerMirror h4{display:flex;align-items:center;gap:4px}
+      #atlasLayerMirror h4 button{color:var(--layer-color);background:transparent;border:1px solid #ffffff22;padding:5px;border-radius:4px}
+      .a69-expand{flex:1;text-align:left}.a69-global{display:flex;flex-wrap:wrap;gap:4px}
       /* Barra antiga: preservada no DOM,
          retirada da área de observação. */
 

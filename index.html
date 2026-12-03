@@ -665,7 +665,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/terrain.js"></script>
 <script src="./core/geology.js"></script>
 <script src="./interface/geology.js?v=lab60"></script>
-<script src="./interface/hydrology.js?v=lab50"></script>
+<script src="./interface/hydrology.js?v=lab61"></script>
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
@@ -1786,9 +1786,10 @@ sunMoveCheckbox.addEventListener("change", () => {
     window.AtlasHydrology?.updateEnergy?.();
     const humanCountry=atlasSelected?.country||selectedCountryFeature;if(humanCountry&&countryIso(humanCountry))window.AtlasHuman?.sync(humanContext(humanCountry,date,atlasSelected?.geo));
     if(!atlasSelected)return;const {geo,hits,country}=atlasSelected;const out=document.getElementById("atlasSelection");
+    const reference=window.AtlasReference.point(geo,date);
     const lines=[...hits,country?countryName(country):"Ponto geográfico",`${geo[1].toFixed(4)}°, ${geo[0].toFixed(4)}°`,`Hora solar: ${solarTimeAt(date,geo[0])}`,date.toISOString()];
     const lith=window.AtlasGeology?.inspect(geo);if(lith)lines.push("GLiM 0,5°: "+lith.name+(lith.code?" ("+lith.code+")":"")+" · litologia superficial");
-    const elev=elevationAt20(geo);const physical=window.AtlasTerrain?.inspect(geo);if(physical){lines.push("Topografia continental aproximada · amostragem "+Math.round(physical.step/1000)+" km");if(physical.down)lines.push("Declividade descendente: "+physical.slope.toFixed(2)+"° · direção "+physical.down.bearing+"°");else lines.push(physical.depression?"Depressão na amostragem":"Sem descida identificada na amostragem");}if(elev!==null)lines.push(`Elevação NOAA ETOPO 2022: ${Math.round(elev).toLocaleString("pt-BR")} m`);
+    const elev=elevationAt20(geo);const physical=window.AtlasTerrain?.inspect(geo);if(physical){lines.push("Topografia continental aproximada · amostragem "+Math.round(physical.step/1000)+" km");if(physical.down)lines.push("Declividade descendente: "+physical.slope.toFixed(2)+"° · direção "+physical.down.bearing+"°");else lines.push(physical.depression?"Depressão na amostragem":"Sem descida identificada na amostragem");}if(Number.isFinite(elev)){const rec=window.AtlasReference.record({layer:"surface",kind:"recorded",value:elev,unit:"m",source:"NOAA ETOPO 2022",context:reference});lines.push(`Elevação ${rec.source}: ${Math.round(rec.value).toLocaleString("pt-BR")} m · grade amostrada`);}
     for(const h of window.AtlasHydrology?.inspect?.(geo)||[])lines.push(h.label+" · "+(h.label.includes("OSM")?"consulta regional":"Natural Earth 1:10M")+": "+h.state+(h.names?.length?" — "+h.names.join(", "):""));
     lines.push("Água por satélite: não verificada · ausência no catálogo não comprova ausência física.");
     const lib=window.Astronomy;

@@ -412,6 +412,7 @@
     $("atlasHeightToggle")?.classList.add("a842-redundant");
   }
 
+  function moveLocalSurface665(mirror){const target=mirror.querySelector('.a842-layer-group:has([data-layer-group="surface"])');if(!target)return;const names=['ruas · osm','edificacoes · osm','cursos de agua locais · osm','lagos e represas locais · osm'];for(const row of mirror.querySelectorAll('label')){if(!names.includes(normalize(row.textContent)))continue;if(row.parentElement!==target){row.classList.add('a842-layer-row');row.dataset.layerGroup='surface';target.append(row);}}}
   function synchronize() {
     pending = false;
 
@@ -427,7 +428,7 @@
     const mirror = $("atlasLayerMirror");
 
     if (!mirror) return;
-    decorateOptions(mirror);
+    moveLocalSurface665(mirror);decorateOptions(mirror);
 
     for (const label of mirror.querySelectorAll(
       ".a842-layer-row"

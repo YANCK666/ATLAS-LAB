@@ -61,10 +61,10 @@
         ["Lat/Long", "Latitude e longitude"],
         ["Trópicos", "Trópicos"],
         ["Fusos Horários", "Fusos horários"],
-        ["Rios","Rios"],["Lagos","Lagos"],["Água regional · OSM","Água regional · OSM"],["Fluxo potencial","Fluxo potencial"]
+        ["Rios","Rios"],["Lagos","Lagos"],["Água regional · OSM","Água regional · OSM"],["Fluxo potencial","Fluxo potencial"],["Geologia · GLiM","Litologia superficial · GLiM"]
       ]
     }
-    ,{id:"subsoil",name:"Subsolo",color:"#db925b",items:[["Geologia · GLiM","Geologia · GLiM"]]}
+    ,{id:"subsoil",name:"Subsolo",color:"#db925b",items:[]}
   ];
 
   const registry = new Map();

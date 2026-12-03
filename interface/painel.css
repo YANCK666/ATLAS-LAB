@@ -266,3 +266,24 @@
 #geoStatus33{padding:10px;border:1px solid var(--a84-border);border-radius:7px;}
 #geoLegend33{display:grid;gap:5px;margin-top:10px;}
 #mapwrap .a84-window details:has(#meshOn31) summary{font-weight:600;margin-bottom:8px;}
+
+/* LAB 6.3.1 — semantic colors override legacy important rules */
+#mapwrap .a84-window[data-family] .a83-action:not(.atlas-shared):not(.a84-minimize),
+#mapwrap .a84-window[data-family] .a84-header strong {
+ color:var(--family) !important;
+}
+#mapwrap .a84-window[data-family] .a84-body > .a83-action:not(.atlas-shared){
+ border-color:color-mix(in srgb,var(--family) 45%,var(--a84-border)) !important;
+ background:color-mix(in srgb,var(--family) 7%,var(--a84-panel)) !important;
+}
+#mapwrap .a84-window button.atlas-shared{color:#e5d34c!important;border-color:#e5d34c66!important;}
+#mapwrap .a84-tools button[data-tool-color]{color:var(--tool-color)!important;}
+#mapwrap .a84-tools button{position:relative;overflow:visible;}
+#mapwrap .a84-tools button[data-tooltip]:is(:hover,:focus-visible)::after{
+ content:attr(data-tooltip);position:absolute;right:calc(100% + 9px);top:50%;transform:translateY(-50%);
+ background:var(--a84-panel);color:var(--a84-text);border:1px solid var(--a84-border);
+ padding:6px 9px;border-radius:5px;white-space:nowrap;pointer-events:none;z-index:10;font-size:12px;
+}
+#mapwrap.a84-light .a84-window[data-family]{--family-contrast:color-mix(in srgb,var(--family) 55%,#18202b);}
+#mapwrap.a84-light .a84-window[data-family] .a83-action:not(.atlas-shared){color:var(--family-contrast)!important;}
+#mapwrap.a84-light .a84-window button.atlas-shared{color:#796500!important;}

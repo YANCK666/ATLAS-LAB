@@ -667,7 +667,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/terrain.js"></script>
 <script src="./core/geology.js"></script>
 <script src="./interface/geology.js?v=lab60"></script>
-<script src="./interface/hydrology.js?v=lab61"></script>
+<script src="./interface/hydrology.js?v=lab665"></script>
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
@@ -1877,7 +1877,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   function scheduleUrban663(){clearTimeout(urbanTimer663);urbanTimer663=setTimeout(refreshUrban663,180);}
   new MutationObserver(scheduleUrban663).observe(wholeMap,{attributes:true,attributeFilter:['transform']});window.addEventListener('resize',scheduleUrban663);
   function drawVector66(result,place){urbanEnabled663=true;urbanSynthetic663=!!result.synthetic;if(!result.synthetic){const key=place.lat.toFixed(4)+','+place.lon.toFixed(4);urbanCache663.delete(key);urbanCache663.set(key,result);while(urbanCache663.size>12)urbanCache663.delete(urbanCache663.keys().next().value);}paintUrban663(result);vectorInfo651.textContent=result.synthetic?'TESTE SINTÉTICO — não representa ruas reais':result.features.length+' geometrias · '+(result.source||'OSM')+' · '+place.name+' · '+urbanCache663.size+' regiões em memória · © OpenStreetMap contributors';if(result.features.length){const p=proj([place.lon,place.lat]);const d=R/Math.PI*.003*Math.PI/180;fitBounds([[p[0]-d*2,p[1]-d*2],[p[0]+d*2,p[1]+d*2]]);}}
-  function paintUrban663(result){const group=d3.select('#atlasRoads651');group.selectAll('path').data(result.features).join('path').attr('class',f=>({building:'atlas-building66',road:'atlas-road66',river:'atlas-river664',water:'atlas-water664'})[f.properties.kind]).attr('d',urbanLine662).attr('fill',f=>!result.synthetic&&urbanLine662(f)?.endsWith('Z')?({building:'#a996c0',water:'#649bdf'})[f.properties.kind]||'none':'none').attr('fill-opacity',.18).attr('stroke',f=>result.synthetic?'#ff80ff':({building:'#a996c0',road:'#d8c36b',river:'#649bdf',water:'#649bdf'})[f.properties.kind]).attr('stroke-width',1.2).attr('vector-effect','non-scaling-stroke');group.selectAll('path').each(function(f){d3.select(this).selectAll('title').data([f]).join('title').text(f=>f.properties.name|| (({building:'Edificação',road:'Via',river:'Curso de água',water:'Corpo de água'})[f.properties.kind]));});}
+  function paintUrban663(result){const group=d3.select('#atlasRoads651');group.selectAll('path').data(result.features).join('path').attr('class',f=>({building:'atlas-building66',road:'atlas-road66',river:'atlas-river664',water:'atlas-water664'})[f.properties.kind]).attr('d',urbanLine662).attr('fill',f=>!result.synthetic&&urbanLine662(f)?.endsWith('Z')?({building:'#a996c0',water:'#649bdf'})[f.properties.kind]||'none':'none').attr('fill-opacity',f=>f.properties.kind==='water'?.15:.18).attr('stroke',f=>result.synthetic?'#ff80ff':({building:'#a996c0',road:'#d8c36b',river:'#649bdf',water:'#649bdf'})[f.properties.kind]).attr('stroke-width',f=>f.properties.kind==='river'?.7:f.properties.kind==='water'?.8:1.2).attr('vector-effect','non-scaling-stroke');group.selectAll('path').each(function(f){d3.select(this).selectAll('title').data([f]).join('title').text(f=>f.properties.name|| (({building:'Edificação',road:'Via',river:'Curso de água',water:'Corpo de água'})[f.properties.kind]));});}
   test651.onclick=()=>{if(!vectorPlace651){vectorInfo651.textContent='Selecione um local primeiro.';return;}vectorSeq651++;drawVector66(window.AtlasSearch65.sample(vectorPlace651.lat,vectorPlace651.lon),vectorPlace651);};
   window.addEventListener('load',()=>{if(window.AtlasLayers){window.AtlasLayers.register({id:'roads66',name:'Ruas · OSM',group:'Superfície',color:'#d8c36b',selectors:['.atlas-road66']});window.AtlasLayers.register({id:'buildings66',name:'Edificações · OSM',group:'Superfície',color:'#d8c36b',selectors:['.atlas-building66']});window.AtlasLayers.register({id:'rivers664',name:'Cursos de água locais · OSM',group:'Superfície',color:'#649bdf',selectors:['.atlas-river664']});window.AtlasLayers.register({id:'water664',name:'Lagos e represas locais · OSM',group:'Superfície',color:'#649bdf',selectors:['.atlas-water664']});}});
   vectorClear651.onclick=()=>{urbanEnabled663=false;vectorSeq651++;document.getElementById('atlasRoads651').replaceChildren();vectorInfo651.textContent='Detalhe ocultado.';};
@@ -5934,7 +5934,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 </script>
 <link rel="stylesheet" href="interface/painel.css?v=lab631">
 <script src="interface/painel.js?v=lab631"></script>
-<script src="interface/hierarquia.js?v=lab642"></script>
+<script src="interface/hierarquia.js?v=lab665"></script>
 <script src="interface/controles.js?v=lab26"></script>
 </body>
 </html>

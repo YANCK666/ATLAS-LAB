@@ -1,7 +1,7 @@
-window.AtlasHydrology={mount({proj,group,refresh}){
+window.AtlasHydrology={mount({proj,group,refresh,selected}){
  const panel=document.createElement('section');panel.className='atlas-source-panel';
  const base='https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/';
- const defs=[['rivers','Rios','ne_50m_rivers_lake_centerlines.geojson','#57b8e8'],['lakes','Lagos','ne_50m_lakes.geojson','#398dc8']];
+ const defs=[['rivers','Rios','ne_10m_rivers_lake_centerlines.geojson','#57b8e8'],['lakes','Lagos','ne_10m_lakes.geojson','#398dc8']];
  const path=d3.geoPath(proj), ns='http://www.w3.org/2000/svg', states=[];
  const query=document.createElement('input');query.type='search';query.placeholder='Pesquisar rios e lagos';panel.append(query);
  const results=document.createElement('div');panel.append(results);
@@ -10,7 +10,7 @@ window.AtlasHydrology={mount({proj,group,refresh}){
  for(const [id,label,file,color] of defs){
  const g=document.createElementNS(ns,'g');g.id='atlas-hydro-'+id;group.append(g);
  const toggle=document.createElement('input');toggle.type='checkbox';const row=document.createElement('label');row.className='geo-switch';row.append(toggle,document.createTextNode(' '+label));panel.append(row);
- const status=document.createElement('small');status.textContent='Sob demanda · Natural Earth 1:50 milhões';panel.append(status);
+ const status=document.createElement('small');status.textContent='Sob demanda · Natural Earth 1:10 milhões';panel.append(status);
  const s={g,toggle,label,features:null,pending:null};states.push(s);
  async function load(){if(s.features)return;if(s.pending)return s.pending;s.pending=(async()=>{status.textContent='Carregando…';try{let response;const cache=window.caches?await caches.open('atlas-hydrology-data-v1'):null;const url=base+file;response=cache&&await cache.match(url);if(!response){response=await fetch(url);if(!response.ok)throw Error('HTTP '+response.status);}const data=await response.clone().json();if(data.type!=='FeatureCollection'||!Array.isArray(data.features))throw Error('Formato inválido');if(cache)try{await cache.put(url,response);}catch(_){}s.features=data.features;for(const f of s.features){const p=document.createElementNS(ns,'path');p.__feature=f;p.setAttribute('d',path(f)||'');p.setAttribute('fill',id==='lakes'?color:'none');p.setAttribute('stroke',color);p.setAttribute('stroke-width',id==='lakes'?'.4':'.8');p.setAttribute('pointer-events','none');g.append(p);}status.textContent=s.features.length+' registros · Natural Earth · domínio público';search();refresh();}catch(e){status.textContent='Fonte indisponível: '+e.message+' · desative e reative para tentar novamente';}finally{s.pending=null;}})();return s.pending;}
  function sync(){g.style.display=toggle.checked?'':'none';if(toggle.checked)load();refresh();}
@@ -19,6 +19,14 @@ window.AtlasHydrology={mount({proj,group,refresh}){
  if(layer){const original=toggle.onchange;toggle.onchange=()=>{layer.set(toggle.checked);original();};const obs=new MutationObserver(()=>{if(toggle.checked!==layer.visible){toggle.checked=layer.visible;original();}});obs.observe(document.getElementById('mapwrap'),{attributes:true,attributeFilter:['data-atlas-layer-hydro-'+id]});}
  }
  window.AtlasHydrology.inspect=geo=>states.map(s=>{if(!s.features)return {label:s.label,state:'não consultado'};if(s.label==='Lagos'){const found=s.features.filter(f=>d3.geoContains(f,geo));return {label:s.label,state:found.length?'catalogado':'sem registro nesta escala',names:found.map(name)};}return {label:s.label,state:'proximidade não calculada'};});
+ const regional=document.createElementNS(ns,'g');regional.id='atlas-hydro-regional';group.append(regional);
+ const button=document.createElement('button');button.type='button';button.textContent='Consultar água na coordenada selecionada (10 km)';panel.append(button);
+ const report=document.createElement('small');report.style.display='block';report.textContent='OpenStreetMap · consulta regional independente · requer internet';panel.append(report);
+ let region=null;
+ const layer=window.AtlasLayers?.register({id:'hydro-regional',name:'Água regional · OSM',group:'Superfície',color:'#49d6ce',selectors:['#'+regional.id],visible:false});
+ button.onclick=async()=>{const geo=selected?.();if(!geo){report.textContent='Selecione um ponto no mapa primeiro.';return;}button.disabled=true;report.textContent='Consultando…';try{const [lon,lat]=geo;const q='[out:json][timeout:25];(way(around:10000,'+lat+','+lon+')["natural"="water"];way(around:10000,'+lat+','+lon+')["landuse"="reservoir"];);out geom;';const url='https://overpass-api.de/api/interpreter?data='+encodeURIComponent(q);const res=await fetch(url,{signal:AbortSignal.timeout(35000)});if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(data.remark)throw Error(data.remark);if(!Array.isArray(data.elements))throw Error('Resposta inválida');const features=data.elements.filter(e=>e.geometry?.length>=4&&e.nodes?.[0]===e.nodes?.[e.nodes.length-1]).map(e=>{let ring=e.geometry.map(p=>[p.lon,p.lat]);let f={type:'Feature',properties:{name:e.tags?.name||'Água sem nome',osm_id:e.id},geometry:{type:'Polygon',coordinates:[ring]}};if(d3.geoArea(f)>2*Math.PI)ring.reverse();return f;});regional.replaceChildren();for(const f of features){const p=document.createElementNS(ns,'path');p.setAttribute('d',path(f)||'');p.setAttribute('fill','#49d6ce');p.setAttribute('fill-opacity','.7');p.setAttribute('stroke','#49d6ce');p.setAttribute('stroke-width','.25');regional.append(p);}region={geo:[...geo],features};layer?.set(true);report.textContent=features.length+' polígonos fechados · © OpenStreetMap contributors · ODbL · relações multipolígonos não incluídas';refresh();}catch(e){report.textContent='Consulta indisponível: '+e.message;}finally{button.disabled=false;}};
+ const inspectBase=window.AtlasHydrology.inspect;window.AtlasHydrology.inspect=geo=>{const rows=inspectBase(geo);if(region&&d3.geoDistance(region.geo,geo)*6371000<=10000){const found=region.features.filter(f=>d3.geoContains(f,geo));rows.push({label:'Água regional · OSM',state:found.length?'catalogado':'sem registro na consulta parcial',names:found.map(name)});}return rows;};
+ const osm=document.createElement('a');osm.href='https://www.openstreetmap.org/copyright';osm.target='_blank';osm.rel='noopener';osm.textContent='© OpenStreetMap contributors · ODbL';panel.append(osm);
  query.oninput=search;const link=document.createElement('a');link.href='https://www.naturalearthdata.com/';link.target='_blank';link.rel='noopener';link.textContent='Fonte: Natural Earth · domínio público';panel.append(link);
  return panel;
 }};

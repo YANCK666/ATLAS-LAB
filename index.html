@@ -1928,7 +1928,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     const ns='http://www.w3.org/2000/svg', grid=document.getElementById('graticuleLayer');
     const overlay=document.createElementNS(ns,'g');overlay.id='atlasSpatialGrid641';overlay.setAttribute('pointer-events','none');grid.after(overlay);overlay.setAttribute('clip-path','url(#mapclip)');
     const label=document.createElement('label'),check=document.createElement('input'),status=document.createElement('small');
-    check.type='checkbox';check.id='atlasSpatialDiagnostic';label.append(check,document.createTextNode(' Grade espacial progressiva'));label.hidden=true;visualPanel.append(label,status);
+    check.type='checkbox';check.id='atlasSpatialDiagnostic';label.append(check,document.createTextNode(' Grade espacial progressiva'));label.style.display='none';visualPanel.append(label,status);
     let frame=0,signature='',active=[],level=0;
     const point=(r,a)=>[CX+r*Math.cos(a),CY+r*Math.sin(a)];
     function bounds(c){const angles=[c.a,c.b];for(let k=0;k<=5;k++){const t=k*Math.PI/2;if(t>c.a&&t<c.b)angles.push(t);}const p=angles.flatMap(t=>[point(c.r,t),point(c.s,t)]);return [Math.min(...p.map(q=>q[0])),Math.min(...p.map(q=>q[1])),Math.max(...p.map(q=>q[0])),Math.max(...p.map(q=>q[1]))];}
@@ -1944,7 +1944,7 @@ sunMoveCheckbox.addEventListener("change", () => {
       let cells=select(box,0);for(let d=1;d<=level;d++){const next=select(box,d);if(next.length>768){level=d-1;break;}cells=next;}
       active=cells;const key=level+':'+cells.map(c=>c.id).join(',')+':'+check.checked;
       if(key!==signature){signature=key;const frag=document.createDocumentFragment();if(check.checked)for(const c of cells){const p=document.createElementNS(ns,'path');p.setAttribute('d',shape(c));p.setAttribute('fill','none');p.setAttribute('stroke','#8cff48');p.setAttribute('stroke-width','0.8');p.setAttribute('vector-effect','non-scaling-stroke');p.dataset.sector=c.id;frag.append(p);}overlay.replaceChildren(frag);}
-      status.textContent='Grade L'+level+' · '+cells.length+' setores visíveis · textura original';const row=document.querySelector('#atlasLayerMirror input[data-atlas-control="control.atlasSpatialDiagnostic"]')?.closest('label');if(row){row.title=status.textContent;let info=row.querySelector('.atlas-grid-info');if(!info){info=document.createElement('small');info.className='atlas-grid-info';row.after(info);}info.hidden=!check.checked;info.textContent=status.textContent;}
+      status.textContent='Grade L'+level+' · '+cells.length+' setores visíveis · textura original';const row=document.querySelector('#atlasLayerMirror input[data-atlas-control="control.atlasSpatialDiagnostic"]')?.closest('label');if(row){row.title=status.textContent;let info=row.nextElementSibling?.classList.contains('atlas-grid-info')?row.nextElementSibling:null;if(!info){info=document.createElement('small');info.className='atlas-grid-info';row.after(info);}info.hidden=!check.checked;info.textContent=status.textContent;}
     }
     function schedule(){if(!frame)frame=requestAnimationFrame(refresh);}
     check.addEventListener('change',schedule);

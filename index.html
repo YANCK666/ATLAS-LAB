@@ -660,8 +660,8 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/identity.js"></script>
 <script src="./core/time.js"></script>
 <script src="./core/spatial65.js?v=lab65"></script>
-<script src="./core/tiles67.js"></script>
-<script src="./core/search65.js?v=lab664"></script>
+<script src="./core/tiles67.js?v=lab68"></script>
+<script src="./core/search65.js?v=lab68"></script>
 <script src="./core/reference.js?v=lab60"></script>
 <script src="./core/sources.js?v=lab27"></script>
 <script src="./core/pvi.js"></script>
@@ -672,7 +672,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
-<script src="./core/investigation.js?v=lab28"></script>
+<script src="./core/investigation.js?v=lab68"></script>
 <script src="./core/human.js?v=exp3"></script>
 <script>
 (function () {
@@ -1532,7 +1532,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
     else if(moved&&rotateEnabled&&pointers.size===1){isRotating=true;stopRealTimeForEditing();const d=new Date(baseDate.getTime()-(e.clientX-startX)*120000);inputYear.value=d.getFullYear();inputMonth.value=d.getMonth()+1;updateDaysInSelect();inputDay.value=d.getDate();timeSlider.value=d.getHours()+d.getMinutes()/60+d.getSeconds()/3600;update();}
     previous=g;
   });
-  function endPointer(e){if(!pointers.has(e.pointerId))return; if(!moved&&e.type==="pointerup")selectAtlasPoint(svgPoint(e));pointers.delete(e.pointerId);previous=gesture();if(!pointers.size){isPanning=isRotating=false;}}
+  function endPointer(e){if(!pointers.has(e.pointerId))return; if(!moved&&e.type==="pointerup")selectAtlasPoint(svgPoint(e),e);pointers.delete(e.pointerId);previous=gesture();if(!pointers.size){isPanning=isRotating=false;}}
   for(const event of ["pointerup","pointercancel","lostpointercapture"])svg.addEventListener(event,endPointer);
   svg.addEventListener("wheel",e=>{e.preventDefault();if(!cameraLocked)zoomAt(svgPoint(e),e.deltaY<0?1.2:1/1.2);},{passive:false});
   document.getElementById("btnZoomIn").onclick=()=>{if(cameraLocked)setCamera(false);zoomAt({x:CX,y:CY},1.3);};
@@ -1776,10 +1776,11 @@ sunMoveCheckbox.addEventListener("change", () => {
   document.getElementById("layerControls").addEventListener("change",renderAtlasLayers);
   document.getElementById("showPlanets").addEventListener("input",renderAtlasLayers);
   let atlasSelected=null;
-  function selectAtlasPoint(p){
+  function selectAtlasPoint(p,event){
     const local=new DOMPoint(p.x,p.y).matrixTransform(wholeMap.transform.baseVal.consolidate().matrix.inverse());const x=local.x,y=local.y;
     if(Math.hypot(x-CX,y-CY)>R)return;
     const geo=proj.invert([x,y]); if(!geo)return;
+    const feature=event&&pickTerritory68(event);if(feature){window.AtlasInvestigation?.territory(feature,geo);return;}
     const hits=[];for(const el of document.querySelectorAll("[data-atlas-name],#sun,#moon,#atlasPole")){
       if(!el.getClientRects().length||getComputedStyle(el).display==="none"||el.closest('[style*="display: none"]'))continue;
       if(Math.hypot(x-Number(el.getAttribute("cx")),y-Number(el.getAttribute("cy")))<=Number(el.getAttribute("r"))+5/zoom)hits.push(el.dataset.atlasName||({sun:"Sol",moon:"Lua",atlasPole:"Referência polar"})[el.id]);
@@ -1878,6 +1879,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   function scheduleUrban663(){clearTimeout(urbanTimer663);urbanTimer663=setTimeout(()=>{refreshUrban663();autoLoad67();},450);}
   new MutationObserver(scheduleUrban663).observe(wholeMap,{attributes:true,attributeFilter:['transform']});window.addEventListener('resize',scheduleUrban663);
   function drawVector66(result,place){urbanEnabled663=true;urbanSynthetic663=!!result.synthetic;if(!result.synthetic){const key=place.lat.toFixed(4)+','+place.lon.toFixed(4);urbanCache663.delete(key);urbanCache663.set(key,result);while(urbanCache663.size>12)urbanCache663.delete(urbanCache663.keys().next().value);}paintUrban663(result);vectorInfo651.textContent=result.synthetic?'TESTE SINTÉTICO — não representa ruas reais':result.features.length+' geometrias · '+(result.source||'OSM')+' · '+place.name+' · '+urbanCache663.size+' regiões em memória · © OpenStreetMap contributors';if(result.features.length){const p=proj([place.lon,place.lat]);const d=R/Math.PI*.003*Math.PI/180;fitBounds([[p[0]-d*2,p[1]-d*2],[p[0]+d*2,p[1]+d*2]]);}}
+  function pickTerritory68(e){const group=document.getElementById('atlasRoads651');if(!group||!group.getClientRects().length)return null;let best=null,score=Infinity;for(const node of group.querySelectorAll('path')){const f=node.__data__;if(!f?.properties?.source||!node.getClientRects().length||getComputedStyle(node).visibility==='hidden')continue;const b=node.getBoundingClientRect();if(e.clientX<b.left-5||e.clientX>b.right+5||e.clientY<b.top-5||e.clientY>b.bottom+5)continue;const m=node.getScreenCTM();if(!m)continue;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());try{const fill=getComputedStyle(node).fill!=='none'&&node.isPointInFill(p);let hit=fill||node.isPointInStroke(p);if(!hit)for(const [dx,dy] of [[4,0],[-4,0],[0,4],[0,-4]]){if(node.isPointInStroke(new DOMPoint(e.clientX+dx,e.clientY+dy).matrixTransform(m.inverse()))){hit=true;break;}}if(hit){const rank=f.properties.kind==='building'?0:f.properties.kind==='road'?1:f.properties.kind==='river'?2:3;if(rank<score){score=rank;best=f;}}}catch{}}return best;}
   function paintUrban663(result){const group=d3.select('#atlasRoads651');group.selectAll('path').data(result.features).join('path').attr('class',f=>({building:'atlas-building66',road:'atlas-road66',river:'atlas-river664',water:'atlas-water664'})[f.properties.kind]).attr('d',urbanLine662).attr('fill',f=>!result.synthetic&&urbanLine662(f)?.endsWith('Z')?({building:'#a996c0',water:'#649bdf'})[f.properties.kind]||'none':'none').attr('fill-rule','evenodd').attr('fill-opacity',f=>f.properties.kind==='water'?.15:.18).attr('stroke',f=>result.synthetic?'#ff80ff':({building:'#a996c0',road:'#d8c36b',river:'#649bdf',water:'#649bdf'})[f.properties.kind]).attr('stroke-width',f=>f.properties.kind==='river'?.7:f.properties.kind==='water'?.8:1.2).attr('vector-effect','non-scaling-stroke');group.selectAll('path').each(function(f){d3.select(this).selectAll('title').data([f]).join('title').text(f=>f.properties.name|| (({building:'Edificação',road:'Via',river:'Curso de água',water:'Corpo de água'})[f.properties.kind]));});}
   test651.onclick=()=>{if(!vectorPlace651){vectorInfo651.textContent='Selecione um local primeiro.';return;}vectorSeq651++;drawVector66(window.AtlasSearch65.sample(vectorPlace651.lat,vectorPlace651.lon),vectorPlace651);};
   window.addEventListener('load',()=>{if(window.AtlasLayers){window.AtlasLayers.register({id:'roads66',name:'Ruas · OSM',group:'Superfície',color:'#d8c36b',selectors:['.atlas-road66']});window.AtlasLayers.register({id:'buildings66',name:'Edificações · OSM',group:'Superfície',color:'#d8c36b',selectors:['.atlas-building66']});window.AtlasLayers.register({id:'rivers664',name:'Cursos de água locais · OSM',group:'Superfície',color:'#649bdf',selectors:['.atlas-river664']});window.AtlasLayers.register({id:'water664',name:'Lagos e represas locais · OSM',group:'Superfície',color:'#649bdf',selectors:['.atlas-water664']});}});

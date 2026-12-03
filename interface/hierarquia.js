@@ -46,7 +46,7 @@
       name: "Atmosfera",
       color: "#78bc91",
       items: [
-        ["Sombra (Noite)", "Atmosfera"]
+        ["Sombra (Noite)", "Atmosfera"],["Ventos · modelo","Ventos · modelo"],["Nuvens · cobertura local","Nuvens · cobertura local"],["Precipitação · modelo","Precipitação · modelo"],["Neve · modelo","Neve · modelo"]
       ]
     },
     {

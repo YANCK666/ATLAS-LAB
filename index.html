@@ -664,7 +664,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/terrain.js"></script>
 <script src="./core/geology.js"></script>
 <script src="./interface/geology.js?v=lab35"></script>
-<script src="./interface/hydrology.js?v=lab38"></script>
+<script src="./interface/hydrology.js?v=lab39"></script>
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
@@ -1779,6 +1779,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     atlasSelected={geo,hits,country}; if(country&&(!selectedCountryFeature||countryIso(country)!==countryIso(selectedCountryFeature)))showInfo(country);refreshAtlasSelection(getSimulatedDate());
   }
   function refreshAtlasSelection(date){
+    window.AtlasHydrology?.updateEnergy?.();
     if(!atlasSelected)return;const {geo,hits,country}=atlasSelected;const out=document.getElementById("atlasSelection");
     const lines=[...hits,country?countryName(country):"Ponto geográfico",`${geo[1].toFixed(4)}°, ${geo[0].toFixed(4)}°`,`Hora solar: ${solarTimeAt(date,geo[0])}`,date.toISOString()];
     const lith=window.AtlasGeology?.inspect(geo);if(lith)lines.push("GLiM 0,5°: "+lith.name+(lith.code?" ("+lith.code+")":"")+" · litologia superficial");
@@ -5843,7 +5844,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   setInterval(meshUpdate31,500);
   syncCountry21();
   const geologyPanel33=window.AtlasGeologyView.mount({proj,group:document.getElementById("atlasGeologyLayer33"),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});document.getElementById("layerControls").append(geologyPanel33);
-  const hydroPanel34=window.AtlasHydrology.mount({proj,group:document.getElementById("atlasHydrology34"),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});hydroPanel34.id="atlasHydroPanel34";document.getElementById("layerControls").append(hydroPanel34);
+  const hydroPanel34=window.AtlasHydrology.mount({proj,group:document.getElementById("atlasHydrology34"),dateNow:()=>getSimulatedDate(),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});hydroPanel34.id="atlasHydroPanel34";document.getElementById("layerControls").append(hydroPanel34);
   const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
   loadElevation20();
   loadStarCatalog();

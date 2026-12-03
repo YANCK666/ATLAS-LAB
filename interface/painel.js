@@ -588,6 +588,13 @@
     syncIcons();
     const style=el("style");style.textContent="#mapwrap .map-controls{display:none!important} #mapwrap #rfBack,#mapwrap #rfStructural{display:none!important} #mapwrap .a84-tools button{display:flex;align-items:center;justify-content:center} #mapwrap .atlas-shared{color:#e5d34c!important;border-color:#e5d34c66!important;display:flex;align-items:center;justify-content:center;gap:6px} #mapwrap .a84-window[data-family] .a83-action:not(.atlas-shared){color:var(--family);border-color:color-mix(in srgb,var(--family) 35%,transparent)} #mapwrap button[data-perspective][aria-pressed=true]{outline:1px solid #b298d9}";document.head.append(style);
     for(const [id,color] of [["profundezas","#e35b60"],["subsolo","#db925b"],["superficie","#d8c36b"],["atmosfera","#78bc91"],["ceu","#779ce0"],["referencia","#b298d9"],["relevo","#d8c36b"],["hidrografia","#b9b58a"],["geologia","#db925b"]]){const p=windows.get(id)?.panel;if(p){p.dataset.family=id;p.style.setProperty("--family",color);}}
+    const toolColors=["#b8d1e5","#e5d34c","#b7bec9","#b298d9","#aebac9","#aebac9","#b298d9","#b298d9","#aebac9","#89939f"];
+    const toolNames=["Pesquisa universal","Camadas","Centralizar visão","Trava da câmera","Aproximar","Afastar","Trava do relógio","Tela cheia","Modo de observação","Configurações"];
+    [...tools.children].forEach((b,i)=>{
+      b.dataset.toolColor="true";b.style.setProperty("--tool-color",toolColors[i]);
+      const sync=()=>{const label=b.title||toolNames[i];b.dataset.tooltip=label;b.setAttribute("aria-label",label);};
+      sync();new MutationObserver(sync).observe(b,{attributes:true,attributeFilter:["title"]});
+    });
     host.append(tools);
 
     for (const event of [

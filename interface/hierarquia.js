@@ -60,9 +60,11 @@
         ["Divisões mundiais locais", "Divisões administrativas", 1],
         ["Lat/Long", "Latitude e longitude"],
         ["Trópicos", "Trópicos"],
-        ["Fusos Horários", "Fusos horários"]
+        ["Fusos Horários", "Fusos horários"],
+        ["Rios","Rios"],["Lagos","Lagos"]
       ]
     }
+    ,{id:"subsoil",name:"Subsolo",color:"#db925b",items:[["Geologia · GLiM","Geologia · GLiM"]]}
   ];
 
   const registry = new Map();

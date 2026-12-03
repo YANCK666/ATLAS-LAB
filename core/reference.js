@@ -1,0 +1,7 @@
+/* ATLAS reference contract: display geometry is not physical geometry. */
+(function(g){"use strict";
+const layers=Object.freeze(Object.fromEntries([["sky","Céu","#779ce0"],["atmosphere","Atmosfera","#78bc91"],["surface","Superfície","#d8c36b"],["subsoil","Subsolo","#db925b"],["deep","Sheol","#e35b60"],["reference","Referência","#b298d9"]].map(([id,name,color])=>[id,Object.freeze({id,name,color})])));
+function point(geo,date){if(!Array.isArray(geo)||geo.length!==2||!geo.every(Number.isFinite)||Math.abs(geo[1])>90||Math.abs(geo[0])>180)throw Error("Coordenada inválida");if(!(date instanceof Date)||!Number.isFinite(+date))throw Error("Data inválida");return Object.freeze({longitude:geo[0],latitude:geo[1],utc:date.toISOString()});}
+function record({layer,kind,value=null,unit=null,source=null,vertical=null,context=null}){if(!layers[layer]||!["recorded","calculated","illustrative"].includes(kind))throw Error("Classificação inválida");if(vertical!==null){if(kind==="illustrative"||!Number.isFinite(vertical.meters)||!vertical.datum)throw Error("Referência vertical física inválida");vertical=Object.freeze({...vertical});}return Object.freeze({layer,kind,value,unit,source,vertical,context});}
+g.AtlasReference=Object.freeze({layers,point,record});
+})(window);

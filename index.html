@@ -663,8 +663,8 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/pvi.js"></script>
 <script src="./core/terrain.js"></script>
 <script src="./core/geology.js"></script>
-<script src="./interface/geology.js"></script>
-<script src="./interface/hydrology.js"></script>
+<script src="./interface/geology.js?v=lab35"></script>
+<script src="./interface/hydrology.js?v=lab35"></script>
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
@@ -1783,6 +1783,8 @@ sunMoveCheckbox.addEventListener("change", () => {
     const lines=[...hits,country?countryName(country):"Ponto geográfico",`${geo[1].toFixed(4)}°, ${geo[0].toFixed(4)}°`,`Hora solar: ${solarTimeAt(date,geo[0])}`,date.toISOString()];
     const lith=window.AtlasGeology?.inspect(geo);if(lith)lines.push("GLiM 0,5°: "+lith.name+(lith.code?" ("+lith.code+")":"")+" · litologia superficial");
     const elev=elevationAt20(geo);const physical=window.AtlasTerrain?.inspect(geo);if(physical){lines.push("Topografia continental aproximada · amostragem "+Math.round(physical.step/1000)+" km");if(physical.down)lines.push("Declividade descendente: "+physical.slope.toFixed(2)+"° · direção "+physical.down.bearing+"°");else lines.push(physical.depression?"Depressão na amostragem":"Sem descida identificada na amostragem");}if(elev!==null)lines.push(`Elevação NOAA ETOPO 2022: ${Math.round(elev).toLocaleString("pt-BR")} m`);
+    for(const h of window.AtlasHydrology?.inspect?.(geo)||[])lines.push(h.label+" · Natural Earth 1:50M: "+h.state+(h.names?.length?" — "+h.names.join(", "):""));
+    lines.push("Água por satélite: não verificada · ausência no catálogo não comprova ausência física.");
     const lib=window.Astronomy;
     if(lib)for(const name of hits){const body=Object.keys(PLANET_NAMES).find(k=>PLANET_NAMES[k]===name)||({Sol:"Sun",Lua:"Moon"})[name];if(!body)continue;try{const eq=lib.Equator(body,date,new lib.Observer(geo[1],geo[0],0),true,true);lines.push(`${name}: ${(eq.dist*149597870.7).toLocaleString("pt-BR",{maximumFractionDigits:0})} km`);if(body!=="Sun"){const i=lib.Illumination(body,date);lines.push(`Magnitude: ${i.mag.toFixed(2)}`);}}catch(e){lines.push(`${name}: dados adicionais indisponíveis`);}}
     out.style.whiteSpace="pre-wrap";out.textContent=lines.join("\n");
@@ -5856,7 +5858,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 </script>
 <link rel="stylesheet" href="interface/painel.css?v=lab34">
 <script src="interface/painel.js?v=lab34"></script>
-<script src="interface/hierarquia.js?v=842"></script>
+<script src="interface/hierarquia.js?v=lab35"></script>
 <script src="interface/controles.js?v=lab26"></script>
 </body>
 </html>

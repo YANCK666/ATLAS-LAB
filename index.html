@@ -414,7 +414,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
           <g id="wholeMap" transform="translate(0,0) scale(1)">
             <circle class="sea" cx="400" cy="400" r="372" />
             
-            <g id="landGroup" clip-path="url(#mapclip)"></g><g id="atlasTerritoryVisual" clip-path="url(#mapclip)" pointer-events="none"></g><g id="atlasGeologyLayer33" clip-path="url(#mapclip)" pointer-events="none"></g><g id="stateBorders"></g><g id="stateLabels"></g><path id="searchHighlight"/>
+            <g id="landGroup" clip-path="url(#mapclip)"></g><g id="atlasTerritoryVisual" clip-path="url(#mapclip)" pointer-events="none"></g><g id="atlasGeologyLayer33" clip-path="url(#mapclip)" pointer-events="none"></g><g id="atlasHydrology34" clip-path="url(#mapclip)" pointer-events="none"></g><g id="stateBorders"></g><g id="stateLabels"></g><path id="searchHighlight"/>
 
             <g id="skyGroup" clip-path="url(#mapclip)" pointer-events="none">
               <image id="solarLight" x="0" y="0" width="800" height="800" preserveAspectRatio="none" style="pointer-events:none" />
@@ -664,6 +664,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/terrain.js"></script>
 <script src="./core/geology.js"></script>
 <script src="./interface/geology.js"></script>
+<script src="./interface/hydrology.js"></script>
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
@@ -5840,6 +5841,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   setInterval(meshUpdate31,500);
   syncCountry21();
   const geologyPanel33=window.AtlasGeologyView.mount({proj,group:document.getElementById("atlasGeologyLayer33"),selected:()=>atlasSelected?.geo,refresh:()=>refreshAtlasSelection(getSimulatedDate())});document.getElementById("layerControls").append(geologyPanel33);
+  const hydroPanel34=window.AtlasHydrology.mount({proj,group:document.getElementById("atlasHydrology34"),refresh:()=>refreshAtlasSelection(getSimulatedDate())});hydroPanel34.id="atlasHydroPanel34";document.getElementById("layerControls").append(hydroPanel34);
   const terrainDraw29=window.AtlasTerrainView.mount(document.getElementById("layerControls"),()=>elevation20,proj,()=>atlasSelected?.geo);
   loadElevation20();
   loadStarCatalog();
@@ -5852,8 +5854,8 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
  navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Cache offline indisponível',e));
 }
 </script>
-<link rel="stylesheet" href="interface/painel.css?v=84">
-<script src="interface/painel.js?v=lab33"></script>
+<link rel="stylesheet" href="interface/painel.css?v=lab34">
+<script src="interface/painel.js?v=lab34"></script>
 <script src="interface/hierarquia.js?v=842"></script>
 <script src="interface/controles.js?v=lab26"></script>
 </body>

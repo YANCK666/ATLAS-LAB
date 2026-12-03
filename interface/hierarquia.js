@@ -59,6 +59,7 @@
         ["Nomes estaduais", "Nomes estaduais", 1],
         ["Divisões mundiais locais", "Divisões administrativas", 1],
         ["Lat/Long", "Latitude e longitude"],
+        ["Grade espacial progressiva", "Grade espacial progressiva"],
         ["Trópicos", "Trópicos"],
         ["Fusos Horários", "Fusos horários"],
         ["Rios","Rios"],["Lagos","Lagos"],["Água regional · OSM","Água regional · OSM"],["Fluxo potencial","Fluxo potencial"],["Geologia · GLiM","Litologia superficial · GLiM"]
@@ -205,6 +206,28 @@
   /* Reorganiza os próprios controles da janela.
      Não cria novas caixas de seleção. */
 
+  function layerIcon(title){
+    const t=normalize(title);
+    const patterns=[
+      [/grade|latitude|longitude/,'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>'],
+      [/pais|continente|fronteira|divis|territor/,'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>'],
+      [/nome/,'<path d="M4 5h16M12 5v14M8 19h8"/>'],
+      [/sol$/,'<circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>'],
+      [/lua/,'<path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/>'],
+      [/estrela|constel|polaris|zodiac|celeste|visual/,'<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/>'],
+      [/planeta|tropico/,'<circle cx="12" cy="12" r="7"/><ellipse cx="12" cy="12" rx="11" ry="3" transform="rotate(-30 12 12)"/>'],
+      [/vento|fluxo/,'<path d="M3 8h13a3 3 0 1 0-3-3M3 12h17M3 16h10a3 3 0 1 1-3 3"/>'],
+      [/nuvem|atmosfera/,'<path d="M6 18a4 4 0 0 1 0-8 6 6 0 0 1 11-2 5 5 0 0 1 1 10Z"/>'],
+      [/rio|lago|agua|precipit/,'<path d="M12 3C9 8 5 12 5 15a7 7 0 0 0 14 0c0-3-4-7-7-12Z"/>'],
+      [/neve/,'<path d="M12 2v20M3 7l18 10M3 17 21 7M9 4l3 3 3-3M9 20l3-3 3 3"/>'],
+      [/geolog|litolog|relevo|solo/,'<path d="m3 19 7-13 4 7 3-5 4 11Z"/>'],
+      [/fuso|tempo|relog/,'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>'],
+      [/satel/,'<path d="m8 8 8 8m-6-10 8 8-4 4-8-8Z M3 3l5 1-4 4ZM21 21l-5-1 4-4Z"/>']
+    ];
+    const body=patterns.find(([p])=>p.test(t))?.[1]||'<path d="m12 3 9 5-9 5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>';
+    const span=document.createElement('span');span.className='a842-option-icon';span.setAttribute('aria-hidden','true');span.innerHTML='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'+body+'</svg>';return span;
+  }
+  function decorateOptions(mirror){for(const row of mirror.querySelectorAll('label.a842-layer-row')){if(row.querySelector('.a842-option-icon'))continue;const title=row.querySelector('.a842-layer-name')?.textContent||row.textContent;row.insertBefore(layerIcon(title),row.querySelector('.a842-layer-name')||row.firstChild);}}
   function organizeLayerPanel() {
     const panel = $("atlasLayerPanel");
     const mirror = $("atlasLayerMirror");
@@ -404,6 +427,7 @@
     const mirror = $("atlasLayerMirror");
 
     if (!mirror) return;
+    decorateOptions(mirror);
 
     for (const label of mirror.querySelectorAll(
       ".a842-layer-row"
@@ -538,6 +562,9 @@
         filter: brightness(1.18);
       }
 
+      .a842-option-icon {display:inline-flex;flex:0 0 13px;opacity:.78;align-items:center;}
+      .atlas-grid-info {font-size:10px;color:#aab1bb;padding:2px 8px;}
+      .atlas-grid-info[hidden]{display:none!important;}
       .a842-layer-name {
         flex: 1;
       }

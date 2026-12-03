@@ -316,7 +316,7 @@
 
   function shortcut(body, label, id) {
     body.append(
-      button(label, () => openWindow(id))
+      button(label, () => {const parent=body.closest(".a84-window");const target=windows.get(id);if(target&&target.panel.hidden){if(parent)parent.hidden=true;openWindow(id);}else if(target){raise(target.panel);syncTabs();}})
     );
   }
 
@@ -365,7 +365,7 @@
     relief.append(el("p","","ETOPO 2022 · altitude em metros · nível médio do mar como referência aproximada."));
     const hydro = createWindow("hidrografia","Hidrografia");
     shortcut(surface,"Hidrografia","hidrografia");
-    hydro.append(el("p","","Rios, lagos e bacias: bases ainda não importadas."));
+    const hp=$("atlasHydroPanel34");if(hp)hydro.append(hp);hydro.append(el("p","","Bacias e fluxo: ainda não integrados."));
 
 
     const atmosphere = createWindow(

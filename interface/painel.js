@@ -584,7 +584,7 @@
 
     vision.title = "Visão";
 
-    tools.append(clean, vision, config);
+    const search=button('⌕',()=>{const item=windows.get('pesquisa');if(item){item.trigger?.click();item.panel.hidden=false;raise(item.panel);syncTabs();}});search.title='Pesquisar no ATLAS';tools.append(search, clean, vision, config);
     host.append(tools);
 
     for (const event of [

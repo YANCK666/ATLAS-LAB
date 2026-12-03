@@ -257,3 +257,12 @@
     padding: 6px;
   }
 }
+
+/* LAB 3.3.1: controles territoriais */
+#mapwrap .a84-window:has(#atlasGeology33),#mapwrap .a84-window:has(#meshOn31){width:350px;font-size:13px;line-height:1.5;}
+#atlasGeology33 label,#mapwrap .a84-window details:has(#meshOn31) label{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px;margin:5px 0;white-space:normal;}
+#atlasGeology33 input[type=range],#atlasGeology33 select,#atlasGeology33 input[type=file],#mapwrap .a84-window details:has(#meshOn31) input[type=range]{width:100%;max-width:100%;}
+#atlasGeology33 .geo-switch,#mapwrap .a84-window details:has(#meshOn31) label:has(#meshOn31){padding:10px;border:1px solid #8b9b80;border-radius:8px;background:#73866b22;font-weight:600;}
+#geoStatus33{padding:10px;border:1px solid var(--a84-border);border-radius:7px;}
+#geoLegend33{display:grid;gap:5px;margin-top:10px;}
+#mapwrap .a84-window details:has(#meshOn31) summary{font-weight:600;margin-bottom:8px;}

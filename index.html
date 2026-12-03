@@ -669,6 +669,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
 <script src="./core/investigation.js?v=lab28"></script>
+<script src="./core/human.js?v=exp1"></script>
 <script>
 (function () {
   "use strict";
@@ -1688,6 +1689,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     else if (key === "timezones") document.getElementById("timezoneLayer").style.display = on ? "" : "none";
   });
 
+  function humanContext(feature,date,geo){return {iso:countryIso(feature),name:countryName(feature),year:date.getUTCFullYear(),geo};}
   function showInfo(feature) {
     selectedCountryFeature = feature; syncCountry21();
     openObject({name:countryName(feature),kind:"country",type:"País",feature});
@@ -1698,6 +1700,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     box.style.display = "block";
     view.style.display = "none";
     box.innerHTML = `<button id="backCountries" style="border:0;background:none;color:var(--accent);cursor:pointer;margin-bottom:10px;">${t.back}</button><h2 style="font-family:var(--f-display);font-size:24px;margin-bottom:8px;display:flex;align-items:center;gap:10px;">${flagMarkup(feature)}<span>${name}</span></h2><p style="color:var(--muted);font-size:13px;">Passe o mouse sobre o mapa para consultar hora solar e coordenadas exatas.</p>`;
+    const humanButton=document.createElement("button");humanButton.textContent="Estrutura humana";humanButton.onclick=()=>window.AtlasHuman.open(humanContext(feature,getSimulatedDate(),atlasSelected?.geo));box.append(humanButton);
     mountStateControls();
     document.getElementById("backCountries").addEventListener("click", () => {
       box.style.display = "none"; view.style.display = "block"; selectedCountryFeature = null; syncCountry21();
@@ -1780,6 +1783,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   }
   function refreshAtlasSelection(date){
     window.AtlasHydrology?.updateEnergy?.();
+    const humanCountry=atlasSelected?.country||selectedCountryFeature;if(humanCountry&&countryIso(humanCountry))window.AtlasHuman?.sync(humanContext(humanCountry,date,atlasSelected?.geo));
     if(!atlasSelected)return;const {geo,hits,country}=atlasSelected;const out=document.getElementById("atlasSelection");
     const lines=[...hits,country?countryName(country):"Ponto geográfico",`${geo[1].toFixed(4)}°, ${geo[0].toFixed(4)}°`,`Hora solar: ${solarTimeAt(date,geo[0])}`,date.toISOString()];
     const lith=window.AtlasGeology?.inspect(geo);if(lith)lines.push("GLiM 0,5°: "+lith.name+(lith.code?" ("+lith.code+")":"")+" · litologia superficial");

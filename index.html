@@ -380,12 +380,30 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 #atlasInvestigationPanel summary{color:#b6d5f5;background:#202a36;border-radius:5px;padding:8px}
 #atlasInvestigationPanel p{max-width:85ch;line-height:1.65}
 #atlasInvestigationPanel a{color:#a9c9ef}
-</style><style>#atlasObjectPanel>header strong{margin-right:auto}#atlasObjectPanel>header button{flex:0 0 auto;width:32px}#atlasObjectPanel.atlas-reader-expanded{font-size:16px;line-height:1.7}#atlasObjectPanel.atlas-reader-expanded #atlasObjectBody{font-size:15px}#reRecords label{display:block;margin:8px 0}#reRecords button{margin:4px 0;width:100%}</style><style>#atlasHub{padding:12px 0;border-bottom:1px solid #394657}#atlasHub form,.hub-time,.hub-dates{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}#atlasHub form input{flex:1;min-width:100px}#atlasHub input{padding:9px;background:#10151d;color:#edf1f7;border:1px solid #485464;border-radius:7px}#atlasHub [hidden]{display:none!important}#atlasHub button[aria-pressed=true]{background:#354458}#atlasHub .hub-status{color:#a8b9cc;font-size:12px}#atlasHub #universalSearch{position:static!important;width:100%!important;max-height:320px!important;overflow:auto!important;resize:none!important;box-sizing:border-box}#atlasObjectPanel .hub-branches details{background:#202a36;border:1px solid #394657;border-radius:8px;padding:8px;margin:10px 0}#atlasObjectPanel .hub-branches button{display:block;width:100%;text-align:left;margin:5px 0}#atlasObjectPanel.atlas-reader-expanded #atlasHub{max-width:960px;margin:auto}#atlasObjectPanel .atlas-summary h3{font-size:23px}#atlasObjectPanel .atlas-summary>button{display:none}</style></head>
+</style><style>#atlasObjectPanel>header strong{margin-right:auto}#atlasObjectPanel>header button{flex:0 0 auto;width:32px}#atlasObjectPanel.atlas-reader-expanded{font-size:16px;line-height:1.7}#atlasObjectPanel.atlas-reader-expanded #atlasObjectBody{font-size:15px}#reRecords label{display:block;margin:8px 0}#reRecords button{margin:4px 0;width:100%}</style><style>#atlasHub{padding:12px 0;border-bottom:1px solid #394657}#atlasHub form,.hub-time,.hub-dates{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}#atlasHub form input{flex:1;min-width:100px}#atlasHub input{padding:9px;background:#10151d;color:#edf1f7;border:1px solid #485464;border-radius:7px}#atlasHub [hidden]{display:none!important}#atlasHub button[aria-pressed=true]{background:#354458}#atlasHub .hub-status{color:#a8b9cc;font-size:12px}#atlasHub #universalSearch{position:static!important;width:100%!important;max-height:320px!important;overflow:auto!important;resize:none!important;box-sizing:border-box}#atlasObjectPanel .hub-branches details{background:#202a36;border:1px solid #394657;border-radius:8px;padding:8px;margin:10px 0}#atlasObjectPanel .hub-branches button{display:block;width:100%;text-align:left;margin:5px 0}#atlasObjectPanel.atlas-reader-expanded #atlasHub{max-width:960px;margin:auto}#atlasObjectPanel .atlas-summary h3{font-size:23px}#atlasObjectPanel .atlas-summary>button{display:none}</style><style id="atlasPortal70">
+body:not(.atlas-in-fullscreen) .wrap{height:100dvh;max-width:none;padding:0;overflow:hidden}
+body:not(.atlas-in-fullscreen) .top{position:absolute;top:22px;left:28px;margin:0;z-index:2}
+body:not(.atlas-in-fullscreen) .top h1{font:600 22px var(--f-mono);letter-spacing:.25em;text-transform:uppercase}
+body:not(.atlas-in-fullscreen) .top .lede,body:not(.atlas-in-fullscreen) .top .stats,body:not(.atlas-in-fullscreen) .footer-box{display:none}
+body:not(.atlas-in-fullscreen) .layout{display:block;height:100%;background:radial-gradient(ellipse at center,#21182c 0%,var(--bg) 68%)}
+body:not(.atlas-in-fullscreen) .mapcol{position:static;height:100%;display:grid;place-content:center;justify-items:center;gap:12px;padding:85px 12px 65px}
+body:not(.atlas-in-fullscreen) .mapcol>:not(#mapwrap):not(#atlasPortalEntry){display:none!important}
+body:not(.atlas-in-fullscreen) #mapwrap{width:min(70vw,calc(100dvh - 230px));min-width:0;aspect-ratio:1;height:auto;background:transparent;pointer-events:none}
+body:not(.atlas-in-fullscreen) #mapwrap>:not(#atlasScene):not(#map){visibility:hidden!important}
+body:not(.atlas-in-fullscreen) .panel>:not(.clock-display){display:none!important}
+body:not(.atlas-in-fullscreen) .panel .clock-display{position:absolute;top:16px;right:22px;margin:0;min-width:170px;padding:8px 18px;z-index:3}
+#atlasPortalEntry{text-align:center;color:var(--muted)}
+#atlasPortalEntry button{background:var(--accent);color:var(--bg);border:0;border-radius:8px;padding:12px 26px;font:700 14px var(--f-body);letter-spacing:.08em;cursor:pointer}
+#atlasPortalEntry p{font-size:12px;margin-top:8px;letter-spacing:.12em}
+body.atlas-in-fullscreen #atlasPortalEntry{display:none}
+#termsModal a{color:var(--accent);overflow-wrap:anywhere}
+@media(max-width:600px){body:not(.atlas-in-fullscreen) .top{left:14px;top:20px}body:not(.atlas-in-fullscreen) .top h1{font-size:17px}body:not(.atlas-in-fullscreen) .panel .clock-display{right:12px;top:12px;min-width:125px;padding:6px 10px}body:not(.atlas-in-fullscreen) .clock-display .time{font-size:20px}body:not(.atlas-in-fullscreen) #mapwrap{width:min(94vw,calc(100dvh - 230px))}}
+</style></head>
 <body>
 <div class="wrap">
   <header class="top">
     <div>
-      <h1>Atlas Polar</h1>
+      <h1>ATLAS</h1>
       <p class="lede">Relógio celeste de precisão. Navegue pelo tempo passado e futuro.</p>
     </div>
     <p class="stats" id="stats">Carregando...</p>
@@ -585,6 +603,7 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
         </div>
       </section>
 
+<div id="atlasPortalEntry"><button type="button" id="atlasPortalExplore">EXPLORAR ATLAS ↗</button><p>Território · Tempo · Conhecimento</p><small id="atlasPortalStatus" role="status"></small></div>
     </section>
 
     <section class="panel">
@@ -644,6 +663,14 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
       <p><strong>O conhecimento pode atravessar fronteiras sem que as fronteiras precisem desaparecer.</strong></p>
       <p>A comunicação entre os povos não é uma imposição cultural. É uma possibilidade de entendimento.</p>
       <p>O Atlas existe para ampliar essa possibilidade.</p>
+<h3>Reconhecimento e gratidão</h3>
+<p>O idealizador do ATLAS reconhece que todo o conhecimento adquirido ao longo de sua formação intelectual, que tornou possível a concepção e o desenvolvimento desta plataforma, deve-se aos ensinamentos do Mestre Bob Navarro e ao conhecimento compartilhado por meio da Unebrasil.</p>
+<p>O ATLAS nasce como uma aplicação prática desse aprendizado, buscando transformar conhecimento em instrumentos de investigação, compreensão e comunicação entre os povos.</p>
+<p>Em respeito à origem desses ensinamentos e em reconhecimento àqueles que os transmitiram, ficam registradas as seguintes referências:</p>
+<p><strong>Mestre Bob Navarro — Unebrasil</strong></p>
+<p><a href="https://unebrasil.online/voz-do-povo" target="_blank" rel="noopener noreferrer">Congresso Online — Voz do Povo</a><br><a href="https://www.youtube.com/@unebrasil" target="_blank" rel="noopener noreferrer">Canal oficial — Unebrasil</a></p>
+<p>Este reconhecimento expressa a gratidão pessoal do idealizador, não implicando responsabilidade institucional ou técnica dessas referências sobre o desenvolvimento do ATLAS.</p>
+<p><em>Que o conhecimento recebido não termine naquele que o recebeu, mas encontre continuidade naquilo que ele constrói e compartilha.</em></p>
     </div>
     <div class="modal-footer">
       <button id="termsAccept">Entendi e concordo</button>
@@ -5945,5 +5972,13 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 <script src="interface/painel.js?v=lab631"></script>
 <script src="interface/hierarquia.js?v=lab692"></script>
 <script src="interface/controles.js?v=lab26"></script>
-</body>
+<script id="atlasPortal70Script">
+(function(){
+ const map=document.getElementById('mapwrap'), button=document.getElementById('atlasPortalExplore'), status=document.getElementById('atlasPortalStatus');
+ function sync(){document.body.classList.toggle('atlas-in-fullscreen',document.fullscreenElement===map);}
+ document.addEventListener('fullscreenchange',sync);
+ button.addEventListener('click',async()=>{try{if(!map.requestFullscreen)throw Error('Tela cheia indisponível');await map.requestFullscreen();status.textContent='';}catch(e){status.textContent='Não foi possível abrir a tela cheia neste navegador.';}});
+ sync();
+})();
+</script></body>
 </html>

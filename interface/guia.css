@@ -1,0 +1,12 @@
+#atlasGuideOpen{margin-top:8px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--accent);padding:7px 12px;font:inherit;font-size:13px;cursor:pointer}
+#atlasGuide{width:min(680px,calc(100% - 24px));max-height:85dvh;margin:auto;padding:0;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;overflow:auto;font:inherit}
+#atlasGuide::backdrop{background:#09060ed9;backdrop-filter:blur(4px)}
+#atlasGuide header{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+#atlasGuide h2{color:var(--accent);font-size:22px}#atlasGuide small{color:var(--muted)}
+#atlasGuide button{font:inherit;cursor:pointer;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px 12px}
+#atlasGuide nav{display:flex;gap:6px;padding:12px 20px}#atlasGuide nav button{flex:1}#atlasGuide nav button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+#atlasGuideContent{padding:0 20px 20px}#atlasGuideContent details,#atlasGuideContent article{padding:12px;margin:9px 0;border:1px solid var(--line);border-radius:8px}#atlasGuideContent summary{cursor:pointer;color:var(--accent);font-weight:600}#atlasGuideContent p{margin:8px 0;color:var(--ink)}#atlasGuide footer{text-align:center;padding:12px;color:var(--muted);border-top:1px solid var(--line)}
+body:not(.atlas-in-fullscreen) #mapwrap{width:min(70vw,max(100px,calc(100dvh - 340px)))}
+#atlasPortalEntry{max-width:min(660px,92vw)}#atlasPortalEntry .portal-phrase{font:400 clamp(15px,2vw,21px)/1.4 var(--f-display);color:var(--ink);letter-spacing:0;margin:0 0 6px}#atlasPortalEntry .portal-description{font-size:12px;letter-spacing:0;margin:0 0 14px}
+@media(max-width:600px){body:not(.atlas-in-fullscreen) #mapwrap{width:min(90vw,max(100px,calc(100dvh - 360px)))}#atlasGuide nav{padding:10px;gap:4px}#atlasGuide nav button{padding:8px 5px;font-size:12px}}
+@media(max-height:480px){body:not(.atlas-in-fullscreen) .wrap{overflow:auto;height:auto;min-height:100dvh}body:not(.atlas-in-fullscreen) .mapcol{min-height:100dvh;padding-top:110px;padding-bottom:65px}}

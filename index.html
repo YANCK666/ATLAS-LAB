@@ -403,7 +403,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
 <div class="wrap">
   <header class="top">
     <div>
-      <h1>ATLAS</h1>
+      <h1>ATLAS</h1><button type="button" id="atlasGuideOpen" aria-haspopup="dialog">ⓘ Como usar?</button>
       <p class="lede">Relógio celeste de precisão. Navegue pelo tempo passado e futuro.</p>
     </div>
     <p class="stats" id="stats">Carregando...</p>
@@ -603,7 +603,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
         </div>
       </section>
 
-<div id="atlasPortalEntry"><button type="button" id="atlasPortalExplore">EXPLORAR ATLAS ↗</button><p>Território · Tempo · Conhecimento</p><small id="atlasPortalStatus" role="status"></small></div>
+<div id="atlasPortalEntry"><p class="portal-phrase">Imagine entrar no site e encontrar o mundo em movimento, acompanhando o tempo real.</p><p class="portal-description">O Sol, a Lua e os planetas em suas posições calculadas, com informações discretas ao redor do mapa.</p><button type="button" id="atlasPortalExplore">EXPLORAR ATLAS ↗</button><p>Território · Tempo · Conhecimento</p><small id="atlasPortalStatus" role="status"></small></div>
     </section>
 
     <section class="panel">
@@ -5980,5 +5980,8 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
  button.addEventListener('click',async()=>{try{if(!map.requestFullscreen)throw Error('Tela cheia indisponível');await map.requestFullscreen();status.textContent='';}catch(e){status.textContent='Não foi possível abrir a tela cheia neste navegador.';}});
  sync();
 })();
-</script></body>
+</script><link rel="stylesheet" href="./interface/guia.css?v=lab70guide">
+<dialog id="atlasGuide" aria-labelledby="atlasGuideTitle"><header><div><h2 id="atlasGuideTitle">Guia do ATLAS</h2><small>Conheça. Explore. Investigue. · 7.0 LAB</small></div><button type="button" data-close aria-label="Fechar guia">×</button></header><nav aria-label="Seções do guia"><button type="button" data-tab="chapters" aria-pressed="true">Aprender</button><button type="button" data-tab="tools" aria-pressed="false">Ferramentas</button><button type="button" data-tab="history" aria-pressed="false">Evolução</button></nav><div id="atlasGuideContent" aria-live="polite"></div><footer>O conhecimento cresce. O ATLAS acompanha.</footer></dialog>
+<script src="./interface/guia.js?v=lab70guide"></script>
+</body>
 </html>

@@ -1,0 +1,85 @@
+{
+  "version": "7.0 LAB",
+  "intro": "Aprenda a utilizar o espaço e o tempo como instrumentos de investigação.",
+  "chapters": [
+    [
+      "Primeiros passos",
+      "compass",
+      "Clique em Explorar ATLAS para abrir o mapa em tela cheia. Destrave a câmera para navegar. Use Esc para retornar ao portal."
+    ],
+    [
+      "As três perspectivas",
+      "eye",
+      "Olho de Rá: visão superior do território. Olho de Hórus: visão em primeira pessoa. Terceiro Olho: perspectiva estrutural e orbital."
+    ],
+    [
+      "Máquina do Tempo",
+      "clock",
+      "Escolha uma data, avance ou retroceda no tempo, ajuste a velocidade e consulte as posições astronômicas calculadas. Sincronize com o agora para voltar ao presente."
+    ],
+    [
+      "Pesquisa e investigação",
+      "search",
+      "Pesquise países, endereços e coordenadas. Selecione elementos do mapa para consultar os atributos disponíveis."
+    ],
+    [
+      "Compreendendo as camadas",
+      "layers",
+      "Ative ou desative categorias e subcamadas para comparar informações. As cores identificam os domínios de investigação."
+    ],
+    [
+      "Fontes e validação",
+      "book",
+      "Consulte as fontes disponíveis. Diferencie medições, cálculos, interpretações e hipóteses. Nem todas as regiões possuem a mesma cobertura de dados."
+    ]
+  ],
+  "tools": [
+    [
+      "Sheol",
+      "#e35b60",
+      "Estruturas profundas e referências internas; representação conceitual."
+    ],
+    [
+      "Subsolo",
+      "#db925b",
+      "Geologia e informações subterrâneas."
+    ],
+    [
+      "Superfície",
+      "#d8c36b",
+      "Territórios, relevo, rios, ruas e edificações."
+    ],
+    [
+      "Atmosfera",
+      "#78bc91",
+      "Iluminação e representação atmosférica."
+    ],
+    [
+      "Céu",
+      "#779ce0",
+      "Sol, Lua, planetas, estrelas e constelações."
+    ],
+    [
+      "Referência",
+      "#b298d9",
+      "Grades, eixos e referências espaciais."
+    ]
+  ],
+  "history": [
+    [
+      "7.0 — Portal e guia",
+      "Experimental",
+      "Nova entrada e manual expansível."
+    ],
+    [
+      "6.9.2 — Base consolidada",
+      "Validado anteriormente",
+      "Categorias, cores e controles de camadas."
+    ],
+    [
+      "Expansões futuras",
+      "Planejado",
+      "Observatório, investigação universal e novos conjuntos de dados."
+    ]
+  ]
+}

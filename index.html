@@ -6012,6 +6012,17 @@ sunMoveCheckbox.addEventListener("change", () => {
     }catch(e){if(token===politicalRequest){politicalStatus.textContent='Falha ao carregar a fonte externa. Desative e reative para tentar novamente.';}}
   }
   politicalToggle.addEventListener('change',politicalDraw);setInterval(politicalDraw,1200);politicalDraw();
+  const historySection=document.createElement('details');
+  historySection.style.cssText='margin:12px 0;padding:10px;border:1px solid #485464;border-radius:8px;background:#151d2b';
+  historySection.innerHTML='<summary style="color:#e6b66a;font-weight:600;cursor:pointer">◷ Reconstrução histórica</summary><p style="font-size:11px;color:#a8b9cc" data-date></p>';
+  document.getElementById('reClock').append(historySection);
+  for(const panel of [politicalPanel,chronologyPanel,histPanel,paleoPanel]){
+    panel.open=false;panel.style.cssText='padding:9px 2px;border-top:1px solid #394657;margin-top:6px';
+    panel.querySelector('summary').style.cssText='cursor:pointer;color:#dce5ed;font-weight:500';
+    historySection.append(panel);
+  }
+  function historyDate(){const d=getSimulatedDate(),y=d.getUTCFullYear();historySection.querySelector('[data-date]').textContent='Data de referência: '+String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+(y<=0?(1-y)+' a.C.':y)+' · UTC';}
+  historyDate();setInterval(historyDate,1000);
   loadElevation20();
   loadStarCatalog();
   loadVisualCatalog();

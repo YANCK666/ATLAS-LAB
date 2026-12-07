@@ -1421,7 +1421,9 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
       const localSolar = solarTimeAt(date, lon);
       const country = findCountryAt(lon, lat);
       const t = UI_TEXT[uiLanguage()] || UI_TEXT.en;
-      const countryLine = country ? `<div class="tip-country">${flagMarkup(country,"country-flag")}<span>${countryName(country)}</span></div>` : "";
+      const historical = politicalToggle.checked && !mode3;
+      const historicalHit = historical ? historicalLookup(lon,lat) : null;
+      const countryLine = historical ? (historicalHit ? `<div class="tip-country">${historicalHit.emblem ? '<span style="background:#17468b;color:#ffd45b;padding:2px 5px">⚜</span>' : ''}<span>${historicalHit.name.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}</span></div><div class="tip-meta">Recorte histórico: ${historicalHit.year}</div>` : '<div class="tip-meta">Sem identificação histórica neste recorte</div>') : country ? `<div class="tip-country">${flagMarkup(country,"country-flag")}<span>${countryName(country)}</span></div>` : "";
       const solarLabel = (UI_TEXT[uiLanguage()] || UI_TEXT.en).solarTime;
       timeTooltip.innerHTML = `${countryLine}<div><strong>${localSolar}</strong> <span class="tip-meta">${solarLabel}</span></div><div class="tip-meta">${coords}</div>`;
       timeTooltip.style.display = "block";
@@ -5993,10 +5995,11 @@ sunMoveCheckbox.addEventListener("change", () => {
   const historicalFlagLabel=document.createElement('label');historicalFlagLabel.style.cssText='display:flex;gap:8px;align-items:center;color:#e6b66a';historicalFlagLabel.append(historicalFlags,document.createTextNode('Bandeiras históricas'));
   historicalFlags.addEventListener('change',()=>politicalGroup.selectAll('.historicalFlagFill').style('display',historicalFlags.checked?null:'none'));
   let politicalIndex=null,politicalKey='',politicalRequest=0;
+  let historicalLookup=()=>null;
   async function politicalDraw(){
     const on=politicalToggle.checked&&!mode3,y=getSimulatedDate().getUTCFullYear(),civil=y<=0?y-1:y,key=on+'|'+civil;
     if(key===politicalKey)return;politicalKey=key;const token=++politicalRequest;
-    politicalGroup.selectAll('*').remove(); politicalPanel.querySelector('[data-historical-selection]')?.remove();
+    historicalLookup=()=>null; politicalGroup.selectAll('*').remove(); politicalPanel.querySelector('[data-historical-selection]')?.remove();
     if(!on){politicalStatus.textContent='Camada desativada';return;}
     politicalStatus.textContent='Carregando recorte histórico…';
     try{
@@ -6019,6 +6022,7 @@ sunMoveCheckbox.addEventListener("change", () => {
       shapes.on('click',(event,f)=>{event.stopPropagation();const name=identity(f),regions=features.filter(v=>identity(v)===name);shapes.attr('fill-opacity',v=>identity(v)===name?.75:.18).attr('stroke-width',v=>identity(v)===name?1.6:.65);info.hidden=false;info.replaceChildren();const title=document.createElement('strong');title.textContent=pt(name);info.append(title);const detail=document.createElement('p');detail.textContent='Recorte: '+entry.year+' · Regiões registradas: '+[...new Set(regions.map(v=>pt(v.properties?.NAME)).filter(Boolean))].join(', ');info.append(detail);const metadata=document.createElement('small');metadata.textContent='Capital: '+(pt(f.properties?.CAPITAL)||'não documentada nesta fonte')+' · Bandeira ou estandarte: não verificado.';info.append(metadata);const close=document.createElement('button');close.type='button';close.textContent='Limpar seleção';close.onclick=()=>{info.hidden=true;shapes.attr('fill-opacity',.35).attr('stroke-width',.65);};info.append(document.createElement('br'),close);});
 
       const emblems=[{names:/^(Kingdom of France|France)$/i,from:1376,to:1789,fill:'#17468b',symbol:'⚜',ink:'#ffd45b',label:'Heráldica francesa simplificada'}];
+      historicalLookup=(lon,lat)=>{const f=features.find(v=>d3.geoContains(v,[lon,lat]));if(!f)return null;const name=identity(f);return {name:/^(France|Kingdom of France)$/i.test(name)&&entry.year<1792?'Reino da França':pt(name),year:entry.year<0?(-entry.year)+' a.C.':String(entry.year),emblem:emblems.find(e=>e.names.test(name)&&entry.year>=e.from&&entry.year<=e.to)};};
       const defs=politicalGroup.append('defs');
       const grouped=d3.group(features,identity);
       let n=0;
@@ -6026,10 +6030,14 @@ sunMoveCheckbox.addEventListener("change", () => {
         const emblem=emblems.find(e=>e.names.test(name)&&entry.year>=e.from&&entry.year<=e.to);
         if(!emblem)continue;
         const id='historicalEmblem'+n++;
-        const pattern=defs.append('pattern').attr('id',id).attr('patternUnits','userSpaceOnUse').attr('width',12).attr('height',12);
-        pattern.append('rect').attr('width',12).attr('height',12).attr('fill',emblem.fill);
-        pattern.append('text').attr('x',6).attr('y',9).attr('text-anchor','middle').attr('font-size',8).attr('fill',emblem.ink).text(emblem.symbol);
-        politicalGroup.append('g').attr('class','historicalFlagFill').attr('pointer-events','none').style('display',historicalFlags.checked?null:'none').selectAll('path').data(parts).join('path').attr('d',path).attr('fill','url(#'+id+')').attr('opacity',.75);
+        const bounds=path.bounds({type:'FeatureCollection',features:parts});
+        const [[x,y],[x2,y2]]=bounds,w=x2-x,h=y2-y;
+        if(!Number.isFinite(w+h)||w<=0||h<=0)continue;
+        const pattern=defs.append('pattern').attr('id',id).attr('patternUnits','userSpaceOnUse').attr('x',x).attr('y',y).attr('width',w).attr('height',h);
+        pattern.append('rect').attr('width',w).attr('height',h).attr('fill',emblem.fill);
+        const size=Math.min(w*.27,h*.35);
+        for(const [px,py] of [[.32,.32],[.68,.32],[.5,.69]])pattern.append('text').attr('x',w*px).attr('y',h*py).attr('text-anchor','middle').attr('dominant-baseline','central').attr('font-size',size).attr('fill',emblem.ink).text(emblem.symbol);
+        politicalGroup.append('g').attr('class','historicalFlagFill').attr('pointer-events','none').style('display',historicalFlags.checked?null:'none').selectAll('path').data(parts).join('path').attr('d',path).attr('fill','url(#'+id+')').attr('opacity',.85);
         shapes.filter(v=>identity(v)===name).select('title').text(pt(name)+' · '+emblem.label);
       }
       politicalStatus.textContent='Áreas sem preenchimento: sem dados nesta fonte. Recorte '+(entry.year<0?(-entry.year)+' a.C.':entry.year)+' · '+features.length+' regiões · sobreposição à base atual.';

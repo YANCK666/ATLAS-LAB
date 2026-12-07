@@ -6020,11 +6020,22 @@ sunMoveCheckbox.addEventListener("change", () => {
     panel.open=false;panel.style.cssText='padding:9px 2px;border-top:1px solid #394657;margin-top:6px';
     panel.querySelector('summary').style.cssText='cursor:pointer;color:#dce5ed;font-weight:500';
     const toggle=panel.querySelector('input[type="checkbox"]'),summary=panel.querySelector('summary');
-    const indicator=document.createElement('span');indicator.style.cssText='float:right;color:#8ac6a0;font-weight:700;margin-left:8px';
-    summary.append(indicator);
-    function reflect(){indicator.textContent=toggle.checked?'✓':'○';indicator.style.color=toggle.checked?'#8ac6a0':'#8995a5';summary.setAttribute('aria-label',summary.textContent+' '+(toggle.checked?'Ativada':'Desativada'));}
+    const row=document.createElement('label');
+    const colors=['#e6b66a','#b298d9','#8ac6a0','#779ce0'];
+    const color=colors[[politicalPanel,chronologyPanel,histPanel,paleoPanel].indexOf(panel)];
+    row.style.cssText='display:flex;align-items:center;gap:9px;padding:9px 4px;cursor:pointer;color:'+color;
+    toggle.style.accentColor=color;
+    row.append(toggle,document.createTextNode(summary.textContent));
+    const original=panel.querySelector('label');if(original)original.remove();
+    summary.remove();
+    const body=document.createElement('div');body.style.cssText='padding:0 8px 8px 26px;font-size:11px';
+    while(panel.firstChild)body.append(panel.firstChild);
+    const slot=document.createElement('div');slot.style.cssText='border-top:1px solid #394657';
+    slot.append(row,body);
+    function reflect(){body.hidden=!toggle.checked;}
     toggle.addEventListener('change',reflect);reflect();
-    historySection.append(panel);
+    historySection.append(slot);
+
   }
   function historyDate(){const d=getSimulatedDate(),y=d.getUTCFullYear();historySection.querySelector('[data-date]').textContent='Data de referência: '+String(d.getUTCDate()).padStart(2,'0')+'/'+String(d.getUTCMonth()+1).padStart(2,'0')+'/'+(y<=0?(1-y)+' a.C.':y)+' · UTC';}
   historyDate();setInterval(historyDate,1000);

@@ -5981,6 +5981,37 @@ sunMoveCheckbox.addEventListener("change", () => {
   function hebrewDate(d){try{return new Intl.DateTimeFormat('pt-BR-u-ca-hebrew',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(d)+' · calendário civil hebraico';}catch{return 'Data hebraica indisponível';}}
   function chronologyDraw(){const on=chronologyPanel.querySelector('input').checked,y=getSimulatedDate().getFullYear();chronologyPanel.querySelector('[data-era]').textContent=on?'Ano civil '+(y<=0?(1-y)+' a.C.':y)+' · '+hebrewDate(getSimulatedDate()):'';const e=chronologyEvents.filter(x=>x[0]<=y).pop();chronologyPanel.querySelector('[data-event]').textContent=on?(e?'Último marco selecionado: '+e[1]:'Anterior aos marcos cadastrados'):'Camada desativada';}
   chronologyPanel.addEventListener('input',chronologyDraw);setInterval(chronologyDraw,1000);chronologyDraw();
+
+  // LAB: fonte externa de recortes históricos, independente da cartografia atual.
+  const historicalBase='https://raw.githubusercontent.com/aourednik/historical-basemaps/master/';
+  const politicalPanel=document.createElement('details');
+  politicalPanel.innerHTML='<summary>Territórios históricos · experimental</summary><label><input type="checkbox"> Mostrar povos e fronteiras da época</label><p data-status>Camada desativada</p><small>Recortes aproximados, não fronteiras anuais verificadas. Costas atuais. </small><a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">Historical Basemaps · GPL-3.0</a>';
+  document.getElementById('layerControls').append(politicalPanel);
+  const politicalGroup=d3.select(wholeMap).append('g').attr('id','atlasHistoricalPolitical').attr('clip-path','url(#mapclip)').attr('pointer-events','none');
+  const politicalToggle=politicalPanel.querySelector('input'),politicalStatus=politicalPanel.querySelector('[data-status]');
+  let politicalIndex=null,politicalKey='',politicalRequest=0;
+  async function politicalDraw(){
+    const on=politicalToggle.checked&&!mode3,y=getSimulatedDate().getUTCFullYear(),civil=y<=0?y-1:y,key=on+'|'+civil;
+    if(key===politicalKey)return;politicalKey=key;const token=++politicalRequest;
+    politicalGroup.selectAll('*').remove();
+    if(!on){politicalStatus.textContent='Camada desativada';return;}
+    politicalStatus.textContent='Carregando recorte histórico…';
+    try{
+      if(!politicalIndex)politicalIndex=await d3.json(historicalBase+'index.json');
+      const years=politicalIndex.years.filter(v=>v.year>=-5000).sort((a,b)=>a.year-b.year);
+      const entry=years.filter(v=>v.year<=civil).pop();
+      if(token!==politicalRequest)return;
+      if(!entry||civil>years[years.length-1].year){politicalStatus.textContent='Sem recorte histórico disponível para esta data.';return;}
+      const data=await d3.json(historicalBase+'geojson/'+encodeURIComponent(entry.filename));
+      if(token!==politicalRequest)return;
+      const features=data.features.filter(f=>['Polygon','MultiPolygon'].includes(f.geometry?.type)).map(f=>d3.geoArea(f)>2*Math.PI?{...f,geometry:{...f.geometry,coordinates:f.geometry.type==='Polygon'?f.geometry.coordinates.map(r=>r.slice().reverse()):f.geometry.coordinates.map(p=>p.map(r=>r.slice().reverse()))}}:f);
+      const colors=d3.scaleOrdinal(d3.schemeTableau10);
+      politicalGroup.selectAll('path').data(features).join('path').attr('d',path).attr('fill',f=>colors(f.properties?.SUBJECTO||f.properties?.NAME||'?')).attr('fill-opacity',.35).attr('stroke','#f4d6a1').attr('stroke-width',.65).attr('stroke-dasharray',f=>Number(f.properties?.BORDERPRECISION)===3?null:'2 2');
+      politicalGroup.selectAll('text').data(features.filter(f=>d3.geoArea(f)>.008)).join('text').attr('transform',f=>'translate('+path.centroid(f).join(',')+')').attr('text-anchor','middle').attr('font-size',6).attr('fill','#fff').attr('stroke','#18202c').attr('stroke-width',.8).attr('paint-order','stroke').text(f=>f.properties?.NAME||'');
+      politicalStatus.textContent='Recorte '+(entry.year<0?(-entry.year)+' a.C.':entry.year)+' · '+features.length+' regiões · sobreposição à base atual.';
+    }catch(e){if(token===politicalRequest){politicalStatus.textContent='Falha ao carregar a fonte externa. Desative e reative para tentar novamente.';}}
+  }
+  politicalToggle.addEventListener('change',politicalDraw);setInterval(politicalDraw,1200);politicalDraw();
   loadElevation20();
   loadStarCatalog();
   loadVisualCatalog();

@@ -5961,7 +5961,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   window.AtlasTemporalClock=Object.freeze({date:()=>getSimulatedDate()});
   const paleoPanel=document.createElement('details');
   paleoPanel.innerHTML='<summary>Nível dos oceanos · cenário experimental</summary><label><input type="checkbox"> Mostrar cenário</label><label>Nível relativo (m) <input type="range" min="-130" max="70" value="0"><output>0 m</output></label><small>Topografia atual, não reconstrução histórica.</small><p data-status></p>';
-  document.getElementById('layerControls').append(paleoPanel);
+  document.getElementById('reClock').append(paleoPanel);
   const pg=document.createElementNS('http://www.w3.org/2000/svg','g');pg.setAttribute('pointer-events','none');wholeMap.append(pg);
   const pc=paleoPanel.querySelector('[type=checkbox]'),pr=paleoPanel.querySelector('[type=range]'),po=paleoPanel.querySelector('output'),ps=paleoPanel.querySelector('[data-status]');let pk=null;
   function pd(){const l=Number(pr.value);po.textContent=l+' m';pg.style.display=pc.checked&&!mode3?'':'none';if(!pc.checked||mode3)return;ps.textContent='Ano '+getSimulatedDate().getFullYear()+' · cenário manual, sem série histórica validada.';if(!elevation20){ps.textContent+=' Aguardando relevo.';return;}if(pk===l)return;pk=l;const n=240,c=document.createElement('canvas');c.width=c.height=n;const ctx=c.getContext('2d'),im=ctx.createImageData(n,n);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const px=CX-R+(x+.5)*2*R/n,py=CY-R+(y+.5)*2*R/n;if(Math.hypot(px-CX,py-CY)>=R)continue;const geo=proj.invert([px,py]),z=geo&&elevationAt20(geo);if(!Number.isFinite(z))continue;const i=(y*n+x)*4;if(l>0&&z>=0&&z<l)im.data.set([35,140,235,190],i);else if(l<0&&z<0&&z>=l)im.data.set([220,175,85,210],i);}ctx.putImageData(im,0,0);const e=document.createElementNS('http://www.w3.org/2000/svg','image');for(const [k,v] of Object.entries({x:CX-R,y:CY-R,width:2*R,height:2*R,href:c.toDataURL()}))e.setAttribute(k,v);pg.replaceChildren(e);}
@@ -5969,14 +5969,14 @@ sunMoveCheckbox.addEventListener("change", () => {
   // Registro histórico pontual, separado da reconstrução física.
   const histPanel=document.createElement('details');
   histPanel.innerHTML='<summary>Registros históricos · evidências</summary><label><input type="checkbox"> Mostrar registros até a data selecionada</label><p data-status></p><small>Datas aproximadas; pontos não representam extensão territorial.</small><p><a href="https://whc.unesco.org/en/list/1444/" target="_blank" rel="noopener">UNESCO · Qhapaq Ñan</a> · <a href="https://whc.unesco.org/en/list/700/" target="_blank" rel="noopener">UNESCO · Serra da Capivara</a></p>';
-  document.getElementById('layerControls').append(histPanel);
+  document.getElementById('reClock').append(histPanel);
   const hg=document.createElementNS('http://www.w3.org/2000/svg','g');hg.setAttribute('pointer-events','none');wholeMap.append(hg);
   const histRecords=[{name:'Serra da Capivara · sítios arqueológicos',geo:[-42.7,-8.7],year:-1000,note:'Marco conservador de exibição, não datação do sítio'},{name:'Qhapaq Ñan · rede viária andina',geo:[-71.97,-13.52],year:1500,note:'Referência aproximada ao período inca; não início da rede'}];
   let hk='';function histDraw(){const on=histPanel.querySelector('input').checked&&!mode3,y=getSimulatedDate().getFullYear(),key=on+'|'+y;if(key===hk)return;hk=key;hg.replaceChildren();const active=on?histRecords.filter(r=>r.year<=y):[];for(const r of active){const p=proj(r.geo);if(!p)continue;const g=document.createElementNS('http://www.w3.org/2000/svg','g'),c=document.createElementNS('http://www.w3.org/2000/svg','circle'),t=document.createElementNS('http://www.w3.org/2000/svg','text');g.setAttribute('transform','translate('+p.join(' ')+')');c.setAttribute('r','3');c.setAttribute('fill','#e6b66a');c.setAttribute('stroke','#20242b');t.setAttribute('x','5');t.setAttribute('y','-4');t.setAttribute('font-size','7');t.setAttribute('fill','#e6b66a');t.textContent=r.name;g.append(c,t);hg.append(g);}histPanel.querySelector('[data-status]').textContent=on?active.length+' referência(s) · ano '+y:'Camada desativada';}
   histPanel.addEventListener('input',histDraw);setInterval(histDraw,1000);histDraw();
   const chronologyPanel=document.createElement('details');
   chronologyPanel.innerHTML='<summary>Cronologia judaica · referência narrativa</summary><label><input type="checkbox"> Acompanhar cronologia tradicional</label><p data-era></p><p data-event></p><small>Datas tradicionais não equivalem a datação arqueológica. Anos civis aproximados; calendário hebraico inicia no outono.</small>';
-  document.getElementById('layerControls').append(chronologyPanel);
+  document.getElementById('reClock').append(chronologyPanel);
   const chronologyEvents=[[-3760,'Criação · época tradicional do calendário hebraico'],[-2104,'Dilúvio · cronologia rabínica tradicional'],[-1312,'Êxodo · cronologia rabínica tradicional'],[-827,'Primeiro Templo · cronologia rabínica tradicional'],[-422,'Destruição do Primeiro Templo · cronologia rabínica tradicional'],[70,'Destruição do Segundo Templo · data histórica']];
   function hebrewDate(d){try{return new Intl.DateTimeFormat('pt-BR-u-ca-hebrew',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(d)+' · calendário civil hebraico';}catch{return 'Data hebraica indisponível';}}
   function chronologyDraw(){const on=chronologyPanel.querySelector('input').checked,y=getSimulatedDate().getFullYear();chronologyPanel.querySelector('[data-era]').textContent=on?'Ano civil '+(y<=0?(1-y)+' a.C.':y)+' · '+hebrewDate(getSimulatedDate()):'';const e=chronologyEvents.filter(x=>x[0]<=y).pop();chronologyPanel.querySelector('[data-event]').textContent=on?(e?'Último marco selecionado: '+e[1]:'Anterior aos marcos cadastrados'):'Camada desativada';}
@@ -5986,7 +5986,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   const historicalBase='https://raw.githubusercontent.com/aourednik/historical-basemaps/master/';
   const politicalPanel=document.createElement('details');
   politicalPanel.innerHTML='<summary>Territórios históricos · experimental</summary><label><input type="checkbox"> Mostrar povos e fronteiras da época</label><p data-status>Camada desativada</p><small>Recortes aproximados, não fronteiras anuais verificadas. Costas atuais. </small><a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">Historical Basemaps · GPL-3.0</a>';
-  document.getElementById('layerControls').append(politicalPanel);
+  document.getElementById('reClock').append(politicalPanel); politicalPanel.open=true;
   const politicalGroup=d3.select(wholeMap).append('g').attr('id','atlasHistoricalPolitical').attr('clip-path','url(#mapclip)').attr('pointer-events','none');
   const politicalToggle=politicalPanel.querySelector('input'),politicalStatus=politicalPanel.querySelector('[data-status]');
   let politicalIndex=null,politicalKey='',politicalRequest=0;

@@ -1,22 +1,42 @@
 import xml.etree.ElementTree as ET
-import urllib.request, urllib.parse
+import urllib.request, urllib.parse, json, re
+def request(url,params):
+    with urllib.request.urlopen(urllib.request.Request(url+'?'+urllib.parse.urlencode(params),headers={'User-Agent':'ATLAS-LAB (https://github.com/YANCK666/ATLAS-LAB)'}),timeout=25) as r:
+        return r.read()
 def japan(query):
-    url='https://ndlsearch.ndl.go.jp/api/opensearch?'+urllib.parse.urlencode({'any':query,'cnt':20})
-    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'ATLAS-LAB historical research'}),timeout=25) as r:
-        root=ET.fromstring(r.read())
-    return [{'title':i.findtext('title'),'url':i.findtext('link'),'original':ET.tostring(i,encoding='unicode'),'source':'National Diet Library Japan','query':query,'status':'candidate'} for i in root.findall('.//item')]
-def translate(text, source, target):
+    raw=request('https://ndlsearch.ndl.go.jp/api/opensearch',{'any':query,'cnt':20})
+    root=ET.fromstring(raw)
+    return [{'title':i.findtext('title'),'url':i.findtext('link'),'original':ET.tostring(i,encoding='unicode'),'source':'National Diet Library Japan','query':query,'status':'candidate'} for i in root.iter() if i.tag.split('}')[-1]=='item']
+def translate(text,source,target):
+    if source==target: return text
     from argostranslate import translate as tr
     return tr.translate(text,source,target)
-def local_search(name, terms):
-    # Routing is provisional; never infer historical sovereignty from this list.
-    japan_terms={'japan','japanese empire','imperial japan','empire of japan','tokugawa shogunate','japão','xogunato tokugawa'}
-    if name.casefold() not in japan_terms:
-        return {'status':'provider_not_configured','records':[]}
-    queries=[t['text'] for t in terms if t['language']=='ja']
-    if not queries:
-        queries=[translate(name,'en','ja')]
-    records=[]
-    for query in dict.fromkeys(queries):
-        records.extend(japan(query))
-    return {'status':'queried','records':records}
+def loc(query):
+    data=json.loads(request('https://www.loc.gov/search/',{'q':query,'fo':'json','c':20}))
+    return [{'title':i.get('title'),'url':i.get('url'),'original':i,'source':'Library of Congress','query':query,'status':'candidate'} for i in data.get('results',[])]
+def france(query):
+    raw=request('https://gallica.bnf.fr/SRU',{'operation':'searchRetrieve','version':'1.2','query':'gallica all "'+query.replace('"','')+'"','maximumRecords':20})
+    root=ET.fromstring(raw)
+    return [{'title':next((v.text for v in i.iter() if v.tag.split('}')[-1]=='title'),None),'url':next((v.text for v in i.iter() if v.tag.split('}')[-1]=='identifier' and (v.text or '').startswith('http')),None),'original':ET.tostring(i,encoding='unicode'),'source':'Bibliothèque nationale de France','query':query,'status':'candidate'} for i in root.iter() if i.tag.split('}')[-1]=='record']
+def local_search(name,terms,territories=()):
+    key=' '.join([name,*territories]).casefold()
+    routes=[]
+    if re.search(r'japan|japão|tokugawa|日本',key): routes.append(('ja',japan))
+    if re.search(r'france|frança|french|frank',key): routes.append(('fr',france))
+    if re.search(r'united states|usa|estados unidos|american',key): routes.append(('en',loc))
+    records=[]; errors=[]
+    for lang,provider in routes:
+        queries=[t['text'] for t in terms if t['language']==lang]
+        if not queries:
+            try: queries=[translate(name,'en',lang)]
+            except Exception as exc: errors.append(str(exc)); queries=[name]
+        for query in dict.fromkeys(queries):
+            try:
+                for row in provider(query):
+                    row['language']=lang
+                    if row.get('title'):
+                        try: row['title_pt']=translate(row['title'],lang,'pt')
+                        except Exception as exc: row['translation_error']=str(exc)
+                    records.append(row)
+            except Exception as exc: errors.append(provider.__name__+': '+str(exc))
+    return {'status':'partial' if errors else 'queried' if routes else 'provider_not_configured','records':records,'errors':errors}

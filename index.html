@@ -6118,7 +6118,48 @@ const defs=politicalGroup.append('defs');
   function exploreRender(){exploreGroup.selectAll('*').remove();if(!exploreCheck.checked||politicalToggle.checked)return;const c=regionCircle();for(const [iso,item] of exploreOpen){if(!item.rows)continue;exploreGroup.append('g').selectAll('path').data(item.rows.filter(r=>nearRegion(r.feature,c))).join('path').attr('d',r=>path(r.feature)).attr('fill','transparent').attr('stroke','#e6b66a').attr('stroke-width',.65).style('pointer-events','all').on('click',(e,r)=>{e.stopPropagation();exploreStatus.textContent=r.name+' · '+(r.alias||iso);exploreResearch(r.name,r.feature);exploreChildren(iso,r,item);});if(item.children)exploreGroup.append('g').selectAll('path').data(item.children.filter(r=>nearRegion(r.feature,c))).join('path').attr('d',r=>path(r.feature)).attr('fill','transparent').attr('stroke','#9bc9dc').attr('stroke-width',.4).style('pointer-events','all').on('click',(e,r)=>{e.stopPropagation();exploreStatus.textContent=r.name+' · geoBoundaries · '+(r.year||'data não informada')+' · '+(r.license||'');exploreResearch(r.name,r.feature);});}}
   async function exploreChildren(iso,r,item){if(item.childName===r.name){item.children=[];item.childName='';exploreRender();return;}item.childName=r.name;const f=countryFeatures.find(v=>String(countryIso(v)).toUpperCase()===iso);const iso3=String(f?.properties?.iso_a3||f?.properties?.ISO_A3||'').toUpperCase();try{const rows=await atlasAdmin2(iso3);if(exploreOpen.get(iso)!==item||item.childName!==r.name)return;item.children=rows.filter(v=>d3.geoContains(r.feature,d3.geoCentroid(v.feature)));exploreRender();exploreStatus.textContent=r.name+' · '+item.children.length+' subdivisões atuais · geoBoundaries (atribuição na seleção)';}catch(e){exploreStatus.textContent='Subdivisões indisponíveis nesta fonte';}} async function exploreCountry(f){const iso=String(countryIso(f)).toUpperCase();if(!iso)return;if(exploreOpen.has(iso)){exploreOpen.delete(iso);exploreRender();exploreStatus.textContent=exploreOpen.size+' territórios abertos';return;}const item={rows:null};exploreOpen.set(iso,item);exploreStatus.textContent='Carregando '+countryName(f);try{const keys=[...new Set(regionIndex.filter(r=>r.iso===iso).map(r=>r.key))];const rows=[];for(const key of keys){if(exploreOpen.get(iso)!==item)return;rows.push(...await regionLoad(key));}if(exploreOpen.get(iso)!==item)return;item.rows=rows;exploreRender();exploreStatus.textContent=exploreOpen.size+' territórios abertos · '+(rows.length||'sem')+' divisões em '+countryName(f);}catch(e){exploreOpen.delete(iso);exploreStatus.textContent='Divisões indisponíveis: '+e.message;}}
   const researchCache=new Map();let researchSeq=0;
-  async function exploreResearch(name,f){const seq=++researchSeq;const d=getSimulatedDate(),year=d.getUTCFullYear();const p=d3.geoCentroid(f);const key=name+'|'+year;const panel=document.createElement('div');panel.textContent='Consulta documental: '+name+' · '+year;exploreStatus.append(panel);const terms=[name, name+' '+year];if(p.every(Number.isFinite)){const local=countryFeatures.filter(v=>d3.geoContains(v,p)).map(countryName);terms.push(...local.map(n=>n+' '+name+' '+year));}for(const term of [...new Set(terms)]){for(const [label,base] of [['Wikidata','https://www.wikidata.org/w/index.php?search='],['Commons','https://commons.wikimedia.org/w/index.php?search='],['Arquivos espanhóis','https://pares.cultura.gob.es/']]){const a=document.createElement('a');a.href=base+(label==='Arquivos espanhóis'?'':encodeURIComponent(term));a.target='_blank';a.rel='noopener noreferrer';a.textContent=label+' · '+term;panel.append(document.createElement('br'),a);}}try{let data=researchCache.get(key);if(!data){const url='https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&origin=*&language=pt&uselang=pt&limit=5&search='+encodeURIComponent(name);const response=await fetch(url);if(!response.ok)throw Error('HTTP '+response.status);data=await response.json();researchCache.set(key,data);if(researchCache.size>64)researchCache.delete(researchCache.keys().next().value);}if(seq!==researchSeq||!panel.isConnected)return;for(const hit of data.search||[]){const a=document.createElement('a');a.href='https://www.wikidata.org/wiki/'+encodeURIComponent(hit.id);a.target='_blank';a.rel='noopener noreferrer';a.textContent=(hit.label||hit.id)+' — '+(hit.description||'candidato não validado');panel.append(document.createElement('br'),a);}}catch(e){if(panel.isConnected)panel.append(document.createElement('br'),'Consulta automática indisponível; links preservados.');}}
+  const atlasRegionalSources=[
+[['Brazil','Brasil'], 'pt','IBGE','https://www.ibge.gov.br/'],
+[['Brazil','Brasil'],'pt','Arquivo Nacional','https://www.gov.br/arquivonacional/'],
+[['Portugal'],'pt','Torre do Tombo','https://digitarq.arquivos.pt/'],
+[['China'],'zh','国家基础地理信息中心','https://www.ngcc.cn/'],
+[['Mongolia','Mongólia'],'mn','Монгол Улсын Үндэсний номын сан','https://nationallibrary.mn/'],
+[['Russia','Rússia'],'ru','Президентская библиотека','https://www.prlib.ru/'],
+[['Iran','Irã'],'fa','سازمان اسناد و کتابخانه ملی','https://www.nlai.ir/'],
+[['Kazakhstan','Cazaquistão'],'kk','Қазақстан ұлттық кітапханасы','https://nlrk.kz/'],
+[['Turkey','Türkiye','Turquia'],'tr','Devlet Arşivleri','https://www.devletarsivleri.gov.tr/'],
+[['Japan','Japão'],'ja','国立公文書館','https://www.archives.go.jp/'],
+[['Spain','Espanha'],'es','PARES','https://pares.cultura.gob.es/'],
+[['France','França'],'fr','Archives nationales','https://www.archives-nationales.culture.gouv.fr/'],
+[['Germany','Alemanha'],'de','Bundesarchiv','https://www.bundesarchiv.de/'],
+[['United Kingdom','Reino Unido'],'en','The National Archives','https://www.nationalarchives.gov.uk/'],
+[['United States','Estados Unidos'],'en','National Archives','https://www.archives.gov/'],
+[['Mexico','México'],'es','Archivo General de la Nación','https://www.gob.mx/agn'],
+[['India','Índia'],'hi','National Archives of India','https://nationalarchives.nic.in/'],
+[['South Korea','Coreia do Sul'],'ko','국가기록원','https://www.archives.go.kr/'],
+[['Greece','Grécia'],'el','Γενικά Αρχεία του Κράτους','https://www.gak.gr/'],
+[['Egypt','Egito'],'ar','دار الكتب والوثائق القومية','https://www.darelkotob.gov.eg/']
+];
+const atlasHistoricalRelations=[
+[/mongol|mongol|yuan|ilkh|ilcan|golden horde|horda de ouro/i,['Mongolia','China','Russia','Iran','Kazakhstan','Turkey','Japan']],
+[/ottoman|otomano/i,['Turkey','Greece','Egypt']],
+[/portugal|portuguese|português/i,['Portugal','Brazil','India']],
+[/spain|spanish|espanha|castile|castela/i,['Spain','Mexico']],
+[/roman empire|império romano|byzant/i,['Greece','Turkey','Egypt']],
+[/maya|maia/i,['Mexico']]
+];
+async function exploreResearch(name,f){
+const year=getSimulatedDate().getUTCFullYear(),panel=document.createElement('div');panel.textContent='Investigação documental: '+name+' · '+year;exploreStatus.append(panel);
+const regions=new Set();for(const [pattern,names] of atlasHistoricalRelations)if(pattern.test(name))names.forEach(n=>regions.add(n));
+const points=[];if(f){const c=d3.geoCentroid(f);if(c.every(Number.isFinite))points.push(c);d3.geoStream(f,{point(x,y){if(points.length<300)points.push([x,y]);},lineStart(){},lineEnd(){},polygonStart(){},polygonEnd(){},sphere(){}});}
+for(const v of countryFeatures){if(points.some(p=>d3.geoContains(v,p))){regions.add(countryName(v));if(v.properties?.name)regions.add(v.properties.name);}}
+const sources=atlasRegionalSources.filter(([names])=>names.some(n=>regions.has(n)));
+function link(label,url){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;panel.append(document.createElement('br'),a);}
+for(const [,lang,label,url] of sources)link(label+' · '+lang+' · acervo regional',url);
+if(!sources.length)panel.append(document.createElement('br'),'Acervo regional ainda não catalogado.');
+try{const id=await atlasEntity(name);if(!id||!panel.isConnected)return;link('Identificador '+id,'https://www.wikidata.org/wiki/'+id);const langs=[...new Set(['pt',...sources.map(s=>s[1])])];const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=labels%7Cclaims&languages='+langs.join('%7C')+'&ids='+id);const e=j.entities[id];for(const lang of langs){const term=e.labels?.[lang]?.value;if(term)panel.append(document.createElement('br'),lang+': '+term);}
+atlasArchive.relations=atlasArchive.relations||{};atlasArchive.relations[id]={regions:[...regions],languages:langs,labels:e.labels||{},sources:sources.map(s=>s[3])};atlasSave();
+}catch(e){if(panel.isConnected)panel.append(document.createElement('br'),'Identificação complementar indisponível.');}}
   exploreClear.onclick=()=>{exploreOpen.clear();historicalExpanded.clear();exploreRender();politicalKey='';politicalDraw();exploreStatus.textContent='Seleções recolhidas';};
   exploreCheck.onchange=()=>{exploreEpoch++;if(exploreCheck.checked){const y=getSimulatedDate().getUTCFullYear();politicalToggle.checked=y!==new Date().getUTCFullYear();exploreStatus.textContent=politicalToggle.checked?'Clique em um território histórico':'Clique em um país para expandir suas divisões';}if(!exploreCheck.checked){exploreOpen.clear();historicalExpanded.clear();}exploreRender();politicalKey='';politicalDraw();};
   svg.addEventListener('click',e=>{if(!exploreCheck.checked||politicalToggle.checked||mode3||e.target.closest('#atlasExplore'))return;const m=wholeMap.getScreenCTM();if(!m)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());const ll=proj.invert([p.x,p.y]);if(!ll||!ll.every(Number.isFinite))return;const f=countryFeatures.find(v=>d3.geoContains(v,ll));if(f){e.stopPropagation();exploreCountry(f);}},true);

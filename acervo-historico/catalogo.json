@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "names": [
+        "Imperial Japan",
+        "Empire of Japan",
+        "Japanese Empire",
+        "Japan",
+        "Império do Japão"
+      ],
+      "from": 18710101,
+      "to": 19470101,
+      "file": "atlas-local:hinomaru1870",
+      "source": "Hinomaru · bandeira mercante regulamentada em 1870 · https://web-japan.org/factsheet/en/pdf/11NFlagAnthem.pdf",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 700\"><rect width=\"1000\" height=\"700\" fill=\"white\"/><circle cx=\"490\" cy=\"350\" r=\"210\" fill=\"#bc002d\"/></svg>",
+      "status": "aproximado"
+    },
+    {
+      "names": [
+        "Brazil",
+        "Brasil"
+      ],
+      "from": 19680528,
+      "to": 19920511,
+      "file": "Flag of Brazil (1968–1992).svg",
+      "source": "Referência histórica · Commons · Brasil 1968–1992",
+      "status": "pendente"
+    },
+    {
+      "names": [
+        "USSR",
+        "URSS",
+        "Soviet Union",
+        "União Soviética",
+        "СССР"
+      ],
+      "from": 19800815,
+      "to": 19911226,
+      "file": "atlas-local:ussr1980",
+      "source": "Reconstrução vetorial aproximada · URSS 1980–1991",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 600\"><rect width=\"1200\" height=\"600\" fill=\"#cc0000\"/><path d=\"M150 42l8 24h25l-20 15 8 24-21-15-21 15 8-24-20-15h25z\" fill=\"none\" stroke=\"#ffd700\" stroke-width=\"4\"/><g fill=\"#ffd700\"><path d=\"M100 128l25-25 40 40-15 15-15-15-42 42-13-13 42-42-10-10z\"/><path d=\"M154 109c65 20 71 86 23 113-34 19-76 5-91-24 30 23 65 20 85-4 23-28 12-61-17-85z\"/><path d=\"M91 194l-17 20 12 10 20-21z\"/></g></svg>",
+      "status": "aproximado"
+    },
+    {
+      "names": [
+        "Saudi Arabia",
+        "Arábia Saudita"
+      ],
+      "from": 19730315,
+      "to": 20230101,
+      "file": "Flag of Saudi Arabia.svg",
+      "source": "Referência histórica · Commons · Arábia Saudita",
+      "status": "pendente"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wikidata",
+      "api": "https://www.wikidata.org/w/api.php"
+    },
+    {
+      "name": "Commons",
+      "api": "https://commons.wikimedia.org/w/api.php"
+    },
+    {
+      "name": "Biblioteca Nacional do Japão",
+      "url": "https://www.ndl.go.jp/"
+    },
+    {
+      "name": "Arquivo Nacional do Brasil",
+      "url": "https://www.gov.br/arquivonacional/"
+    },
+    {
+      "name": "Gallica",
+      "url": "https://gallica.bnf.fr/"
+    }
+  ]
+}

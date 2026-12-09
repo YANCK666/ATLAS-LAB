@@ -1,0 +1,40 @@
+name: Teste de tradução ATLAS
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/atlas-translation-test.yml'
+      - 'acervo-historico/fontes_locais.py'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install argostranslate
+      - run: |
+          python -m py_compile acervo-historico/*.py
+          python - <<'PY'
+          from argostranslate import package, translate
+          package.update_package_index()
+          packages=package.get_available_packages()
+          for a,b in [('en','ja'),('ja','en'),('en','pt')]:
+              p=next((p for p in packages if p.from_code==a and p.to_code==b),None)
+              if p is None: raise RuntimeError('Missing model '+a+'-'+b)
+              package.install_from_path(p.download())
+          for text,a,b in [('Tokugawa shogunate','en','ja'),('徳川幕府','ja','en'),('Tokugawa shogunate','en','pt')]:
+              result=translate.translate(text,a,b)
+              print(a,b,text,result)
+              assert result.strip() and result!=text
+          PY
+      - run: |
+          PYTHONPATH=acervo-historico python - <<'PY'
+          from fontes_locais import japan
+          rows=japan('徳川幕府')
+          print('NDL records:',len(rows))
+          assert rows
+          print(rows[0]['title'],rows[0]['url'])
+          PY

@@ -1,5 +1,6 @@
 import json, pathlib, urllib.request, urllib.parse, time, re, unicodedata, os
 from equivalencias import expand_terms
+from fontes_locais import local_search
 root=pathlib.Path('acervo-historico')
 root.mkdir(exist_ok=True)
 out=root/'adquiridos.json'
@@ -46,7 +47,7 @@ def error(name,stage,exc):
 
 aliases={'USSR':'Soviet Union','Korea, Republic of':'South Korea','Korea, Democratic People’s Republic of':'North Korea'}
 now=int(time.time())
-pending=sorted(n for n in names if now-state['entities'].get(n,{}).get('checked',0)> (2592000 if state['entities'].get(n,{}).get('status')=='records' else 86400))
+pending=sorted(names,key=lambda n:state['entities'].get(n,{}).get('checked',0))
 deadline=time.monotonic()+float(os.getenv('ATLAS_BUDGET_SECONDS','1800'))
 for name in pending:
     if time.monotonic()>deadline: break
@@ -54,6 +55,9 @@ for name in pending:
     d=state['discoveries'].setdefault(name,{'hits':{},'claims':{},'commons':[],'languages_done':[]})
     d.setdefault('languages_done',[])
     try:
+        if d.get('local',{}).get('status') not in ('queried','provider_not_configured'):
+            d['local']=local_search(name,d.get('equivalences',[]))
+            save()
         for lang in languages:
             if time.monotonic()>deadline: break
             if lang in d['languages_done']: continue

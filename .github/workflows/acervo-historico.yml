@@ -1,0 +1,20 @@
+name: Acervo histórico LAB
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+permissions:
+  contents: write
+concurrency: atlas-acervo
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 motor-aquisicao/compilar.py
+      - run: |
+          git config user.name "atlas-acervo"
+          git config user.email "atlas-acervo@users.noreply.github.com"
+          git add acervo-historico
+          git diff --cached --quiet || (git commit -m "Atualizar acervo histórico" && git push)

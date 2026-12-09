@@ -49,7 +49,9 @@ for name in pending[:100]:
             start=date(qualifier(c,'P580')); end=date(qualifier(c,'P582'))
             if not isinstance(file,str) or start is None or (end is not None and end<=start): continue
             found.append({'names':[name,query] if name!=query else [name],'from':start,'to':end or 99991231,'file':file,'source':'Wikidata P41 · https://www.wikidata.org/wiki/'+qid,'status':'candidate','entity':qid,'end_open':end is None})
-        state['records']=[r for r in state['records'] if r.get('names',[None])[0]!=name]+found
+        existing={json.dumps(r,sort_keys=True):r for r in state['records']}
+        existing.update({json.dumps(r,sort_keys=True):r for r in found})
+        state['records']=list(existing.values())
         state['entities'][name]={'status':'records' if found else 'dates_or_symbol_pending','checked':now,'id':qid}
     except Exception as exc:
         print(name,exc)

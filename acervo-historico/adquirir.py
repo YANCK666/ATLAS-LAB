@@ -28,34 +28,73 @@ for e in get(base+'index.json')['years']:
             data=get(base+'geojson/'+urllib.parse.quote(k))
             state['snapshots'][k]=sorted({f['properties'].get('SUBJECTO') or f['properties'].get('NAME') for f in data['features'] if f.get('properties') and (f['properties'].get('SUBJECTO') or f['properties'].get('NAME'))})
         except Exception as exc: print(k,exc)
+        out.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\\n')
     names.update(state['snapshots'].get(k,[]))
 def norm(s): return ' '.join(s.casefold().split())
+def save():
+    tmp=out.with_suffix('.tmp')
+    tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
+    tmp.replace(out)
+languages=('en','pt','es','fr','de','ru','ar','zh','ja','ko','it','fa','tr','nl','pl','hi')
+state.setdefault('discoveries',{})
+state.setdefault('errors',[])
+def error(name,stage,exc):
+    state['errors'].append({'name':name,'stage':stage,'error':str(exc),'time':int(time.time())})
+    state['errors']=state['errors'][-5000:]
+    save()
+
 aliases={'USSR':'Soviet Union','Korea, Republic of':'South Korea','Korea, Democratic People’s Republic of':'North Korea'}
 now=int(time.time())
 pending=sorted(n for n in names if now-state['entities'].get(n,{}).get('checked',0)> (2592000 if state['entities'].get(n,{}).get('status')=='records' else 86400))
-for name in pending[:100]:
+for name in pending:
+    query=aliases.get(name,name)
+    d=state['discoveries'].setdefault(name,{'hits':{},'claims':{},'commons':[],'languages_done':[]})
+    d.setdefault('languages_done',[])
     try:
-        query=aliases.get(name,name)
-        hits=get(api,{'action':'wbsearchentities','search':query,'language':'en','format':'json','limit':10})['search']
-        exact=[h for h in hits if norm(query) in [norm(h.get('label',''))]+[norm(a) for a in h.get('aliases',[])]]
-        if len(exact)!=1:
-            state['entities'][name]={'status':'identity_pending','checked':now,'candidates':[h['id'] for h in hits]};continue
-        qid=exact[0]['id']
-        entity=get(api,{'action':'wbgetentities','ids':qid,'props':'claims','format':'json'})['entities'][qid]
+        for lang in languages:
+            if lang in d['languages_done']: continue
+            try:
+                hits=get(api,{'action':'wbsearchentities','search':query,'language':lang,'uselang':lang,'format':'json','limit':10})['search']
+                for h in hits:
+                    item=d['hits'].setdefault(h['id'],{'labels':{},'descriptions':{},'exact':False})
+                    item['labels'][lang]=h.get('label','')
+                    item['descriptions'][lang]=h.get('description','')
+                    item['exact']=item['exact'] or norm(query) in [norm(h.get('label',''))]+[norm(a) for a in h.get('aliases',[])]
+                d['languages_done'].append(lang)
+                save()
+            except Exception as exc: error(name,'search:'+lang,exc)
+            time.sleep(0.4)
+        ids=sorted(d['hits'],key=lambda k:not d['hits'][k]['exact'])
+        for qid in ids:
+            if qid in d['claims']: continue
+            try:
+                entity=get(api,{'action':'wbgetentities','ids':qid,'props':'claims|labels|aliases','format':'json'})['entities'][qid]
+                claims=entity.get('claims',{})
+                d['claims'][qid]={'labels':entity.get('labels',{}),'aliases':entity.get('aliases',{}),'claims':{p:claims[p] for p in ('P41','P94','P18','P242','P1448','P1705','P1365','P1366','P17','P131','P150','P571','P576','P37','P31','P625') if p in claims}}
+                save()
+            except Exception as exc: error(name,'entity:'+qid,exc)
+            time.sleep(0.4)
+        if not d.get('commons_done'):
+            try:
+                j=get('https://commons.wikimedia.org/w/api.php',{'action':'query','list':'search','srsearch':query+' flag OR coat of arms','srnamespace':6,'srlimit':30,'format':'json'})
+                d['commons']=j.get('query',{}).get('search',[])
+                d['commons_done']=True
+                save()
+            except Exception as exc: error(name,'commons',exc)
+        exact=[qid for qid in ids if d['hits'][qid]['exact']]
         found=[]
-        for c in entity.get('claims',{}).get('P41',[]):
-            if c.get('rank')=='deprecated': continue
-            file=c.get('mainsnak',{}).get('datavalue',{}).get('value')
-            start=date(qualifier(c,'P580')); end=date(qualifier(c,'P582'))
-            if not isinstance(file,str) or start is None or (end is not None and end<=start): continue
-            found.append({'names':[name,query] if name!=query else [name],'from':start,'to':end or 99991231,'file':file,'source':'Wikidata P41 · https://www.wikidata.org/wiki/'+qid,'status':'candidate','entity':qid,'end_open':end is None})
+        if len(exact)==1:
+            qid=exact[0]
+            for c in d['claims'].get(qid,{}).get('claims',{}).get('P41',[]):
+                if c.get('rank')=='deprecated': continue
+                file=c.get('mainsnak',{}).get('datavalue',{}).get('value')
+                start=date(qualifier(c,'P580')); end=date(qualifier(c,'P582'))
+                if not isinstance(file,str) or start is None or (end is not None and end<=start): continue
+                found.append({'names':[name,query] if name!=query else [name],'from':start,'to':end or 99991231,'file':file,'source':'Wikidata P41 · https://www.wikidata.org/wiki/'+qid,'status':'candidate','entity':qid,'end_open':end is None})
         existing={json.dumps(r,sort_keys=True):r for r in state['records']}
         existing.update({json.dumps(r,sort_keys=True):r for r in found})
         state['records']=list(existing.values())
-        state['entities'][name]={'status':'records' if found else 'dates_or_symbol_pending','checked':now,'id':qid}
-    except Exception as exc:
-        print(name,exc)
-        state['entities'][name]={'status':'request_failed','checked':now}
-    finally: time.sleep(0.4)
-out.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
+        state['entities'][name]={'status':'records' if found else 'investigation_pending','checked':now,'candidates':ids}
+        save()
+    except Exception as exc: error(name,'investigation',exc)
 print('Coverage:',len(state['entities']),'/',len(names),'records:',len(state['records']))

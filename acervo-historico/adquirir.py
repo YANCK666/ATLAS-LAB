@@ -1,4 +1,5 @@
-import json, pathlib, urllib.request, urllib.parse, time, re
+import json, pathlib, urllib.request, urllib.parse, time, re, unicodedata, os
+from equivalencias import expand_terms
 root=pathlib.Path('acervo-historico')
 root.mkdir(exist_ok=True)
 out=root/'adquiridos.json'
@@ -28,7 +29,7 @@ for e in get(base+'index.json')['years']:
             data=get(base+'geojson/'+urllib.parse.quote(k))
             state['snapshots'][k]=sorted({f['properties'].get('SUBJECTO') or f['properties'].get('NAME') for f in data['features'] if f.get('properties') and (f['properties'].get('SUBJECTO') or f['properties'].get('NAME'))})
         except Exception as exc: print(k,exc)
-        out.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\\n')
+        out.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
     names.update(state['snapshots'].get(k,[]))
 def norm(s): return ' '.join(s.casefold().split())
 def save():
@@ -46,12 +47,15 @@ def error(name,stage,exc):
 aliases={'USSR':'Soviet Union','Korea, Republic of':'South Korea','Korea, Democratic People’s Republic of':'North Korea'}
 now=int(time.time())
 pending=sorted(n for n in names if now-state['entities'].get(n,{}).get('checked',0)> (2592000 if state['entities'].get(n,{}).get('status')=='records' else 86400))
+deadline=time.monotonic()+float(os.getenv('ATLAS_BUDGET_SECONDS','1800'))
 for name in pending:
+    if time.monotonic()>deadline: break
     query=aliases.get(name,name)
     d=state['discoveries'].setdefault(name,{'hits':{},'claims':{},'commons':[],'languages_done':[]})
     d.setdefault('languages_done',[])
     try:
         for lang in languages:
+            if time.monotonic()>deadline: break
             if lang in d['languages_done']: continue
             try:
                 hits=get(api,{'action':'wbsearchentities','search':query,'language':lang,'uselang':lang,'format':'json','limit':10})['search']
@@ -66,6 +70,7 @@ for name in pending:
             time.sleep(0.4)
         ids=sorted(d['hits'],key=lambda k:not d['hits'][k]['exact'])
         for qid in ids:
+            if time.monotonic()>deadline: break
             if qid in d['claims']: continue
             try:
                 entity=get(api,{'action':'wbgetentities','ids':qid,'props':'claims|labels|aliases','format':'json'})['entities'][qid]
@@ -74,7 +79,24 @@ for name in pending:
                 save()
             except Exception as exc: error(name,'entity:'+qid,exc)
             time.sleep(0.4)
-        if not d.get('commons_done'):
+        terms=expand_terms(query,d,languages)
+        d['equivalences']=terms
+        save()
+        d.setdefault('expanded_done',[])
+        for term in terms:
+            if time.monotonic()>deadline: break
+            key=term['language']+'|'+term['text']
+            if key in d['expanded_done']: continue
+            try:
+                hits=get(api,{'action':'wbsearchentities','search':term['text'],'language':term['language'],'format':'json','limit':8})['search']
+                for h in hits:
+                    item=d['hits'].setdefault(h['id'],{'labels':{},'descriptions':{},'exact':False})
+                    item['labels'][term['language']]=h.get('label','')
+                d['expanded_done'].append(key)
+                save()
+            except Exception as exc: error(name,'equivalence:'+key,exc)
+            time.sleep(0.4)
+        if not d.get('commons_done') and time.monotonic()<deadline:
             try:
                 j=get('https://commons.wikimedia.org/w/api.php',{'action':'query','list':'search','srsearch':query+' flag OR coat of arms','srnamespace':6,'srlimit':30,'format':'json'})
                 d['commons']=j.get('query',{}).get('search',[])
@@ -94,7 +116,8 @@ for name in pending:
         existing={json.dumps(r,sort_keys=True):r for r in state['records']}
         existing.update({json.dumps(r,sort_keys=True):r for r in found})
         state['records']=list(existing.values())
-        state['entities'][name]={'status':'records' if found else 'investigation_pending','checked':now,'candidates':ids}
+        state['entities'][name]={'status':'records' if found else 'investigation_pending','checked':now,'candidates':list(d['hits'])}
         save()
     except Exception as exc: error(name,'investigation',exc)
+save()
 print('Coverage:',len(state['entities']),'/',len(names),'records:',len(state['records']))

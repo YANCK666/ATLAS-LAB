@@ -1,9 +1,13 @@
 name: Atlas - aquisição histórica manual
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
   push:
     paths:
       - '.github/workflows/atlas-acervo-executar.yml'
+      - 'acervo-historico/adquirir.py'
+      - 'acervo-historico/territorios-mapa.json'
 permissions:
   contents: write
 concurrency:
@@ -26,7 +30,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add acervo-historico/adquiridos.json acervo-historico/memoria
+          git add acervo-historico/adquiridos.json
+          if [ -d acervo-historico/memoria ]; then git add acervo-historico/memoria; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Atualizar acervo histórico LAB'
             git pull --rebase origin main

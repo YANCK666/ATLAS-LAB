@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: atlas-acervo-manual
+  group: atlas-historical-catalog
   cancel-in-progress: false
 jobs:
   adquirir:
@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -26,7 +28,15 @@ jobs:
         env:
           ATLAS_BUDGET_SECONDS: '1200'
         run: python acervo-historico/adquirir.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-manual-${{ github.run_id }}
+          path: |
+            acervo-historico/adquiridos.json
+            acervo-historico/memoria/
       - name: Preservar resultados
+        if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -34,6 +44,18 @@ jobs:
           if [ -d acervo-historico/memoria ]; then git add acervo-historico/memoria; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Atualizar acervo histórico LAB'
-            git pull --rebase origin main
-            git push origin HEAD:main
+            git push origin HEAD:main || {
+              mkdir -p "$RUNNER_TEMP/atlas-pending"
+              cp -a acervo-historico/. "$RUNNER_TEMP/atlas-pending/"
+              for attempt in 1 2 3; do
+                git fetch origin main
+                git reset --hard origin/main
+                python acervo-historico/mesclar.py "$RUNNER_TEMP/atlas-pending" acervo-historico
+                git add acervo-historico/*.json acervo-historico/memoria
+                git diff --cached --quiet && exit 0
+                git commit -m "Mesclar acervo histórico manual"
+                git push origin HEAD:main && exit 0
+              done
+              exit 1
+            }
           fi

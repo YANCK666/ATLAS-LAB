@@ -106,13 +106,29 @@ for name in pending:
                 save()
             except Exception as exc: error(name,'equivalence:'+key,exc)
             time.sleep(0.4)
-        if not d.get('commons_done') and time.monotonic()<deadline:
-            try:
-                j=get('https://commons.wikimedia.org/w/api.php',{'action':'query','list':'search','srsearch':query+' flag OR coat of arms','srnamespace':6,'srlimit':30,'format':'json'})
-                d['commons']=j.get('query',{}).get('search',[])
-                d['commons_done']=True
-                save()
-            except Exception as exc: error(name,'commons',exc)
+        # Search file titles and descriptions independently of Wikidata flag claims.
+        d.setdefault('commons_queries_done',[])
+        d.setdefault('commons',[])
+        search_terms=list(dict.fromkeys([query]+[t['text'] for t in terms if d['hits'].get(t['entity'],{}).get('exact')]))[:16]
+        for term in search_terms:
+            if time.monotonic()>deadline: break
+            for symbol in ('flag','banner','coat of arms','standard'):
+                if time.monotonic()>deadline: break
+                q=term+' '+symbol
+                if q in d['commons_queries_done']: continue
+                try:
+                    j=get('https://commons.wikimedia.org/w/api.php',{'action':'query','list':'search','srsearch':q,'srnamespace':6,'srlimit':30,'format':'json'})
+                    merged={v.get('pageid',v.get('title')):v for v in d['commons']}
+                    for v in j.get('query',{}).get('search',[]):
+                        v['query']=q
+                        merged[v.get('pageid',v.get('title'))]=v
+                    d['commons']=list(merged.values())
+                    d['commons_queries_done'].append(q)
+                    save()
+                except Exception as exc: error(name,'commons:'+q,exc)
+        # FOTW is a research lead, not permission to copy its images.
+        d['external_references']=[{'source':'Flags of the World','url':'https://www.crwflags.com/fotw/flags/','query':t,'status':'manual_review'} for t in search_terms]
+        save()
         found=[]
         # Reuse the imported index for known candidate identities.
         for qid in d['hits']:
@@ -131,7 +147,7 @@ for name in pending:
         key=hashlib.sha256(name.encode()).hexdigest()
         target=memory/(key+'.json')
         previous=json.loads(target.read_text()) if target.exists() else {'evidence':[]}
-        evidence=found+[{'kind':'commons_candidate','status':'unverified','record':v} for v in d.get('commons',[])]+[{'kind':'document','status':'unverified','record':v} for v in d.get('local',{}).get('records',[])]
+        evidence=found+[{'kind':'external_reference','status':'unverified','record':v} for v in d.get('external_references',[])]+[{'kind':'commons_candidate','status':'unverified','record':v} for v in d.get('commons',[])]+[{'kind':'document','status':'unverified','record':v} for v in d.get('local',{}).get('records',[])]
         merged={json.dumps(v,sort_keys=True):v for v in previous['evidence']+evidence}
         tmp=target.with_suffix('.tmp')
         tmp.write_text(json.dumps({'name':name,'evidence':list(merged.values()),'discovery':d},ensure_ascii=False)+'\n')

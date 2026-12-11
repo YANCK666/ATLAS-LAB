@@ -37,7 +37,7 @@ jobs:
           ATLAS_BUDGET_SECONDS: '900'
       - if: always()
         run: |
-          for f in acervo-historico/importados.json acervo-historico/adquiridos.json; do
+          for f in acervo-historico/importados.json acervo-historico/adquiridos.json acervo-historico/simbolos-index.json; do
             if test -f "$f"; then python -m json.tool "$f" > /dev/null && git add "$f"; fi
           done
           git config user.name "atlas-catalog[bot]"

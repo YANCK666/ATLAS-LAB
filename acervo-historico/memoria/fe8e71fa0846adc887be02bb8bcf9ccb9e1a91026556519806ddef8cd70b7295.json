@@ -1,0 +1,2909 @@
+{
+  "discovery": {
+    "hits": {
+      "Q35115": {
+        "labels": {
+          "en": "Kaqchikel",
+          "pt": "Kaqchikel",
+          "es": "Kaqchikel",
+          "fr": "Kaqchikel",
+          "de": "Kaqchikel",
+          "ru": "Kaqchikel",
+          "ar": "Kaqchikel",
+          "zh": "Kaqchikel",
+          "ja": "Kaqchikel",
+          "ko": "Kaqchikel",
+          "it": "Kaqchikel",
+          "fa": "Kaqchikel",
+          "tr": "Kaqchikel",
+          "nl": "Kaqchikel",
+          "pl": "Kaqchikel",
+          "hi": "Kaqchikel"
+        },
+        "descriptions": {
+          "en": "Mesoamerican language",
+          "pt": "Mesoamerican language",
+          "es": "Idioma hablado por la población kakchikel en la región centro occidental de Guatemala y en el sur de México",
+          "fr": "langue maya",
+          "de": "Sprache",
+          "ru": "Mesoamerican language",
+          "ar": "Mesoamerican language",
+          "zh": "语言",
+          "ja": "グアテマラ中西部を中心に話されるマヤ語族の言語",
+          "ko": "칵치켈족이 사용하는 마야어족 언어",
+          "it": "lingua",
+          "fa": "Mesoamerican language",
+          "tr": "Mesoamerican language",
+          "nl": "taal",
+          "pl": "Mesoamerican language",
+          "hi": "Mesoamerican language"
+        },
+        "exact": true
+      },
+      "Q1026107": {
+        "labels": {
+          "en": "Kaqchikel people",
+          "pt": "Kaqchikel people",
+          "es": "Kaqchikel people",
+          "fr": "Kaqchikel people",
+          "de": "Kaqchikel people",
+          "ru": "Kaqchikel people",
+          "ar": "Kaqchikel people",
+          "zh": "Kaqchikel people",
+          "ja": "Kaqchikel people",
+          "ko": "Kaqchikel people",
+          "it": "Kaqchikel people",
+          "fa": "Kaqchikel people",
+          "tr": "Kaqchikel people",
+          "nl": "Kaqchikel people",
+          "pl": "Kaqchikel people",
+          "hi": "Kaqchikel people"
+        },
+        "descriptions": {
+          "en": "ethnic group in Guatemala and Mexico",
+          "pt": "grupo étnico da Guatemala",
+          "es": "pueblo indígena de Guatemala y México",
+          "fr": "groupe ethnique amérindien du Guatemala",
+          "de": "indigenes Mayavolk in Guatemala",
+          "ru": "ethnic group in Guatemala and Mexico",
+          "ar": "ethnic group in Guatemala and Mexico",
+          "zh": "ethnic group in Guatemala and Mexico",
+          "ja": "ethnic group in Guatemala and Mexico",
+          "ko": "ethnic group in Guatemala and Mexico",
+          "it": "ethnic group in Guatemala and Mexico",
+          "fa": "ethnic group in Guatemala and Mexico",
+          "tr": "ethnic group in Guatemala and Mexico",
+          "nl": "volk",
+          "pl": "ethnic group in Guatemala and Mexico",
+          "hi": "ethnic group in Guatemala and Mexico"
+        },
+        "exact": true
+      },
+      "Q136285505": {
+        "labels": {
+          "en": "Kaqchikel Chronicles: The Definitive Edition",
+          "pt": "Kaqchikel Chronicles: The Definitive Edition",
+          "es": "Kaqchikel Chronicles: The Definitive Edition",
+          "fr": "Kaqchikel Chronicles: The Definitive Edition",
+          "de": "Kaqchikel Chronicles: The Definitive Edition",
+          "ru": "Kaqchikel Chronicles: The Definitive Edition",
+          "ar": "Kaqchikel Chronicles: The Definitive Edition",
+          "zh": "Kaqchikel Chronicles: The Definitive Edition",
+          "ja": "Kaqchikel Chronicles: The Definitive Edition",
+          "ko": "Kaqchikel Chronicles: The Definitive Edition",
+          "it": "Kaqchikel Chronicles: The Definitive Edition",
+          "fa": "Kaqchikel Chronicles: The Definitive Edition",
+          "tr": "Kaqchikel Chronicles: The Definitive Edition",
+          "nl": "Kaqchikel Chronicles: The Definitive Edition",
+          "pl": "Kaqchikel Chronicles: The Definitive Edition",
+          "hi": "Kaqchikel Chronicles: The Definitive Edition"
+        },
+        "descriptions": {
+          "en": "book 2006",
+          "pt": "book 2006",
+          "es": "book 2006",
+          "fr": "book 2006",
+          "de": "book 2006",
+          "ru": "book 2006",
+          "ar": "book 2006",
+          "zh": "book 2006",
+          "ja": "book 2006",
+          "ko": "book 2006",
+          "it": "book 2006",
+          "fa": "book 2006",
+          "tr": "book 2006",
+          "nl": "book 2006",
+          "pl": "book 2006",
+          "hi": "book 2006"
+        },
+        "exact": false
+      },
+      "Q47245118": {
+        "labels": {
+          "en": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "pt": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "es": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "fr": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "de": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ru": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ar": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "zh": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ja": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ko": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "it": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "fa": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "tr": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "nl": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "pl": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "hi": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
+        },
+        "descriptions": {
+          "en": "scientific article",
+          "pt": "artigo científico (publicado na 2005)",
+          "es": "artículo científico publicado en 2005",
+          "fr": "article scientifique (publié 2005)",
+          "de": "wissenschaftlicher Artikel",
+          "ru": "научная статья",
+          "ar": "مقالة علمية",
+          "zh": "2005年學術文章",
+          "ja": "2005年の論文",
+          "ko": "2005년 논문",
+          "it": "articolo scientifico",
+          "fa": "مقالهٔ علمی",
+          "tr": "bilimsel makale",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "hi": "scientific article"
+        },
+        "exact": false
+      },
+      "Q5054550": {
+        "labels": {
+          "en": "Cauque Mayan",
+          "pt": "Cauque Mayan",
+          "es": "Cauque Mayan",
+          "fr": "Cauque Mayan",
+          "de": "Cauque Mayan",
+          "ru": "Cauque Mayan",
+          "ar": "Cauque Mayan",
+          "zh": "Cauque Mayan",
+          "ja": "Cauque Mayan",
+          "ko": "Cauque Mayan",
+          "it": "Cauque Mayan",
+          "fa": "Cauque Mayan",
+          "tr": "Cauque Mayan",
+          "nl": "Cauque Mayan",
+          "pl": "Cauque Mayan",
+          "hi": "Cauque Mayan"
+        },
+        "descriptions": {
+          "en": "mixed Mayan language spoken in Guatemala",
+          "pt": "mixed Mayan language spoken in Guatemala",
+          "es": "mixed Mayan language spoken in Guatemala",
+          "fr": "langue mixte",
+          "de": "Sprache",
+          "ru": "mixed Mayan language spoken in Guatemala",
+          "ar": "mixed Mayan language spoken in Guatemala",
+          "zh": "mixed Mayan language spoken in Guatemala",
+          "ja": "mixed Mayan language spoken in Guatemala",
+          "ko": "mixed Mayan language spoken in Guatemala",
+          "it": "mixed Mayan language spoken in Guatemala",
+          "fa": "mixed Mayan language spoken in Guatemala",
+          "tr": "mixed Mayan language spoken in Guatemala",
+          "nl": "mixed Mayan language spoken in Guatemala",
+          "pl": "mixed Mayan language spoken in Guatemala",
+          "hi": "mixed Mayan language spoken in Guatemala"
+        },
+        "exact": false
+      },
+      "Q124443256": {
+        "labels": {
+          "en": "Kaqchikel Chronicles: The Definitive Edition",
+          "pt": "Kaqchikel Chronicles: The Definitive Edition",
+          "es": "Kaqchikel Chronicles: The Definitive Edition",
+          "fr": "Kaqchikel Chronicles: The Definitive Edition",
+          "de": "Kaqchikel Chronicles: The Definitive Edition",
+          "ru": "Kaqchikel Chronicles: The Definitive Edition",
+          "ar": "Kaqchikel Chronicles: The Definitive Edition",
+          "zh": "Kaqchikel Chronicles: The Definitive Edition",
+          "ja": "Kaqchikel Chronicles: The Definitive Edition",
+          "ko": "Kaqchikel Chronicles: The Definitive Edition",
+          "it": "Kaqchikel Chronicles: The Definitive Edition",
+          "fa": "Kaqchikel Chronicles: The Definitive Edition",
+          "tr": "Kaqchikel Chronicles: The Definitive Edition",
+          "nl": "Kaqchikel Chronicles: The Definitive Edition",
+          "pl": "Kaqchikel Chronicles: The Definitive Edition",
+          "hi": "Kaqchikel Chronicles: The Definitive Edition"
+        },
+        "descriptions": {
+          "en": "journal article from 'Ethnohistory' published in 2007",
+          "pt": "journal article from 'Ethnohistory' published in 2007",
+          "es": "journal article from 'Ethnohistory' published in 2007",
+          "fr": "article scientifique publié en 2007",
+          "de": "journal article from 'Ethnohistory' published in 2007",
+          "ru": "journal article from 'Ethnohistory' published in 2007",
+          "ar": "journal article from 'Ethnohistory' published in 2007",
+          "zh": "journal article from 'Ethnohistory' published in 2007",
+          "ja": "journal article from 'Ethnohistory' published in 2007",
+          "ko": "journal article from 'Ethnohistory' published in 2007",
+          "it": "journal article from 'Ethnohistory' published in 2007",
+          "fa": "journal article from 'Ethnohistory' published in 2007",
+          "tr": "journal article from 'Ethnohistory' published in 2007",
+          "nl": "journal article from 'Ethnohistory' published in 2007",
+          "pl": "journal article from 'Ethnohistory' published in 2007",
+          "hi": "journal article from 'Ethnohistory' published in 2007"
+        },
+        "exact": false
+      },
+      "Q140606947": {
+        "labels": {
+          "en": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "pt": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "es": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "fr": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "de": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ru": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ar": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "zh": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ja": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ko": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "it": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "fa": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "tr": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "nl": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "pl": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "hi": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
+        },
+        "descriptions": {
+          "en": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
+          "pt": "artigo científico",
+          "es": "artículo científico publicado en 2008",
+          "fr": "article scientifique",
+          "de": "wissenschaftlicher Artikel",
+          "ru": "научная статья",
+          "ar": "مقالة بحثية نشرت في أكتوبر 2008",
+          "zh": "2008年学术文章",
+          "ja": "2008年の論文",
+          "ko": "2008년 논문",
+          "it": "articolo scientifico",
+          "fa": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
+          "tr": "bilimsel makale",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "hi": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)"
+        },
+        "exact": false
+      },
+      "Q397361": {
+        "labels": {
+          "en": "Kaqchikel",
+          "pt": "Kaqchikel",
+          "es": "Kaqchikel",
+          "fr": "Kaqchikel",
+          "de": "Kaqchikel",
+          "ru": "Kaqchikel",
+          "ar": "Kaqchikel",
+          "zh": "Kaqchikel",
+          "ja": "Kaqchikel",
+          "ko": "Kaqchikel",
+          "it": "Kaqchikel",
+          "fa": "Kaqchikel",
+          "tr": "Kaqchikel",
+          "nl": "Kaqchikel",
+          "pl": "Kaqchikel",
+          "hi": "Kaqchikel"
+        },
+        "descriptions": {
+          "en": "Wikimedia disambiguation page",
+          "pt": "página de desambiguação de um projeto da Wikimedia",
+          "es": "página de desambiguación de Wikimedia",
+          "fr": "page d'homonymie de Wikimédia",
+          "de": "Wikimedia-Begriffsklärungsseite",
+          "ru": "страница значений",
+          "ar": "صفحة توضيح لويكيميديا",
+          "zh": "维基媒体消歧义页",
+          "ja": "ウィキメディアの曖昧さ回避ページ",
+          "ko": "위키백과 동음이의어 문서",
+          "it": "pagina di disambiguazione di un progetto Wikimedia",
+          "fa": "یک صفحهٔ ابهام‌زدایی ویکی‌مدیا",
+          "tr": "Vikimedya anlam ayrımı sayfası",
+          "nl": "Wikimedia-doorverwijspagina",
+          "pl": "strona ujednoznaczniająca Wikipedii",
+          "hi": "बहुविकल्पी पृष्ठ"
+        },
+        "exact": true
+      },
+      "Q137504426": {
+        "labels": {
+          "en": "Cakchiquel Maya of San Antonio Palapo. 1991. A film by Bruce MacDonald"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q12642167": {
+        "labels": {
+          "en": "Northern Cakchiquel",
+          "es": "Northern Cakchiquel",
+          "fr": "Northern Cakchiquel",
+          "pt": "Northern Cakchiquel",
+          "de": "Northern Cakchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q12645389": {
+        "labels": {
+          "en": "Yepocapa Southwestern Cakchiquel",
+          "es": "Yepocapa Southwestern Cakchiquel",
+          "fr": "Yepocapa Southwestern Cakchiquel",
+          "pt": "Yepocapa Southwestern Cakchiquel",
+          "de": "Yepocapa Southwestern Cakchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25559638": {
+        "labels": {
+          "en": "South Central Cakchiquel",
+          "es": "South Central Cakchiquel",
+          "fr": "South Central Cakchiquel",
+          "pt": "South Central Cakchiquel",
+          "de": "South Central Cakchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q12953613": {
+        "labels": {
+          "en": "Santa María De Jesús Cakchiquel",
+          "es": "Santa María De Jesús Cakchiquel",
+          "fr": "Santa María De Jesús Cakchiquel",
+          "pt": "Santa María De Jesús Cakchiquel",
+          "de": "Santa María De Jesús Cakchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q120113": {
+        "labels": {
+          "en": "Cák",
+          "tr": "Cák"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q167839": {
+        "labels": {
+          "en": "Čakovec"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q193398": {
+        "labels": {
+          "en": "Cakung"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q756704": {
+        "labels": {
+          "en": "Cake"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q18021240": {
+        "labels": {
+          "en": "CDK7"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q589913": {
+        "labels": {
+          "en": "Cakile maritima"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q18021153": {
+        "labels": {
+          "en": "CCNH"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25559649": {
+        "labels": {
+          "es": "Southern Cakchiquel",
+          "fr": "Southern Cakchiquel",
+          "pt": "Southern Cakchiquel",
+          "de": "Southern Cakchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q97176565": {
+        "labels": {
+          "es": "Kakchiquel",
+          "pt": "Kakchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q3630": {
+        "labels": {
+          "tr": "Jakarta"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q43010": {
+        "labels": {
+          "tr": "quartz"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q182780": {
+        "labels": {
+          "tr": "dagger"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q1342970": {
+        "labels": {
+          "tr": "Ferula"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q129018": {
+        "labels": {
+          "tr": "Prunus spinosa"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q83087": {
+        "labels": {
+          "tr": "flint"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q21415165": {
+        "labels": {
+          "es": "Cachiquela"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q9017028": {
+        "labels": {
+          "es": "Kackchiquel"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q35115": {
+        "labels": {
+          "zh": {
+            "language": "zh",
+            "value": "喀克其奎語"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Língua caqchiquel"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga kaqchikel"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Język kaqchikel"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Kaqchikel simi"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "cakchiquel"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Какчикельский язык"
+          },
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel"
+          },
+          "es": {
+            "language": "es",
+            "value": "Kaqchikel"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Kakçikelce"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Какчикелски јазик"
+          },
+          "de": {
+            "language": "de",
+            "value": "Cakchiquel-Sprache"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Cakchiquel jezik"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Kakčikelių kalba"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "cakchiquel"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Kaqchikel"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Kakchikel"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "kaqtxikel"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Kakchikel"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "カクチケル語"
+          },
+          "id": {
+            "language": "id",
+            "value": "Bahasa Kaqchikel"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Lingua kaqchikel"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Kaqchikel"
+          },
+          "et": {
+            "language": "et",
+            "value": "kaktšikeli keel"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Idioma kakchikel"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Kaqchikel"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Kaqchikel"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "kakĉikela lingvo"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Какчикель"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "칵치켈어"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "kaqchikel"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "tiếng Kaqchikel"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "kakčikelština"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "կակչիկելերեն"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "kakčikelščina"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "喀克其奎語"
+          },
+          "az": {
+            "language": "az",
+            "value": "Kakçikel dili"
+          },
+          "io": {
+            "language": "io",
+            "value": "Kakchikel-linguo"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "喀克其奎语"
+          }
+        },
+        "aliases": {
+          "pl": [
+            {
+              "language": "pl",
+              "value": "Język kakczikel"
+            },
+            {
+              "language": "pl",
+              "value": "Język cakchiquel"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Какчикель"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Idioma cakchiquel"
+            },
+            {
+              "language": "es",
+              "value": "Cakchiquel"
+            },
+            {
+              "language": "es",
+              "value": "Kakchikel"
+            },
+            {
+              "language": "es",
+              "value": "Kakchiquel"
+            }
+          ],
+          "hr": [
+            {
+              "language": "hr",
+              "value": "Centralni kaqchikel"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Cakchiquel"
+            },
+            {
+              "language": "en",
+              "value": "Kaqchikel (Guatemala)"
+            },
+            {
+              "language": "en",
+              "value": "Kaqchikel (Mexico)"
+            },
+            {
+              "language": "en",
+              "value": "cak"
+            },
+            {
+              "language": "en",
+              "value": "Kaqchikel language"
+            }
+          ],
+          "nb": [
+            {
+              "language": "nb",
+              "value": "Kaqchikel"
+            }
+          ],
+          "eu": [
+            {
+              "language": "eu",
+              "value": "Kaktxikelera"
+            }
+          ],
+          "cak": [
+            {
+              "language": "cak",
+              "value": "cak"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "kakčikelski jezik"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "cak"
+            }
+          ]
+        },
+        "claims": {
+          "P1705": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P1705",
+                "hash": "f64ecfe991e282951309cca23b82bbea24d2b711",
+                "datavalue": {
+                  "value": {
+                    "text": "Kaqchikel Chʼabʼäl",
+                    "language": "cak"
+                  },
+                  "type": "monolingualtext"
+                },
+                "datatype": "monolingualtext"
+              },
+              "type": "statement",
+              "id": "Q35115$6aea3886-4eef-5b64-bf69-27c3db3a1e9c",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "afb436d6b79428439dac84ef269024219b8ea5c6",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 774,
+                    "id": "Q774"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q35115$423a1b31-4d56-508a-e529-79ad4302d0e2",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "e9beabb7bf52a0e6ac63232c628b77c84b0e043a",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "f882c02a2214694bc281f03c41219f13065499b2",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/GT",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "7da446c6cb856a0a364986c2f5202b3658dcfe08",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Guatemala",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "10592d8b33c4a4a1c0858b41723f0b359551bf15",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 96,
+                    "id": "Q96"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q35115$b74ea199-4e03-49e4-3b1c-fbe6351ae337",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q35115$C1C2D370-5DAA-45A8-8B95-7CE51C78F868",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "1476c762dd5a54a53be45517ee2893e01722c0db",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "2830911cc4fad1fc562220523266accb84885de0",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/cak",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q1026107": {
+        "labels": {
+          "ru": {
+            "language": "ru",
+            "value": "Какчикели"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Kakčikeliai"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Kakčikeli"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Kaqchikel"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Cakchiquel"
+          },
+          "de": {
+            "language": "de",
+            "value": "Cakchiquel"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Kakçikeller"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Cakchiquel"
+          },
+          "es": {
+            "language": "es",
+            "value": "Kakchiquel (etnia)"
+          },
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel people"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "kaqtxikels"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Какчикели"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "カクチケル族"
+          },
+          "ka": {
+            "language": "ka",
+            "value": "კაკჩიკელის ხალხი"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Kaqchikel"
+          },
+          "id": {
+            "language": "id",
+            "value": "Suku Kaqchikel"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Caqchiquel"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "卡克奇克爾人"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "卡克奇克尔人"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Kaqchikel"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "卡克奇克尔人"
+          },
+          "et": {
+            "language": "et",
+            "value": "kaktšikelid"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "kakchichel (etnia)"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Kakčikelové"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Какчикели"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Kakčikelci"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Pobo kaqchikel"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "شعب الكاكتشيكيل"
+          }
+        },
+        "aliases": {
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Какчикель"
+            }
+          ],
+          "sh": [
+            {
+              "language": "sh",
+              "value": "Cakchiquiel"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Cakchiquel (volk)"
+            },
+            {
+              "language": "nl",
+              "value": "Kaqchikel (volk)"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "Kaqchikel"
+            },
+            {
+              "language": "de",
+              "value": "Kakchikel"
+            },
+            {
+              "language": "de",
+              "value": "Cacchiquel"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Kakchikels"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Kaqchikel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "Caqchikel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "Cakchikel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "Cakchiquel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "cachiquel"
+            }
+          ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "カクチケル王国"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Kaqchikel"
+            },
+            {
+              "language": "pt",
+              "value": "Kakchiquel"
+            },
+            {
+              "language": "pt",
+              "value": "Cakchikel"
+            },
+            {
+              "language": "pt",
+              "value": "Cakchiquel"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Kachiquel"
+            },
+            {
+              "language": "en",
+              "value": "Kaqchikel"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Kakčikelke"
+            },
+            {
+              "language": "sl",
+              "value": "Kakčikelec"
+            },
+            {
+              "language": "sl",
+              "value": "Kakčikelka"
+            },
+            {
+              "language": "sl",
+              "value": "kakčikelski"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1026107$D6BF0C48-3456-40CE-A583-F64A2BAB07D7",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q397361": {
+        "labels": {
+          "tr": {
+            "language": "tr",
+            "value": "Kakçikel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Cakchiquel"
+          },
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Kaqchikel"
+          }
+        },
+        "aliases": {
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Kakchikel"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "Kaqchikel"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4167410,
+                    "id": "Q4167410"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q397361$2F0DB245-C35B-42B9-AF7B-76D787E0FE43",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q136285505": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel Chronicles: The Definitive Edition"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "7d261aaf92dd9be13f2bd79d7024b98d449f1f89",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 3331189,
+                    "id": "Q3331189"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q136285505$1D8B3107-E2E0-45B7-9EA2-566B07B4525D",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q47245118": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q47245118$513AC4F4-DBB5-4500-8719-518814B64E2A",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a00fd39e63057a7fdc08e711753b92af62de9871",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "93747a24d4fc614d1eb34cac855a7d80bbb04057",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 5412157,
+                            "id": "Q5412157"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P698": [
+                      {
+                        "snaktype": "value",
+                        "property": "P698",
+                        "hash": "804113d5a148d857ef6976c50dfc827e64a8629e",
+                        "datavalue": {
+                          "value": "16225975",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "96d62a54d66a75a25dd4f894ab3f2563b3e9422f",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2018-01-12T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ],
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "dd1ee3e1360766271037757feb7bf18d29a682c4",
+                        "datavalue": {
+                          "value": "http://europepmc.org/abstract/MED/16225975",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P698",
+                    "P813",
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q5054550": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Cauque Mayan"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga kaqchikel-k'iche'"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Kaqchikel-K’iche’ miješani jezik"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "cakchiquel-quiché"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "kakčikelska majevščina"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Asụsụ Cauque Mayan"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Cauque Mayacası"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Cakchiquel-Quiché Mixed Language"
+            },
+            {
+              "language": "en",
+              "value": "Cakchiquel-Quiche Mixed Language"
+            },
+            {
+              "language": "en",
+              "value": "Cauque Mayan language"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "afb436d6b79428439dac84ef269024219b8ea5c6",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 774,
+                    "id": "Q774"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q5054550$EF81C259-2345-473A-9917-6512E8044945",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "e9beabb7bf52a0e6ac63232c628b77c84b0e043a",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "f882c02a2214694bc281f03c41219f13065499b2",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/GT",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "7da446c6cb856a0a364986c2f5202b3658dcfe08",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Guatemala",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "638c15da7ba0d26022dc1adf46bdb1cadb762341",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 33694,
+                    "id": "Q33694"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q5054550$B25BDC20-EA68-4495-982D-D572B7D7B66E",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q5054550$C2CF8EB8-90FA-444D-9DCA-BD8DE725D2DB",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "dacd2a03007442b141fde060c10522212d276932",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "8130adcd1a489109a14beece970e5b7921202b40",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/ckz",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q124443256": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel Chronicles: The Definitive Edition"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124443256$EEEB100A-450B-4556-8FE2-6CC85B72AC40",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q140606947": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q140606947$13B09682-8BBC-41A2-864D-9F90B43776C1",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Kaqchikel",
+        "language": "en",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel",
+        "language": "en",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel (Guatemala)",
+        "language": "en",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel (Mexico)",
+        "language": "en",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "cak",
+        "language": "en",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel language",
+        "language": "en",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Língua caqchiquel",
+        "language": "pt",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "es",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma cakchiquel",
+        "language": "es",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel",
+        "language": "es",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchikel",
+        "language": "es",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchiquel",
+        "language": "es",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "cakchiquel",
+        "language": "fr",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel-Sprache",
+        "language": "de",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Какчикельский язык",
+        "language": "ru",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Какчикель",
+        "language": "ru",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "喀克其奎語",
+        "language": "zh",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "カクチケル語",
+        "language": "ja",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "칵치켈어",
+        "language": "ko",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakçikelce",
+        "language": "tr",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "cak",
+        "language": "tr",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "nl",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Język kaqchikel",
+        "language": "pl",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Język kakczikel",
+        "language": "pl",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Język cakchiquel",
+        "language": "pl",
+        "entity": "Q35115",
+        "source": "https://www.wikidata.org/wiki/Q35115",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel people",
+        "language": "en",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kachiquel",
+        "language": "en",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "en",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Caqchiquel",
+        "language": "pt",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "pt",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchiquel",
+        "language": "pt",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchikel",
+        "language": "pt",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel",
+        "language": "pt",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchiquel (etnia)",
+        "language": "es",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel (etnia)",
+        "language": "es",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Caqchikel (etnia)",
+        "language": "es",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchikel (etnia)",
+        "language": "es",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel (etnia)",
+        "language": "es",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "cachiquel",
+        "language": "es",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel",
+        "language": "fr",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchikels",
+        "language": "fr",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel",
+        "language": "de",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "de",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchikel",
+        "language": "de",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cacchiquel",
+        "language": "de",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Какчикели",
+        "language": "ru",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Какчикель",
+        "language": "ru",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "卡克奇克尔人",
+        "language": "zh",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "カクチケル族",
+        "language": "ja",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "カクチケル王国",
+        "language": "ja",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakçikeller",
+        "language": "tr",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "nl",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel (volk)",
+        "language": "nl",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel (volk)",
+        "language": "nl",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "pl",
+        "entity": "Q1026107",
+        "source": "https://www.wikidata.org/wiki/Q1026107",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "en",
+        "entity": "Q397361",
+        "source": "https://www.wikidata.org/wiki/Q397361",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel",
+        "language": "fr",
+        "entity": "Q397361",
+        "source": "https://www.wikidata.org/wiki/Q397361",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakchikel",
+        "language": "fr",
+        "entity": "Q397361",
+        "source": "https://www.wikidata.org/wiki/Q397361",
+        "status": "candidate"
+      },
+      {
+        "text": "Kakçikel",
+        "language": "tr",
+        "entity": "Q397361",
+        "source": "https://www.wikidata.org/wiki/Q397361",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "tr",
+        "entity": "Q397361",
+        "source": "https://www.wikidata.org/wiki/Q397361",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel",
+        "language": "nl",
+        "entity": "Q397361",
+        "source": "https://www.wikidata.org/wiki/Q397361",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel Chronicles: The Definitive Edition",
+        "language": "en",
+        "entity": "Q136285505",
+        "source": "https://www.wikidata.org/wiki/Q136285505",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+        "language": "en",
+        "entity": "Q47245118",
+        "source": "https://www.wikidata.org/wiki/Q47245118",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+        "language": "nl",
+        "entity": "Q47245118",
+        "source": "https://www.wikidata.org/wiki/Q47245118",
+        "status": "candidate"
+      },
+      {
+        "text": "Cauque Mayan",
+        "language": "en",
+        "entity": "Q5054550",
+        "source": "https://www.wikidata.org/wiki/Q5054550",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel-Quiché Mixed Language",
+        "language": "en",
+        "entity": "Q5054550",
+        "source": "https://www.wikidata.org/wiki/Q5054550",
+        "status": "candidate"
+      },
+      {
+        "text": "Cakchiquel-Quiche Mixed Language",
+        "language": "en",
+        "entity": "Q5054550",
+        "source": "https://www.wikidata.org/wiki/Q5054550",
+        "status": "candidate"
+      },
+      {
+        "text": "Cauque Mayan language",
+        "language": "en",
+        "entity": "Q5054550",
+        "source": "https://www.wikidata.org/wiki/Q5054550",
+        "status": "candidate"
+      },
+      {
+        "text": "cakchiquel-quiché",
+        "language": "fr",
+        "entity": "Q5054550",
+        "source": "https://www.wikidata.org/wiki/Q5054550",
+        "status": "candidate"
+      },
+      {
+        "text": "Cauque Mayacası",
+        "language": "tr",
+        "entity": "Q5054550",
+        "source": "https://www.wikidata.org/wiki/Q5054550",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel Chronicles: The Definitive Edition",
+        "language": "en",
+        "entity": "Q124443256",
+        "source": "https://www.wikidata.org/wiki/Q124443256",
+        "status": "candidate"
+      },
+      {
+        "text": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+        "language": "en",
+        "entity": "Q140606947",
+        "source": "https://www.wikidata.org/wiki/Q140606947",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Kaqchikel",
+      "en|Cakchiquel",
+      "en|Kaqchikel (Guatemala)",
+      "en|Kaqchikel (Mexico)",
+      "en|cak",
+      "en|Kaqchikel language",
+      "pt|Língua caqchiquel",
+      "es|Kaqchikel",
+      "es|Idioma cakchiquel",
+      "es|Cakchiquel",
+      "es|Kakchikel",
+      "es|Kakchiquel",
+      "fr|cakchiquel",
+      "de|Cakchiquel-Sprache",
+      "ru|Какчикельский язык",
+      "ru|Какчикель",
+      "zh|喀克其奎語",
+      "ja|カクチケル語",
+      "ko|칵치켈어",
+      "tr|Kakçikelce",
+      "tr|cak",
+      "nl|Kaqchikel",
+      "pl|Język kaqchikel",
+      "pl|Język kakczikel",
+      "pl|Język cakchiquel",
+      "en|Kaqchikel people",
+      "en|Kachiquel",
+      "pt|Caqchiquel",
+      "pt|Kaqchikel",
+      "pt|Kakchiquel",
+      "pt|Cakchikel",
+      "pt|Cakchiquel",
+      "es|Kakchiquel (etnia)",
+      "es|Kaqchikel (etnia)",
+      "es|Caqchikel (etnia)",
+      "es|Cakchikel (etnia)",
+      "es|Cakchiquel (etnia)",
+      "es|cachiquel",
+      "fr|Cakchiquel",
+      "fr|Kakchikels",
+      "de|Cakchiquel",
+      "de|Kaqchikel",
+      "de|Kakchikel",
+      "de|Cacchiquel",
+      "ru|Какчикели",
+      "zh|卡克奇克尔人",
+      "ja|カクチケル族",
+      "ja|カクチケル王国",
+      "tr|Kakçikeller",
+      "nl|Cakchiquel (volk)",
+      "nl|Kaqchikel (volk)",
+      "pl|Kaqchikel",
+      "fr|Kakchikel",
+      "tr|Kakçikel",
+      "tr|Kaqchikel",
+      "en|Kaqchikel Chronicles: The Definitive Edition",
+      "en|Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+      "nl|Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+      "en|Cauque Mayan",
+      "en|Cakchiquel-Quiché Mixed Language",
+      "en|Cakchiquel-Quiche Mixed Language",
+      "en|Cauque Mayan language",
+      "fr|cakchiquel-quiché",
+      "tr|Cauque Mayacası",
+      "en|Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
+    ],
+    "commons_done": true
+  },
+  "evidence": [
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    }
+  ],
+  "name": "Kaqchikel"
+}

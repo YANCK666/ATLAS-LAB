@@ -1,1089 +1,722 @@
 {
   "discovery": {
-    "hits": {
-      "Q62928": {
-        "labels": {
-          "en": "Semitic people",
-          "pt": "Semitic people",
-          "es": "Semitic people",
-          "fr": "Semitic people",
-          "de": "Semitic people",
-          "ru": "Semitic people",
-          "ar": "Semitic people",
-          "zh": "Semitic people",
-          "ja": "Semitic people",
-          "ko": "Semitic people",
-          "it": "Semitic people",
-          "fa": "Semitic people",
-          "tr": "Semitic people",
-          "nl": "Semitic people",
-          "pl": "Semitic people",
-          "hi": "Semitic people"
-        },
-        "descriptions": {
-          "en": "obsolete term for an ethnic group in the Middle East",
-          "pt": "conceito histórico obsoleto para o conjunto de povos descendentes de Sem, filho de Noé",
-          "es": "grupo étnico",
-          "fr": "locuteurs des langues sémitiques",
-          "de": "(historische) Völker, die eine semitische Sprache sprachen oder sprechen",
-          "ru": "этническая общность",
-          "ar": "شعوب وثقافات ولغات في الشرق الأوسط",
-          "zh": "族群",
-          "ja": "西アジアや北アフリカの言語集団の総称",
-          "ko": "obsolete term for an ethnic group in the Middle East",
-          "it": "popoli che parlano, o hanno parlato, lingue collegate al ceppo linguistico semitico",
-          "fa": "obsolete term for an ethnic group in the Middle East",
-          "tr": "Doğu Akdeniz'de yaşayan halk veya bu halktan olan kimse",
-          "nl": "de groep van Semitisch sprekende volkeren",
-          "pl": "obsolete term for an ethnic group in the Middle East",
-          "hi": "obsolete term for an ethnic group in the Middle East"
-        },
-        "exact": true
-      },
-      "Q121065185": {
-        "labels": {
-          "en": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "pt": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "es": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "fr": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "de": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "ru": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "ar": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "zh": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "ja": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "ko": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "it": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "fa": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "tr": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "nl": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "pl": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
-          "hi": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions"
-        },
-        "descriptions": {
-          "en": "book published in 1990",
-          "pt": "book published in 1990",
-          "es": "book published in 1990",
-          "fr": "book published in 1990",
-          "de": "book published in 1990",
-          "ru": "book published in 1990",
-          "ar": "كتاب صدر في عام 1990",
-          "zh": "book published in 1990",
-          "ja": "book published in 1990",
-          "ko": "book published in 1990",
-          "it": "book published in 1990",
-          "fa": "book published in 1990",
-          "tr": "book published in 1990",
-          "nl": "book published in 1990",
-          "pl": "book published in 1990",
-          "hi": "book published in 1990"
-        },
-        "exact": false
-      },
-      "Q23808759": {
-        "labels": {
-          "en": "Ancient Semitic-speaking peoples",
-          "pt": "Ancient Semitic-speaking peoples",
-          "es": "Ancient Semitic-speaking peoples",
-          "fr": "Ancient Semitic-speaking peoples",
-          "de": "Ancient Semitic-speaking peoples",
-          "ru": "Ancient Semitic-speaking peoples",
-          "ar": "Ancient Semitic-speaking peoples",
-          "zh": "Ancient Semitic-speaking peoples",
-          "ja": "Ancient Semitic-speaking peoples",
-          "ko": "Ancient Semitic-speaking peoples",
-          "it": "Ancient Semitic-speaking peoples",
-          "fa": "Ancient Semitic-speaking peoples",
-          "tr": "Ancient Semitic-speaking peoples",
-          "nl": "Ancient Semitic-speaking peoples",
-          "pl": "Ancient Semitic-speaking peoples",
-          "hi": "Ancient Semitic-speaking peoples"
-        },
-        "descriptions": {
-          "en": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "pt": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "es": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "fr": "peuples du Proche-Orient ancien de langue sémitique",
-          "de": "Volk",
-          "ru": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "ar": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "zh": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "ja": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "ko": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "it": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "fa": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "tr": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "nl": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "pl": "Western Asian people who resided in the ancient Near East until the end of antiquity",
-          "hi": "Western Asian people who resided in the ancient Near East until the end of antiquity"
-        },
-        "exact": false
-      },
-      "Q165082": {
-        "labels": {
-          "en": "semiheavy water",
-          "pt": "semiheavy water",
-          "es": "semiheavy water",
-          "fr": "semiheavy water",
-          "de": "semiheavy water",
-          "ru": "semiheavy water",
-          "ar": "semiheavy water",
-          "zh": "semiheavy water",
-          "ja": "semiheavy water",
-          "ko": "semiheavy water",
-          "it": "semiheavy water",
-          "fa": "semiheavy water",
-          "tr": "semiheavy water",
-          "nl": "semiheavy water",
-          "pl": "semiheavy water",
-          "hi": "semiheavy water"
-        },
-        "descriptions": {
-          "en": "chemical compound",
-          "pt": "composto químico",
-          "es": "compuesto químico",
-          "fr": "composé chimique",
-          "de": "chemische Verbindung",
-          "ru": "химическое соединение",
-          "ar": "مركب كيميائي",
-          "zh": "化合物",
-          "ja": "chemical compound",
-          "ko": "chemical compound",
-          "it": "composto chimico",
-          "fa": "chemical compound",
-          "tr": "kimyasal bileşik",
-          "nl": "chemische verbinding",
-          "pl": "związek chemiczny",
-          "hi": "chemical compound"
-        },
-        "exact": false
-      },
-      "Q11948151": {
-        "labels": {
-          "en": "Mesopotamian Semites",
-          "pt": "Mesopotamian Semites",
-          "es": "Mesopotamian Semites",
-          "fr": "Mesopotamian Semites",
-          "de": "Mesopotamian Semites",
-          "ru": "Mesopotamian Semites",
-          "ar": "Mesopotamian Semites",
-          "zh": "Mesopotamian Semites",
-          "ja": "Mesopotamian Semites",
-          "ko": "Mesopotamian Semites",
-          "it": "Mesopotamian Semites",
-          "fa": "Mesopotamian Semites",
-          "tr": "Mesopotamian Semites",
-          "nl": "Mesopotamian Semites",
-          "pl": "Mesopotamian Semites",
-          "hi": "Mesopotamian Semites"
-        },
-        "descriptions": {
-          "en": "",
-          "pt": "",
-          "es": "",
-          "fr": "",
-          "de": "",
-          "ru": "",
-          "ar": "",
-          "zh": "",
-          "ja": "",
-          "ko": "",
-          "it": "",
-          "fa": "",
-          "tr": "",
-          "nl": "",
-          "pl": "",
-          "hi": ""
-        },
-        "exact": false
-      },
-      "Q109365062": {
-        "labels": {
-          "en": "Semites",
-          "pt": "Semites",
-          "es": "Semita",
-          "fr": "Semites",
-          "de": "Semites",
-          "ru": "Semites",
-          "ar": "Semites",
-          "zh": "Semites",
-          "ja": "Semites",
-          "ko": "Semites",
-          "it": "Semites",
-          "fa": "Semites",
-          "tr": "Semites",
-          "nl": "Semites",
-          "pl": "Semites",
-          "hi": "Semites"
-        },
-        "descriptions": {
-          "en": "Wikimedia disambiguation page",
-          "pt": "página de desambiguação da Wikimedia",
-          "es": "página de desambiguación de Wikimedia",
-          "fr": "page d'homonymie de Wikimedia",
-          "de": "Wikimedia-Begriffsklärungsseite",
-          "ru": "страница значений в проекте Викимедиа",
-          "ar": "صفحة توضيح لويكيميديا",
-          "zh": "维基媒体消歧义页",
-          "ja": "ウィキメディアの曖昧さ回避ページ",
-          "ko": "위키미디어 동음이의어 문서",
-          "it": "pagina di disambiguazione di un progetto Wikimedia",
-          "fa": "یک صفحهٔ ابهام‌زدایی در ویکی‌مدیا",
-          "tr": "Wikimedia anlam ayrımı sayfası",
-          "nl": "Wikimedia-doorverwijspagina",
-          "pl": "strona ujednoznaczniająca w projekcie Wikimedia",
-          "hi": "बहुविकल्पी पृष्ठ"
-        },
-        "exact": true
-      },
-      "Q26847146": {
-        "labels": {
-          "en": "Semitic people"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q34049": {
-        "labels": {
-          "en": "Semitic",
-          "pt": "Semitic",
-          "es": "Semitic",
-          "fr": "Semitic",
-          "ru": "Semitic",
-          "zh": "Semitic",
-          "it": "Semitic",
-          "tr": "Semitic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q105700678": {
-        "labels": {
-          "en": "Workshop on Computational Approaches to Semitic Languages"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q91776627": {
-        "labels": {
-          "en": "Semitica et Classica",
-          "pt": "Semitica et Classica",
-          "it": "Semitica et Classica"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19361455": {
-        "labels": {
-          "en": "Semitist",
-          "ru": "Semitist",
-          "it": "Semitist"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10971339": {
-        "labels": {
-          "en": "Semiotica",
-          "pt": "Semiotica",
-          "it": "Semiotica"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2142577": {
-        "labels": {
-          "en": "Semitic studies",
-          "ru": "Semitic studies",
-          "zh": "Semitic studies",
-          "it": "Semitic studies"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19793980": {
-        "labels": {
-          "en": "Semitic letter",
-          "zh": "Semitic letter"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4118261": {
-        "labels": {
-          "pt": "Semitaspongia",
-          "es": "Semitaspongia",
-          "it": "Semitaspongia",
-          "pl": "Semitaspongia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2677392": {
-        "labels": {
-          "pt": "Semitaspongia glebosa",
-          "es": "Semitaspongia glebosa",
-          "it": "Semitaspongia glebosa",
-          "pl": "Semitaspongia glebosa"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2378958": {
-        "labels": {
-          "pt": "Semitaspongia pulvinata",
-          "es": "Semitaspongia pulvinata",
-          "it": "Semitaspongia pulvinata",
-          "pl": "Semitaspongia pulvinata"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2195289": {
-        "labels": {
-          "pt": "Semitaspongia nigrachorda",
-          "es": "Semitaspongia nigrachorda",
-          "it": "Semitaspongia nigrachorda",
-          "pl": "Semitaspongia nigrachorda"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2401522": {
-        "labels": {
-          "pt": "Semitaspongia bactriana",
-          "es": "Semitaspongia bactriana",
-          "it": "Semitaspongia bactriana",
-          "pl": "Semitaspongia bactriana"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2489087": {
-        "labels": {
-          "pt": "Semitaspongia incompta",
-          "es": "Semitaspongia incompta"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4116814": {
-        "labels": {
-          "pt": "Semitaspongia incompacta"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q59429592": {
-        "labels": {
-          "pt": "Semitica",
-          "it": "Semitica"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3433228": {
-        "labels": {
-          "pt": "Central Semitic",
-          "it": "Central Semitic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q112895910": {
-        "labels": {
-          "pt": "Semitica Hiberno-Latina",
-          "it": "Semitica Hiberno-Latina"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q112895947": {
-        "labels": {
-          "pt": "Semitica Hiberno-Latina III: Symon Symeonis on the Sultan’s slaves in Old Cairo",
-          "it": "Semitica Hiberno-Latina III: Symon Symeonis on the Sultan’s slaves in Old Cairo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q109353074": {
-        "labels": {
-          "pt": "Cemita",
-          "es": "Cemita",
-          "it": "Cemita",
-          "pl": "Cemita"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q142110689": {
-        "labels": {
-          "pt": "Semita",
-          "es": "Semita",
-          "it": "Semita",
-          "pl": "Semita"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q162996": {
-        "labels": {
-          "pt": "Northwest Semitic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q60401541": {
-        "labels": {
-          "pt": "Semitico-Oceanic Linguistic Affinities"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7325": {
-        "labels": {
-          "es": "Jewish people"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3487840": {
-        "labels": {
-          "es": "Semitan"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q628179": {
-        "labels": {
-          "es": "trail"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12219994": {
-        "labels": {
-          "fr": "Semitextulariidae"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12219995": {
-        "labels": {
-          "fr": "Semitextulariinae"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3478447": {
-        "labels": {
-          "fr": "Semitecolo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1163035": {
-        "labels": {
-          "fr": "semitendinosus muscle",
-          "de": "semitendinosus muscle"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q23012512": {
-        "labels": {
-          "fr": "Semitextularia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q66514351": {
-        "labels": {
-          "de": "semitendinosus part of inferior gluteal artery"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q113899112": {
-        "labels": {
-          "de": "Semitendinosus Graft as Meniscal Transplant"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q66514365": {
-        "labels": {
-          "de": "semitendinosus part of right inferior gluteal artery"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q66514366": {
-        "labels": {
-          "de": "semitendinosus part of left inferior gluteal artery"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q55229888": {
-        "labels": {
-          "de": "tendon of semitendinosus"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q82080608": {
-        "labels": {
-          "de": "Semitendinosus tendon graft versus a modified Weaver-Dunn procedure for acromioclavicular joint reconstruction in chronic cases: a prospective comparative study"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4415550": {
-        "labels": {
-          "ru": "Semit"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q159543": {
-        "labels": {
-          "ru": "Coccinella septempunctata"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25268": {
-        "labels": {
-          "ru": "Afroasiatic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q446021": {
-        "labels": {
-          "ru": "Ancient Semitic religion",
-          "zh": "Ancient Semitic religion",
-          "ko": "Ancient Semitic religion",
-          "tr": "Ancient Semitic religion"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q47280": {
-        "labels": {
-          "zh": "Abrahamic religion"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7449677": {
-        "labels": {
-          "zh": "Semitic Action"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1065250": {
-        "labels": {
-          "zh": "Proto-Sinaitic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q266273": {
-        "labels": {
-          "zh": "Semitic root"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2260961": {
-        "labels": {
-          "zh": "Semitic Neopaganism"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q172365": {
-        "labels": {
-          "zh": "San people"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q65063590": {
-        "labels": {
-          "it": "Comparative Semitics"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3955085": {
-        "labels": {
-          "it": "Semitismi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q48199": {
-        "labels": {
-          "fa": "Sámi people"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1000642": {
-        "labels": {
-          "fa": "Summit"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q152416": {
-        "labels": {
-          "fa": "samizdat"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q297816": {
-        "labels": {
-          "fa": "Sammy Davis Jr."
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q41766340": {
-        "labels": {
-          "fa": "Trabelsi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q632323": {
-        "labels": {
-          "fa": "Summit Entertainment"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q54094": {
-        "labels": {
-          "fa": "Sami Khedira"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3213974": {
-        "labels": {
-          "tr": "Semitic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3049467": {
-        "labels": {
-          "pl": "Semići"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q9335192": {
-        "labels": {
-          "pl": "Fiat 727"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18101837": {
-        "labels": {
-          "pl": "Semicixius"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q118742157": {
-        "labels": {
-          "pl": "Semicixius denticulus"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10665538": {
-        "labels": {
-          "pl": "Semicixius denticula"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q107254658": {
-        "labels": {
-          "pl": "Semicirculara"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q107268076": {
-        "labels": {
-          "pl": "Semicinctipora"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q155890": {
-        "labels": {
-          "zh": "heavy water",
-          "ja": "heavy water"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q62928": {
+      "Q109365062": {
+        "aliases": {
+          "ast": [
+            {
+              "language": "ast",
+              "value": "semites"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4167410,
+                    "id": "Q4167410"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q109365062$F16BD130-1A4C-4FF6-9EE6-14B286B04E7D",
+              "rank": "normal"
+            }
+          ]
+        },
         "labels": {
-          "zh": {
-            "language": "zh",
-            "value": "閃米特人"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "ludy semickie"
-          },
-          "he": {
-            "language": "he",
-            "value": "שמיים"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "sémites"
-          },
-          "bs": {
-            "language": "bs",
-            "value": "Semitski"
-          },
-          "ko": {
-            "language": "ko",
-            "value": "셈족"
-          },
-          "es": {
-            "language": "es",
-            "value": "semitas"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "sémi nép"
-          },
-          "ms": {
-            "language": "ms",
-            "value": "Semitik"
-          },
-          "it": {
-            "language": "it",
-            "value": "semiti"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "pobo semita"
-          },
-          "et": {
-            "language": "et",
-            "value": "Semiidid"
-          },
-          "de": {
-            "language": "de",
-            "value": "Semiten"
-          },
-          "ml": {
-            "language": "ml",
-            "value": "സെമിറ്റിക്"
-          },
-          "el": {
-            "language": "el",
-            "value": "Σημίτες"
+          "ast": {
+            "language": "ast",
+            "value": "semita"
           },
           "en": {
             "language": "en",
-            "value": "Semitic people"
+            "value": "Semites"
           },
-          "ar": {
-            "language": "ar",
-            "value": "ساميون"
+          "es": {
+            "language": "es",
+            "value": "Semita"
+          }
+        }
+      },
+      "Q11948151": {
+        "aliases": {},
+        "claims": {},
+        "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "Semites de Mesopotàmia"
           },
-          "nl": {
-            "language": "nl",
-            "value": "Semieten"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "सामीती लोग"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "semitas"
+          "en": {
+            "language": "en",
+            "value": "Mesopotamian Semites"
           },
           "eo": {
             "language": "eo",
-            "value": "ŝemidoj"
+            "value": "Mezopotamiaj semidoj"
+          }
+        }
+      },
+      "Q121065185": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "7d261aaf92dd9be13f2bd79d7024b98d449f1f89",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 3331189,
+                    "id": "Q3331189"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q121065185$EACF3D68-786A-483F-BEEB-BE88F0635847",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "الساميون والإيرانيون واليونانيون والرومان: دراسات في تفاعلاتهم"
           },
-          "sk": {
-            "language": "sk",
-            "value": "Semiti"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "семиты"
-          },
-          "sr": {
-            "language": "sr",
-            "value": "Семити"
-          },
-          "sn": {
-            "language": "sn",
-            "value": "Marudzi aShem"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "semiți"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "semites"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "seemiläiset"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "семіти"
+          "en": {
+            "language": "en",
+            "value": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions"
+          }
+        }
+      },
+      "Q165082": {
+        "aliases": {
+          "de": [
+            {
+              "language": "de",
+              "value": "Halbschweres Wasser"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "semi-heavy water"
+            }
+          ],
+          "id": [
+            {
+              "language": "id",
+              "value": "deuterium hidrogen monoksida"
+            },
+            {
+              "language": "id",
+              "value": "deuterium hidrogen oksida"
+            },
+            {
+              "language": "id",
+              "value": "H2HO"
+            },
+            {
+              "language": "id",
+              "value": "HDO"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "709145637d6ecae287cd5af6d57c52c393728f4d",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 113145171,
+                    "id": "Q113145171"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q165082$8D6CB8E2-EB36-4077-8785-616993677F85",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "ماء شبه ثقيل"
           },
           "cs": {
             "language": "cs",
-            "value": "Semité"
+            "value": "polotěžká voda"
+          },
+          "de": {
+            "language": "de",
+            "value": "Hydrodeuteriumoxid"
+          },
+          "en": {
+            "language": "en",
+            "value": "semiheavy water"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "duonpeza akvo"
           },
           "fa": {
             "language": "fa",
-            "value": "سامی"
+            "value": "آب نیمه‌سنگین"
           },
-          "bg": {
-            "language": "bg",
-            "value": "Семити"
-          },
-          "az": {
-            "language": "az",
-            "value": "Samilər"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Semiti"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "semitai"
-          },
-          "da": {
-            "language": "da",
-            "value": "Semit"
-          },
-          "bn": {
-            "language": "bn",
-            "value": "সেমিটিক"
-          },
-          "be": {
-            "language": "be",
-            "value": "семіты"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Semita"
-          },
-          "mt": {
-            "language": "mt",
-            "value": "Semitiku"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "semitter"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "セム族 (民族集団)"
+          "hsb": {
+            "language": "hsb",
+            "value": "Połćežka woda"
           },
           "id": {
             "language": "id",
-            "value": "Semit"
+            "value": "air semiberat"
           },
-          "tr": {
-            "language": "tr",
-            "value": "Samiler"
+          "ja": {
+            "language": "ja",
+            "value": "半重水"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Полутяжёлая вода"
           },
           "sh": {
             "language": "sh",
-            "value": "Semiti"
+            "value": "Semiteška voda"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Semiteška voda"
           },
           "ur": {
             "language": "ur",
-            "value": "سامی قوم"
+            "value": "نیم بھاری پانی"
           },
-          "sv": {
-            "language": "sv",
-            "value": "semiter"
+          "zh": {
+            "language": "zh",
+            "value": "半重水"
+          }
+        }
+      },
+      "Q23808759": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Ancient Semites"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Sémites antiques"
+            }
+          ],
+          "he": [
+            {
+              "language": "he",
+              "value": "עמים שמיים עתיקים"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "semiti antichi"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "60ad0dd896dd69c49fae8d852460f15080fbe401",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 851990,
+                    "id": "Q851990"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q23808759$943f108a-4537-d39a-854e-c4c9c21ddffa",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "917cd142cd4bff9a5d3c75abe47f13e9f0d94b8b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 15893266,
+                    "id": "Q15893266"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q23808759$7682017e-45ba-62eb-9a2c-652d01721e53",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "الشعوب الناطقة بالسامية القديمة"
           },
-          "ka": {
-            "language": "ka",
-            "value": "სემიტები"
+          "ca": {
+            "language": "ca",
+            "value": "antics pobles semítics"
           },
-          "gsw": {
-            "language": "gsw",
-            "value": "Semiten"
+          "en": {
+            "language": "en",
+            "value": "Ancient Semitic-speaking peoples"
           },
-          "la": {
-            "language": "la",
-            "value": "Semitae"
+          "fa": {
+            "language": "fa",
+            "value": "اقوام سامی زبان باستان"
           },
-          "uz": {
-            "language": "uz",
-            "value": "Somiylar"
+          "fr": {
+            "language": "fr",
+            "value": "peuples sémitiques antiques"
           },
-          "hy": {
-            "language": "hy",
-            "value": "Սեմական ժողովուրդներ"
+          "he": {
+            "language": "he",
+            "value": "שמיים עתיקים"
           },
-          "fo": {
-            "language": "fo",
-            "value": "Semittar"
+          "hu": {
+            "language": "hu",
+            "value": "Szemita népek"
           },
-          "ta": {
-            "language": "ta",
-            "value": "செமிட்டிய மக்கள்"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "pueblos semites"
-          },
-          "nan": {
-            "language": "nan",
-            "value": "Siám-cho̍k"
+          "it": {
+            "language": "it",
+            "value": "antichi semiti"
           },
           "sl": {
             "language": "sl",
-            "value": "semit"
+            "value": "antična semitsko govoreča ljudstva"
           },
-          "wuu": {
-            "language": "wuu",
-            "value": "闪米特人"
-          },
-          "be-tarask": {
-            "language": "be-tarask",
-            "value": "сэміты"
+          "sr": {
+            "language": "sr",
+            "value": "Древни народи који су говорили семитски језик"
           },
           "vi": {
             "language": "vi",
-            "value": "người Semit"
-          },
-          "xmf": {
-            "language": "xmf",
-            "value": "სემიტეფი"
-          },
-          "mg": {
-            "language": "mg",
-            "value": "Vahoaka semitika"
-          },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "閃米特人"
-          },
-          "rue": {
-            "language": "rue",
-            "value": "Семиты"
-          },
-          "kk": {
-            "language": "kk",
-            "value": "Семиттер"
-          },
-          "yue": {
-            "language": "yue",
-            "value": "閃米人"
-          },
-          "lv": {
-            "language": "lv",
-            "value": "semīti"
-          },
-          "cy": {
-            "language": "cy",
-            "value": "Semitiaid"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "ساميين"
-          },
-          "war": {
-            "language": "war",
-            "value": "Semita"
-          },
-          "cv": {
-            "language": "cv",
-            "value": "Семитсем"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "pobal Seimiteach"
-          },
-          "io": {
-            "language": "io",
-            "value": "Semidi"
-          },
-          "ba": {
-            "language": "ba",
-            "value": "Семиттар"
-          },
-          "pnb": {
-            "language": "pnb",
-            "value": "سامی قوم"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Семити"
-          },
-          "ckb": {
-            "language": "ckb",
-            "value": "سامییەکان"
-          },
-          "ce": {
-            "language": "ce",
-            "value": "Самхой"
-          },
-          "ky": {
-            "language": "ky",
-            "value": "Семиттер"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "semitas"
-          },
-          "sd": {
-            "language": "sd",
-            "value": "سامي قوم"
-          },
-          "en-us": {
-            "language": "en-us",
-            "value": "Semitic people"
-          },
-          "pcm": {
-            "language": "pcm",
-            "value": "Semitic people"
-          },
-          "nov": {
-            "language": "nov",
-            "value": "Semides"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "mga Semita"
+            "value": "Các dân tộc nói tiếng Semit cổ đại"
           }
-        },
+        }
+      },
+      "Q62928": {
         "aliases": {
+          "ar": [
+            {
+              "language": "ar",
+              "value": "شعوب سامية"
+            },
+            {
+              "language": "ar",
+              "value": "الشعوب السامية"
+            },
+            {
+              "language": "ar",
+              "value": "الساميون"
+            }
+          ],
+          "ast": [
+            {
+              "language": "ast",
+              "value": "semites"
+            },
+            {
+              "language": "ast",
+              "value": "semita"
+            }
+          ],
+          "be-tarask": [
+            {
+              "language": "be-tarask",
+              "value": "сэміт"
+            },
+            {
+              "language": "be-tarask",
+              "value": "сэміцкі народ"
+            }
+          ],
+          "bg": [
+            {
+              "language": "bg",
+              "value": "Семитски народи"
+            }
+          ],
+          "ca": [
+            {
+              "language": "ca",
+              "value": "Semita"
+            }
+          ],
+          "ce": [
+            {
+              "language": "ce",
+              "value": "Самхо"
+            },
+            {
+              "language": "ce",
+              "value": "Самийн къаьмнаш"
+            }
+          ],
+          "cs": [
+            {
+              "language": "cs",
+              "value": "Semita"
+            },
+            {
+              "language": "cs",
+              "value": "Semit"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "Semitische Völker"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Semites"
+            },
+            {
+              "language": "en",
+              "value": "Semitic"
+            },
+            {
+              "language": "en",
+              "value": "Semitic race"
+            },
+            {
+              "language": "en",
+              "value": "Semitic races"
+            }
+          ],
+          "eo": [
+            {
+              "language": "eo",
+              "value": "semidoj"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "semita"
+            },
+            {
+              "language": "es",
+              "value": "pueblos semitas"
+            },
+            {
+              "language": "es",
+              "value": "pueblo semita"
+            }
+          ],
+          "fa": [
+            {
+              "language": "fa",
+              "value": "اقوام سامی"
+            }
+          ],
+          "fi": [
+            {
+              "language": "fi",
+              "value": "seemiläiset kansat"
+            },
+            {
+              "language": "fi",
+              "value": "seemiläinen"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Sémite"
+            },
+            {
+              "language": "fr",
+              "value": "Semites"
+            }
+          ],
+          "gl": [
+            {
+              "language": "gl",
+              "value": "semitas"
+            },
+            {
+              "language": "gl",
+              "value": "semita"
+            }
+          ],
+          "he": [
+            {
+              "language": "he",
+              "value": "שמים"
+            },
+            {
+              "language": "he",
+              "value": "עמים שמיים"
+            },
+            {
+              "language": "he",
+              "value": "מוצא שמי"
+            }
+          ],
+          "hi": [
+            {
+              "language": "hi",
+              "value": "सामीती लोगों"
+            }
+          ],
+          "hr": [
+            {
+              "language": "hr",
+              "value": "Semitski narodi"
+            }
+          ],
+          "hu": [
+            {
+              "language": "hu",
+              "value": "szemita nép"
+            },
+            {
+              "language": "hu",
+              "value": "sémiek"
+            },
+            {
+              "language": "hu",
+              "value": "szemiták"
+            }
+          ],
+          "hy": [
+            {
+              "language": "hy",
+              "value": "Սեմիթներ"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "Semita"
+            },
+            {
+              "language": "it",
+              "value": "Semitica"
+            }
+          ],
+          "kk": [
+            {
+              "language": "kk",
+              "value": "СЕМИТТЕР"
+            }
+          ],
+          "ko": [
+            {
+              "language": "ko",
+              "value": "고대 셈족"
+            },
+            {
+              "language": "ko",
+              "value": "셈계"
+            },
+            {
+              "language": "ko",
+              "value": "셈 족"
+            },
+            {
+              "language": "ko",
+              "value": "셈계 민족"
+            }
+          ],
+          "ml": [
+            {
+              "language": "ml",
+              "value": "Semitic"
+            }
+          ],
+          "nb": [
+            {
+              "language": "nb",
+              "value": "semittene"
+            },
+            {
+              "language": "nb",
+              "value": "semitt"
+            },
+            {
+              "language": "nb",
+              "value": "semittere"
+            },
+            {
+              "language": "nb",
+              "value": "de semittiske folkeslagene"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Semitische volk"
+            },
+            {
+              "language": "nl",
+              "value": "Semitische volkeren"
+            }
+          ],
+          "pl": [
+            {
+              "language": "pl",
+              "value": "Semita"
+            },
+            {
+              "language": "pl",
+              "value": "Semici"
+            },
+            {
+              "language": "pl",
+              "value": "Lud semicki"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "semítica"
+            },
+            {
+              "language": "pt",
+              "value": "semita"
+            },
+            {
+              "language": "pt",
+              "value": "semítico"
+            },
+            {
+              "language": "pt",
+              "value": "povos semitas"
+            }
+          ],
+          "pt-br": [
+            {
+              "language": "pt-br",
+              "value": "semítica"
+            },
+            {
+              "language": "pt-br",
+              "value": "semita"
+            },
+            {
+              "language": "pt-br",
+              "value": "semítico"
+            },
+            {
+              "language": "pt-br",
+              "value": "povos semitas"
+            }
+          ],
+          "ro": [
+            {
+              "language": "ro",
+              "value": "semitic"
+            },
+            {
+              "language": "ro",
+              "value": "semit"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Семит"
+            },
+            {
+              "language": "ru",
+              "value": "Симиты"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "semitinja"
+            },
+            {
+              "language": "sl",
+              "value": "semitski"
+            }
+          ],
+          "sr": [
+            {
+              "language": "sr",
+              "value": "Семитски народи"
+            },
+            {
+              "language": "sr",
+              "value": "Семићани"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "Semitik halklar"
+            },
+            {
+              "language": "tr",
+              "value": "Semitik"
+            },
+            {
+              "language": "tr",
+              "value": "Sami halkları"
+            }
+          ],
+          "vi": [
+            {
+              "language": "vi",
+              "value": "người Semitic"
+            },
+            {
+              "language": "vi",
+              "value": "nền văn hóa Semitic"
+            },
+            {
+              "language": "vi",
+              "value": "người Xê-mít"
+            },
+            {
+              "language": "vi",
+              "value": "dân tộc nói tiếng Semit"
+            }
+          ],
           "zh": [
             {
               "language": "zh",
@@ -1120,388 +753,6 @@
             {
               "language": "zh",
               "value": "閃族"
-            }
-          ],
-          "pl": [
-            {
-              "language": "pl",
-              "value": "Semita"
-            },
-            {
-              "language": "pl",
-              "value": "Semici"
-            },
-            {
-              "language": "pl",
-              "value": "Lud semicki"
-            }
-          ],
-          "he": [
-            {
-              "language": "he",
-              "value": "שמים"
-            },
-            {
-              "language": "he",
-              "value": "עמים שמיים"
-            },
-            {
-              "language": "he",
-              "value": "מוצא שמי"
-            }
-          ],
-          "fr": [
-            {
-              "language": "fr",
-              "value": "Sémite"
-            },
-            {
-              "language": "fr",
-              "value": "Semites"
-            }
-          ],
-          "ko": [
-            {
-              "language": "ko",
-              "value": "고대 셈족"
-            },
-            {
-              "language": "ko",
-              "value": "셈계"
-            },
-            {
-              "language": "ko",
-              "value": "셈 족"
-            },
-            {
-              "language": "ko",
-              "value": "셈계 민족"
-            }
-          ],
-          "es": [
-            {
-              "language": "es",
-              "value": "semita"
-            },
-            {
-              "language": "es",
-              "value": "pueblos semitas"
-            },
-            {
-              "language": "es",
-              "value": "pueblo semita"
-            }
-          ],
-          "it": [
-            {
-              "language": "it",
-              "value": "Semita"
-            },
-            {
-              "language": "it",
-              "value": "Semitica"
-            }
-          ],
-          "gl": [
-            {
-              "language": "gl",
-              "value": "semitas"
-            },
-            {
-              "language": "gl",
-              "value": "semita"
-            }
-          ],
-          "de": [
-            {
-              "language": "de",
-              "value": "Semitische Völker"
-            }
-          ],
-          "ml": [
-            {
-              "language": "ml",
-              "value": "Semitic"
-            }
-          ],
-          "ar": [
-            {
-              "language": "ar",
-              "value": "شعوب سامية"
-            },
-            {
-              "language": "ar",
-              "value": "الشعوب السامية"
-            },
-            {
-              "language": "ar",
-              "value": "الساميون"
-            }
-          ],
-          "nl": [
-            {
-              "language": "nl",
-              "value": "Semitische volk"
-            },
-            {
-              "language": "nl",
-              "value": "Semitische volkeren"
-            }
-          ],
-          "hi": [
-            {
-              "language": "hi",
-              "value": "सामीती लोगों"
-            }
-          ],
-          "pt": [
-            {
-              "language": "pt",
-              "value": "semítica"
-            },
-            {
-              "language": "pt",
-              "value": "semita"
-            },
-            {
-              "language": "pt",
-              "value": "semítico"
-            },
-            {
-              "language": "pt",
-              "value": "povos semitas"
-            }
-          ],
-          "ru": [
-            {
-              "language": "ru",
-              "value": "Семит"
-            },
-            {
-              "language": "ru",
-              "value": "Симиты"
-            }
-          ],
-          "sr": [
-            {
-              "language": "sr",
-              "value": "Семитски народи"
-            },
-            {
-              "language": "sr",
-              "value": "Семићани"
-            }
-          ],
-          "ro": [
-            {
-              "language": "ro",
-              "value": "semitic"
-            },
-            {
-              "language": "ro",
-              "value": "semit"
-            }
-          ],
-          "ca": [
-            {
-              "language": "ca",
-              "value": "Semita"
-            }
-          ],
-          "fi": [
-            {
-              "language": "fi",
-              "value": "seemiläiset kansat"
-            },
-            {
-              "language": "fi",
-              "value": "seemiläinen"
-            }
-          ],
-          "cs": [
-            {
-              "language": "cs",
-              "value": "Semita"
-            },
-            {
-              "language": "cs",
-              "value": "Semit"
-            }
-          ],
-          "fa": [
-            {
-              "language": "fa",
-              "value": "اقوام سامی"
-            }
-          ],
-          "bg": [
-            {
-              "language": "bg",
-              "value": "Семитски народи"
-            }
-          ],
-          "hr": [
-            {
-              "language": "hr",
-              "value": "Semitski narodi"
-            }
-          ],
-          "nb": [
-            {
-              "language": "nb",
-              "value": "semittene"
-            },
-            {
-              "language": "nb",
-              "value": "semitt"
-            },
-            {
-              "language": "nb",
-              "value": "semittere"
-            },
-            {
-              "language": "nb",
-              "value": "de semittiske folkeslagene"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Semites"
-            },
-            {
-              "language": "en",
-              "value": "Semitic"
-            },
-            {
-              "language": "en",
-              "value": "Semitic race"
-            },
-            {
-              "language": "en",
-              "value": "Semitic races"
-            }
-          ],
-          "hy": [
-            {
-              "language": "hy",
-              "value": "Սեմիթներ"
-            }
-          ],
-          "be-tarask": [
-            {
-              "language": "be-tarask",
-              "value": "сэміт"
-            },
-            {
-              "language": "be-tarask",
-              "value": "сэміцкі народ"
-            }
-          ],
-          "kk": [
-            {
-              "language": "kk",
-              "value": "СЕМИТТЕР"
-            }
-          ],
-          "tr": [
-            {
-              "language": "tr",
-              "value": "Semitik halklar"
-            },
-            {
-              "language": "tr",
-              "value": "Semitik"
-            },
-            {
-              "language": "tr",
-              "value": "Sami halkları"
-            }
-          ],
-          "hu": [
-            {
-              "language": "hu",
-              "value": "szemita nép"
-            },
-            {
-              "language": "hu",
-              "value": "sémiek"
-            },
-            {
-              "language": "hu",
-              "value": "szemiták"
-            }
-          ],
-          "vi": [
-            {
-              "language": "vi",
-              "value": "người Semitic"
-            },
-            {
-              "language": "vi",
-              "value": "nền văn hóa Semitic"
-            },
-            {
-              "language": "vi",
-              "value": "người Xê-mít"
-            },
-            {
-              "language": "vi",
-              "value": "dân tộc nói tiếng Semit"
-            }
-          ],
-          "eo": [
-            {
-              "language": "eo",
-              "value": "semidoj"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "semitinja"
-            },
-            {
-              "language": "sl",
-              "value": "semitski"
-            }
-          ],
-          "ce": [
-            {
-              "language": "ce",
-              "value": "Самхо"
-            },
-            {
-              "language": "ce",
-              "value": "Самийн къаьмнаш"
-            }
-          ],
-          "ast": [
-            {
-              "language": "ast",
-              "value": "semites"
-            },
-            {
-              "language": "ast",
-              "value": "semita"
-            }
-          ],
-          "pt-br": [
-            {
-              "language": "pt-br",
-              "value": "semítica"
-            },
-            {
-              "language": "pt-br",
-              "value": "semita"
-            },
-            {
-              "language": "pt-br",
-              "value": "semítico"
-            },
-            {
-              "language": "pt-br",
-              "value": "povos semitas"
             }
           ]
         },
@@ -1565,339 +816,349 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q109365062": {
+        },
         "labels": {
-          "es": {
-            "language": "es",
-            "value": "Semita"
+          "ar": {
+            "language": "ar",
+            "value": "ساميون"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "ساميين"
           },
           "ast": {
             "language": "ast",
-            "value": "semita"
+            "value": "pueblos semites"
           },
-          "en": {
-            "language": "en",
-            "value": "Semites"
-          }
-        },
-        "aliases": {
-          "ast": [
-            {
-              "language": "ast",
-              "value": "semites"
-            }
-          ]
-        },
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4167410,
-                    "id": "Q4167410"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q109365062$F16BD130-1A4C-4FF6-9EE6-14B286B04E7D",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q121065185": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions"
+          "az": {
+            "language": "az",
+            "value": "Samilər"
           },
-          "ar": {
-            "language": "ar",
-            "value": "الساميون والإيرانيون واليونانيون والرومان: دراسات في تفاعلاتهم"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "7d261aaf92dd9be13f2bd79d7024b98d449f1f89",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 3331189,
-                    "id": "Q3331189"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q121065185$EACF3D68-786A-483F-BEEB-BE88F0635847",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q23808759": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Ancient Semitic-speaking peoples"
+          "ba": {
+            "language": "ba",
+            "value": "Семиттар"
           },
-          "ar": {
-            "language": "ar",
-            "value": "الشعوب الناطقة بالسامية القديمة"
+          "be": {
+            "language": "be",
+            "value": "семіты"
           },
-          "it": {
-            "language": "it",
-            "value": "antichi semiti"
+          "be-tarask": {
+            "language": "be-tarask",
+            "value": "сэміты"
           },
-          "he": {
-            "language": "he",
-            "value": "שמיים עתיקים"
+          "bg": {
+            "language": "bg",
+            "value": "Семити"
+          },
+          "bn": {
+            "language": "bn",
+            "value": "সেমিটিক"
+          },
+          "bs": {
+            "language": "bs",
+            "value": "Semitski"
           },
           "ca": {
             "language": "ca",
-            "value": "antics pobles semítics"
+            "value": "semites"
           },
-          "fa": {
-            "language": "fa",
-            "value": "اقوام سامی زبان باستان"
+          "ce": {
+            "language": "ce",
+            "value": "Самхой"
           },
-          "sl": {
-            "language": "sl",
-            "value": "antična semitsko govoreča ljudstva"
+          "ceb": {
+            "language": "ceb",
+            "value": "mga Semita"
           },
-          "vi": {
-            "language": "vi",
-            "value": "Các dân tộc nói tiếng Semit cổ đại"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "peuples sémitiques antiques"
-          },
-          "sr": {
-            "language": "sr",
-            "value": "Древни народи који су говорили семитски језик"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "Szemita népek"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Ancient Semites"
-            }
-          ],
-          "it": [
-            {
-              "language": "it",
-              "value": "semiti antichi"
-            }
-          ],
-          "he": [
-            {
-              "language": "he",
-              "value": "עמים שמיים עתיקים"
-            }
-          ],
-          "fr": [
-            {
-              "language": "fr",
-              "value": "Sémites antiques"
-            }
-          ]
-        },
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "60ad0dd896dd69c49fae8d852460f15080fbe401",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 851990,
-                    "id": "Q851990"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q23808759$943f108a-4537-d39a-854e-c4c9c21ddffa",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "917cd142cd4bff9a5d3c75abe47f13e9f0d94b8b",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 15893266,
-                    "id": "Q15893266"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q23808759$7682017e-45ba-62eb-9a2c-652d01721e53",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q165082": {
-        "labels": {
-          "eo": {
-            "language": "eo",
-            "value": "duonpeza akvo"
-          },
-          "hsb": {
-            "language": "hsb",
-            "value": "Połćežka woda"
-          },
-          "en": {
-            "language": "en",
-            "value": "semiheavy water"
-          },
-          "sr": {
-            "language": "sr",
-            "value": "Semiteška voda"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Semiteška voda"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "ماء شبه ثقيل"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "半重水"
+          "ckb": {
+            "language": "ckb",
+            "value": "سامییەکان"
           },
           "cs": {
             "language": "cs",
-            "value": "polotěžká voda"
+            "value": "Semité"
           },
-          "fa": {
-            "language": "fa",
-            "value": "آب نیمه‌سنگین"
+          "cv": {
+            "language": "cv",
+            "value": "Семитсем"
           },
-          "ur": {
-            "language": "ur",
-            "value": "نیم بھاری پانی"
+          "cy": {
+            "language": "cy",
+            "value": "Semitiaid"
           },
-          "id": {
-            "language": "id",
-            "value": "air semiberat"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Полутяжёлая вода"
+          "da": {
+            "language": "da",
+            "value": "Semit"
           },
           "de": {
             "language": "de",
-            "value": "Hydrodeuteriumoxid"
+            "value": "Semiten"
           },
-          "zh": {
-            "language": "zh",
-            "value": "半重水"
-          }
-        },
-        "aliases": {
-          "id": [
-            {
-              "language": "id",
-              "value": "deuterium hidrogen monoksida"
-            },
-            {
-              "language": "id",
-              "value": "deuterium hidrogen oksida"
-            },
-            {
-              "language": "id",
-              "value": "H2HO"
-            },
-            {
-              "language": "id",
-              "value": "HDO"
-            }
-          ],
-          "de": [
-            {
-              "language": "de",
-              "value": "Halbschweres Wasser"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "semi-heavy water"
-            }
-          ]
-        },
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "709145637d6ecae287cd5af6d57c52c393728f4d",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 113145171,
-                    "id": "Q113145171"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q165082$8D6CB8E2-EB36-4077-8785-616993677F85",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q11948151": {
-        "labels": {
-          "ca": {
-            "language": "ca",
-            "value": "Semites de Mesopotàmia"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Mezopotamiaj semidoj"
+          "el": {
+            "language": "el",
+            "value": "Σημίτες"
           },
           "en": {
             "language": "en",
-            "value": "Mesopotamian Semites"
+            "value": "Semitic people"
+          },
+          "en-us": {
+            "language": "en-us",
+            "value": "Semitic people"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "ŝemidoj"
+          },
+          "es": {
+            "language": "es",
+            "value": "semitas"
+          },
+          "et": {
+            "language": "et",
+            "value": "Semiidid"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Semita"
+          },
+          "fa": {
+            "language": "fa",
+            "value": "سامی"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "seemiläiset"
+          },
+          "fo": {
+            "language": "fo",
+            "value": "Semittar"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "sémites"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "pobal Seimiteach"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "pobo semita"
+          },
+          "gsw": {
+            "language": "gsw",
+            "value": "Semiten"
+          },
+          "he": {
+            "language": "he",
+            "value": "שמיים"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "सामीती लोग"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Semiti"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "sémi nép"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "Սեմական ժողովուրդներ"
+          },
+          "id": {
+            "language": "id",
+            "value": "Semit"
+          },
+          "io": {
+            "language": "io",
+            "value": "Semidi"
+          },
+          "it": {
+            "language": "it",
+            "value": "semiti"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "セム族 (民族集団)"
+          },
+          "ka": {
+            "language": "ka",
+            "value": "სემიტები"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Семиттер"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "셈족"
+          },
+          "ky": {
+            "language": "ky",
+            "value": "Семиттер"
+          },
+          "la": {
+            "language": "la",
+            "value": "Semitae"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "semitai"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "semīti"
+          },
+          "mg": {
+            "language": "mg",
+            "value": "Vahoaka semitika"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Семити"
+          },
+          "ml": {
+            "language": "ml",
+            "value": "സെമിറ്റിക്"
+          },
+          "ms": {
+            "language": "ms",
+            "value": "Semitik"
+          },
+          "mt": {
+            "language": "mt",
+            "value": "Semitiku"
+          },
+          "nan": {
+            "language": "nan",
+            "value": "Siám-cho̍k"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "semitter"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Semieten"
+          },
+          "nov": {
+            "language": "nov",
+            "value": "Semides"
+          },
+          "pcm": {
+            "language": "pcm",
+            "value": "Semitic people"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "ludy semickie"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "سامی قوم"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "semitas"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "semitas"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "semiți"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "семиты"
+          },
+          "rue": {
+            "language": "rue",
+            "value": "Семиты"
+          },
+          "sd": {
+            "language": "sd",
+            "value": "سامي قوم"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Semiti"
+          },
+          "sk": {
+            "language": "sk",
+            "value": "Semiti"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "semit"
+          },
+          "sn": {
+            "language": "sn",
+            "value": "Marudzi aShem"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Семити"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "semiter"
+          },
+          "ta": {
+            "language": "ta",
+            "value": "செமிட்டிய மக்கள்"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Samiler"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "семіти"
+          },
+          "ur": {
+            "language": "ur",
+            "value": "سامی قوم"
+          },
+          "uz": {
+            "language": "uz",
+            "value": "Somiylar"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "người Semit"
+          },
+          "war": {
+            "language": "war",
+            "value": "Semita"
+          },
+          "wuu": {
+            "language": "wuu",
+            "value": "闪米特人"
+          },
+          "xmf": {
+            "language": "xmf",
+            "value": "სემიტეფი"
+          },
+          "yue": {
+            "language": "yue",
+            "value": "閃米人"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "閃米特人"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "閃米特人"
           }
-        },
-        "aliases": {},
-        "claims": {}
+        }
       }
     },
     "commons": [
@@ -2172,29 +1433,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Semitic people",
@@ -2854,7 +2093,768 @@
       "fa|آب نیمه‌سنگین",
       "en|Mesopotamian Semites"
     ],
-    "commons_done": true
+    "hits": {
+      "Q1000642": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Summit"
+        }
+      },
+      "Q105700678": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Workshop on Computational Approaches to Semitic Languages"
+        }
+      },
+      "Q1065250": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Proto-Sinaitic"
+        }
+      },
+      "Q10665538": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Semicixius denticula"
+        }
+      },
+      "Q107254658": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Semicirculara"
+        }
+      },
+      "Q107268076": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Semicinctipora"
+        }
+      },
+      "Q109353074": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Cemita",
+          "it": "Cemita",
+          "pl": "Cemita",
+          "pt": "Cemita"
+        }
+      },
+      "Q109365062": {
+        "descriptions": {
+          "ar": "صفحة توضيح لويكيميديا",
+          "de": "Wikimedia-Begriffsklärungsseite",
+          "en": "Wikimedia disambiguation page",
+          "es": "página de desambiguación de Wikimedia",
+          "fa": "یک صفحهٔ ابهام‌زدایی در ویکی‌مدیا",
+          "fr": "page d'homonymie de Wikimedia",
+          "hi": "बहुविकल्पी पृष्ठ",
+          "it": "pagina di disambiguazione di un progetto Wikimedia",
+          "ja": "ウィキメディアの曖昧さ回避ページ",
+          "ko": "위키미디어 동음이의어 문서",
+          "nl": "Wikimedia-doorverwijspagina",
+          "pl": "strona ujednoznaczniająca w projekcie Wikimedia",
+          "pt": "página de desambiguação da Wikimedia",
+          "ru": "страница значений в проекте Викимедиа",
+          "tr": "Wikimedia anlam ayrımı sayfası",
+          "zh": "维基媒体消歧义页"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Semites",
+          "de": "Semites",
+          "en": "Semites",
+          "es": "Semita",
+          "fa": "Semites",
+          "fr": "Semites",
+          "hi": "Semites",
+          "it": "Semites",
+          "ja": "Semites",
+          "ko": "Semites",
+          "nl": "Semites",
+          "pl": "Semites",
+          "pt": "Semites",
+          "ru": "Semites",
+          "tr": "Semites",
+          "zh": "Semites"
+        }
+      },
+      "Q10971339": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semiotica",
+          "it": "Semiotica",
+          "pt": "Semiotica"
+        }
+      },
+      "Q112895910": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Semitica Hiberno-Latina",
+          "pt": "Semitica Hiberno-Latina"
+        }
+      },
+      "Q112895947": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Semitica Hiberno-Latina III: Symon Symeonis on the Sultan’s slaves in Old Cairo",
+          "pt": "Semitica Hiberno-Latina III: Symon Symeonis on the Sultan’s slaves in Old Cairo"
+        }
+      },
+      "Q113899112": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Semitendinosus Graft as Meniscal Transplant"
+        }
+      },
+      "Q1163035": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "semitendinosus muscle",
+          "fr": "semitendinosus muscle"
+        }
+      },
+      "Q118742157": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Semicixius denticulus"
+        }
+      },
+      "Q11948151": {
+        "descriptions": {
+          "ar": "",
+          "de": "",
+          "en": "",
+          "es": "",
+          "fa": "",
+          "fr": "",
+          "hi": "",
+          "it": "",
+          "ja": "",
+          "ko": "",
+          "nl": "",
+          "pl": "",
+          "pt": "",
+          "ru": "",
+          "tr": "",
+          "zh": ""
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Mesopotamian Semites",
+          "de": "Mesopotamian Semites",
+          "en": "Mesopotamian Semites",
+          "es": "Mesopotamian Semites",
+          "fa": "Mesopotamian Semites",
+          "fr": "Mesopotamian Semites",
+          "hi": "Mesopotamian Semites",
+          "it": "Mesopotamian Semites",
+          "ja": "Mesopotamian Semites",
+          "ko": "Mesopotamian Semites",
+          "nl": "Mesopotamian Semites",
+          "pl": "Mesopotamian Semites",
+          "pt": "Mesopotamian Semites",
+          "ru": "Mesopotamian Semites",
+          "tr": "Mesopotamian Semites",
+          "zh": "Mesopotamian Semites"
+        }
+      },
+      "Q121065185": {
+        "descriptions": {
+          "ar": "كتاب صدر في عام 1990",
+          "de": "book published in 1990",
+          "en": "book published in 1990",
+          "es": "book published in 1990",
+          "fa": "book published in 1990",
+          "fr": "book published in 1990",
+          "hi": "book published in 1990",
+          "it": "book published in 1990",
+          "ja": "book published in 1990",
+          "ko": "book published in 1990",
+          "nl": "book published in 1990",
+          "pl": "book published in 1990",
+          "pt": "book published in 1990",
+          "ru": "book published in 1990",
+          "tr": "book published in 1990",
+          "zh": "book published in 1990"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "de": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "en": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "es": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "fa": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "fr": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "hi": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "it": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "ja": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "ko": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "nl": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "pl": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "pt": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "ru": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "tr": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions",
+          "zh": "Semites, Iranians, Greeks, and Romans: Studies in their Interactions"
+        }
+      },
+      "Q12219994": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Semitextulariidae"
+        }
+      },
+      "Q12219995": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Semitextulariinae"
+        }
+      },
+      "Q142110689": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semita",
+          "it": "Semita",
+          "pl": "Semita",
+          "pt": "Semita"
+        }
+      },
+      "Q152416": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "samizdat"
+        }
+      },
+      "Q155890": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "heavy water",
+          "zh": "heavy water"
+        }
+      },
+      "Q159543": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Coccinella septempunctata"
+        }
+      },
+      "Q162996": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Northwest Semitic"
+        }
+      },
+      "Q165082": {
+        "descriptions": {
+          "ar": "مركب كيميائي",
+          "de": "chemische Verbindung",
+          "en": "chemical compound",
+          "es": "compuesto químico",
+          "fa": "chemical compound",
+          "fr": "composé chimique",
+          "hi": "chemical compound",
+          "it": "composto chimico",
+          "ja": "chemical compound",
+          "ko": "chemical compound",
+          "nl": "chemische verbinding",
+          "pl": "związek chemiczny",
+          "pt": "composto químico",
+          "ru": "химическое соединение",
+          "tr": "kimyasal bileşik",
+          "zh": "化合物"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "semiheavy water",
+          "de": "semiheavy water",
+          "en": "semiheavy water",
+          "es": "semiheavy water",
+          "fa": "semiheavy water",
+          "fr": "semiheavy water",
+          "hi": "semiheavy water",
+          "it": "semiheavy water",
+          "ja": "semiheavy water",
+          "ko": "semiheavy water",
+          "nl": "semiheavy water",
+          "pl": "semiheavy water",
+          "pt": "semiheavy water",
+          "ru": "semiheavy water",
+          "tr": "semiheavy water",
+          "zh": "semiheavy water"
+        }
+      },
+      "Q172365": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "San people"
+        }
+      },
+      "Q18101837": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Semicixius"
+        }
+      },
+      "Q19361455": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semitist",
+          "it": "Semitist",
+          "ru": "Semitist"
+        }
+      },
+      "Q19793980": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semitic letter",
+          "zh": "Semitic letter"
+        }
+      },
+      "Q2142577": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semitic studies",
+          "it": "Semitic studies",
+          "ru": "Semitic studies",
+          "zh": "Semitic studies"
+        }
+      },
+      "Q2195289": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitaspongia nigrachorda",
+          "it": "Semitaspongia nigrachorda",
+          "pl": "Semitaspongia nigrachorda",
+          "pt": "Semitaspongia nigrachorda"
+        }
+      },
+      "Q2260961": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Semitic Neopaganism"
+        }
+      },
+      "Q23012512": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Semitextularia"
+        }
+      },
+      "Q2378958": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitaspongia pulvinata",
+          "it": "Semitaspongia pulvinata",
+          "pl": "Semitaspongia pulvinata",
+          "pt": "Semitaspongia pulvinata"
+        }
+      },
+      "Q23808759": {
+        "descriptions": {
+          "ar": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "de": "Volk",
+          "en": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "es": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "fa": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "fr": "peuples du Proche-Orient ancien de langue sémitique",
+          "hi": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "it": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "ja": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "ko": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "nl": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "pl": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "pt": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "ru": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "tr": "Western Asian people who resided in the ancient Near East until the end of antiquity",
+          "zh": "Western Asian people who resided in the ancient Near East until the end of antiquity"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Ancient Semitic-speaking peoples",
+          "de": "Ancient Semitic-speaking peoples",
+          "en": "Ancient Semitic-speaking peoples",
+          "es": "Ancient Semitic-speaking peoples",
+          "fa": "Ancient Semitic-speaking peoples",
+          "fr": "Ancient Semitic-speaking peoples",
+          "hi": "Ancient Semitic-speaking peoples",
+          "it": "Ancient Semitic-speaking peoples",
+          "ja": "Ancient Semitic-speaking peoples",
+          "ko": "Ancient Semitic-speaking peoples",
+          "nl": "Ancient Semitic-speaking peoples",
+          "pl": "Ancient Semitic-speaking peoples",
+          "pt": "Ancient Semitic-speaking peoples",
+          "ru": "Ancient Semitic-speaking peoples",
+          "tr": "Ancient Semitic-speaking peoples",
+          "zh": "Ancient Semitic-speaking peoples"
+        }
+      },
+      "Q2401522": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitaspongia bactriana",
+          "it": "Semitaspongia bactriana",
+          "pl": "Semitaspongia bactriana",
+          "pt": "Semitaspongia bactriana"
+        }
+      },
+      "Q2489087": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitaspongia incompta",
+          "pt": "Semitaspongia incompta"
+        }
+      },
+      "Q25268": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Afroasiatic"
+        }
+      },
+      "Q266273": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Semitic root"
+        }
+      },
+      "Q2677392": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitaspongia glebosa",
+          "it": "Semitaspongia glebosa",
+          "pl": "Semitaspongia glebosa",
+          "pt": "Semitaspongia glebosa"
+        }
+      },
+      "Q26847146": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semitic people"
+        }
+      },
+      "Q297816": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Sammy Davis Jr."
+        }
+      },
+      "Q3049467": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Semići"
+        }
+      },
+      "Q3213974": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Semitic"
+        }
+      },
+      "Q34049": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semitic",
+          "es": "Semitic",
+          "fr": "Semitic",
+          "it": "Semitic",
+          "pt": "Semitic",
+          "ru": "Semitic",
+          "tr": "Semitic",
+          "zh": "Semitic"
+        }
+      },
+      "Q3433228": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Central Semitic",
+          "pt": "Central Semitic"
+        }
+      },
+      "Q3478447": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Semitecolo"
+        }
+      },
+      "Q3487840": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitan"
+        }
+      },
+      "Q3955085": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Semitismi"
+        }
+      },
+      "Q4116814": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Semitaspongia incompacta"
+        }
+      },
+      "Q4118261": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Semitaspongia",
+          "it": "Semitaspongia",
+          "pl": "Semitaspongia",
+          "pt": "Semitaspongia"
+        }
+      },
+      "Q41766340": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Trabelsi"
+        }
+      },
+      "Q4415550": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Semit"
+        }
+      },
+      "Q446021": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ko": "Ancient Semitic religion",
+          "ru": "Ancient Semitic religion",
+          "tr": "Ancient Semitic religion",
+          "zh": "Ancient Semitic religion"
+        }
+      },
+      "Q47280": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Abrahamic religion"
+        }
+      },
+      "Q48199": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Sámi people"
+        }
+      },
+      "Q54094": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Sami Khedira"
+        }
+      },
+      "Q55229888": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "tendon of semitendinosus"
+        }
+      },
+      "Q59429592": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Semitica",
+          "pt": "Semitica"
+        }
+      },
+      "Q60401541": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Semitico-Oceanic Linguistic Affinities"
+        }
+      },
+      "Q628179": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "trail"
+        }
+      },
+      "Q62928": {
+        "descriptions": {
+          "ar": "شعوب وثقافات ولغات في الشرق الأوسط",
+          "de": "(historische) Völker, die eine semitische Sprache sprachen oder sprechen",
+          "en": "obsolete term for an ethnic group in the Middle East",
+          "es": "grupo étnico",
+          "fa": "obsolete term for an ethnic group in the Middle East",
+          "fr": "locuteurs des langues sémitiques",
+          "hi": "obsolete term for an ethnic group in the Middle East",
+          "it": "popoli che parlano, o hanno parlato, lingue collegate al ceppo linguistico semitico",
+          "ja": "西アジアや北アフリカの言語集団の総称",
+          "ko": "obsolete term for an ethnic group in the Middle East",
+          "nl": "de groep van Semitisch sprekende volkeren",
+          "pl": "obsolete term for an ethnic group in the Middle East",
+          "pt": "conceito histórico obsoleto para o conjunto de povos descendentes de Sem, filho de Noé",
+          "ru": "этническая общность",
+          "tr": "Doğu Akdeniz'de yaşayan halk veya bu halktan olan kimse",
+          "zh": "族群"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Semitic people",
+          "de": "Semitic people",
+          "en": "Semitic people",
+          "es": "Semitic people",
+          "fa": "Semitic people",
+          "fr": "Semitic people",
+          "hi": "Semitic people",
+          "it": "Semitic people",
+          "ja": "Semitic people",
+          "ko": "Semitic people",
+          "nl": "Semitic people",
+          "pl": "Semitic people",
+          "pt": "Semitic people",
+          "ru": "Semitic people",
+          "tr": "Semitic people",
+          "zh": "Semitic people"
+        }
+      },
+      "Q632323": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Summit Entertainment"
+        }
+      },
+      "Q65063590": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Comparative Semitics"
+        }
+      },
+      "Q66514351": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "semitendinosus part of inferior gluteal artery"
+        }
+      },
+      "Q66514365": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "semitendinosus part of right inferior gluteal artery"
+        }
+      },
+      "Q66514366": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "semitendinosus part of left inferior gluteal artery"
+        }
+      },
+      "Q7325": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Jewish people"
+        }
+      },
+      "Q7449677": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Semitic Action"
+        }
+      },
+      "Q82080608": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Semitendinosus tendon graft versus a modified Weaver-Dunn procedure for acromioclavicular joint reconstruction in chronic cases: a prospective comparative study"
+        }
+      },
+      "Q91776627": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Semitica et Classica",
+          "it": "Semitica et Classica",
+          "pt": "Semitica et Classica"
+        }
+      },
+      "Q9335192": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Fiat 727"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

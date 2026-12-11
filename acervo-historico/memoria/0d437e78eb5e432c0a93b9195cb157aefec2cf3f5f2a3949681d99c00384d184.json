@@ -1,631 +1,119 @@
 {
   "discovery": {
-    "hits": {
-      "Q18607205": {
-        "labels": {
-          "en": "Huarpe",
-          "pt": "Huarpe",
-          "es": "Huarpe",
-          "fr": "Huarpe",
-          "de": "Huarpe",
-          "ru": "Huarpe",
-          "ar": "Huarpe",
-          "zh": "Huarpe",
-          "ja": "Huarpe",
-          "ko": "Huarpe",
-          "it": "Huarpe",
-          "fa": "Huarpe",
-          "tr": "Huarpe",
-          "nl": "Huarpe",
-          "pl": "Huarpe",
-          "hi": "Huarpe"
-        },
-        "descriptions": {
-          "en": "genus of crustaceans",
-          "pt": "genus of crustaceans",
-          "es": "genus of crustaceans",
-          "fr": "genus of crustaceans",
-          "de": "genus of crustaceans",
-          "ru": "genus of crustaceans",
-          "ar": "جنس من القشريات",
-          "zh": "genus of crustaceans",
-          "ja": "genus of crustaceans",
-          "ko": "genus of crustaceans",
-          "it": "genus of crustaceans",
-          "fa": "genus of crustaceans",
-          "tr": "genus of crustaceans",
-          "nl": "taxon, geslacht van kreeftachtigen",
-          "pl": "genus of crustaceans",
-          "hi": "genus of crustaceans"
-        },
-        "exact": true
-      },
-      "Q1578336": {
-        "labels": {
-          "en": "Huarpe",
-          "pt": "Huarpe",
-          "es": "Huarpe",
-          "fr": "Huarpe",
-          "de": "Huarpe",
-          "ru": "Huarpe",
-          "ar": "Huarpe",
-          "zh": "Huarpe",
-          "ja": "Huarpe",
-          "ko": "Huarpe",
-          "it": "Huarpe",
-          "fa": "Huarpe",
-          "tr": "Huarpe",
-          "nl": "Huarpe",
-          "pl": "Huarpe",
-          "hi": "Huarpe"
-        },
-        "descriptions": {
-          "en": "language family",
-          "pt": "language family",
-          "es": "idioma de los huarpes de san juan",
-          "fr": "famille de langues",
-          "de": "language family",
-          "ru": "language family",
-          "ar": "language family",
-          "zh": "language family",
-          "ja": "language family",
-          "ko": "language family",
-          "it": "language family",
-          "fa": "language family",
-          "tr": "language family",
-          "nl": "language family",
-          "pl": "language family",
-          "hi": "language family"
-        },
-        "exact": true
-      },
-      "Q1987898": {
-        "labels": {
-          "en": "Huarpea",
-          "pt": "Huarpea",
-          "es": "Huarpea",
-          "fr": "Huarpea",
-          "de": "Huarpea",
-          "ru": "Huarpea",
-          "ar": "Huarpea",
-          "zh": "Huarpea",
-          "ja": "Huarpea",
-          "ko": "Huarpea",
-          "it": "Huarpea",
-          "fa": "Huarpea",
-          "tr": "Huarpea",
-          "nl": "Huarpea",
-          "pl": "Huarpea",
-          "hi": "Huarpea"
-        },
-        "descriptions": {
-          "en": "genus of plants",
-          "pt": "género de plantas",
-          "es": "género de plantas",
-          "fr": "genre de plantes",
-          "de": "Gattung der Familie Korbblütler (Asteraceae)",
-          "ru": "genus of plants",
-          "ar": "جنس من النباتات",
-          "zh": "genus of plants",
-          "ja": "genus of plants",
-          "ko": "genus of plants",
-          "it": "genere di piante della famiglia Asteraceae",
-          "fa": "سرده‌ای از مرکبیان",
-          "tr": "bitki cinsi",
-          "nl": "geslacht uit de composietenfamilie",
-          "pl": "genus of plants",
-          "hi": "genus of plants"
-        },
-        "exact": false
-      },
-      "Q111167378": {
-        "labels": {
-          "en": "Huarpea",
-          "pt": "Huarpea",
-          "es": "Huarpea",
-          "fr": "Huarpea",
-          "de": "Huarpea",
-          "ru": "Huarpea",
-          "ar": "Huarpea",
-          "zh": "Huarpea",
-          "ja": "Huarpea",
-          "ko": "Huarpea",
-          "it": "Huarpea",
-          "fa": "Huarpea",
-          "tr": "Huarpea",
-          "nl": "Huarpea",
-          "pl": "Huarpea",
-          "hi": "Huarpea"
-        },
-        "descriptions": {
-          "en": "genus of insects",
-          "pt": "genus of insects",
-          "es": "genus of insects",
-          "fr": "genus of insects",
-          "de": "Gattung der Keulenwespen",
-          "ru": "genus of insects",
-          "ar": "جنس من الحشرات",
-          "zh": "genus of insects",
-          "ja": "genus of insects",
-          "ko": "genus of insects",
-          "it": "genus of insects",
-          "fa": "genus of insects",
-          "tr": "genus of insects",
-          "nl": "genus of insects",
-          "pl": "genus of insects",
-          "hi": "genus of insects"
-        },
-        "exact": false
-      },
-      "Q15887955": {
-        "labels": {
-          "en": "Huarpescopes",
-          "pt": "Huarpescopes",
-          "es": "Huarpescopes",
-          "fr": "Huarpescopes",
-          "de": "Huarpescopes",
-          "ru": "Huarpescopes",
-          "ar": "Huarpescopes",
-          "zh": "Huarpescopes",
-          "ja": "Huarpescopes",
-          "ko": "Huarpescopes",
-          "it": "Huarpescopes",
-          "fa": "Huarpescopes",
-          "tr": "Huarpescopes",
-          "nl": "Huarpescopes",
-          "pl": "Huarpescopes",
-          "hi": "Huarpescopes"
-        },
-        "descriptions": {
-          "en": "genus of arachnids",
-          "pt": "genus of arachnids",
-          "es": "género de arañas",
-          "fr": "genre d'araignées",
-          "de": "genus of arachnids",
-          "ru": "genus of arachnids",
-          "ar": "جنس من العنكبوتيات",
-          "zh": "genus of arachnids",
-          "ja": "genus of arachnids",
-          "ko": "genus of arachnids",
-          "it": "genere di ragni",
-          "fa": "genus of arachnids",
-          "tr": "genus of arachnids",
-          "nl": "monotypische taxon",
-          "pl": "genus of arachnids",
-          "hi": "genus of arachnids"
-        },
-        "exact": false
-      },
-      "Q3097871": {
-        "labels": {
-          "en": "Huarpe people",
-          "pt": "Huarpe people",
-          "es": "Huarpe people",
-          "fr": "Huarpe people",
-          "de": "Huarpe people",
-          "ru": "Huarpe people",
-          "ar": "Huarpe people",
-          "zh": "Huarpe people",
-          "ja": "Huarpe people",
-          "ko": "Huarpe people",
-          "it": "Huarpe people",
-          "fa": "Huarpe people",
-          "tr": "Huarpe people",
-          "pl": "Huarpe people",
-          "hi": "Huarpe people"
-        },
-        "descriptions": {
-          "en": "indigenous people of Argentina",
-          "pt": "indigenous people of Argentina",
-          "es": "pueblo originario de la zona de Mendoza, Argentina",
-          "fr": "indigenous people of Argentina",
-          "de": "indigenous people of Argentina",
-          "ru": "Вымерший народ Аргентины",
-          "ar": "indigenous people of Argentina",
-          "zh": "indigenous people of Argentina",
-          "ja": "indigenous people of Argentina",
-          "ko": "indigenous people of Argentina",
-          "it": "indigenous people of Argentina",
-          "fa": "indigenous people of Argentina",
-          "tr": "indigenous people of Argentina",
-          "pl": "indigenous people of Argentina",
-          "hi": "indigenous people of Argentina"
-        },
-        "exact": true
-      },
-      "Q15585470": {
-        "labels": {
-          "en": "Huarpea andina",
-          "pt": "Huarpea andina",
-          "es": "Huarpea andina",
-          "fr": "Huarpea andina",
-          "de": "Huarpea andina",
-          "ru": "Huarpea andina",
-          "ar": "Huarpea andina",
-          "zh": "Huarpea andina",
-          "ja": "Huarpea andina",
-          "ko": "Huarpea andina",
-          "it": "Huarpea andina",
-          "fa": "Huarpea andina",
-          "tr": "Huarpea andina",
-          "nl": "Huarpea andina",
-          "pl": "Huarpea andina",
-          "hi": "Huarpea andina"
-        },
-        "descriptions": {
-          "en": "species of plant",
-          "pt": "species of plant",
-          "es": "especie de planta",
-          "fr": "species of plant",
-          "de": "Art der Gattung Huarpea",
-          "ru": "вид растений",
-          "ar": "نوع من النباتات",
-          "zh": "species of plant",
-          "ja": "species of plant",
-          "ko": "species of plant",
-          "it": "pianta che cresce in Argentina",
-          "fa": "species of plant",
-          "tr": "species of plant",
-          "nl": "soort uit het geslacht Huarpea",
-          "pl": "species of plant",
-          "hi": "species of plant"
-        },
-        "exact": false
-      },
-      "Q13256361": {
-        "labels": {
-          "en": "Huarpe escofeti",
-          "pt": "Huarpe escofeti",
-          "es": "Huarpe escofeti",
-          "fr": "Huarpe escofeti",
-          "de": "Huarpe escofeti",
-          "ru": "Huarpe escofeti",
-          "ar": "Huarpe escofeti",
-          "zh": "Huarpe escofeti",
-          "ja": "Huarpe escofeti",
-          "ko": "Huarpe escofeti",
-          "it": "Huarpe escofeti",
-          "fa": "Huarpe escofeti",
-          "tr": "Huarpe escofeti",
-          "nl": "Huarpe escofeti",
-          "pl": "Huarpe escofeti",
-          "hi": "Huarpe escofeti"
-        },
-        "descriptions": {
-          "en": "species of crustacean",
-          "pt": "species of crustacean",
-          "es": "species of crustacean",
-          "fr": "species of crustacean",
-          "de": "Art der Gattung Huarpe",
-          "ru": "species of crustacean",
-          "ar": "نوع من القشريات",
-          "zh": "species of crustacean",
-          "ja": "species of crustacean",
-          "ko": "species of crustacean",
-          "it": "species of crustacean",
-          "fa": "species of crustacean",
-          "tr": "species of crustacean",
-          "nl": "soort uit het geslacht Huarpe",
-          "pl": "species of crustacean",
-          "hi": "species of crustacean"
-        },
-        "exact": false
-      },
-      "Q140687686": {
-        "labels": {
-          "en": "Huarpea wagneriella",
-          "pt": "Huarpea wagneriella",
-          "es": "Huarpea wagneriella",
-          "fr": "Huarpea wagneriella",
-          "ar": "Huarpea wagneriella",
-          "zh": "Huarpea wagneriella",
-          "ja": "Huarpea wagneriella",
-          "ko": "Huarpea wagneriella",
-          "fa": "Huarpea wagneriella",
-          "tr": "Huarpea wagneriella",
-          "hi": "Huarpea wagneriella",
-          "de": "Huarpea wagneriella",
-          "ru": "Huarpea wagneriella",
-          "it": "Huarpea wagneriella",
-          "nl": "Huarpea wagneriella",
-          "pl": "Huarpea wagneriella"
-        },
-        "descriptions": {
-          "en": "species of animal in the family Sapygidae",
-          "pt": "espécie de animal da família Sapygidae",
-          "es": "especie de animal de la familia Sapygidae",
-          "fr": "species of animal in the family Sapygidae",
-          "ar": "species of animal in the family Sapygidae",
-          "zh": "species of animal in the family Sapygidae",
-          "ja": "species of animal in the family Sapygidae",
-          "ko": "species of animal in the family Sapygidae",
-          "fa": "species of animal in the family Sapygidae",
-          "tr": "species of animal in the family Sapygidae",
-          "hi": "species of animal in the family Sapygidae"
-        },
-        "exact": false
-      },
-      "Q107261969": {
-        "labels": {
-          "en": "Huarpeana",
-          "fr": "Huarpeana",
-          "de": "Huarpeana",
-          "ru": "Huarpeana",
-          "ar": "Huarpeana",
-          "zh": "Huarpeana",
-          "ja": "Huarpeana",
-          "ko": "Huarpeana",
-          "it": "Huarpeana",
-          "fa": "Huarpeana",
-          "tr": "Huarpeana",
-          "nl": "Huarpeana",
-          "pl": "Huarpeana",
-          "hi": "Huarpeana",
-          "pt": "Huarpeana",
-          "es": "Huarpeana"
-        },
-        "descriptions": {
-          "en": "genus of crustaceans",
-          "fr": "genus of crustaceans",
-          "de": "genus of crustaceans",
-          "ru": "genus of crustaceans",
-          "ar": "genus of crustaceans",
-          "zh": "genus of crustaceans",
-          "ja": "genus of crustaceans",
-          "ko": "genus of crustaceans",
-          "it": "genus of crustaceans",
-          "fa": "genus of crustaceans",
-          "tr": "genus of crustaceans",
-          "nl": "genus of crustaceans",
-          "pl": "genus of crustaceans",
-          "hi": "genus of crustaceans"
-        },
-        "exact": false
-      },
-      "Q9777355": {
-        "labels": {
-          "pt": "Huarpescopes cryophilus",
-          "ru": "Huarpescopes cryophilus",
-          "it": "Huarpescopes cryophilus",
-          "nl": "Huarpescopes cryophilus",
-          "pl": "Huarpescopes cryophilus",
-          "es": "Huarpescopes cryophilus",
-          "fr": "Huarpescopes cryophilus",
-          "en": "Huarpescopes cryophilus",
-          "de": "Huarpescopes cryophilus"
-        },
-        "descriptions": {
-          "pt": "espécie de aracnídeo",
-          "ru": "species of arachnid",
-          "it": "specie di aracnidi",
-          "nl": "soort uit het geslacht Huarpescopes",
-          "pl": "species of arachnid"
-        },
-        "exact": false
-      },
-      "Q9006723": {
-        "labels": {
-          "es": "Allentiac",
-          "de": "Allentiac",
-          "en": "Allentiac",
-          "fr": "Allentiac"
-        },
-        "descriptions": {
-          "es": "lengua extinta de la familia huarpe",
-          "de": "Sprache"
-        },
-        "exact": true
-      },
-      "Q99668523": {
-        "labels": {
-          "nl": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "en": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "pt": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "es": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "fr": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "de": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "ru": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "it": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
-          "pl": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)"
-        },
-        "descriptions": {
-          "nl": "wetenschappelijk artikel"
-        },
-        "exact": false
-      },
-      "Q12632728": {
-        "labels": {
-          "pt": "Huarpes Puntanos",
-          "es": "Huarpes Puntanos",
-          "fr": "Huarpes Puntanos"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q141003764": {
-        "labels": {
-          "pt": "Huarpes de Las Barrancas",
-          "es": "Huarpes de Las Barrancas",
-          "fr": "Huarpes de Las Barrancas"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q134368489": {
-        "labels": {
-          "en": "Huarpea rotundicornis",
-          "pt": "Huarpea rotundicornis",
-          "es": "Huarpea rotundicornis",
-          "fr": "Huarpea rotundicornis",
-          "de": "Huarpea rotundicornis",
-          "ru": "Huarpea rotundicornis",
-          "it": "Huarpea rotundicornis",
-          "tr": "Huarpea rotundicornis",
-          "nl": "Huarpea rotundicornis",
-          "pl": "Huarpea rotundicornis"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q134368488": {
-        "labels": {
-          "en": "Huarpea rotundicornis Lopes",
-          "es": "Huarpea rotundicornis Lopes",
-          "fr": "Huarpea rotundicornis Lopes",
-          "de": "Huarpea rotundicornis Lopes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q21387208": {
-        "labels": {
-          "pt": "Huarpea",
-          "ru": "Huarpea",
-          "it": "Huarpea",
-          "tr": "Huarpea",
-          "nl": "Huarpea",
-          "pl": "Huarpea"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q18607205": {
+      "Q107261969": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "a06a81eb9afa9c328e3d8538d6bc05200e95df6b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 23038290,
+                    "id": "Q23038290"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q107261969$0DFE93F5-F8B2-4641-946F-BF86CB3E30F8",
+              "rank": "normal"
+            }
+          ]
+        },
         "labels": {
-          "de": {
-            "language": "de",
-            "value": "Huarpe"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpe"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpe"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpe"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpe"
+          "ast": {
+            "language": "ast",
+            "value": "Huarpeana"
           },
           "bg": {
             "language": "bg",
-            "value": "Huarpe"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpe"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpe"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpe"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpe"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "‎Huarpe‎"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpe"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpe"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpe"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpe"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Huarpe"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpe"
+            "value": "Huarpeana"
           },
           "ceb": {
             "language": "ceb",
-            "value": "Huarpe"
+            "value": "Huarpeana"
           },
-          "war": {
-            "language": "war",
-            "value": "Huarpe"
+          "de": {
+            "language": "de",
+            "value": "Huarpeana"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpeana"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpeana"
           },
           "fi": {
             "language": "fi",
-            "value": "Huarpe"
+            "value": "Huarpeana"
           },
-          "eu": {
-            "language": "eu",
-            "value": "Huarpe"
+          "fr": {
+            "language": "fr",
+            "value": "Huarpeana"
           },
-          "io": {
-            "language": "io",
-            "value": "Huarpe"
+          "ga": {
+            "language": "ga",
+            "value": "Huarpeana"
           },
-          "ext": {
-            "language": "ext",
-            "value": "Huarpe"
+          "it": {
+            "language": "it",
+            "value": "Huarpeana"
           },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpe"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Huarpe"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Huarpe"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Huarpe"
-          },
-          "ia": {
-            "language": "ia",
-            "value": "Huarpe"
-          },
-          "an": {
-            "language": "an",
-            "value": "Huarpe"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Huarpe"
-          },
-          "vo": {
-            "language": "vo",
-            "value": "Huarpe"
-          },
-          "ie": {
-            "language": "ie",
-            "value": "Huarpe"
+          "la": {
+            "language": "la",
+            "value": "Huarpeana"
           },
           "mul": {
             "language": "mul",
-            "value": "Huarpe"
+            "value": "Huarpeana"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpeana"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpeana"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpeana"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpeana"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpeana"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpeana"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpeana"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpeana"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpeana"
           }
-        },
+        }
+      },
+      "Q111167378": {
         "aliases": {},
         "claims": {
           "P31": [
@@ -645,74 +133,562 @@
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q18607205$214E7A3D-B7F1-4025-B32A-F31D4FF727AF",
+              "id": "Q111167378$18c3dcf1-4680-18a4-71d5-7461a1c5415e",
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q1578336": {
+        },
         "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "Língua huarpe"
+          "an": {
+            "language": "an",
+            "value": "Huarpea"
           },
-          "fr": {
-            "language": "fr",
-            "value": "langues huarpéanes"
+          "ast": {
+            "language": "ast",
+            "value": "Huarpea"
           },
-          "en": {
-            "language": "en",
-            "value": "Huarpe"
-          },
-          "es": {
-            "language": "es",
-            "value": "Lenguas huarpes"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "Huarpe語"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Lengas huarpeanas"
+          "bg": {
+            "language": "bg",
+            "value": "Huarpea"
           },
           "ca": {
             "language": "ca",
-            "value": "llengües huarpe"
+            "value": "Huarpea"
           },
-          "vec": {
-            "language": "vec",
-            "value": "łéngue huarpanezi"
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpea"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpea"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpea"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Huarpea"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpea"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Huarpea"
+          },
+          "ext": {
+            "language": "ext",
+            "value": "Huarpea"
           },
           "fi": {
             "language": "fi",
-            "value": "huarpalaiset kielet"
+            "value": "Huarpea"
           },
-          "sv": {
-            "language": "sv",
-            "value": "huarpespråk"
+          "fr": {
+            "language": "fr",
+            "value": "Huarpea"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Huarpea"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Huarpea"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Huarpea"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Huarpea"
+          },
+          "io": {
+            "language": "io",
+            "value": "Huarpea"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpea"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpea"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpea"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpea"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Huarpea"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpea"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpea"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpea"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpea"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpea"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpea"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpea"
           },
           "vi": {
             "language": "vi",
-            "value": "Ngữ hệ Huarpe"
+            "value": "Huarpea"
           },
-          "ig": {
-            "language": "ig",
-            "value": "Huarpe"
+          "vo": {
+            "language": "vo",
+            "value": "Huarpea"
           },
-          "ha": {
-            "language": "ha",
-            "value": "Harsunan Huarpean"
+          "war": {
+            "language": "war",
+            "value": "Huarpea"
           }
-        },
-        "aliases": {
-          "es": [
+        }
+      },
+      "Q13256361": {
+        "aliases": {},
+        "claims": {
+          "P31": [
             {
-              "language": "es",
-              "value": "Idioma huarpe"
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16521,
+                    "id": "Q16521"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q13256361$AAA6BF26-078B-45B7-863B-8BF1D3B79060",
+              "rank": "normal"
             }
-          ],
+          ]
+        },
+        "labels": {
+          "an": {
+            "language": "an",
+            "value": "Huarpe escofeti"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Huarpe escofeti"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Huarpe escofeti"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Huarpe escofeti"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpe escofeti"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpe escofeti"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpe escofeti"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Huarpe escofeti"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpe escofeti"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Huarpe escofeti"
+          },
+          "ext": {
+            "language": "ext",
+            "value": "Huarpe escofeti"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Huarpe escofeti"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Huarpe escofeti"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Huarpe escofeti"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Huarpe escofeti"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Huarpe escofeti"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Huarpe escofeti"
+          },
+          "io": {
+            "language": "io",
+            "value": "Huarpe escofeti"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpe escofeti"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpe escofeti"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpe escofeti"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpe escofeti"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Huarpe escofeti"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpe escofeti"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpe escofeti"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpe escofeti"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpe escofeti"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpe escofeti"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpe escofeti"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpe escofeti"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpe escofeti"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Huarpe escofeti"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpe escofeti"
+          }
+        }
+      },
+      "Q140687686": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16521,
+                    "id": "Q16521"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q140687686$F95803D5-B491-4369-B1AC-B0E73E58EE3D",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "ac63069828cc37c4dcbf0bc8954e4b8081c3d014",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "7f61f54f2ab31f02bbe776ea2f673cbfd554b831",
+                        "datavalue": {
+                          "value": "http://fauna.jbrj.gov.br/fauna/faunadobrasil/58345",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "e5c25b74a63f890a3d122033b3f37393b68c6be7",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2026-07-22T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Huarpea wagneriella"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpea wagneriella"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Huarpea wagneriella"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpea wagneriella"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpea wagneriella"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpea wagneriella"
+          }
+        }
+      },
+      "Q15585470": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16521,
+                    "id": "Q16521"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q15585470$738172A1-6D13-49CA-8640-F4C45BEB43D1",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "an": {
+            "language": "an",
+            "value": "Huarpea andina"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Huarpea andina"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Huarpea andina"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Huarpea andina"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpea andina"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpea andina"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpea andina"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Huarpea andina"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpea andina"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Huarpea andina"
+          },
+          "ext": {
+            "language": "ext",
+            "value": "Huarpea andina"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Huarpea andina"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Huarpea andina"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Huarpea andina"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Huarpea andina"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Huarpea andina"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Huarpea andina"
+          },
+          "io": {
+            "language": "io",
+            "value": "Huarpea andina"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpea andina"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpea andina"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpea andina"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpea andina"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Huarpea andina"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpea andina"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpea andina"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpea andina"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpea andina"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpea andina"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpea andina"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpea andina"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpea andina"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Huarpea andina"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpea andina"
+          }
+        }
+      },
+      "Q1578336": {
+        "aliases": {
           "en": [
             {
               "language": "en",
@@ -721,6 +697,12 @@
             {
               "language": "en",
               "value": "Huarpe languages"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Idioma huarpe"
             }
           ],
           "ig": [
@@ -777,74 +759,515 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q3097871": {
+        },
         "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "Huarpes"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpes"
+          "ca": {
+            "language": "ca",
+            "value": "llengües huarpe"
           },
           "en": {
             "language": "en",
-            "value": "Huarpe people"
+            "value": "Huarpe"
+          },
+          "es": {
+            "language": "es",
+            "value": "Lenguas huarpes"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "huarpalaiset kielet"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "langues huarpéanes"
+          },
+          "ha": {
+            "language": "ha",
+            "value": "Harsunan Huarpean"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Huarpe"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "Huarpe語"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Lengas huarpeanas"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Língua huarpe"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "huarpespråk"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "łéngue huarpanezi"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Ngữ hệ Huarpe"
+          }
+        }
+      },
+      "Q15887955": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0876299d68e39b7647ff5f67eecbde21d6d8be1d",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 310890,
+                    "id": "Q310890"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q15887955$EBC2A210-DD40-4AE0-BD24-27A9EB1BCDB3",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ast": {
+            "language": "ast",
+            "value": "Huarpescopes"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Huarpescopes"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpescopes"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpescopes"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpescopes"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpescopes"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Huarpescopes"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Huarpescopes"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Huarpescopes"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpescopes"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpescopes"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpescopes"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpescopes"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpescopes"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpescopes"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpescopes"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpescopes"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpescopes"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpescopes"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpescopes"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpescopes"
+          }
+        }
+      },
+      "Q18607205": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16521,
+                    "id": "Q16521"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q18607205$214E7A3D-B7F1-4025-B32A-F31D4FF727AF",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "an": {
+            "language": "an",
+            "value": "Huarpe"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "‎Huarpe‎"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Huarpe"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Huarpe"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpe"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpe"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpe"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Huarpe"
           },
           "es": {
             "language": "es",
             "value": "Huarpe"
           },
-          "hr": {
-            "language": "hr",
+          "eu": {
+            "language": "eu",
             "value": "Huarpe"
           },
-          "sh": {
-            "language": "sh",
+          "ext": {
+            "language": "ext",
             "value": "Huarpe"
           },
-          "ca": {
-            "language": "ca",
-            "value": "huarpes"
+          "fi": {
+            "language": "fi",
+            "value": "Huarpe"
           },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "瓦爾佩人"
+          "fr": {
+            "language": "fr",
+            "value": "Huarpe"
           },
-          "zh-cn": {
-            "language": "zh-cn",
-            "value": "瓦尔佩人"
+          "ga": {
+            "language": "ga",
+            "value": "Huarpe"
           },
-          "zh-hans": {
-            "language": "zh-hans",
-            "value": "瓦尔佩人"
+          "gl": {
+            "language": "gl",
+            "value": "Huarpe"
           },
-          "zh": {
-            "language": "zh",
-            "value": "瓦尔佩人"
+          "ia": {
+            "language": "ia",
+            "value": "Huarpe"
           },
-          "vec": {
-            "language": "vec",
-            "value": "huarpe"
+          "ie": {
+            "language": "ie",
+            "value": "Huarpe"
+          },
+          "io": {
+            "language": "io",
+            "value": "Huarpe"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpe"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpe"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpe"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpe"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Huarpe"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpe"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpe"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpe"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpe"
           },
           "ru": {
             "language": "ru",
-            "value": "Уарпе"
+            "value": "Huarpe"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpe"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpe"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpe"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Huarpe"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpe"
+          }
+        }
+      },
+      "Q1987898": {
+        "aliases": {
+          "it": [
+            {
+              "language": "it",
+              "value": "Huarpea"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16521,
+                    "id": "Q16521"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1987898$6734471D-2F1F-4629-870E-B2441650F9E7",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "an": {
+            "language": "an",
+            "value": "Huarpea"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Huarpea"
+          },
+          "az": {
+            "language": "az",
+            "value": "Huarpea"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Huarpea"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Huarpea"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpea"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpea"
+          },
+          "en": {
+            "language": "en",
+            "value": "Huarpea"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Huarpea"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpea"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Huarpea"
+          },
+          "ext": {
+            "language": "ext",
+            "value": "Huarpea"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Huarpea"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Huarpea"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Huarpea"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Huarpea"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Huarpea"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Huarpea"
+          },
+          "io": {
+            "language": "io",
+            "value": "Huarpea"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpea andina"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpea"
+          },
+          "ms": {
+            "language": "ms",
+            "value": "Huarpea"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Huarpea"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpea"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Huarpea"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpea"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpea"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpea"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpea"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpea"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpea"
           },
           "tr": {
             "language": "tr",
-            "value": "Huarpeler"
+            "value": "Huarpea"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpea"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpea"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Huarpea"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpea"
           }
-        },
+        }
+      },
+      "Q3097871": {
         "aliases": {
-          "pt": [
-            {
-              "language": "pt",
-              "value": "Huarpe"
-            }
-          ],
           "es": [
             {
               "language": "es",
@@ -857,6 +1280,12 @@
             {
               "language": "es",
               "value": "Huárpido"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Huarpe"
             }
           ]
         },
@@ -929,76 +1358,72 @@
               ]
             }
           ]
-        }
-      },
-      "Q9006723": {
+        },
         "labels": {
-          "hr": {
-            "language": "hr",
-            "value": "Allentiac"
-          },
-          "es": {
-            "language": "es",
-            "value": "idioma allentiac"
+          "ca": {
+            "language": "ca",
+            "value": "huarpes"
           },
           "en": {
             "language": "en",
-            "value": "Allentiac"
+            "value": "Huarpe people"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpe"
           },
           "fr": {
             "language": "fr",
-            "value": "allentiac"
+            "value": "Huarpes"
           },
-          "ca": {
-            "language": "ca",
-            "value": "Allentiac"
+          "hr": {
+            "language": "hr",
+            "value": "Huarpe"
           },
-          "fi": {
-            "language": "fi",
-            "value": "huarpa"
+          "pt": {
+            "language": "pt",
+            "value": "Huarpes"
           },
-          "ig": {
-            "language": "ig",
-            "value": "Allentiac"
+          "ru": {
+            "language": "ru",
+            "value": "Уарпе"
           },
-          "pcm": {
-            "language": "pcm",
-            "value": "Allentiac"
+          "sh": {
+            "language": "sh",
+            "value": "Huarpe"
           },
-          "sv": {
-            "language": "sv",
+          "tr": {
+            "language": "tr",
+            "value": "Huarpeler"
+          },
+          "vec": {
+            "language": "vec",
             "value": "huarpe"
           },
-          "bn": {
-            "language": "bn",
-            "value": "আল্লেন্টিয়াক"
+          "zh": {
+            "language": "zh",
+            "value": "瓦尔佩人"
           },
-          "vi": {
-            "language": "vi",
-            "value": "Tiếng Alyentiyak"
+          "zh-cn": {
+            "language": "zh-cn",
+            "value": "瓦尔佩人"
           },
-          "kn": {
-            "language": "kn",
-            "value": "ಅಲೆಂಟಿಯಾಕ್"
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "瓦尔佩人"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "瓦爾佩人"
           }
-        },
+        }
+      },
+      "Q9006723": {
         "aliases": {
           "en": [
             {
               "language": "en",
               "value": "Allentiac language"
-            }
-          ],
-          "ig": [
-            {
-              "language": "ig",
-              "value": "Asusu Allentiac"
-            }
-          ],
-          "pcm": [
-            {
-              "language": "pcm",
-              "value": "Allentiac Language"
             }
           ],
           "fi": [
@@ -1007,10 +1432,22 @@
               "value": "huarpan kieli"
             }
           ],
+          "ig": [
+            {
+              "language": "ig",
+              "value": "Asusu Allentiac"
+            }
+          ],
           "kn": [
             {
               "language": "kn",
               "value": "ಅಲೆಂಟಿಯಾಕ್ ಭಾಷೆ"
+            }
+          ],
+          "pcm": [
+            {
+              "language": "pcm",
+              "value": "Allentiac Language"
             }
           ]
         },
@@ -1083,1120 +1520,59 @@
               ]
             }
           ]
-        }
-      },
-      "Q1987898": {
+        },
         "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "Huarpea"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpea"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpea"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpea andina"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpea"
-          },
-          "de": {
-            "language": "de",
-            "value": "Huarpea"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Huarpea"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpea"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpea"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpea"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpea"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Huarpea"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpea"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpea"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpea"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpea"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpea"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpea"
-          },
-          "az": {
-            "language": "az",
-            "value": "Huarpea"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpea"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpea"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Huarpea"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Huarpea"
-          },
-          "ia": {
-            "language": "ia",
-            "value": "Huarpea"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpea"
-          },
-          "ie": {
-            "language": "ie",
-            "value": "Huarpea"
-          },
-          "io": {
-            "language": "io",
-            "value": "Huarpea"
-          },
-          "vo": {
-            "language": "vo",
-            "value": "Huarpea"
-          },
-          "an": {
-            "language": "an",
-            "value": "Huarpea"
-          },
-          "ext": {
-            "language": "ext",
-            "value": "Huarpea"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Huarpea"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Huarpea"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Huarpea"
+          "bn": {
+            "language": "bn",
+            "value": "আল্লেন্টিয়াক"
           },
           "ca": {
             "language": "ca",
-            "value": "Huarpea"
-          },
-          "ms": {
-            "language": "ms",
-            "value": "Huarpea"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpea"
-          }
-        },
-        "aliases": {
-          "it": [
-            {
-              "language": "it",
-              "value": "Huarpea"
-            }
-          ]
-        },
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 16521,
-                    "id": "Q16521"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q1987898$6734471D-2F1F-4629-870E-B2441650F9E7",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q111167378": {
-        "labels": {
-          "de": {
-            "language": "de",
-            "value": "Huarpea"
+            "value": "Allentiac"
           },
           "en": {
             "language": "en",
-            "value": "Huarpea"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpea"
+            "value": "Allentiac"
           },
           "es": {
             "language": "es",
-            "value": "Huarpea"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpea"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpea"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpea"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpea"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpea"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpea"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpea"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpea"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpea"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpea"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpea"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Huarpea"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpea"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpea"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpea"
+            "value": "idioma allentiac"
           },
           "fi": {
             "language": "fi",
-            "value": "Huarpea"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Huarpea"
-          },
-          "ie": {
-            "language": "ie",
-            "value": "Huarpea"
-          },
-          "vo": {
-            "language": "vo",
-            "value": "Huarpea"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Huarpea"
-          },
-          "an": {
-            "language": "an",
-            "value": "Huarpea"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Huarpea"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Huarpea"
-          },
-          "ext": {
-            "language": "ext",
-            "value": "Huarpea"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Huarpea"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpea"
-          },
-          "io": {
-            "language": "io",
-            "value": "Huarpea"
-          },
-          "ia": {
-            "language": "ia",
-            "value": "Huarpea"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpea"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 16521,
-                    "id": "Q16521"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q111167378$18c3dcf1-4680-18a4-71d5-7461a1c5415e",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q15887955": {
-        "labels": {
-          "de": {
-            "language": "de",
-            "value": "Huarpescopes"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpescopes"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpescopes"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpescopes"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpescopes"
+            "value": "huarpa"
           },
           "fr": {
             "language": "fr",
-            "value": "Huarpescopes"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpescopes"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpescopes"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpescopes"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpescopes"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpescopes"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpescopes"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpescopes"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpescopes"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpescopes"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpescopes"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Huarpescopes"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpescopes"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpescopes"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Huarpescopes"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpescopes"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "0876299d68e39b7647ff5f67eecbde21d6d8be1d",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 310890,
-                    "id": "Q310890"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q15887955$EBC2A210-DD40-4AE0-BD24-27A9EB1BCDB3",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q15585470": {
-        "labels": {
-          "vi": {
-            "language": "vi",
-            "value": "Huarpea andina"
-          },
-          "de": {
-            "language": "de",
-            "value": "Huarpea andina"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpea andina"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpea andina"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpea andina"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpea andina"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpea andina"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpea andina"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpea andina"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpea andina"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpea andina"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpea andina"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpea andina"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpea andina"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpea andina"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpea andina"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpea andina"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpea andina"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpea andina"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Huarpea andina"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpea andina"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Huarpea andina"
-          },
-          "ie": {
-            "language": "ie",
-            "value": "Huarpea andina"
-          },
-          "vo": {
-            "language": "vo",
-            "value": "Huarpea andina"
-          },
-          "an": {
-            "language": "an",
-            "value": "Huarpea andina"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Huarpea andina"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Huarpea andina"
-          },
-          "ext": {
-            "language": "ext",
-            "value": "Huarpea andina"
-          },
-          "ia": {
-            "language": "ia",
-            "value": "Huarpea andina"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Huarpea andina"
-          },
-          "io": {
-            "language": "io",
-            "value": "Huarpea andina"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Huarpea andina"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpea andina"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 16521,
-                    "id": "Q16521"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q15585470$738172A1-6D13-49CA-8640-F4C45BEB43D1",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q13256361": {
-        "labels": {
-          "nl": {
-            "language": "nl",
-            "value": "Huarpe escofeti"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpe escofeti"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpe escofeti"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpe escofeti"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpe escofeti"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpe escofeti"
-          },
-          "de": {
-            "language": "de",
-            "value": "Huarpe escofeti"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpe escofeti"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpe escofeti"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpe escofeti"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpe escofeti"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpe escofeti"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpe escofeti"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpe escofeti"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpe escofeti"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Huarpe escofeti"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpe escofeti"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpe escofeti"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpe escofeti"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Huarpe escofeti"
-          },
-          "ia": {
-            "language": "ia",
-            "value": "Huarpe escofeti"
-          },
-          "ext": {
-            "language": "ext",
-            "value": "Huarpe escofeti"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Huarpe escofeti"
-          },
-          "an": {
-            "language": "an",
-            "value": "Huarpe escofeti"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Huarpe escofeti"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpe escofeti"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Huarpe escofeti"
-          },
-          "io": {
-            "language": "io",
-            "value": "Huarpe escofeti"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Huarpe escofeti"
-          },
-          "ie": {
-            "language": "ie",
-            "value": "Huarpe escofeti"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Huarpe escofeti"
-          },
-          "vo": {
-            "language": "vo",
-            "value": "Huarpe escofeti"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpe escofeti"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 16521,
-                    "id": "Q16521"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q13256361$AAA6BF26-078B-45B7-863B-8BF1D3B79060",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q140687686": {
-        "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "Huarpea wagneriella"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpea wagneriella"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpea wagneriella"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpea wagneriella"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpea wagneriella"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpea wagneriella"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 16521,
-                    "id": "Q16521"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q140687686$F95803D5-B491-4369-B1AC-B0E73E58EE3D",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "ac63069828cc37c4dcbf0bc8954e4b8081c3d014",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "7f61f54f2ab31f02bbe776ea2f673cbfd554b831",
-                        "datavalue": {
-                          "value": "http://fauna.jbrj.gov.br/fauna/faunadobrasil/58345",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "e5c25b74a63f890a3d122033b3f37393b68c6be7",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2026-07-22T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q107261969": {
-        "labels": {
-          "de": {
-            "language": "de",
-            "value": "Huarpeana"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpeana"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpeana"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpeana"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpeana"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpeana"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpeana"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpeana"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpeana"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpeana"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpeana"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpeana"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpeana"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpeana"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpeana"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Huarpeana"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpeana"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpeana"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpeana"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Huarpeana"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Huarpeana"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "a06a81eb9afa9c328e3d8538d6bc05200e95df6b",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 23038290,
-                    "id": "Q23038290"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q107261969$0DFE93F5-F8B2-4641-946F-BF86CB3E30F8",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q9777355": {
-        "labels": {
-          "ceb": {
-            "language": "ceb",
-            "value": "Huarpescopes"
+            "value": "allentiac"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Allentiac"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Allentiac"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ಅಲೆಂಟಿಯಾಕ್"
+          },
+          "pcm": {
+            "language": "pcm",
+            "value": "Allentiac"
           },
           "sv": {
             "language": "sv",
-            "value": "Huarpescopes cryophilus"
-          },
-          "war": {
-            "language": "war",
-            "value": "Huarpescopes cryophilus"
-          },
-          "de": {
-            "language": "de",
-            "value": "Huarpescopes cryophilus"
-          },
-          "it": {
-            "language": "it",
-            "value": "Huarpescopes cryophilus"
-          },
-          "en": {
-            "language": "en",
-            "value": "Huarpescopes cryophilus"
-          },
-          "es": {
-            "language": "es",
-            "value": "Huarpescopes cryophilus"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Huarpescopes cryophilus"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Huarpescopes cryophilus"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Huarpescopes cryophilus"
-          },
-          "la": {
-            "language": "la",
-            "value": "Huarpescopes cryophilus"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Huarpescopes cryophilus"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Huarpescopes cryophilus"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Huarpescopes cryophilus"
+            "value": "huarpe"
           },
           "vi": {
             "language": "vi",
-            "value": "Huarpescopes cryophilus"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Huarpescopes cryophilus"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Huarpescopes cryophilus"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Huarpescopes cryophilus"
-          },
-          "vo": {
-            "language": "vo",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ia": {
-            "language": "ia",
-            "value": "Huarpescopes cryophilus"
-          },
-          "an": {
-            "language": "an",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ie": {
-            "language": "ie",
-            "value": "Huarpescopes cryophilus"
-          },
-          "ext": {
-            "language": "ext",
-            "value": "Huarpescopes cryophilus"
-          },
-          "io": {
-            "language": "io",
-            "value": "Huarpescopes cryophilus"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Huarpescopes cryophilus"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Huarpescopes cryophilus"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Huarpescopes cryophilus"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Huarpescopes cryophilus"
+            "value": "Tiếng Alyentiyak"
           }
-        },
+        }
+      },
+      "Q9777355": {
         "aliases": {},
         "claims": {
           "P31": [
@@ -2220,19 +1596,143 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q99668523": {
+        },
         "labels": {
+          "an": {
+            "language": "an",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Huarpescopes cryophilus"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Huarpescopes"
+          },
+          "de": {
+            "language": "de",
+            "value": "Huarpescopes cryophilus"
+          },
           "en": {
             "language": "en",
-            "value": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)"
+            "value": "Huarpescopes cryophilus"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Huarpescopes cryophilus"
+          },
+          "es": {
+            "language": "es",
+            "value": "Huarpescopes cryophilus"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ext": {
+            "language": "ext",
+            "value": "Huarpescopes cryophilus"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Huarpescopes cryophilus"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Huarpescopes cryophilus"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Huarpescopes cryophilus"
+          },
+          "io": {
+            "language": "io",
+            "value": "Huarpescopes cryophilus"
+          },
+          "it": {
+            "language": "it",
+            "value": "Huarpescopes cryophilus"
+          },
+          "la": {
+            "language": "la",
+            "value": "Huarpescopes cryophilus"
           },
           "nl": {
             "language": "nl",
-            "value": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)"
+            "value": "Huarpescopes cryophilus"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Huarpescopes cryophilus"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Huarpescopes cryophilus"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Huarpescopes cryophilus"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Huarpescopes cryophilus"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Huarpescopes cryophilus"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Huarpescopes cryophilus"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Huarpescopes cryophilus"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Huarpescopes cryophilus"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Huarpescopes cryophilus"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Huarpescopes cryophilus"
+          },
+          "war": {
+            "language": "war",
+            "value": "Huarpescopes cryophilus"
           }
-        },
+        }
+      },
+      "Q99668523": {
         "aliases": {},
         "claims": {
           "P31": [
@@ -2295,33 +1795,20 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)"
+          }
         }
       }
     },
     "commons": [],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Huarpe",
@@ -3115,7 +2602,520 @@
       "en|Huarpea wagneriella",
       "pt|Huarpea wagneriella",
       "es|Huarpea wagneriella"
-    ]
+    ],
+    "hits": {
+      "Q107261969": {
+        "descriptions": {
+          "ar": "genus of crustaceans",
+          "de": "genus of crustaceans",
+          "en": "genus of crustaceans",
+          "fa": "genus of crustaceans",
+          "fr": "genus of crustaceans",
+          "hi": "genus of crustaceans",
+          "it": "genus of crustaceans",
+          "ja": "genus of crustaceans",
+          "ko": "genus of crustaceans",
+          "nl": "genus of crustaceans",
+          "pl": "genus of crustaceans",
+          "ru": "genus of crustaceans",
+          "tr": "genus of crustaceans",
+          "zh": "genus of crustaceans"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpeana",
+          "de": "Huarpeana",
+          "en": "Huarpeana",
+          "es": "Huarpeana",
+          "fa": "Huarpeana",
+          "fr": "Huarpeana",
+          "hi": "Huarpeana",
+          "it": "Huarpeana",
+          "ja": "Huarpeana",
+          "ko": "Huarpeana",
+          "nl": "Huarpeana",
+          "pl": "Huarpeana",
+          "pt": "Huarpeana",
+          "ru": "Huarpeana",
+          "tr": "Huarpeana",
+          "zh": "Huarpeana"
+        }
+      },
+      "Q111167378": {
+        "descriptions": {
+          "ar": "جنس من الحشرات",
+          "de": "Gattung der Keulenwespen",
+          "en": "genus of insects",
+          "es": "genus of insects",
+          "fa": "genus of insects",
+          "fr": "genus of insects",
+          "hi": "genus of insects",
+          "it": "genus of insects",
+          "ja": "genus of insects",
+          "ko": "genus of insects",
+          "nl": "genus of insects",
+          "pl": "genus of insects",
+          "pt": "genus of insects",
+          "ru": "genus of insects",
+          "tr": "genus of insects",
+          "zh": "genus of insects"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpea",
+          "de": "Huarpea",
+          "en": "Huarpea",
+          "es": "Huarpea",
+          "fa": "Huarpea",
+          "fr": "Huarpea",
+          "hi": "Huarpea",
+          "it": "Huarpea",
+          "ja": "Huarpea",
+          "ko": "Huarpea",
+          "nl": "Huarpea",
+          "pl": "Huarpea",
+          "pt": "Huarpea",
+          "ru": "Huarpea",
+          "tr": "Huarpea",
+          "zh": "Huarpea"
+        }
+      },
+      "Q12632728": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Huarpes Puntanos",
+          "fr": "Huarpes Puntanos",
+          "pt": "Huarpes Puntanos"
+        }
+      },
+      "Q13256361": {
+        "descriptions": {
+          "ar": "نوع من القشريات",
+          "de": "Art der Gattung Huarpe",
+          "en": "species of crustacean",
+          "es": "species of crustacean",
+          "fa": "species of crustacean",
+          "fr": "species of crustacean",
+          "hi": "species of crustacean",
+          "it": "species of crustacean",
+          "ja": "species of crustacean",
+          "ko": "species of crustacean",
+          "nl": "soort uit het geslacht Huarpe",
+          "pl": "species of crustacean",
+          "pt": "species of crustacean",
+          "ru": "species of crustacean",
+          "tr": "species of crustacean",
+          "zh": "species of crustacean"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpe escofeti",
+          "de": "Huarpe escofeti",
+          "en": "Huarpe escofeti",
+          "es": "Huarpe escofeti",
+          "fa": "Huarpe escofeti",
+          "fr": "Huarpe escofeti",
+          "hi": "Huarpe escofeti",
+          "it": "Huarpe escofeti",
+          "ja": "Huarpe escofeti",
+          "ko": "Huarpe escofeti",
+          "nl": "Huarpe escofeti",
+          "pl": "Huarpe escofeti",
+          "pt": "Huarpe escofeti",
+          "ru": "Huarpe escofeti",
+          "tr": "Huarpe escofeti",
+          "zh": "Huarpe escofeti"
+        }
+      },
+      "Q134368488": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Huarpea rotundicornis Lopes",
+          "en": "Huarpea rotundicornis Lopes",
+          "es": "Huarpea rotundicornis Lopes",
+          "fr": "Huarpea rotundicornis Lopes"
+        }
+      },
+      "Q134368489": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Huarpea rotundicornis",
+          "en": "Huarpea rotundicornis",
+          "es": "Huarpea rotundicornis",
+          "fr": "Huarpea rotundicornis",
+          "it": "Huarpea rotundicornis",
+          "nl": "Huarpea rotundicornis",
+          "pl": "Huarpea rotundicornis",
+          "pt": "Huarpea rotundicornis",
+          "ru": "Huarpea rotundicornis",
+          "tr": "Huarpea rotundicornis"
+        }
+      },
+      "Q140687686": {
+        "descriptions": {
+          "ar": "species of animal in the family Sapygidae",
+          "en": "species of animal in the family Sapygidae",
+          "es": "especie de animal de la familia Sapygidae",
+          "fa": "species of animal in the family Sapygidae",
+          "fr": "species of animal in the family Sapygidae",
+          "hi": "species of animal in the family Sapygidae",
+          "ja": "species of animal in the family Sapygidae",
+          "ko": "species of animal in the family Sapygidae",
+          "pt": "espécie de animal da família Sapygidae",
+          "tr": "species of animal in the family Sapygidae",
+          "zh": "species of animal in the family Sapygidae"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpea wagneriella",
+          "de": "Huarpea wagneriella",
+          "en": "Huarpea wagneriella",
+          "es": "Huarpea wagneriella",
+          "fa": "Huarpea wagneriella",
+          "fr": "Huarpea wagneriella",
+          "hi": "Huarpea wagneriella",
+          "it": "Huarpea wagneriella",
+          "ja": "Huarpea wagneriella",
+          "ko": "Huarpea wagneriella",
+          "nl": "Huarpea wagneriella",
+          "pl": "Huarpea wagneriella",
+          "pt": "Huarpea wagneriella",
+          "ru": "Huarpea wagneriella",
+          "tr": "Huarpea wagneriella",
+          "zh": "Huarpea wagneriella"
+        }
+      },
+      "Q141003764": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Huarpes de Las Barrancas",
+          "fr": "Huarpes de Las Barrancas",
+          "pt": "Huarpes de Las Barrancas"
+        }
+      },
+      "Q15585470": {
+        "descriptions": {
+          "ar": "نوع من النباتات",
+          "de": "Art der Gattung Huarpea",
+          "en": "species of plant",
+          "es": "especie de planta",
+          "fa": "species of plant",
+          "fr": "species of plant",
+          "hi": "species of plant",
+          "it": "pianta che cresce in Argentina",
+          "ja": "species of plant",
+          "ko": "species of plant",
+          "nl": "soort uit het geslacht Huarpea",
+          "pl": "species of plant",
+          "pt": "species of plant",
+          "ru": "вид растений",
+          "tr": "species of plant",
+          "zh": "species of plant"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpea andina",
+          "de": "Huarpea andina",
+          "en": "Huarpea andina",
+          "es": "Huarpea andina",
+          "fa": "Huarpea andina",
+          "fr": "Huarpea andina",
+          "hi": "Huarpea andina",
+          "it": "Huarpea andina",
+          "ja": "Huarpea andina",
+          "ko": "Huarpea andina",
+          "nl": "Huarpea andina",
+          "pl": "Huarpea andina",
+          "pt": "Huarpea andina",
+          "ru": "Huarpea andina",
+          "tr": "Huarpea andina",
+          "zh": "Huarpea andina"
+        }
+      },
+      "Q1578336": {
+        "descriptions": {
+          "ar": "language family",
+          "de": "language family",
+          "en": "language family",
+          "es": "idioma de los huarpes de san juan",
+          "fa": "language family",
+          "fr": "famille de langues",
+          "hi": "language family",
+          "it": "language family",
+          "ja": "language family",
+          "ko": "language family",
+          "nl": "language family",
+          "pl": "language family",
+          "pt": "language family",
+          "ru": "language family",
+          "tr": "language family",
+          "zh": "language family"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Huarpe",
+          "de": "Huarpe",
+          "en": "Huarpe",
+          "es": "Huarpe",
+          "fa": "Huarpe",
+          "fr": "Huarpe",
+          "hi": "Huarpe",
+          "it": "Huarpe",
+          "ja": "Huarpe",
+          "ko": "Huarpe",
+          "nl": "Huarpe",
+          "pl": "Huarpe",
+          "pt": "Huarpe",
+          "ru": "Huarpe",
+          "tr": "Huarpe",
+          "zh": "Huarpe"
+        }
+      },
+      "Q15887955": {
+        "descriptions": {
+          "ar": "جنس من العنكبوتيات",
+          "de": "genus of arachnids",
+          "en": "genus of arachnids",
+          "es": "género de arañas",
+          "fa": "genus of arachnids",
+          "fr": "genre d'araignées",
+          "hi": "genus of arachnids",
+          "it": "genere di ragni",
+          "ja": "genus of arachnids",
+          "ko": "genus of arachnids",
+          "nl": "monotypische taxon",
+          "pl": "genus of arachnids",
+          "pt": "genus of arachnids",
+          "ru": "genus of arachnids",
+          "tr": "genus of arachnids",
+          "zh": "genus of arachnids"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpescopes",
+          "de": "Huarpescopes",
+          "en": "Huarpescopes",
+          "es": "Huarpescopes",
+          "fa": "Huarpescopes",
+          "fr": "Huarpescopes",
+          "hi": "Huarpescopes",
+          "it": "Huarpescopes",
+          "ja": "Huarpescopes",
+          "ko": "Huarpescopes",
+          "nl": "Huarpescopes",
+          "pl": "Huarpescopes",
+          "pt": "Huarpescopes",
+          "ru": "Huarpescopes",
+          "tr": "Huarpescopes",
+          "zh": "Huarpescopes"
+        }
+      },
+      "Q18607205": {
+        "descriptions": {
+          "ar": "جنس من القشريات",
+          "de": "genus of crustaceans",
+          "en": "genus of crustaceans",
+          "es": "genus of crustaceans",
+          "fa": "genus of crustaceans",
+          "fr": "genus of crustaceans",
+          "hi": "genus of crustaceans",
+          "it": "genus of crustaceans",
+          "ja": "genus of crustaceans",
+          "ko": "genus of crustaceans",
+          "nl": "taxon, geslacht van kreeftachtigen",
+          "pl": "genus of crustaceans",
+          "pt": "genus of crustaceans",
+          "ru": "genus of crustaceans",
+          "tr": "genus of crustaceans",
+          "zh": "genus of crustaceans"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Huarpe",
+          "de": "Huarpe",
+          "en": "Huarpe",
+          "es": "Huarpe",
+          "fa": "Huarpe",
+          "fr": "Huarpe",
+          "hi": "Huarpe",
+          "it": "Huarpe",
+          "ja": "Huarpe",
+          "ko": "Huarpe",
+          "nl": "Huarpe",
+          "pl": "Huarpe",
+          "pt": "Huarpe",
+          "ru": "Huarpe",
+          "tr": "Huarpe",
+          "zh": "Huarpe"
+        }
+      },
+      "Q1987898": {
+        "descriptions": {
+          "ar": "جنس من النباتات",
+          "de": "Gattung der Familie Korbblütler (Asteraceae)",
+          "en": "genus of plants",
+          "es": "género de plantas",
+          "fa": "سرده‌ای از مرکبیان",
+          "fr": "genre de plantes",
+          "hi": "genus of plants",
+          "it": "genere di piante della famiglia Asteraceae",
+          "ja": "genus of plants",
+          "ko": "genus of plants",
+          "nl": "geslacht uit de composietenfamilie",
+          "pl": "genus of plants",
+          "pt": "género de plantas",
+          "ru": "genus of plants",
+          "tr": "bitki cinsi",
+          "zh": "genus of plants"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Huarpea",
+          "de": "Huarpea",
+          "en": "Huarpea",
+          "es": "Huarpea",
+          "fa": "Huarpea",
+          "fr": "Huarpea",
+          "hi": "Huarpea",
+          "it": "Huarpea",
+          "ja": "Huarpea",
+          "ko": "Huarpea",
+          "nl": "Huarpea",
+          "pl": "Huarpea",
+          "pt": "Huarpea",
+          "ru": "Huarpea",
+          "tr": "Huarpea",
+          "zh": "Huarpea"
+        }
+      },
+      "Q21387208": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Huarpea",
+          "nl": "Huarpea",
+          "pl": "Huarpea",
+          "pt": "Huarpea",
+          "ru": "Huarpea",
+          "tr": "Huarpea"
+        }
+      },
+      "Q3097871": {
+        "descriptions": {
+          "ar": "indigenous people of Argentina",
+          "de": "indigenous people of Argentina",
+          "en": "indigenous people of Argentina",
+          "es": "pueblo originario de la zona de Mendoza, Argentina",
+          "fa": "indigenous people of Argentina",
+          "fr": "indigenous people of Argentina",
+          "hi": "indigenous people of Argentina",
+          "it": "indigenous people of Argentina",
+          "ja": "indigenous people of Argentina",
+          "ko": "indigenous people of Argentina",
+          "pl": "indigenous people of Argentina",
+          "pt": "indigenous people of Argentina",
+          "ru": "Вымерший народ Аргентины",
+          "tr": "indigenous people of Argentina",
+          "zh": "indigenous people of Argentina"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Huarpe people",
+          "de": "Huarpe people",
+          "en": "Huarpe people",
+          "es": "Huarpe people",
+          "fa": "Huarpe people",
+          "fr": "Huarpe people",
+          "hi": "Huarpe people",
+          "it": "Huarpe people",
+          "ja": "Huarpe people",
+          "ko": "Huarpe people",
+          "pl": "Huarpe people",
+          "pt": "Huarpe people",
+          "ru": "Huarpe people",
+          "tr": "Huarpe people",
+          "zh": "Huarpe people"
+        }
+      },
+      "Q9006723": {
+        "descriptions": {
+          "de": "Sprache",
+          "es": "lengua extinta de la familia huarpe"
+        },
+        "exact": true,
+        "labels": {
+          "de": "Allentiac",
+          "en": "Allentiac",
+          "es": "Allentiac",
+          "fr": "Allentiac"
+        }
+      },
+      "Q9777355": {
+        "descriptions": {
+          "it": "specie di aracnidi",
+          "nl": "soort uit het geslacht Huarpescopes",
+          "pl": "species of arachnid",
+          "pt": "espécie de aracnídeo",
+          "ru": "species of arachnid"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Huarpescopes cryophilus",
+          "en": "Huarpescopes cryophilus",
+          "es": "Huarpescopes cryophilus",
+          "fr": "Huarpescopes cryophilus",
+          "it": "Huarpescopes cryophilus",
+          "nl": "Huarpescopes cryophilus",
+          "pl": "Huarpescopes cryophilus",
+          "pt": "Huarpescopes cryophilus",
+          "ru": "Huarpescopes cryophilus"
+        }
+      },
+      "Q99668523": {
+        "descriptions": {
+          "nl": "wetenschappelijk artikel"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "en": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "es": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "fr": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "it": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "nl": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "pl": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "pt": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)",
+          "ru": "Huarpe Escofeti, New Genus, New Species, a Burrowing Marine Amphipod from Argentina (Crustacea, Amphipoda, Urohaustoriidae)"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [],
   "name": "Huarpe"

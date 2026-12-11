@@ -1,236 +1,17 @@
 {
   "discovery": {
-    "hits": {
-      "Q107221168": {
-        "labels": {
-          "en": "Waranka",
-          "pt": "Waranka",
-          "es": "Waranka",
-          "fr": "Waranka",
-          "de": "Waranka",
-          "ru": "Waranka",
-          "ar": "Waranka",
-          "zh": "Waranka",
-          "ja": "Waranka",
-          "ko": "Waranka",
-          "it": "Waranka",
-          "fa": "Waranka",
-          "tr": "Waranka",
-          "nl": "Waranka",
-          "pl": "Waranka",
-          "hi": "Waranka"
-        },
-        "descriptions": {
-          "en": "Ecuadorian indigenous people",
-          "pt": "Ecuadorian indigenous people",
-          "es": "pueblo indígena de Ecuador",
-          "fr": "Ecuadorian indigenous people",
-          "de": "Ecuadorian indigenous people",
-          "ru": "Ecuadorian indigenous people",
-          "ar": "Ecuadorian indigenous people",
-          "zh": "Ecuadorian indigenous people",
-          "ja": "Ecuadorian indigenous people",
-          "ko": "Ecuadorian indigenous people",
-          "it": "Ecuadorian indigenous people",
-          "fa": "Ecuadorian indigenous people",
-          "tr": "Ecuadorian indigenous people",
-          "nl": "Ecuadorian indigenous people",
-          "pl": "Ecuadorian indigenous people",
-          "hi": "Ecuadorian indigenous people"
-        },
-        "exact": true
-      },
-      "Q27190728": {
-        "labels": {
-          "en": "Waranka",
-          "pt": "Waranka",
-          "es": "Waranka",
-          "fr": "Waranka",
-          "de": "Waranka",
-          "ru": "Waranka",
-          "ar": "Waranka",
-          "zh": "Waranka",
-          "ja": "Waranka",
-          "ko": "Waranka",
-          "it": "Waranka",
-          "fa": "Waranka",
-          "tr": "Waranka",
-          "nl": "Waranka",
-          "pl": "Waranka",
-          "hi": "Waranka"
-        },
-        "descriptions": {
-          "en": "hill in Kenya",
-          "pt": "hill in Kenya",
-          "es": "hill in Kenya",
-          "fr": "hill in Kenya",
-          "de": "hill in Kenya",
-          "ru": "hill in Kenya",
-          "ar": "تل في كينيا",
-          "zh": "hill in Kenya",
-          "ja": "hill in Kenya",
-          "ko": "hill in Kenya",
-          "it": "hill in Kenya",
-          "fa": "hill in Kenya",
-          "tr": "hill in Kenya",
-          "nl": "heuvel in Kenia",
-          "pl": "hill in Kenya",
-          "hi": "hill in Kenya"
-        },
-        "exact": true
-      },
-      "Q126454274": {
-        "labels": {
-          "en": "Warankasi",
-          "pt": "Warankasi",
-          "es": "Warankasi",
-          "fr": "Warankasi",
-          "de": "Warankasi",
-          "ru": "Warankasi",
-          "ar": "Warankasi",
-          "zh": "Warankasi",
-          "ja": "Warankasi",
-          "ko": "Warankasi",
-          "it": "Warankasi",
-          "fa": "Warankasi",
-          "tr": "Warankasi",
-          "nl": "Warankasi",
-          "pl": "Warankasi",
-          "hi": "Warankasi"
-        },
-        "descriptions": {
-          "en": "Nigerian cows milk soft cheese",
-          "pt": "Nigerian cows milk soft cheese",
-          "es": "Nigerian cows milk soft cheese",
-          "fr": "Nigerian cows milk soft cheese",
-          "de": "Nigerian cows milk soft cheese",
-          "ru": "Nigerian cows milk soft cheese",
-          "ar": "جبنة نيجيرية",
-          "zh": "Nigerian cows milk soft cheese",
-          "ja": "Nigerian cows milk soft cheese",
-          "ko": "Nigerian cows milk soft cheese",
-          "it": "Nigerian cows milk soft cheese",
-          "fa": "Nigerian cows milk soft cheese",
-          "tr": "Nigerian cows milk soft cheese",
-          "nl": "Nigerian cows milk soft cheese",
-          "pl": "Nigerian cows milk soft cheese",
-          "hi": "Nigerian cows milk soft cheese"
-        },
-        "exact": false
-      },
-      "Q137572264": {
-        "labels": {
-          "en": "Waranka School (Zalingi)",
-          "pt": "Waranka School (Zalingi)",
-          "es": "Waranka School (Zalingi)",
-          "fr": "Waranka School (Zalingi)",
-          "de": "Waranka School (Zalingi)",
-          "ru": "Waranka School (Zalingi)",
-          "ar": "Waranka School (Zalingi)",
-          "zh": "Waranka School (Zalingi)",
-          "ja": "Waranka School (Zalingi)",
-          "ko": "Waranka School (Zalingi)",
-          "it": "Waranka School (Zalingi)",
-          "fa": "Waranka School (Zalingi)",
-          "tr": "Waranka School (Zalingi)",
-          "nl": "Waranka School (Zalingi)",
-          "pl": "Waranka School (Zalingi)",
-          "hi": "Waranka School (Zalingi)"
-        },
-        "descriptions": {
-          "en": "School in Sudan",
-          "pt": "School in Sudan",
-          "es": "School in Sudan",
-          "fr": "School in Sudan",
-          "de": "School in Sudan",
-          "ru": "School in Sudan",
-          "ar": "مدرسة في السودان",
-          "zh": "School in Sudan",
-          "ja": "School in Sudan",
-          "ko": "School in Sudan",
-          "it": "School in Sudan",
-          "fa": "School in Sudan",
-          "tr": "School in Sudan",
-          "nl": "School in Sudan",
-          "pl": "School in Sudan",
-          "hi": "School in Sudan"
-        },
-        "exact": false
-      },
-      "Q13191164": {
-        "labels": {
-          "en": "Waranka runa",
-          "pt": "Waranka runa",
-          "es": "Waranka runa",
-          "fr": "Waranka runa",
-          "de": "Waranka runa",
-          "ru": "Waranka runa",
-          "ar": "Waranka runa",
-          "zh": "Waranka runa",
-          "ja": "Waranka runa",
-          "ko": "Waranka runa",
-          "it": "Waranka runa",
-          "fa": "Waranka runa",
-          "tr": "Waranka runa",
-          "nl": "Waranka runa",
-          "pl": "Waranka runa",
-          "hi": "Waranka runa"
-        },
-        "descriptions": {
-          "en": "",
-          "pt": "",
-          "es": "",
-          "fr": "",
-          "de": "",
-          "ru": "",
-          "ar": "",
-          "zh": "",
-          "ja": "",
-          "ko": "",
-          "it": "",
-          "fa": "",
-          "tr": "",
-          "nl": "",
-          "pl": "",
-          "hi": ""
-        },
-        "exact": false
-      },
-      "Q120334308": {
-        "labels": {
-          "en": "Guarangadas K",
-          "es": "Guarangadas K"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q107221168": {
-        "labels": {
-          "es": {
-            "language": "es",
-            "value": "Waranka"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Waranka"
-          },
-          "en": {
-            "language": "en",
-            "value": "Waranka"
-          }
-        },
         "aliases": {
-          "es": [
-            {
-              "language": "es",
-              "value": "Guaranga"
-            }
-          ],
           "en": [
             {
               "language": "en",
+              "value": "Guaranga"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
               "value": "Guaranga"
             }
           ]
@@ -278,29 +59,263 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q27190728": {
+        },
         "labels": {
-          "ceb": {
-            "language": "ceb",
-            "value": "Waranka"
-          },
-          "sv": {
-            "language": "sv",
+          "ca": {
+            "language": "ca",
             "value": "Waranka"
           },
           "en": {
             "language": "en",
             "value": "Waranka"
           },
-          "nl": {
-            "language": "nl",
+          "es": {
+            "language": "es",
             "value": "Waranka"
           }
-        },
+        }
+      },
+      "Q126454274": {
         "aliases": {},
         "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "8116beb62ea32777b0b68313efb65d9b2713adc7",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1033,
+                    "id": "Q1033"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q126454274$c1555574-4d62-9e61-bd41-9a34256b48ab",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "46b38959bb4c9bb247f31d11f38885ba8a2ccab2",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 2095,
+                    "id": "Q2095"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q126454274$bf8d6d13-4ebc-d435-14bb-94c317e24048",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "وارانكاسي"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "وارانكاسى"
+          },
+          "en": {
+            "language": "en",
+            "value": "Warankasi"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Warankasi"
+          }
+        }
+      },
+      "Q13191164": {
+        "aliases": {},
+        "claims": {},
+        "labels": {
+          "qu": {
+            "language": "qu",
+            "value": "Waranka runa"
+          }
+        }
+      },
+      "Q137572264": {
+        "aliases": {},
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "a6a6cf72aaeab8aeba28a569b912a6b0d432d5e5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4116493,
+                    "id": "Q4116493"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q137572264$799DDDC8-82A7-493F-96CA-DD6B7A9709D5",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "f29d82b98ea35ddb931a751a5d69ba9bc5a8fa2e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 18472332,
+                    "id": "Q18472332"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q137572264$8415D91A-C903-4EFA-998C-9A712448A5A0",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "eb1ba73e9d48d6f53f9770ceb0b1d8e19902b430",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1049,
+                    "id": "Q1049"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q137572264$B2E0220D-99CB-4447-835D-CB3C93300D33",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "8438b73c93c59827e3859bb812fa36830f79daaa",
+                  "snaks": {
+                    "P1433": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1433",
+                        "hash": "b4175b2f4f719ccfaf0199bd5e8514a4a39f13f4",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 63615689,
+                            "id": "Q63615689"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P1433"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "205dfcec42f3900a0e7f984be5eb72d3427e0042",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 3914,
+                    "id": "Q3914"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q137572264$8174CA0C-9288-48C5-BF6C-A1F383AF193E",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "857a1e3575b14a84c805df4c0f9bd9a7ea52f5d8",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 19855165,
+                    "id": "Q19855165"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q137572264$8FDD23AC-43C9-42D3-A4A8-1ACDD8CA1F19",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "مدرسة وارنقا (زالنجي)"
+          },
+          "en": {
+            "language": "en",
+            "value": "Waranka School (Zalingi)"
+          }
+        }
+      },
+      "Q27190728": {
+        "aliases": {},
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "630c03f5b0f78c66f287d2eccd99bbfce74a2a1d",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1323683,
+                    "id": "Q1323683"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q27190728$8DE64E46-BDF3-4442-9100-46F94DF43630",
+              "rank": "normal"
+            }
+          ],
           "P17": [
             {
               "mainsnak": {
@@ -346,27 +361,6 @@
                   ]
                 }
               ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "630c03f5b0f78c66f287d2eccd99bbfce74a2a1d",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1323683,
-                    "id": "Q1323683"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q27190728$8DE64E46-BDF3-4442-9100-46F94DF43630",
-              "rank": "normal"
             }
           ],
           "P31": [
@@ -439,224 +433,25 @@
               ]
             }
           ]
-        }
-      },
-      "Q126454274": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Warankasi"
-          },
-          "ig": {
-            "language": "ig",
-            "value": "Warankasi"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "وارانكاسي"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "وارانكاسى"
-          }
         },
-        "aliases": {},
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "8116beb62ea32777b0b68313efb65d9b2713adc7",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1033,
-                    "id": "Q1033"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q126454274$c1555574-4d62-9e61-bd41-9a34256b48ab",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "46b38959bb4c9bb247f31d11f38885ba8a2ccab2",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 2095,
-                    "id": "Q2095"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q126454274$bf8d6d13-4ebc-d435-14bb-94c317e24048",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q137572264": {
         "labels": {
-          "ar": {
-            "language": "ar",
-            "value": "مدرسة وارنقا (زالنجي)"
+          "ceb": {
+            "language": "ceb",
+            "value": "Waranka"
           },
           "en": {
             "language": "en",
-            "value": "Waranka School (Zalingi)"
+            "value": "Waranka"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Waranka"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Waranka"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "eb1ba73e9d48d6f53f9770ceb0b1d8e19902b430",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1049,
-                    "id": "Q1049"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q137572264$B2E0220D-99CB-4447-835D-CB3C93300D33",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "8438b73c93c59827e3859bb812fa36830f79daaa",
-                  "snaks": {
-                    "P1433": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1433",
-                        "hash": "b4175b2f4f719ccfaf0199bd5e8514a4a39f13f4",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 63615689,
-                            "id": "Q63615689"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P1433"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "a6a6cf72aaeab8aeba28a569b912a6b0d432d5e5",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4116493,
-                    "id": "Q4116493"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q137572264$799DDDC8-82A7-493F-96CA-DD6B7A9709D5",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "f29d82b98ea35ddb931a751a5d69ba9bc5a8fa2e",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 18472332,
-                    "id": "Q18472332"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q137572264$8415D91A-C903-4EFA-998C-9A712448A5A0",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "205dfcec42f3900a0e7f984be5eb72d3427e0042",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 3914,
-                    "id": "Q3914"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q137572264$8174CA0C-9288-48C5-BF6C-A1F383AF193E",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "857a1e3575b14a84c805df4c0f9bd9a7ea52f5d8",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 19855165,
-                    "id": "Q19855165"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q137572264$8FDD23AC-43C9-42D3-A4A8-1ACDD8CA1F19",
-              "rank": "normal"
-            }
-          ]
         }
-      },
-      "Q13191164": {
-        "labels": {
-          "qu": {
-            "language": "qu",
-            "value": "Waranka runa"
-          }
-        },
-        "aliases": {},
-        "claims": {}
       }
     },
     "commons": [
@@ -931,29 +726,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Waranka",
@@ -1037,7 +810,234 @@
       "en|Waranka School (Zalingi)",
       "ar|مدرسة وارنقا (زالنجي)"
     ],
-    "commons_done": true
+    "hits": {
+      "Q107221168": {
+        "descriptions": {
+          "ar": "Ecuadorian indigenous people",
+          "de": "Ecuadorian indigenous people",
+          "en": "Ecuadorian indigenous people",
+          "es": "pueblo indígena de Ecuador",
+          "fa": "Ecuadorian indigenous people",
+          "fr": "Ecuadorian indigenous people",
+          "hi": "Ecuadorian indigenous people",
+          "it": "Ecuadorian indigenous people",
+          "ja": "Ecuadorian indigenous people",
+          "ko": "Ecuadorian indigenous people",
+          "nl": "Ecuadorian indigenous people",
+          "pl": "Ecuadorian indigenous people",
+          "pt": "Ecuadorian indigenous people",
+          "ru": "Ecuadorian indigenous people",
+          "tr": "Ecuadorian indigenous people",
+          "zh": "Ecuadorian indigenous people"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Waranka",
+          "de": "Waranka",
+          "en": "Waranka",
+          "es": "Waranka",
+          "fa": "Waranka",
+          "fr": "Waranka",
+          "hi": "Waranka",
+          "it": "Waranka",
+          "ja": "Waranka",
+          "ko": "Waranka",
+          "nl": "Waranka",
+          "pl": "Waranka",
+          "pt": "Waranka",
+          "ru": "Waranka",
+          "tr": "Waranka",
+          "zh": "Waranka"
+        }
+      },
+      "Q120334308": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Guarangadas K",
+          "es": "Guarangadas K"
+        }
+      },
+      "Q126454274": {
+        "descriptions": {
+          "ar": "جبنة نيجيرية",
+          "de": "Nigerian cows milk soft cheese",
+          "en": "Nigerian cows milk soft cheese",
+          "es": "Nigerian cows milk soft cheese",
+          "fa": "Nigerian cows milk soft cheese",
+          "fr": "Nigerian cows milk soft cheese",
+          "hi": "Nigerian cows milk soft cheese",
+          "it": "Nigerian cows milk soft cheese",
+          "ja": "Nigerian cows milk soft cheese",
+          "ko": "Nigerian cows milk soft cheese",
+          "nl": "Nigerian cows milk soft cheese",
+          "pl": "Nigerian cows milk soft cheese",
+          "pt": "Nigerian cows milk soft cheese",
+          "ru": "Nigerian cows milk soft cheese",
+          "tr": "Nigerian cows milk soft cheese",
+          "zh": "Nigerian cows milk soft cheese"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Warankasi",
+          "de": "Warankasi",
+          "en": "Warankasi",
+          "es": "Warankasi",
+          "fa": "Warankasi",
+          "fr": "Warankasi",
+          "hi": "Warankasi",
+          "it": "Warankasi",
+          "ja": "Warankasi",
+          "ko": "Warankasi",
+          "nl": "Warankasi",
+          "pl": "Warankasi",
+          "pt": "Warankasi",
+          "ru": "Warankasi",
+          "tr": "Warankasi",
+          "zh": "Warankasi"
+        }
+      },
+      "Q13191164": {
+        "descriptions": {
+          "ar": "",
+          "de": "",
+          "en": "",
+          "es": "",
+          "fa": "",
+          "fr": "",
+          "hi": "",
+          "it": "",
+          "ja": "",
+          "ko": "",
+          "nl": "",
+          "pl": "",
+          "pt": "",
+          "ru": "",
+          "tr": "",
+          "zh": ""
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Waranka runa",
+          "de": "Waranka runa",
+          "en": "Waranka runa",
+          "es": "Waranka runa",
+          "fa": "Waranka runa",
+          "fr": "Waranka runa",
+          "hi": "Waranka runa",
+          "it": "Waranka runa",
+          "ja": "Waranka runa",
+          "ko": "Waranka runa",
+          "nl": "Waranka runa",
+          "pl": "Waranka runa",
+          "pt": "Waranka runa",
+          "ru": "Waranka runa",
+          "tr": "Waranka runa",
+          "zh": "Waranka runa"
+        }
+      },
+      "Q137572264": {
+        "descriptions": {
+          "ar": "مدرسة في السودان",
+          "de": "School in Sudan",
+          "en": "School in Sudan",
+          "es": "School in Sudan",
+          "fa": "School in Sudan",
+          "fr": "School in Sudan",
+          "hi": "School in Sudan",
+          "it": "School in Sudan",
+          "ja": "School in Sudan",
+          "ko": "School in Sudan",
+          "nl": "School in Sudan",
+          "pl": "School in Sudan",
+          "pt": "School in Sudan",
+          "ru": "School in Sudan",
+          "tr": "School in Sudan",
+          "zh": "School in Sudan"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Waranka School (Zalingi)",
+          "de": "Waranka School (Zalingi)",
+          "en": "Waranka School (Zalingi)",
+          "es": "Waranka School (Zalingi)",
+          "fa": "Waranka School (Zalingi)",
+          "fr": "Waranka School (Zalingi)",
+          "hi": "Waranka School (Zalingi)",
+          "it": "Waranka School (Zalingi)",
+          "ja": "Waranka School (Zalingi)",
+          "ko": "Waranka School (Zalingi)",
+          "nl": "Waranka School (Zalingi)",
+          "pl": "Waranka School (Zalingi)",
+          "pt": "Waranka School (Zalingi)",
+          "ru": "Waranka School (Zalingi)",
+          "tr": "Waranka School (Zalingi)",
+          "zh": "Waranka School (Zalingi)"
+        }
+      },
+      "Q27190728": {
+        "descriptions": {
+          "ar": "تل في كينيا",
+          "de": "hill in Kenya",
+          "en": "hill in Kenya",
+          "es": "hill in Kenya",
+          "fa": "hill in Kenya",
+          "fr": "hill in Kenya",
+          "hi": "hill in Kenya",
+          "it": "hill in Kenya",
+          "ja": "hill in Kenya",
+          "ko": "hill in Kenya",
+          "nl": "heuvel in Kenia",
+          "pl": "hill in Kenya",
+          "pt": "hill in Kenya",
+          "ru": "hill in Kenya",
+          "tr": "hill in Kenya",
+          "zh": "hill in Kenya"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Waranka",
+          "de": "Waranka",
+          "en": "Waranka",
+          "es": "Waranka",
+          "fa": "Waranka",
+          "fr": "Waranka",
+          "hi": "Waranka",
+          "it": "Waranka",
+          "ja": "Waranka",
+          "ko": "Waranka",
+          "nl": "Waranka",
+          "pl": "Waranka",
+          "pt": "Waranka",
+          "ru": "Waranka",
+          "tr": "Waranka",
+          "zh": "Waranka"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

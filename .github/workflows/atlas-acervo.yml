@@ -9,6 +9,7 @@ on:
     - cron: '17 */6 * * *'
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: atlas-historical-catalog
   cancel-in-progress: false
@@ -21,6 +22,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Recuperar acervo preservado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/atlas-recovery"
+          if gh run download 48821691584 -n atlas-acervo-48821691584 -D "$RUNNER_TEMP/atlas-recovery"; then
+            python acervo-historico/mesclar.py "$RUNNER_TEMP/atlas-recovery" acervo-historico
+          else
+            echo "::warning::Backup anterior indisponível"
+          fi
       - run: python acervo-historico/importar.py
       - continue-on-error: true
         run: pip install argostranslate
@@ -54,5 +65,17 @@ jobs:
           git config user.email "atlas-catalog[bot]@users.noreply.github.com"
           git diff --cached --quiet && exit 0
           git commit -m "Atualizar acervo histórico automático"
-          git pull --rebase
-          git push
+          git push || {
+            mkdir -p "$RUNNER_TEMP/atlas-pending"
+            cp -a acervo-historico/. "$RUNNER_TEMP/atlas-pending/"
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git reset --hard origin/main
+              python acervo-historico/mesclar.py "$RUNNER_TEMP/atlas-pending" acervo-historico
+              git add acervo-historico/*.json acervo-historico/memoria
+              git diff --cached --quiet && exit 0
+              git commit -m "Mesclar acervo histórico automático"
+              git push && exit 0
+            done
+            exit 1
+          }

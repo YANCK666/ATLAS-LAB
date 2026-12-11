@@ -18,25 +18,25 @@ def france(query):
     raw=request('https://gallica.bnf.fr/SRU',{'operation':'searchRetrieve','version':'1.2','query':'gallica all "'+query.replace('"','')+'"','maximumRecords':20})
     root=ET.fromstring(raw)
     return [{'title':next((v.text for v in i.iter() if v.tag.split('}')[-1]=='title'),None),'url':next((v.text for v in i.iter() if v.tag.split('}')[-1]=='identifier' and (v.text or '').startswith('http')),None),'original':ET.tostring(i,encoding='unicode'),'source':'Bibliothèque nationale de France','query':query,'status':'candidate'} for i in root.iter() if i.tag.split('}')[-1]=='record']
+def china(query):
+    data=json.loads(request('https://archive.org/advancedsearch.php',{'q':query,'output':'json','rows':20}))
+    return [{'title':i.get('title'),'url':'https://archive.org/details/'+i['identifier'],'original':i,'source':'Internet Archive','query':query,'status':'candidate'} for i in data.get('response',{}).get('docs',[]) if i.get('identifier')]
 def local_search(name,terms,territories=()):
     key=' '.join([name,*territories]).casefold()
     routes=[]
     if re.search(r'japan|japão|tokugawa|日本',key): routes.append(('ja',japan))
     if re.search(r'france|frança|french|frank',key): routes.append(('fr',france))
     if re.search(r'united states|usa|estados unidos|american',key): routes.append(('en',loc))
+    if re.search(r'china|chinese|qing|ming dynasty|中国|中國|清朝|明朝',key): routes.append(('zh',china))
     records=[]; errors=[]
     for lang,provider in routes:
         queries=[t['text'] for t in terms if t['language']==lang]
         if not queries:
-            try: queries=[translate(name,'en',lang)]
-            except Exception as exc: errors.append(str(exc)); queries=[name]
+            queries={'zh':['中国 历史 地图','中國 歷史 地圖',name],'ja':['日本 歴史 地図',name],'fr':[name],'en':[name]}.get(lang,[name])
         for query in dict.fromkeys(queries):
             try:
                 for row in provider(query):
                     row['language']=lang
-                    if row.get('title'):
-                        try: row['title_pt']=translate(row['title'],lang,'pt')
-                        except Exception as exc: row['translation_error']=str(exc)
                     records.append(row)
             except Exception as exc: errors.append(provider.__name__+': '+str(exc))
     return {'status':'partial' if errors else 'queried' if routes else 'provider_not_configured','records':records,'errors':errors}

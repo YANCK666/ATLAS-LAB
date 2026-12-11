@@ -126,12 +126,11 @@ for name in pending:
         tmp=target.with_suffix('.tmp')
         tmp.write_text(json.dumps({'name':name,'evidence':list(merged.values()),'discovery':d},ensure_ascii=False)+'\n')
         tmp.replace(target)
-        # Unverified evidence is not a renderable flag.
-        found=[]
+        # Preserve candidates for consultation; uncertainty is metadata, not a deletion rule.
         existing={json.dumps(r,sort_keys=True):r for r in state['records']}
         existing.update({json.dumps(r,sort_keys=True):r for r in found})
         state['records']=list(existing.values())
-        state['entities'][name]={'status':'evidence_saved' if evidence else 'investigation_pending','checked':now,'candidates':list(d['hits'])}
+        state['entities'][name]={'status':'candidates_available' if found else 'evidence_saved' if evidence else 'investigation_pending','checked':now,'candidates':list(d['hits'])}
         save()
     except Exception as exc: error(name,'investigation',exc)
 save()

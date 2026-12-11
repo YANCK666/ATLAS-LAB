@@ -1,0 +1,4454 @@
+{
+  "discovery": {
+    "hits": {
+      "Q3913830": {
+        "labels": {
+          "en": "Panyjima",
+          "pt": "Panyjima",
+          "es": "Panyjima",
+          "fr": "Panyjima",
+          "de": "Panyjima",
+          "ru": "Panyjima",
+          "ar": "Panyjima",
+          "zh": "Panyjima",
+          "ja": "Panyjima",
+          "ko": "Panyjima",
+          "it": "Panyjima",
+          "fa": "Panyjima",
+          "tr": "Panyjima",
+          "nl": "Panyjima",
+          "pl": "Panyjima",
+          "hi": "Panyjima"
+        },
+        "descriptions": {
+          "en": "language",
+          "pt": "language",
+          "es": "lengua",
+          "fr": "langue pama-nyungan",
+          "de": "Sprache",
+          "ru": "language",
+          "ar": "language",
+          "zh": "language",
+          "ja": "language",
+          "ko": "language",
+          "it": "lingua",
+          "fa": "language",
+          "tr": "language",
+          "nl": "taal",
+          "pl": "language",
+          "hi": "language"
+        },
+        "exact": true
+      },
+      "Q48797663": {
+        "labels": {
+          "en": "Panyjima people",
+          "pt": "Panyjima people",
+          "es": "Panyjima people",
+          "fr": "Panyjima people",
+          "de": "Panyjima people",
+          "ru": "Panyjima people",
+          "ar": "Panyjima people",
+          "zh": "Panyjima people",
+          "ja": "Panyjima people",
+          "ko": "Panyjima people",
+          "it": "Panyjima people",
+          "fa": "Panyjima people",
+          "tr": "Panyjima people",
+          "nl": "Panyjima people",
+          "pl": "Panyjima people",
+          "hi": "Panyjima people"
+        },
+        "descriptions": {
+          "en": "aboriginal people of Western Australia",
+          "pt": "aboriginal people of Western Australia",
+          "es": "aboriginal people of Western Australia",
+          "fr": "aboriginal people of Western Australia",
+          "de": "aboriginal people of Western Australia",
+          "ru": "aboriginal people of Western Australia",
+          "ar": "aboriginal people of Western Australia",
+          "zh": "aboriginal people of Western Australia",
+          "ja": "aboriginal people of Western Australia",
+          "ko": "aboriginal people of Western Australia",
+          "it": "aboriginal people of Western Australia",
+          "fa": "aboriginal people of Western Australia",
+          "tr": "aboriginal people of Western Australia",
+          "nl": "inheems volk in Australië",
+          "pl": "aboriginal people of Western Australia",
+          "hi": "aboriginal people of Western Australia"
+        },
+        "exact": true
+      },
+      "Q136717483": {
+        "labels": {
+          "en": "Banjima Charitable Trust",
+          "pt": "Banjima Charitable Trust",
+          "es": "Banjima Charitable Trust",
+          "fr": "Banjima Charitable Trust",
+          "de": "Banjima Charitable Trust",
+          "ru": "Banjima Charitable Trust",
+          "ar": "Banjima Charitable Trust",
+          "zh": "Banjima Charitable Trust",
+          "ja": "Banjima Charitable Trust",
+          "ko": "Banjima Charitable Trust",
+          "it": "Banjima Charitable Trust",
+          "fa": "Banjima Charitable Trust",
+          "tr": "Banjima Charitable Trust",
+          "nl": "Banjima Charitable Trust",
+          "pl": "Banjima Charitable Trust",
+          "hi": "Banjima Charitable Trust"
+        },
+        "descriptions": {
+          "en": "nonprofit organisation from Australia",
+          "pt": "nonprofit organisation from Australia",
+          "es": "nonprofit organisation from Australia",
+          "fr": "nonprofit organisation from Australia",
+          "de": "nonprofit organisation from Australia",
+          "ru": "nonprofit organisation from Australia",
+          "ar": "nonprofit organisation from Australia",
+          "zh": "nonprofit organisation from Australia",
+          "ja": "nonprofit organisation from Australia",
+          "ko": "nonprofit organisation from Australia",
+          "it": "nonprofit organisation from Australia",
+          "fa": "nonprofit organisation from Australia",
+          "tr": "nonprofit organisation from Australia",
+          "nl": "nonprofit organisation from Australia",
+          "pl": "nonprofit organisation from Australia",
+          "hi": "nonprofit organisation from Australia"
+        },
+        "exact": false
+      },
+      "Q61441134": {
+        "labels": {
+          "en": "Panyjima",
+          "nl": "Panyjima"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q109433603": {
+        "labels": {
+          "en": "Panji Masyarakat",
+          "nl": "Panji Masyarakat"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q12603": {
+        "labels": {
+          "tr": "Pacific Northwest"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q2389053": {
+        "labels": {
+          "tr": "Penge West railway station"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q20709782": {
+        "labels": {
+          "tr": "Purdue University Northwest"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q55454308": {
+        "labels": {
+          "tr": "Pacific Northwest Research Station"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q7122705": {
+        "labels": {
+          "tr": "Pacific Star Network"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q106925909": {
+        "labels": {
+          "tr": "Purdue Northwest Lions"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q3359767": {
+        "labels": {
+          "tr": "PNW"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q3913830": {
+        "labels": {
+          "pms": {
+            "language": "pms",
+            "value": "Lenga panytyima"
+          },
+          "en": {
+            "language": "en",
+            "value": "Panyjima"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Panytyima"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kipanytyima"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "panytyima"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Panyjima"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Panyjima"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Panytyima"
+            },
+            {
+              "language": "en",
+              "value": "Panyjima language"
+            },
+            {
+              "language": "en",
+              "value": "Bandjima"
+            },
+            {
+              "language": "en",
+              "value": "Banjima"
+            },
+            {
+              "language": "en",
+              "value": "Banyjima"
+            },
+            {
+              "language": "en",
+              "value": "Paanjima"
+            },
+            {
+              "language": "en",
+              "value": "Pandjima"
+            },
+            {
+              "language": "en",
+              "value": "Panjima"
+            },
+            {
+              "language": "en",
+              "value": "Panjtjima"
+            }
+          ],
+          "sw": [
+            {
+              "language": "sw",
+              "value": "Kibanyjima"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "pnw"
+            }
+          ],
+          "mul": [
+            {
+              "language": "mul",
+              "value": "Banjima"
+            },
+            {
+              "language": "mul",
+              "value": "Banyjima"
+            },
+            {
+              "language": "mul",
+              "value": "Panjima"
+            }
+          ],
+          "en-gb": [
+            {
+              "language": "en-gb",
+              "value": "Banjima"
+            },
+            {
+              "language": "en-gb",
+              "value": "Banyjima"
+            },
+            {
+              "language": "en-gb",
+              "value": "Panjima"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Banjima"
+            },
+            {
+              "language": "nl",
+              "value": "Banyjima"
+            },
+            {
+              "language": "nl",
+              "value": "Panjima"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3913830$9C7B5595-2F85-474C-9EBF-855177F6EB42",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "e867a77647d1ba932f790bf1915a4b3657effc44",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/AU",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Australia",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3913830$1CB97FB1-9AD4-4AAC-9512-91ADC1DD6EC6",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "87fbefd04e1e8d10afd6a4343261a6180c0a20dc",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "fe15175c2a1dcc5919698b433f00bce5d25560ec",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/pnw",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q48797663": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Panyjima people"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Panyjima people"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Banjimavolk"
+          }
+        },
+        "aliases": {
+          "en-gb": [
+            {
+              "language": "en-gb",
+              "value": "Banyjima people"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Banyjima people"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Banyjimavolk"
+            },
+            {
+              "language": "nl",
+              "value": "Panyjimavolk"
+            }
+          ],
+          "mul": [
+            {
+              "language": "mul",
+              "value": "Pandjima"
+            },
+            {
+              "language": "mul",
+              "value": "Banyjima"
+            },
+            {
+              "language": "mul",
+              "value": "Panyjima"
+            },
+            {
+              "language": "mul",
+              "value": "Bandjima"
+            },
+            {
+              "language": "mul",
+              "value": "Panjima"
+            },
+            {
+              "language": "mul",
+              "value": "Banjima"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q48797663$9790D227-EF10-4B32-B5B9-8CFCB9691F10",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q136717483": {
+        "labels": {
+          "mul": {
+            "language": "mul",
+            "value": "Banjima Charitable Trust"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P1448": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P1448",
+                "hash": "3dbd0e530ff92c3d266a82a7a37f7abd691aa308",
+                "datavalue": {
+                  "value": {
+                    "text": "Banjima Charitable Trust",
+                    "language": "en"
+                  },
+                  "type": "monolingualtext"
+                },
+                "datatype": "monolingualtext"
+              },
+              "type": "statement",
+              "id": "Q136717483$D88CED86-1317-429F-BF57-B061D8C4A104",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a791dca68b669d1bcb96e5f51a5d1b52bec38736",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "319d80c43e928b2b2f2afc7384507e99f79be7e5",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 109306571,
+                            "id": "Q109306571"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "aeeab80896cd4abb7e41a8d9a842ebf813716ac2",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2025-11-06T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q136717483$4DA64AA4-B16A-4FAD-A706-2D9BFAA415E1",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a791dca68b669d1bcb96e5f51a5d1b52bec38736",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "319d80c43e928b2b2f2afc7384507e99f79be7e5",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 109306571,
+                            "id": "Q109306571"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "aeeab80896cd4abb7e41a8d9a842ebf813716ac2",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2025-11-06T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P571": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P571",
+                "hash": "4109c7441fa86b7a7c6411c743918bee224e0933",
+                "datavalue": {
+                  "value": {
+                    "time": "+2014-11-06T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 11,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              },
+              "type": "statement",
+              "id": "Q136717483$2FA65416-5B81-4093-862E-7A24E9BF2078",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a791dca68b669d1bcb96e5f51a5d1b52bec38736",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "319d80c43e928b2b2f2afc7384507e99f79be7e5",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 109306571,
+                            "id": "Q109306571"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "aeeab80896cd4abb7e41a8d9a842ebf813716ac2",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2025-11-06T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "5b555715d82fb2edce40e2f5a3854aa5b5ea0f76",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 163740,
+                    "id": "Q163740"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q136717483$21CCE1CA-E6D7-4CD1-876F-957C41A1CB98",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a791dca68b669d1bcb96e5f51a5d1b52bec38736",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "319d80c43e928b2b2f2afc7384507e99f79be7e5",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 109306571,
+                            "id": "Q109306571"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "aeeab80896cd4abb7e41a8d9a842ebf813716ac2",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2025-11-06T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 05.jpg",
+        "pageid": 150411706,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 01.jpg",
+        "pageid": 150411701,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:47Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 11.jpg",
+        "pageid": 150411722,
+        "size": 541,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:49Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 03.jpg",
+        "pageid": 150411700,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:47Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 08.jpg",
+        "pageid": 150411718,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 06.jpg",
+        "pageid": 150411708,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 09.jpg",
+        "pageid": 150411717,
+        "size": 541,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:49Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 10.jpg",
+        "pageid": 150411721,
+        "size": 541,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:49Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 02.jpg",
+        "pageid": 150411702,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:47Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 07.jpg",
+        "pageid": 150411716,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Obituaries of Col. J. C. Drake, and Col. J. F. Smith, and the funeral sermon of Colonel Drake (IA obituariesofcolj00west).pdf",
+        "pageid": 98666619,
+        "size": 993,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-04T13:41:26Z",
+        "query": "Panjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Ten Weeks in Japan (IA dli.granth.89173).pdf",
+        "pageid": 105038730,
+        "size": 953,
+        "wordcount": 14,
+        "snippet": "of the Atlantic and Pacific Oceans by a\nrailway across the Isthmus of <span class=\"searchmatch\">Panjima</span>,— the stream\nof population attracted to new scenes of enterprise in\nthe",
+        "timestamp": "2021-05-08T10:08:43Z",
+        "query": "Panjima flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Logo JAT.jpg",
+        "pageid": 143707650,
+        "size": 371,
+        "wordcount": 143,
+        "snippet": "https://creativecommons.org/licenses/by-sa/3.0CC BY-SA 3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-08T10:18:12Z",
+        "query": "Panjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lepidoptera indica (IA lepidopteraindic02moor).pdf",
+        "pageid": 92255329,
+        "size": 1042,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-21T20:55:56Z",
+        "query": "Panjima standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Weight throw for height 4699.jpg",
+        "pageid": 134841608,
+        "size": 524,
+        "wordcount": 165,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2024-12-24T03:12:33Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Reclamation of nonsprouting greenleaf manzanita brushfields in the Cascade Range (IA CAT92272817).pdf",
+        "pageid": 93536485,
+        "size": 1208,
+        "wordcount": 33,
+        "snippet": "greenleaf manzanita brushfields in the Cascade Range Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.72 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2025-01-18T01:19:17Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:A classification of forest environments in the South Umpqua basin (IA CAT92272849).pdf",
+        "pageid": 91552405,
+        "size": 1228,
+        "wordcount": 39,
+        "snippet": "forest environments in the South Umpqua basin Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.129 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2024-12-11T03:10:03Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Height growth and site index curves for western white pine in the Cascade Range of Washington and Oregon (IA CAT92273078).pdf",
+        "pageid": 92013730,
+        "size": 1284,
+        "wordcount": 39,
+        "snippet": "in the Cascade Range of Washington and Oregon Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.423 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2026-05-10T10:13:30Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Economics and design of a radio-controlled skyline yarding system (IA CAT92272765).pdf",
+        "pageid": 93536243,
+        "size": 1157,
+        "wordcount": 39,
+        "snippet": "of a radio-controlled skyline yarding system Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.25 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2025-12-19T23:59:02Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Effects of forest fertilization with urea on stream water quality Quilcene Ranger District, Washington (IA effectsofforestf241moor).pdf",
+        "pageid": 91572428,
+        "size": 1056,
+        "wordcount": 39,
+        "snippet": "Ranger District, Washington Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.241 Publisher Portland, Or Description Issued Mar. 1975. Bibliography:",
+        "timestamp": "2025-12-21T15:59:10Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:SPATS - a model for prjecting softwood timber inventories in the southern United States (IA CAT92273045).pdf",
+        "pageid": 91899758,
+        "size": 1092,
+        "wordcount": 33,
+        "snippet": "timber inventories in the southern United States Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.385 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2026-07-13T10:27:45Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Elytroderma disease of ponderosa pine in the Pacific Northwest (IA CAT92272713).pdf",
+        "pageid": 93535880,
+        "size": 1093,
+        "wordcount": 39,
+        "snippet": "disease of ponderosa pine in the Pacific Northwest Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.69 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2025-12-30T11:26:28Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:A suggested method for comparing containerized and bare-root seedling performance on forest lands (IA suggestedmethodf222owst).pdf",
+        "pageid": 91618766,
+        "size": 1010,
+        "wordcount": 39,
+        "snippet": "performance on forest lands Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.222 Publisher Portland, Or Description Subjects: Language English",
+        "timestamp": "2024-08-18T07:51:11Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:An introduction to PC-TRIM (IA introductiontopc491mill).pdf",
+        "pageid": 91945378,
+        "size": 1159,
+        "wordcount": 39,
+        "snippet": "An introduction to PC-TRIM Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.491 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2025-01-02T22:30:18Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Survival and growth of planted conifers on the Dead Indian Plateau, east of Ashland, Oregon (IA CAT92273171).pdf",
+        "pageid": 91588767,
+        "size": 1258,
+        "wordcount": 33,
+        "snippet": "Dead Indian Plateau, east of Ashland, Oregon Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.242 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2024-08-21T08:23:53Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:CLIMACS - a computer model of forest stand development for western Oregon and Washington (IA CAT85825979).pdf",
+        "pageid": 91690924,
+        "size": 1390,
+        "wordcount": 56,
+        "snippet": "development for western Oregon and Washington Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.327 Publisher Portland, Or. : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2025-01-02T09:33:19Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Marking methods for improving aerial application of forest pesticides (IA markingmethodsfo262maks).pdf",
+        "pageid": 91590599,
+        "size": 1325,
+        "wordcount": 14,
+        "snippet": "application of forest pesticides Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.262 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2020-10-03T19:47:39Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Estimating the weight of Douglas-fir tree boles and logs with an iterative computer model (IA CAT92273034).pdf",
+        "pageid": 91899715,
+        "size": 1228,
+        "wordcount": 21,
+        "snippet": "boles and logs with an iterative computer model Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.374 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2026-06-03T06:49:13Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1943-08-25, nr. 198.pdf",
+        "pageid": 24465186,
+        "size": 428,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-11-26T09:20:08Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Сибирская жизнь. 1906. №005.pdf",
+        "pageid": 41520420,
+        "size": 562,
+        "wordcount": 7,
+        "snippet": "<span class=\"searchmatch\">Flag</span> of Russia",
+        "timestamp": "2026-08-10T16:38:41Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Сибирская жизнь. 1906. №105.pdf",
+        "pageid": 41520576,
+        "size": 562,
+        "wordcount": 7,
+        "snippet": "<span class=\"searchmatch\">Flag</span> of Russia",
+        "timestamp": "2026-03-16T10:23:11Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Сибирская жизнь. 1898. №049.pdf",
+        "pageid": 42354375,
+        "size": 562,
+        "wordcount": 1,
+        "snippet": "<span class=\"searchmatch\">Flag</span> of Russia",
+        "timestamp": "2020-09-16T20:50:52Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1905-05-01) (IA victoriadailytimes19050501).pdf",
+        "pageid": 99787451,
+        "size": 817,
+        "wordcount": 7,
+        "snippet": "siipp»«rting.\nforts to bring about a settlement of the\nerhlettce manifeetiug their <span class=\"searchmatch\">pnw</span>-mv by strike. The plan for an armistice of\ntrain, due here on Sunday, collided",
+        "timestamp": "2026-11-27T13:13:07Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:The New York Evangelist 1852-07-22- Vol 23 Iss 30 (IA sim evangelist-and-religious-review 1852-07-22 23 30).pdf",
+        "pageid": 98287340,
+        "size": 1661,
+        "wordcount": 15,
+        "snippet": "iqgcDarotion. ia effected.”\nagainst.\nBoinit and th« MiaoionaziM—Arabio Borznon.\n<span class=\"searchmatch\">pnw</span>\nvoiM aeeoMMl to ill tka mtin eatkadnl;\n3. Whether the adoption of the Plan",
+        "timestamp": "2026-07-25T10:58:14Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Career paths II - forest service careers (IA CAT90944506).pdf",
+        "pageid": 92012226,
+        "size": 1061,
+        "wordcount": 39,
+        "snippet": "Service Experience:\n1980-1982\n\nCo-op ed (GS-4/5)\nForest and Range Experiment, <span class=\"searchmatch\">PNW</span>,\nWildlife Bio., Station, La Grande, OR, Station\nWildlife Bio. (GS-7/9). Fremont",
+        "timestamp": "2026-06-29T01:20:09Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Special forest products - biodiversity meets the marketplace (IA CAT10853926).pdf",
+        "pageid": 92177014,
+        "size": 1387,
+        "wordcount": 33,
+        "snippet": "Plant Physiologist and Team Leader\nBiology and Culture of Forest Plants\n\n<span class=\"searchmatch\">PNW</span>\n\nResearch Station\n\nCorvallis,\n\nOR 97331\n\nJane Thomas, Editor\nPublications",
+        "timestamp": "2024-08-17T17:12:00Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Journal of the Society of Arts, Vol. 13, no. 669 (IA jstor-41323783).pdf",
+        "pageid": 103229884,
+        "size": 1485,
+        "wordcount": 21,
+        "snippet": "minations\nfor\n1866\n667\nExhibition\nofWaterColour NfttM.BoulogneSnPWnn.\npa5.\n®&#039; p<span class=\"searchmatch\">Pnw</span>SpW^v.\ninFrance\nWorks\nBailofInstitutions\n: - Glasgow Drawings\ninParis\nProceedings",
+        "timestamp": "2026-12-08T06:24:19Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pilot control project using trichloforn (i.e. trichlorfon) and Bacillus thuringiensis against forest tent caterpillar in southwest Alabama (IA pilotcontrolproj18abra).pdf",
+        "pageid": 91738683,
+        "size": 1517,
+        "wordcount": 33,
+        "snippet": "thuringiensis\n\n1977.\n\nand\n\napplication strategies on western mounRes. Pap. <span class=\"searchmatch\">PNW</span>-203, 12 p.\ntainous terrain.\nUSDA For. Serv., Pacific Northwest For. Exp,",
+        "timestamp": "2026-07-13T17:20:50Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-07-17) (IA victoriadailytimes19000717).pdf",
+        "pageid": 99771102,
+        "size": 818,
+        "wordcount": 1,
+        "snippet": "Reported.Sufe on July 9th- 1 xventy-1 wo\nhe wilt proceed northward.\nThe Mack <span class=\"searchmatch\">flag</span>^J&#039;hief làu Yee, i» m«»rThousand Japanese Soldiers Will Land.\nmg hi* furçvf",
+        "timestamp": "2022-12-30T21:54:13Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Cornell University Library digitization (IA cu31924032614368).pdf",
+        "pageid": 98097429,
+        "size": 1701,
+        "wordcount": 21,
+        "snippet": "1891, with an historic introduction and appendices Publisher Bennington, <span class=\"searchmatch\">Banner</span> Book and Job Printing House Description The metadata below describe the",
+        "timestamp": "2026-08-31T14:16:52Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1896-08-22) (IA victoriadailytimes18960822).pdf",
+        "pageid": 99757529,
+        "size": 820,
+        "wordcount": 7,
+        "snippet": "vitatioti by statearo* n of both iadit leal\n\nof action. If Ihry hor» rrrat <span class=\"searchmatch\">pnw</span>-r\ntW hm- mao ttotra anaibill*\nt»l trl.uw.il\nlanw Ih»y iwp-ma» ran\nti.nnu",
+        "timestamp": "2024-07-29T05:01:06Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Forestry research west (IA CAT80724881008).pdf",
+        "pageid": 91583522,
+        "size": 1001,
+        "wordcount": 39,
+        "snippet": "Range Experiment Station\nPost Office Box 245\nBerkeley, California 94701\n\nFor <span class=\"searchmatch\">PNW</span> publications write:\n\nFor RM publications write:\n\nPacific Northwest Forest",
+        "timestamp": "2026-01-01T17:28:19Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1899-12-01) (IA victoriadailytimes18991201).pdf",
+        "pageid": 99767684,
+        "size": 822,
+        "wordcount": 0,
+        "snippet": "the people t«* fight: the arrival ed loud laugbt««r by reminding hi* hear- <span class=\"searchmatch\">Pnws</span>, which wa# musically ironoredv\nTbe Finest Publication ever pro­\npire ready",
+        "timestamp": "2021-03-07T15:14:17Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Spoken Hebrew = ha-Medaber Ivrit - a manual of Hebrew conversations (IA spokenhebrewhame00pers).pdf",
+        "pageid": 96522763,
+        "size": 893,
+        "wordcount": 0,
+        "snippet": "Don&#039;t miss the\n\ntrain.\n\n100\n\n—\n\n\n—\n\n101\n\n—\n\n\n—\n\n102\n\nThere&#039;s a draught.\n\n,<span class=\"searchmatch\">pnw</span> i^i^n\n\nThe locomotive is whistling.\n\nAll things rush swift\n\n^^^\n\n•^V &#039;FT",
+        "timestamp": "2020-12-18T12:37:38Z",
+        "query": "pnw flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:The dedication of the Bennington Battle Monument.djvu",
+        "pageid": 197536922,
+        "size": 1422,
+        "wordcount": 0,
+        "snippet": "1891, with an historic introduction and appendices Publisher Bennington, <span class=\"searchmatch\">Banner</span> Book and Job Printing House Description The metadata below describe the",
+        "timestamp": "2026-08-15T17:40:10Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Billboard 1910-02-05- Vol 22 Iss 6 (IA sim billboard 1910-02-05 22 6).pdf",
+        "pageid": 98220497,
+        "size": 1380,
+        "wordcount": 0,
+        "snippet": "lU&#039;Xv |M luilar url&gt;*« &lt;1 vhu\nil« vlll«* U\n^^lllr|| will Ih* o|M‘n&lt;*il In <span class=\"searchmatch\">Pnw</span> isi*Tic‘.»\nRlHHit Manh 1. J. Park&#039;T I**i?ki* ll•^H ku«’i*.&#039;«h|«&gt;«|\nliiiii",
+        "timestamp": "2026-07-25T11:02:12Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Posener Zeitung. 1867, (№) 154 (5 Juli) + dod. (IA jbc.bj.uj.edu pl.0151 NDIGCZAS040439 106726553).pdf",
+        "pageid": 200804329,
+        "size": 1132,
+        "wordcount": 21,
+        "snippet": "S3ab Sanbecf ju gepen.\n— Ueber bie ©d)lad)t uon Stóniggrdę fdjreibt bie „s<span class=\"searchmatch\">Pnw</span>..Sorr.‘&#039;: ©et\n3. 3uli war fiir bie preufeifdjen Sruppen nap ben oorpergebenben",
+        "timestamp": "2026-11-29T10:39:54Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:A Hebrew, Latin and English Dictionary, in Two Volumes, Vol. II (IA dli.granth.17217).pdf",
+        "pageid": 103737753,
+        "size": 997,
+        "wordcount": 21,
+        "snippet": "Description Source: Asiatic Society <span class=\"searchmatch\">of</span> Mumbai Pages/Folios: 1318p. Identifier: BK_00050247 Digitization Sponsor: Government <span class=\"searchmatch\">of</span> Maharashtra Original Source: &lt;a",
+        "timestamp": "2025-02-08T20:45:32Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:The wheat situation (IA wheatsituation253unit).pdf",
+        "pageid": 91770066,
+        "size": 1467,
+        "wordcount": 39,
+        "snippet": "bushel.\n\nWhite wheat farmers expanded acreage in the\nPacific Northwest (<span class=\"searchmatch\">PNW</span>). This, plus good moisture\nconditions through the season, will likely result",
+        "timestamp": "2026-07-15T18:53:37Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1909-12-30) (IA victoriadailytimes19091230).pdf",
+        "pageid": 99812385,
+        "size": 822,
+        "wordcount": 7,
+        "snippet": "23rd, 1MW\n----»/;.\nGreeting*.\nThe Uanadhtn\nClu»« of Jloxtoo,\nthrough Its <span class=\"searchmatch\">pnw</span>Ulent, genir«n to extend\nthe hand of goitdfellowiihlp to you. a»\na . lub.",
+        "timestamp": "2026-05-13T04:04:42Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Memories of my youth (microform) - a collection of poems (IA cihm 89809).pdf",
+        "pageid": 99602223,
+        "size": 1061,
+        "wordcount": 21,
+        "snippet": "have m.t «th&gt;«\n^^f. mysrti\nThe amazing success whHh\n,„,\nhwa Wen lieciaeutlT\n<span class=\"searchmatch\">pnW</span>„h thc,e P&quot;-&quot;; ,i„,.\n&quot;^ &#039;\nto\ngiven mo copadence to\n\nLptfrom\n\nobUvion, thongh",
+        "timestamp": "2026-03-27T02:39:09Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wentworth Military Academy Yearbook 1910.djvu",
+        "pageid": 53789251,
+        "size": 806,
+        "wordcount": 7,
+        "snippet": "|poni{io«itiot» Mi lAtltt G^i^^ \n\nSecond Term — Harlmeu* \nOonpoaitigii. \n\nCieeto, <span class=\"searchmatch\">Pnw</span> \n\nFoartKYaar \n\nFirst Tfirm— Mjrtholosy, VlrsQ!!! AeB8i4&gt; \nSecond 7«m&gt;-Keto(sy&gt;",
+        "timestamp": "2025-11-29T13:24:57Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1902-09-10) (IA victoriadailytimes19020910).pdf",
+        "pageid": 99778433,
+        "size": 823,
+        "wordcount": 7,
+        "snippet": "acterizing Prof. Virchow’» scientific\ndiscussion on temperance, but no ac­ <span class=\"searchmatch\">pnw</span>.”\nwork.\nto wipe out the St. James&#039;s church debt\ntion was taken. The Bishops",
+        "timestamp": "2025-11-01T02:33:09Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:The comprehensive history of England - civil and military, religious, intellectual, and social - from the earliest period to the suppression of the Sepoy Revolt (IA bub gb z07TAAAAMAAJ).pdf",
+        "pageid": 100059594,
+        "size": 1066,
+        "wordcount": 21,
+        "snippet": "Archer.\n3t&gt;\niv^Titr ftnwAV Wait. Pr*rwKP.^ TMR Kai.WaV aXT&gt;\nTHE TTNfc\nsr\n<span class=\"searchmatch\">Pnw</span>Ait Witt. nfi&#039;Twtrrv rirr (&#039;rvm* Avn\nForth.\n87\nPart or the Wsll op Severus",
+        "timestamp": "2026-01-25T03:58:51Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1906-06-14) (IA victoriadailytimes19060614).pdf",
+        "pageid": 99791272,
+        "size": 818,
+        "wordcount": 0,
+        "snippet": "responsible ministry would. now. come\ntablishetf In the near future. Applica­ <span class=\"searchmatch\">pnw</span>-nce at our meetings and by assist-,\niirnia:\nMercantile,\nof- Bo*Lm v Aritoft^",
+        "timestamp": "2021-03-07T15:31:51Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:National Anti-Slavery Standard (IA b85cbbfe-7a4f-4625-9f3e-81a6ba60cca2).pdf",
+        "pageid": 98092561,
+        "size": 911,
+        "wordcount": 15,
+        "snippet": "wife,\nP\nlibeny,and ,«&amp;!\nhe battle canDot ]ast‘”\n\nof Aaron M. Powell.\na ,<span class=\"searchmatch\">pnw</span> Speech\nyr D\nsaid: Instead of the third meetwhich is celebrated by many who",
+        "timestamp": "2024-05-07T23:16:19Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:The wheat situation (IA wheatsituation254unit).pdf",
+        "pageid": 91770072,
+        "size": 1406,
+        "wordcount": 39,
+        "snippet": "and a\n\n10-bushel-per-acre\n\nyield\n\nincrease\n\nin\n\nthe\n\nPacific\n\nNorthwest (<span class=\"searchmatch\">PNW</span>) set the stage for a record 1980\nU.S. White wheat crop. Nearly all factors",
+        "timestamp": "2026-08-25T02:00:07Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Calcareous fens in southeast Alaska (IA calcareousfensin536mccl).pdf",
+        "pageid": 92267622,
+        "size": 1473,
+        "wordcount": 39,
+        "snippet": "Research Note\n\nMichael H. McClellan, Terry Brock, and\n\nJames\n\nF. Baichtal\n\n7\n\n<span class=\"searchmatch\">PNW</span>-RN-536\nFebruary 2003\n\nAbstract\n\nCalcareous fens have not been identified",
+        "timestamp": "2024-08-18T12:24:39Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1899-11-17) (IA victoriadailytimes18991117).pdf",
+        "pageid": 99767491,
+        "size": 822,
+        "wordcount": 0,
+        "snippet": "wounded, demonstrntw that Mtalafar of Mines&#039; amounccmcnt of the\ntira Pretoria <span class=\"searchmatch\">pnw</span> far-»R iufoT—tioi.\n&#039; liât Va Fill T»»r Pr«»crlotl»»e«gold\noutimt\nfor\nOctober",
+        "timestamp": "2021-03-07T15:14:17Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wheat outlook & situation (IA wheatoutlooksitu256unit).pdf",
+        "pageid": 91770006,
+        "size": 1435,
+        "wordcount": 39,
+        "snippet": "may be gone. Transportation differentials now\nfavor the Pacific Northwest (<span class=\"searchmatch\">PNW</span>) over the Gulf for\nshipments to Asia. Besides the normal purchases by traditional",
+        "timestamp": "2026-08-14T03:31:32Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Digest (IA CAT11090696023).pdf",
+        "pageid": 93159886,
+        "size": 1116,
+        "wordcount": 33,
+        "snippet": "tm 414 Ihi3a3c tlxit\nt&amp;T&#039; ff i«»tott9&lt;i\n£ft toifttto\nft to 4^ tolly\nAetim <span class=\"searchmatch\">pnw</span> to ^tta l»»\nStot»« fvm to y««MMm tbj t\nifty\n\ntoM»\n\nift»«tofi.\n\ntoto to\ntMiift",
+        "timestamp": "2026-04-26T13:30:06Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:First principles. (IA firstprinciples00spenrich).pdf",
+        "pageid": 95215368,
+        "size": 825,
+        "wordcount": 7,
+        "snippet": "have already\n\nrepublication, with addi-\n\nsame part in the already-published <span class=\"searchmatch\">Pnw</span>-\n\nof Psychology.\nIV. Special Synthesis.\n\nciples\n\n—A\n—\n\nrepublication, with",
+        "timestamp": "2026-07-29T05:46:38Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1921-06-16) (IA victoriadailytimes19210616).pdf",
+        "pageid": 99896029,
+        "size": 818,
+        "wordcount": 1,
+        "snippet": ":•) $\n1 TIN PACIFIC MILK .\n1 pkt CREAM OF OATS\n\nAU for\n\n1.00\n\nAll for\n3 <span class=\"searchmatch\">pnw</span>ATJ. CANS PINEAPPLE.\n1 CAN LIBBY PEACHES ...1\n$1.00\n1 CAN PEANUT BUTTER .",
+        "timestamp": "2022-10-30T12:18:33Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wheat outlook & situation (IA wheatoutlooksitu258unit).pdf",
+        "pageid": 91770011,
+        "size": 1435,
+        "wordcount": 33,
+        "snippet": "developed under ideal conditions, particularly\nin the Pacific Northwest (<span class=\"searchmatch\">PNW</span>). Although production of\nspring-planted White wheat was down over a fourth",
+        "timestamp": "2024-08-24T13:18:46Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1906-03-12) (IA victoriadailytimes19060312).pdf",
+        "pageid": 99790305,
+        "size": 819,
+        "wordcount": 0,
+        "snippet": "that a call sounded from an­ Philadelphia A R^gtiing Coal *\nt»ark purport* <span class=\"searchmatch\">pnw</span>*e«y through all it* &lt;another eoyoFtltuenry up rrr thirty : ion. «rmthrr long",
+        "timestamp": "2021-03-07T15:31:50Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Romance - being the tales of the New York Story Club (IA romancebeingtale5189unse).pdf",
+        "pageid": 197501591,
+        "size": 1025,
+        "wordcount": 21,
+        "snippet": "teNa tele wha lehetatsyy Ne tala seherent\npak a repet Hee ten oe ow SP Lela <span class=\"searchmatch\">pnw</span> tate Dathaihg SartayHar\n\nAde Beihnhe Sy Seeeee se\n\nOe ae he Sate NsTee egthe",
+        "timestamp": "2026-08-26T12:44:53Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Specimens of the job room types, Government printing office. (IA specimensofjobro00unit).pdf",
+        "pageid": 92523411,
+        "size": 878,
+        "wordcount": 0,
+        "snippet": "press ; either the ivriting is illegible, the spelling incorrect, in- the <span class=\"searchmatch\">pnw</span>-tnatinn defeetire.\n\nThe compositor has often\n\nto rend sentences of his copt/",
+        "timestamp": "2021-05-17T14:38:25Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1902-01-07) (IA victoriadailytimes19020107).pdf",
+        "pageid": 99776556,
+        "size": 821,
+        "wordcount": 7,
+        "snippet": "(1902-01-07)   (  ) Title Victoria Daily Times (1902-01-07) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2026-08-15T09:49:17Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Predigten; (IA bub gb Y4guAAAAYAAJ).pdf",
+        "pageid": 98154868,
+        "size": 888,
+        "wordcount": 14,
+        "snippet": "&quot;ämakl unb [tritt gegen 3i^rae( tu ^efibtm.\nipxad)\n\nnis^öi\n\nmr irnj) b^irtr^\n<span class=\"searchmatch\">pnw</span> rp^ jitn\\ yrm\n\nrra oon imi\nns ny mot\nr« jnm» B6m\naro ntt^ V» &#039;n -üot\n&gt;JW3",
+        "timestamp": "2020-12-28T06:38:19Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Outlook and situation report (IA outlooksituation269unit).pdf",
+        "pageid": 91775597,
+        "size": 1317,
+        "wordcount": 39,
+        "snippet": "wheat producing areas, reaching above 60 bushels in the Pacific\nNorthwest (<span class=\"searchmatch\">PNW</span>) for the second consecutive season.\nWinter wheat harvested area will again",
+        "timestamp": "2026-07-20T10:17:49Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:The complete writings of Henry Wadsworth Longfellow (IA completewritings01long).pdf",
+        "pageid": 196748125,
+        "size": 1046,
+        "wordcount": 14,
+        "snippet": "&quot;\n\n.\n\n_\n\n:\n\n:\n7\n\n¥\n\n5\n.\nge f\n7\n\n24\n\n!\n\n:\n\n“4\n\n«\n\n4\n\n:\n\n,\n\né\n\n&gt;\n\n,\n\n‘\n\n&#039;\n\n<span class=\"searchmatch\">PNW</span>\n\nBey\n\nf\n\nF\n\n=A\n\nf\n:\n\n(a)\n\n§\n\nH\n\n¥\n\n;\n\n5\n\nye\nWEYok aes\na\neee\n\nhe\n\n“ss\n\n&quot;\n",
+        "timestamp": "2026-10-03T05:42:27Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:New York Evangelist 1830-05-15- Vol 1 Iss 7 (IA sim evangelist-and-religious-review 1830-05-15 1 7).pdf",
+        "pageid": 98254730,
+        "size": 1627,
+        "wordcount": 21,
+        "snippet": "of his\nfsniily who have now taken up their cross, but we devoutly\nhom and <span class=\"searchmatch\">pnw</span> that he may not be the least in the kingdom\nof heaven. The evidence he gives",
+        "timestamp": "2026-09-04T12:10:28Z",
+        "query": "pnw banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Catalogue of a collection of valuable American together with very choice specimens of English Silver and copper coins (IA catalogueofcolle00coga 2).pdf",
+        "pageid": 99087670,
+        "size": 1093,
+        "wordcount": 21,
+        "snippet": "Catalogue <span class=\"searchmatch\">of</span> a collection <span class=\"searchmatch\">of</span> valuable American together with very choice specimens <span class=\"searchmatch\">of</span> English Silver and copper coins, being comprised almost entirely <span class=\"searchmatch\">of</span> the",
+        "timestamp": "2025-11-18T22:37:09Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Illustrations of one hundred manuscripts in the library of Henry Yates Thompson .. (IA illustrationsofo02thom).pdf",
+        "pageid": 95257989,
+        "size": 1301,
+        "wordcount": 1,
+        "snippet": "Illustrations <span class=\"searchmatch\">of</span> one hundred manuscripts in the library <span class=\"searchmatch\">of</span> Henry Yates Thompson ..   (  ) Author Thompson, Henry Yates, 1838-1928 Title Illustrations <span class=\"searchmatch\">of</span> one hundred",
+        "timestamp": "2023-06-30T11:59:05Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Encyclopædia of heraldry, or General armory of England, Scotland and Ireland comprising a registry of all armorial bearings from the earliest to the present time (IA encyclopdiaofher00burk).pdf",
+        "pageid": 95755103,
+        "size": 1161,
+        "wordcount": 1,
+        "snippet": "the College <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>   (  ) Author Burke, John, 1787-1848 Burke, Bernard, 1814-1892 Title Encyclopædia <span class=\"searchmatch\">of</span> heraldry, or General armory <span class=\"searchmatch\">of</span> England, Scotland",
+        "timestamp": "2026-06-23T11:41:37Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pleasure with profit- consisting of recreations of divers kinds, viz. numerical, geometrical, mechanical, statical, astronomical, horometrical, cryptographical, magnetical, automatical, (IA b30325894).pdf",
+        "pageid": 194864595,
+        "size": 1308,
+        "wordcount": 14,
+        "snippet": "Pleasure with profit: consisting <span class=\"searchmatch\">of</span> recreations <span class=\"searchmatch\">of</span> divers kinds, viz. numerical, geometrical, mechanical, statical, astronomical, horometrical, cryptographical",
+        "timestamp": "2026-06-30T11:10:43Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:(Diaries of Margaret Fitzhugh Browne), 1927-1970 (IA diariesofmargare00brow18).pdf",
+        "pageid": 196783354,
+        "size": 2806,
+        "wordcount": 14,
+        "snippet": "[Diaries <span class=\"searchmatch\">of</span> Margaret Fitzhugh Browne], 1927-1970   (  ) Author Browne, Margaret Fitzhugh, 1884-1972 Title [Diaries <span class=\"searchmatch\">of</span> Margaret Fitzhugh Browne], 1927-1970",
+        "timestamp": "2026-08-04T08:33:49Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Logbook of the Louisiana (Ship) of New Bedford, mastered by John A. Kelley, kept by Franklin Cammett, on voyage from 3 August 1858-5 June 1862 (IA KWM-427-1).pdf",
+        "pageid": 193441398,
+        "size": 1343,
+        "wordcount": 14,
+        "snippet": "Logbook <span class=\"searchmatch\">of</span> the Louisiana (Ship) <span class=\"searchmatch\">of</span> New Bedford, mastered by John A. Kelley, kept by Franklin Cammett, on voyage from 3 August 1858-5 June 1862   (  ) Author",
+        "timestamp": "2026-10-09T15:20:49Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Massachusetts soldiers and sailors of the revolutionary war - a compilation from the archives (IA massachusettssol41mass).pdf",
+        "pageid": 196963487,
+        "size": 1464,
+        "wordcount": 14,
+        "snippet": "soldiers and sailors <span class=\"searchmatch\">of</span> the revolutionary war : a compilation from the archives   (  ) Author Massachusetts. Office <span class=\"searchmatch\">of</span> the Secretary <span class=\"searchmatch\">of</span> State Title Massachusetts",
+        "timestamp": "2026-08-07T12:52:44Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Act for a company tradeing to Affrica, and the Indies. June 26. 1695. (IA actforcompanytra00scot 0).pdf",
+        "pageid": 193484989,
+        "size": 1829,
+        "wordcount": 21,
+        "snippet": "rule border; woodcut <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> England and Wales on title page; head piece; initial Purchase; 06035 Subjects: Company <span class=\"searchmatch\">of</span> Scotland Trading to Africa",
+        "timestamp": "2026-07-04T10:42:55Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-05-22) (IA victoriadailytimes19000522).pdf",
+        "pageid": 99770287,
+        "size": 817,
+        "wordcount": 1,
+        "snippet": "(1900-05-22)   (  ) Title Victoria Daily Times (1900-05-22) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2022-12-30T21:59:14Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Poems on several occasions (IA poemsonseveraloc00wesl).pdf",
+        "pageid": 196083206,
+        "size": 1701,
+        "wordcount": 15,
+        "snippet": "org/download/poemsonseveraloc00wesl/poemsonseveraloc00wesl.pdf IA contributor: Boston Public Library IA digitizing sponsor: Associates <span class=\"searchmatch\">of</span> the Boston Public Library",
+        "timestamp": "2026-07-27T06:21:28Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Paper Trade Journal 1872-05-27- Vol 1 Iss 1 (IA sim paper-trade-journal 1872-05-27 1 1).pdf",
+        "pageid": 98678398,
+        "size": 1320,
+        "wordcount": 21,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-09-02T18:16:52Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-03-01) (IA victoriadailytimes19000301).pdf",
+        "pageid": 99769046,
+        "size": 819,
+        "wordcount": 1,
+        "snippet": "(1900-03-01)   (  ) Title Victoria Daily Times (1900-03-01) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2022-12-30T22:13:26Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bridgeport Chronicle-Union 1881-04-09 (IA cammlsmh 000238).pdf",
+        "pageid": 98402559,
+        "size": 1335,
+        "wordcount": 21,
+        "snippet": "Bridgeport Chronicle-Union newspaper and its predecessors served the town <span class=\"searchmatch\">of</span> Bridgeport, CA from approximately 1880s-1950s. Microfilm provided by the California",
+        "timestamp": "2026-09-05T17:12:17Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1916-06-12) (IA victoriadailytimes19160612).pdf",
+        "pageid": 99858736,
+        "size": 818,
+        "wordcount": 7,
+        "snippet": "(1916-06-12)   (  ) Title Victoria Daily Times (1916-06-12) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2026-05-28T16:05:25Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-07-31) (IA victoriadailytimes19000731).pdf",
+        "pageid": 99771270,
+        "size": 818,
+        "wordcount": 1,
+        "snippet": "(1900-07-31)   (  ) Title Victoria Daily Times (1900-07-31) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2022-12-30T21:49:53Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Saul .. (IA saul00word).pdf",
+        "pageid": 92149940,
+        "size": 691,
+        "wordcount": 0,
+        "snippet": "QS:P577,+1881-00-00T00:00:00Z/9 Current location IA Collections: library_<span class=\"searchmatch\">of</span>_congress; americana Accession number saul00word Authority file  OCLC: 1084544858",
+        "timestamp": "2020-10-29T18:30:37Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monthly scrap book, for July.pdf",
+        "pageid": 91753230,
+        "size": 685,
+        "wordcount": 15,
+        "snippet": "book, for July   (  ) Title Monthly scrap book, for July Description Table <span class=\"searchmatch\">of</span> contents on title page. Dunfermline : Published by John Miller, (1832). Language",
+        "timestamp": "2020-09-13T18:21:14Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1906-03-14) (IA victoriadailytimes19060314).pdf",
+        "pageid": 99790337,
+        "size": 819,
+        "wordcount": 0,
+        "snippet": "(1906-03-14)   (  ) Title Victoria Daily Times (1906-03-14) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2021-03-07T15:31:50Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sediment production and downslope sediment transport from forest roads in granite watersheds (microform) (IA sedimentproducti486ketc).pdf",
+        "pageid": 92562142,
+        "size": 1446,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or standard: work <span class=\"searchmatch\">of</span> the federal government <span class=\"searchmatch\">of</span> the United States determination method or standard: SHA-1",
+        "timestamp": "2024-08-27T05:23:18Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Plant lists and field notes (IA plantlistsfield00ferna).pdf",
+        "pageid": 91516314,
+        "size": 1428,
+        "wordcount": 33,
+        "snippet": "Mark 1.0falsefalse English applies to jurisdiction: United States determination method or standard: work <span class=\"searchmatch\">of</span> the federal government <span class=\"searchmatch\">of</span> the United States",
+        "timestamp": "2024-08-26T21:00:53Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Moravians in Labrador (microform) (IA cihm 38364).pdf",
+        "pageid": 99393099,
+        "size": 1238,
+        "wordcount": 15,
+        "snippet": "icy mountains ...&quot;--Heber.&#039; Filmed from a copy <span class=\"searchmatch\">of</span> the original publication held by the National Library <span class=\"searchmatch\">of</span> Canada 43 Subjects: Bohemian Brethren; Frères",
+        "timestamp": "2023-11-21T21:19:37Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Examiner 1826-04-30- Iss 952 (IA sim examiner-a-weekly-paper-on-politics-literature-music 1826-04-30 952).pdf",
+        "pageid": 98226331,
+        "size": 1757,
+        "wordcount": 15,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-11-05T09:18:05Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-03-03) (IA victoriadailytimes19000303).pdf",
+        "pageid": 99769076,
+        "size": 819,
+        "wordcount": 7,
+        "snippet": "(1900-03-03)   (  ) Title Victoria Daily Times (1900-03-03) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2026-01-12T07:58:02Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:British sea-weeds - drawn from Professor Harvey's \"Phycologia Britannica\" ... (IA britishseaweedsd01gatt 0).pdf",
+        "pageid": 195522526,
+        "size": 1155,
+        "wordcount": 14,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-08-28T03:39:39Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Wake Forest Student (1904-1905) (IA wakeforeststuden24wake).pdf",
+        "pageid": 95707972,
+        "size": 830,
+        "wordcount": 1,
+        "snippet": "1, 1931. Public domain works must be out <span class=\"searchmatch\">of</span> copyright in both the United States and in the source country <span class=\"searchmatch\">of</span> the work in order to be hosted on the Commons",
+        "timestamp": "2022-11-27T20:38:11Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Napanee Express February 17 1925 (IA napanee-express-february-17-1925).pdf",
+        "pageid": 202998437,
+        "size": 1648,
+        "wordcount": 14,
+        "snippet": "org/details/newspaperformatlacma If you have questions or require a different version <span class=\"searchmatch\">of</span> the newspaper, please contact the archivist: https://countymuseum.ca/explore/archives/",
+        "timestamp": "2026-11-09T09:50:26Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Vivarium naturae, or, The naturalist's miscellany, Volume 12 (IA CAT10707725010).pdf",
+        "pageid": 193432930,
+        "size": 1042,
+        "wordcount": 15,
+        "snippet": "org/download/CAT10707725010/CAT10707725010.pdf IA contributor: U.S. Department <span class=\"searchmatch\">of</span> Agriculture, National Agricultural Library Permission (Reusing this file)",
+        "timestamp": "2026-06-06T00:03:48Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sierra Madre News 1915-03-05 (IA csie 000504).pdf",
+        "pageid": 98600934,
+        "size": 1754,
+        "wordcount": 7,
+        "snippet": "Sierra Madre News is the longest, continuous running newspaper in the City <span class=\"searchmatch\">of</span> Sierra Madre. It was published from October 1906 to June 1999. The newspaper",
+        "timestamp": "2025-05-27T08:15:32Z",
+        "query": "pnw coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:VH-PNW (7822410804).jpg",
+        "pageid": 29381310,
+        "size": 758,
+        "wordcount": 164,
+        "snippet": "publication date: 20 August 2012 operator: Flickr described at URL: https://www.flickr.com/photos/awilson154/7822410804/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-16T20:47:53Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree.jpg",
+        "pageid": 155446866,
+        "size": 337,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2024-12-16T10:41:50Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 4.jpg",
+        "pageid": 155447621,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:53Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:VH-PNW Partenavia AP-68TP-600 A-Viator (6486141483).jpg",
+        "pageid": 32400333,
+        "size": 995,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-07T20:01:54Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 5.jpg",
+        "pageid": 155447725,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:56Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 3.jpg",
+        "pageid": 155447235,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:50Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 2.jpg",
+        "pageid": 155447066,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:48Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:GMT039 12 57 Loral OHara pnw-jamaica (53527160941 de237f224c o (1)).jpg",
+        "pageid": 151571559,
+        "size": 488,
+        "wordcount": 71,
+        "snippet": "English GMT039_12_57_Loral OHara_<span class=\"searchmatch\">pnw</span>-jamaica determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction:",
+        "timestamp": "2025-03-08T14:33:55Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:GMT039 12 57 Loral OHara pnw-jamaica (53526259537 0abec8b796 o).jpg",
+        "pageid": 145655480,
+        "size": 421,
+        "wordcount": 65,
+        "snippet": "English GMT039_12_57_Loral OHara_<span class=\"searchmatch\">pnw</span>-jamaica determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction:",
+        "timestamp": "2024-08-14T12:27:52Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:2024 PNW bomb cyclone.jpg",
+        "pageid": 155459418,
+        "size": 508,
+        "wordcount": 72,
+        "snippet": "19, 2024 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States described at URL:",
+        "timestamp": "2024-12-16T10:41:55Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:USFS PNW lab.jpg",
+        "pageid": 6868765,
+        "size": 511,
+        "wordcount": 25,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-05T07:19:00Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:PNW rainfall totals.jpg",
+        "pageid": 113553203,
+        "size": 591,
+        "wordcount": 19,
+        "snippet": "English applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States",
+        "timestamp": "2024-08-17T14:49:46Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pnw Sunset (19156933).jpeg",
+        "pageid": 71289158,
+        "size": 668,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-24T07:46:10Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pnw Beach (19155911).jpeg",
+        "pageid": 71283575,
+        "size": 663,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-19T03:18:14Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Montana Rainbow Rock in PNW Landscape.jpg",
+        "pageid": 173575567,
+        "size": 379,
+        "wordcount": 51,
+        "snippet": "author name string: Francee88 Wikimedia username: Francee88 URL: https://commons.wikimedia.org/wiki/User:Francee88 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-30T23:25:47Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Richter synth, PNW SynthFest 2013.jpg",
+        "pageid": 25914728,
+        "size": 564,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-09T16:05:18Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:P1936 Logging in the PNW, WA (22767650331).jpg",
+        "pageid": 72694549,
+        "size": 1095,
+        "wordcount": 59,
+        "snippet": "com/people/forestservicenw/ publication date: 3 November 2015 determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described at URL: https://www.flickr.com/photos/forestservicenw/22767650331/",
+        "timestamp": "2025-06-07T19:45:55Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Avies BN-2T ES-PNW.jpg",
+        "pageid": 6943463,
+        "size": 768,
+        "wordcount": 140,
+        "snippet": "BN-2T Islander Pärnus maandumas. Autor Paavo Pihelgas, 2008-12-29. Kasutamine ainult viitega autorile. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-10-06T09:22:31Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Dec 2007 PNW rainfall.jpg",
+        "pageid": 3721320,
+        "size": 1321,
+        "wordcount": 92,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-14T12:57:37Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:PNW (Unsplash).jpg",
+        "pageid": 61826316,
+        "size": 1074,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-20T12:44:21Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:DisabilityAdvocate-PNW-001 (51924782849).jpg",
+        "pageid": 185440469,
+        "size": 969,
+        "wordcount": 68,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-03-03T20:24:17Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:95-PNW-034-DSC00033 - DPLA - beb12c4618292631c29e948e02445fa0.JPG",
+        "pageid": 96644844,
+        "size": 1038,
+        "wordcount": 513,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-01-30T12:47:48Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:95-PNW-034-DSC00041 - DPLA - b7e170b44b22c1f49e5cbe056a8bf3c2.JPG",
+        "pageid": 96484215,
+        "size": 982,
+        "wordcount": 515,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-02-03T15:07:02Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Free table, PNW SynthFest 2013.jpg",
+        "pageid": 25914377,
+        "size": 636,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-13T15:30:32Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:95-PNW-037-011 - DPLA - 6e21e0d48292d8c89e09bc830218d9a6.jpg",
+        "pageid": 96647656,
+        "size": 982,
+        "wordcount": 517,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-02-03T15:07:05Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:95-PNW-039-0148 - DPLA - 6da4bacd632a720a3933e736d837715e.JPG",
+        "pageid": 96638806,
+        "size": 1014,
+        "wordcount": 513,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-01-30T12:48:13Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:95-PNW-040-0042 - DPLA - ff96c5180be822b4b7ae67a485efed61.JPG",
+        "pageid": 96331560,
+        "size": 903,
+        "wordcount": 517,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-01-30T12:48:16Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:ARP 2600, PNW SynthFest 2013.jpg",
+        "pageid": 25914508,
+        "size": 606,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-07T18:36:28Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:PSM Syntar Case, PNW SynthFest 2013.jpg",
+        "pageid": 25914500,
+        "size": 636,
+        "wordcount": 50,
+        "snippet": "string: Daniel Spils described at URL: https://www.flickr.com/photos/danielspils/8565326521/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-17T18:57:20Z",
+        "query": "pnw standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:95-PNW-039-0123 - DPLA - 1c086131a7401aabc51fdd8a85db81f6.JPG",
+        "pageid": 96366708,
+        "size": 1044,
+        "wordcount": 513,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-02-03T15:07:08Z",
+        "query": "pnw standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Panyjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panytyima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panyjima language",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Bandjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Banjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Banyjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Paanjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Pandjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panjtjima",
+        "language": "en",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "panytyima",
+        "language": "fr",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "pnw",
+        "language": "tr",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panyjima",
+        "language": "nl",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Banjima",
+        "language": "nl",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Banyjima",
+        "language": "nl",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panjima",
+        "language": "nl",
+        "entity": "Q3913830",
+        "source": "https://www.wikidata.org/wiki/Q3913830",
+        "status": "candidate"
+      },
+      {
+        "text": "Panyjima people",
+        "language": "en",
+        "entity": "Q48797663",
+        "source": "https://www.wikidata.org/wiki/Q48797663",
+        "status": "candidate"
+      },
+      {
+        "text": "Banyjima people",
+        "language": "en",
+        "entity": "Q48797663",
+        "source": "https://www.wikidata.org/wiki/Q48797663",
+        "status": "candidate"
+      },
+      {
+        "text": "Banjimavolk",
+        "language": "nl",
+        "entity": "Q48797663",
+        "source": "https://www.wikidata.org/wiki/Q48797663",
+        "status": "candidate"
+      },
+      {
+        "text": "Banyjimavolk",
+        "language": "nl",
+        "entity": "Q48797663",
+        "source": "https://www.wikidata.org/wiki/Q48797663",
+        "status": "candidate"
+      },
+      {
+        "text": "Panyjimavolk",
+        "language": "nl",
+        "entity": "Q48797663",
+        "source": "https://www.wikidata.org/wiki/Q48797663",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Panyjima",
+      "en|Panytyima",
+      "en|Panyjima language",
+      "en|Bandjima",
+      "en|Banjima",
+      "en|Banyjima",
+      "en|Paanjima",
+      "en|Pandjima",
+      "en|Panjima",
+      "en|Panjtjima",
+      "fr|panytyima",
+      "tr|pnw",
+      "nl|Panyjima",
+      "nl|Banjima",
+      "nl|Banyjima",
+      "nl|Panjima",
+      "en|Panyjima people",
+      "en|Banyjima people",
+      "nl|Banjimavolk",
+      "nl|Banyjimavolk",
+      "nl|Panyjimavolk"
+    ],
+    "commons_queries_done": [
+      "Banjima flag",
+      "Banjima banner",
+      "Banjima coat of arms",
+      "Banjima standard",
+      "Panyjima flag",
+      "Panyjima banner",
+      "Panyjima coat of arms",
+      "Panyjima standard",
+      "Panytyima flag",
+      "Panytyima banner",
+      "Panytyima coat of arms",
+      "Panytyima standard",
+      "Panyjima language flag",
+      "Panyjima language banner",
+      "Panyjima language coat of arms",
+      "Panyjima language standard",
+      "Bandjima flag",
+      "Bandjima banner",
+      "Bandjima coat of arms",
+      "Bandjima standard",
+      "Banyjima flag",
+      "Banyjima banner",
+      "Banyjima coat of arms",
+      "Banyjima standard",
+      "Paanjima flag",
+      "Paanjima banner",
+      "Paanjima coat of arms",
+      "Paanjima standard",
+      "Pandjima flag",
+      "Pandjima banner",
+      "Pandjima coat of arms",
+      "Pandjima standard",
+      "Panjima flag",
+      "Panjima banner",
+      "Panjima coat of arms",
+      "Panjima standard",
+      "Panjtjima flag",
+      "Panjtjima banner",
+      "Panjtjima coat of arms",
+      "Panjtjima standard",
+      "panytyima flag",
+      "panytyima banner",
+      "panytyima coat of arms",
+      "panytyima standard",
+      "pnw flag",
+      "pnw banner",
+      "pnw coat of arms",
+      "pnw standard",
+      "Panyjima people flag",
+      "Panyjima people banner",
+      "Panyjima people coat of arms",
+      "Panyjima people standard",
+      "Banyjima people flag",
+      "Banyjima people banner",
+      "Banyjima people coat of arms",
+      "Banyjima people standard",
+      "Banjimavolk flag",
+      "Banjimavolk banner",
+      "Banjimavolk coat of arms",
+      "Banjimavolk standard",
+      "Banyjimavolk flag",
+      "Banyjimavolk banner",
+      "Banyjimavolk coat of arms",
+      "Banyjimavolk standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panyjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panytyima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panyjima language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Bandjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banyjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Paanjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Pandjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panjtjima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "panytyima",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "pnw",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panyjima people",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banyjima people",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banjimavolk",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banyjimavolk",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panyjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panytyima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panyjima language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Bandjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banyjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Paanjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Pandjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panjtjima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "panytyima",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "pnw",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Panyjima people",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banyjima people",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banjimavolk",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Banyjimavolk",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 05.jpg",
+        "pageid": 150411706,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 01.jpg",
+        "pageid": 150411701,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:47Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 11.jpg",
+        "pageid": 150411722,
+        "size": 541,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:49Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 03.jpg",
+        "pageid": 150411700,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:47Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 08.jpg",
+        "pageid": 150411718,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 06.jpg",
+        "pageid": 150411708,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 09.jpg",
+        "pageid": 150411717,
+        "size": 541,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:49Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 10.jpg",
+        "pageid": 150411721,
+        "size": 541,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:49Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 02.jpg",
+        "pageid": 150411702,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:47Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Yarning circle in the Pilbara, Western Australia, January 2024 07.jpg",
+        "pageid": 150411716,
+        "size": 542,
+        "wordcount": 165,
+        "snippet": "name string: Calistemon Wikimedia username: Calistemon URL: https://commons.wikimedia.org/wiki/User:Calistemon determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-08T20:55:48Z",
+        "query": "Banjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Obituaries of Col. J. C. Drake, and Col. J. F. Smith, and the funeral sermon of Colonel Drake (IA obituariesofcolj00west).pdf",
+        "pageid": 98666619,
+        "size": 993,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-04T13:41:26Z",
+        "query": "Panjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Ten Weeks in Japan (IA dli.granth.89173).pdf",
+        "pageid": 105038730,
+        "size": 953,
+        "wordcount": 14,
+        "snippet": "of the Atlantic and Pacific Oceans by a\nrailway across the Isthmus of <span class=\"searchmatch\">Panjima</span>,— the stream\nof population attracted to new scenes of enterprise in\nthe",
+        "timestamp": "2021-05-08T10:08:43Z",
+        "query": "Panjima flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Logo JAT.jpg",
+        "pageid": 143707650,
+        "size": 371,
+        "wordcount": 143,
+        "snippet": "https://creativecommons.org/licenses/by-sa/3.0CC BY-SA 3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-08T10:18:12Z",
+        "query": "Panjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lepidoptera indica (IA lepidopteraindic02moor).pdf",
+        "pageid": 92255329,
+        "size": 1042,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-21T20:55:56Z",
+        "query": "Panjima standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Weight throw for height 4699.jpg",
+        "pageid": 134841608,
+        "size": 524,
+        "wordcount": 165,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2024-12-24T03:12:33Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Reclamation of nonsprouting greenleaf manzanita brushfields in the Cascade Range (IA CAT92272817).pdf",
+        "pageid": 93536485,
+        "size": 1208,
+        "wordcount": 33,
+        "snippet": "greenleaf manzanita brushfields in the Cascade Range Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.72 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2025-01-18T01:19:17Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A classification of forest environments in the South Umpqua basin (IA CAT92272849).pdf",
+        "pageid": 91552405,
+        "size": 1228,
+        "wordcount": 39,
+        "snippet": "forest environments in the South Umpqua basin Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.129 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2024-12-11T03:10:03Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Height growth and site index curves for western white pine in the Cascade Range of Washington and Oregon (IA CAT92273078).pdf",
+        "pageid": 92013730,
+        "size": 1284,
+        "wordcount": 39,
+        "snippet": "in the Cascade Range of Washington and Oregon Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.423 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2026-05-10T10:13:30Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Economics and design of a radio-controlled skyline yarding system (IA CAT92272765).pdf",
+        "pageid": 93536243,
+        "size": 1157,
+        "wordcount": 39,
+        "snippet": "of a radio-controlled skyline yarding system Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.25 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2025-12-19T23:59:02Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Effects of forest fertilization with urea on stream water quality Quilcene Ranger District, Washington (IA effectsofforestf241moor).pdf",
+        "pageid": 91572428,
+        "size": 1056,
+        "wordcount": 39,
+        "snippet": "Ranger District, Washington Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.241 Publisher Portland, Or Description Issued Mar. 1975. Bibliography:",
+        "timestamp": "2025-12-21T15:59:10Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:SPATS - a model for prjecting softwood timber inventories in the southern United States (IA CAT92273045).pdf",
+        "pageid": 91899758,
+        "size": 1092,
+        "wordcount": 33,
+        "snippet": "timber inventories in the southern United States Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.385 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2026-07-13T10:27:45Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Elytroderma disease of ponderosa pine in the Pacific Northwest (IA CAT92272713).pdf",
+        "pageid": 93535880,
+        "size": 1093,
+        "wordcount": 39,
+        "snippet": "disease of ponderosa pine in the Pacific Northwest Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.69 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2025-12-30T11:26:28Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A suggested method for comparing containerized and bare-root seedling performance on forest lands (IA suggestedmethodf222owst).pdf",
+        "pageid": 91618766,
+        "size": 1010,
+        "wordcount": 39,
+        "snippet": "performance on forest lands Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.222 Publisher Portland, Or Description Subjects: Language English",
+        "timestamp": "2024-08-18T07:51:11Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:An introduction to PC-TRIM (IA introductiontopc491mill).pdf",
+        "pageid": 91945378,
+        "size": 1159,
+        "wordcount": 39,
+        "snippet": "An introduction to PC-TRIM Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.491 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2025-01-02T22:30:18Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Survival and growth of planted conifers on the Dead Indian Plateau, east of Ashland, Oregon (IA CAT92273171).pdf",
+        "pageid": 91588767,
+        "size": 1258,
+        "wordcount": 33,
+        "snippet": "Dead Indian Plateau, east of Ashland, Oregon Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.242 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2024-08-21T08:23:53Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:CLIMACS - a computer model of forest stand development for western Oregon and Washington (IA CAT85825979).pdf",
+        "pageid": 91690924,
+        "size": 1390,
+        "wordcount": 56,
+        "snippet": "development for western Oregon and Washington Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.327 Publisher Portland, Or. : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2025-01-02T09:33:19Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Marking methods for improving aerial application of forest pesticides (IA markingmethodsfo262maks).pdf",
+        "pageid": 91590599,
+        "size": 1325,
+        "wordcount": 14,
+        "snippet": "application of forest pesticides Series title US Forest Service research note <span class=\"searchmatch\">PNW</span> Volume no.262 Publisher Portland, Or. : Pacific Northwest Forest and Range",
+        "timestamp": "2020-10-03T19:47:39Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Estimating the weight of Douglas-fir tree boles and logs with an iterative computer model (IA CAT92273034).pdf",
+        "pageid": 91899715,
+        "size": 1228,
+        "wordcount": 21,
+        "snippet": "boles and logs with an iterative computer model Series title Research paper <span class=\"searchmatch\">PNW</span> Volume no.374 Publisher [Portland, Or.] : U.S. Dept. of Agriculture, Forest",
+        "timestamp": "2026-06-03T06:49:13Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1943-08-25, nr. 198.pdf",
+        "pageid": 24465186,
+        "size": 428,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-11-26T09:20:08Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Сибирская жизнь. 1906. №005.pdf",
+        "pageid": 41520420,
+        "size": 562,
+        "wordcount": 7,
+        "snippet": "<span class=\"searchmatch\">Flag</span> of Russia",
+        "timestamp": "2026-08-10T16:38:41Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Сибирская жизнь. 1906. №105.pdf",
+        "pageid": 41520576,
+        "size": 562,
+        "wordcount": 7,
+        "snippet": "<span class=\"searchmatch\">Flag</span> of Russia",
+        "timestamp": "2026-03-16T10:23:11Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Сибирская жизнь. 1898. №049.pdf",
+        "pageid": 42354375,
+        "size": 562,
+        "wordcount": 1,
+        "snippet": "<span class=\"searchmatch\">Flag</span> of Russia",
+        "timestamp": "2020-09-16T20:50:52Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1905-05-01) (IA victoriadailytimes19050501).pdf",
+        "pageid": 99787451,
+        "size": 817,
+        "wordcount": 7,
+        "snippet": "siipp»«rting.\nforts to bring about a settlement of the\nerhlettce manifeetiug their <span class=\"searchmatch\">pnw</span>-mv by strike. The plan for an armistice of\ntrain, due here on Sunday, collided",
+        "timestamp": "2026-11-27T13:13:07Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The New York Evangelist 1852-07-22- Vol 23 Iss 30 (IA sim evangelist-and-religious-review 1852-07-22 23 30).pdf",
+        "pageid": 98287340,
+        "size": 1661,
+        "wordcount": 15,
+        "snippet": "iqgcDarotion. ia effected.”\nagainst.\nBoinit and th« MiaoionaziM—Arabio Borznon.\n<span class=\"searchmatch\">pnw</span>\nvoiM aeeoMMl to ill tka mtin eatkadnl;\n3. Whether the adoption of the Plan",
+        "timestamp": "2026-07-25T10:58:14Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Career paths II - forest service careers (IA CAT90944506).pdf",
+        "pageid": 92012226,
+        "size": 1061,
+        "wordcount": 39,
+        "snippet": "Service Experience:\n1980-1982\n\nCo-op ed (GS-4/5)\nForest and Range Experiment, <span class=\"searchmatch\">PNW</span>,\nWildlife Bio., Station, La Grande, OR, Station\nWildlife Bio. (GS-7/9). Fremont",
+        "timestamp": "2026-06-29T01:20:09Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Special forest products - biodiversity meets the marketplace (IA CAT10853926).pdf",
+        "pageid": 92177014,
+        "size": 1387,
+        "wordcount": 33,
+        "snippet": "Plant Physiologist and Team Leader\nBiology and Culture of Forest Plants\n\n<span class=\"searchmatch\">PNW</span>\n\nResearch Station\n\nCorvallis,\n\nOR 97331\n\nJane Thomas, Editor\nPublications",
+        "timestamp": "2024-08-17T17:12:00Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Journal of the Society of Arts, Vol. 13, no. 669 (IA jstor-41323783).pdf",
+        "pageid": 103229884,
+        "size": 1485,
+        "wordcount": 21,
+        "snippet": "minations\nfor\n1866\n667\nExhibition\nofWaterColour NfttM.BoulogneSnPWnn.\npa5.\n®&#039; p<span class=\"searchmatch\">Pnw</span>SpW^v.\ninFrance\nWorks\nBailofInstitutions\n: - Glasgow Drawings\ninParis\nProceedings",
+        "timestamp": "2026-12-08T06:24:19Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pilot control project using trichloforn (i.e. trichlorfon) and Bacillus thuringiensis against forest tent caterpillar in southwest Alabama (IA pilotcontrolproj18abra).pdf",
+        "pageid": 91738683,
+        "size": 1517,
+        "wordcount": 33,
+        "snippet": "thuringiensis\n\n1977.\n\nand\n\napplication strategies on western mounRes. Pap. <span class=\"searchmatch\">PNW</span>-203, 12 p.\ntainous terrain.\nUSDA For. Serv., Pacific Northwest For. Exp,",
+        "timestamp": "2026-07-13T17:20:50Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-07-17) (IA victoriadailytimes19000717).pdf",
+        "pageid": 99771102,
+        "size": 818,
+        "wordcount": 1,
+        "snippet": "Reported.Sufe on July 9th- 1 xventy-1 wo\nhe wilt proceed northward.\nThe Mack <span class=\"searchmatch\">flag</span>^J&#039;hief làu Yee, i» m«»rThousand Japanese Soldiers Will Land.\nmg hi* furçvf",
+        "timestamp": "2022-12-30T21:54:13Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Cornell University Library digitization (IA cu31924032614368).pdf",
+        "pageid": 98097429,
+        "size": 1701,
+        "wordcount": 21,
+        "snippet": "1891, with an historic introduction and appendices Publisher Bennington, <span class=\"searchmatch\">Banner</span> Book and Job Printing House Description The metadata below describe the",
+        "timestamp": "2026-08-31T14:16:52Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1896-08-22) (IA victoriadailytimes18960822).pdf",
+        "pageid": 99757529,
+        "size": 820,
+        "wordcount": 7,
+        "snippet": "vitatioti by statearo* n of both iadit leal\n\nof action. If Ihry hor» rrrat <span class=\"searchmatch\">pnw</span>-r\ntW hm- mao ttotra anaibill*\nt»l trl.uw.il\nlanw Ih»y iwp-ma» ran\nti.nnu",
+        "timestamp": "2024-07-29T05:01:06Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Forestry research west (IA CAT80724881008).pdf",
+        "pageid": 91583522,
+        "size": 1001,
+        "wordcount": 39,
+        "snippet": "Range Experiment Station\nPost Office Box 245\nBerkeley, California 94701\n\nFor <span class=\"searchmatch\">PNW</span> publications write:\n\nFor RM publications write:\n\nPacific Northwest Forest",
+        "timestamp": "2026-01-01T17:28:19Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1899-12-01) (IA victoriadailytimes18991201).pdf",
+        "pageid": 99767684,
+        "size": 822,
+        "wordcount": 0,
+        "snippet": "the people t«* fight: the arrival ed loud laugbt««r by reminding hi* hear- <span class=\"searchmatch\">Pnws</span>, which wa# musically ironoredv\nTbe Finest Publication ever pro­\npire ready",
+        "timestamp": "2021-03-07T15:14:17Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Spoken Hebrew = ha-Medaber Ivrit - a manual of Hebrew conversations (IA spokenhebrewhame00pers).pdf",
+        "pageid": 96522763,
+        "size": 893,
+        "wordcount": 0,
+        "snippet": "Don&#039;t miss the\n\ntrain.\n\n100\n\n—\n\n\n—\n\n101\n\n—\n\n\n—\n\n102\n\nThere&#039;s a draught.\n\n,<span class=\"searchmatch\">pnw</span> i^i^n\n\nThe locomotive is whistling.\n\nAll things rush swift\n\n^^^\n\n•^V &#039;FT",
+        "timestamp": "2020-12-18T12:37:38Z",
+        "query": "pnw flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The dedication of the Bennington Battle Monument.djvu",
+        "pageid": 197536922,
+        "size": 1422,
+        "wordcount": 0,
+        "snippet": "1891, with an historic introduction and appendices Publisher Bennington, <span class=\"searchmatch\">Banner</span> Book and Job Printing House Description The metadata below describe the",
+        "timestamp": "2026-08-15T17:40:10Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Billboard 1910-02-05- Vol 22 Iss 6 (IA sim billboard 1910-02-05 22 6).pdf",
+        "pageid": 98220497,
+        "size": 1380,
+        "wordcount": 0,
+        "snippet": "lU&#039;Xv |M luilar url&gt;*« &lt;1 vhu\nil« vlll«* U\n^^lllr|| will Ih* o|M‘n&lt;*il In <span class=\"searchmatch\">Pnw</span> isi*Tic‘.»\nRlHHit Manh 1. J. Park&#039;T I**i?ki* ll•^H ku«’i*.&#039;«h|«&gt;«|\nliiiii",
+        "timestamp": "2026-07-25T11:02:12Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Posener Zeitung. 1867, (№) 154 (5 Juli) + dod. (IA jbc.bj.uj.edu pl.0151 NDIGCZAS040439 106726553).pdf",
+        "pageid": 200804329,
+        "size": 1132,
+        "wordcount": 21,
+        "snippet": "S3ab Sanbecf ju gepen.\n— Ueber bie ©d)lad)t uon Stóniggrdę fdjreibt bie „s<span class=\"searchmatch\">Pnw</span>..Sorr.‘&#039;: ©et\n3. 3uli war fiir bie preufeifdjen Sruppen nap ben oorpergebenben",
+        "timestamp": "2026-11-29T10:39:54Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A Hebrew, Latin and English Dictionary, in Two Volumes, Vol. II (IA dli.granth.17217).pdf",
+        "pageid": 103737753,
+        "size": 997,
+        "wordcount": 21,
+        "snippet": "Description Source: Asiatic Society <span class=\"searchmatch\">of</span> Mumbai Pages/Folios: 1318p. Identifier: BK_00050247 Digitization Sponsor: Government <span class=\"searchmatch\">of</span> Maharashtra Original Source: &lt;a",
+        "timestamp": "2025-02-08T20:45:32Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The wheat situation (IA wheatsituation253unit).pdf",
+        "pageid": 91770066,
+        "size": 1467,
+        "wordcount": 39,
+        "snippet": "bushel.\n\nWhite wheat farmers expanded acreage in the\nPacific Northwest (<span class=\"searchmatch\">PNW</span>). This, plus good moisture\nconditions through the season, will likely result",
+        "timestamp": "2026-07-15T18:53:37Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1909-12-30) (IA victoriadailytimes19091230).pdf",
+        "pageid": 99812385,
+        "size": 822,
+        "wordcount": 7,
+        "snippet": "23rd, 1MW\n----»/;.\nGreeting*.\nThe Uanadhtn\nClu»« of Jloxtoo,\nthrough Its <span class=\"searchmatch\">pnw</span>Ulent, genir«n to extend\nthe hand of goitdfellowiihlp to you. a»\na . lub.",
+        "timestamp": "2026-05-13T04:04:42Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Memories of my youth (microform) - a collection of poems (IA cihm 89809).pdf",
+        "pageid": 99602223,
+        "size": 1061,
+        "wordcount": 21,
+        "snippet": "have m.t «th&gt;«\n^^f. mysrti\nThe amazing success whHh\n,„,\nhwa Wen lieciaeutlT\n<span class=\"searchmatch\">pnW</span>„h thc,e P&quot;-&quot;; ,i„,.\n&quot;^ &#039;\nto\ngiven mo copadence to\n\nLptfrom\n\nobUvion, thongh",
+        "timestamp": "2026-03-27T02:39:09Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wentworth Military Academy Yearbook 1910.djvu",
+        "pageid": 53789251,
+        "size": 806,
+        "wordcount": 7,
+        "snippet": "|poni{io«itiot» Mi lAtltt G^i^^ \n\nSecond Term — Harlmeu* \nOonpoaitigii. \n\nCieeto, <span class=\"searchmatch\">Pnw</span> \n\nFoartKYaar \n\nFirst Tfirm— Mjrtholosy, VlrsQ!!! AeB8i4&gt; \nSecond 7«m&gt;-Keto(sy&gt;",
+        "timestamp": "2025-11-29T13:24:57Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1902-09-10) (IA victoriadailytimes19020910).pdf",
+        "pageid": 99778433,
+        "size": 823,
+        "wordcount": 7,
+        "snippet": "acterizing Prof. Virchow’» scientific\ndiscussion on temperance, but no ac­ <span class=\"searchmatch\">pnw</span>.”\nwork.\nto wipe out the St. James&#039;s church debt\ntion was taken. The Bishops",
+        "timestamp": "2025-11-01T02:33:09Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The comprehensive history of England - civil and military, religious, intellectual, and social - from the earliest period to the suppression of the Sepoy Revolt (IA bub gb z07TAAAAMAAJ).pdf",
+        "pageid": 100059594,
+        "size": 1066,
+        "wordcount": 21,
+        "snippet": "Archer.\n3t&gt;\niv^Titr ftnwAV Wait. Pr*rwKP.^ TMR Kai.WaV aXT&gt;\nTHE TTNfc\nsr\n<span class=\"searchmatch\">Pnw</span>Ait Witt. nfi&#039;Twtrrv rirr (&#039;rvm* Avn\nForth.\n87\nPart or the Wsll op Severus",
+        "timestamp": "2026-01-25T03:58:51Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1906-06-14) (IA victoriadailytimes19060614).pdf",
+        "pageid": 99791272,
+        "size": 818,
+        "wordcount": 0,
+        "snippet": "responsible ministry would. now. come\ntablishetf In the near future. Applica­ <span class=\"searchmatch\">pnw</span>-nce at our meetings and by assist-,\niirnia:\nMercantile,\nof- Bo*Lm v Aritoft^",
+        "timestamp": "2021-03-07T15:31:51Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:National Anti-Slavery Standard (IA b85cbbfe-7a4f-4625-9f3e-81a6ba60cca2).pdf",
+        "pageid": 98092561,
+        "size": 911,
+        "wordcount": 15,
+        "snippet": "wife,\nP\nlibeny,and ,«&amp;!\nhe battle canDot ]ast‘”\n\nof Aaron M. Powell.\na ,<span class=\"searchmatch\">pnw</span> Speech\nyr D\nsaid: Instead of the third meetwhich is celebrated by many who",
+        "timestamp": "2024-05-07T23:16:19Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The wheat situation (IA wheatsituation254unit).pdf",
+        "pageid": 91770072,
+        "size": 1406,
+        "wordcount": 39,
+        "snippet": "and a\n\n10-bushel-per-acre\n\nyield\n\nincrease\n\nin\n\nthe\n\nPacific\n\nNorthwest (<span class=\"searchmatch\">PNW</span>) set the stage for a record 1980\nU.S. White wheat crop. Nearly all factors",
+        "timestamp": "2026-08-25T02:00:07Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Calcareous fens in southeast Alaska (IA calcareousfensin536mccl).pdf",
+        "pageid": 92267622,
+        "size": 1473,
+        "wordcount": 39,
+        "snippet": "Research Note\n\nMichael H. McClellan, Terry Brock, and\n\nJames\n\nF. Baichtal\n\n7\n\n<span class=\"searchmatch\">PNW</span>-RN-536\nFebruary 2003\n\nAbstract\n\nCalcareous fens have not been identified",
+        "timestamp": "2024-08-18T12:24:39Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1899-11-17) (IA victoriadailytimes18991117).pdf",
+        "pageid": 99767491,
+        "size": 822,
+        "wordcount": 0,
+        "snippet": "wounded, demonstrntw that Mtalafar of Mines&#039; amounccmcnt of the\ntira Pretoria <span class=\"searchmatch\">pnw</span> far-»R iufoT—tioi.\n&#039; liât Va Fill T»»r Pr«»crlotl»»e«gold\noutimt\nfor\nOctober",
+        "timestamp": "2021-03-07T15:14:17Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wheat outlook & situation (IA wheatoutlooksitu256unit).pdf",
+        "pageid": 91770006,
+        "size": 1435,
+        "wordcount": 39,
+        "snippet": "may be gone. Transportation differentials now\nfavor the Pacific Northwest (<span class=\"searchmatch\">PNW</span>) over the Gulf for\nshipments to Asia. Besides the normal purchases by traditional",
+        "timestamp": "2026-08-14T03:31:32Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Digest (IA CAT11090696023).pdf",
+        "pageid": 93159886,
+        "size": 1116,
+        "wordcount": 33,
+        "snippet": "tm 414 Ihi3a3c tlxit\nt&amp;T&#039; ff i«»tott9&lt;i\n£ft toifttto\nft to 4^ tolly\nAetim <span class=\"searchmatch\">pnw</span> to ^tta l»»\nStot»« fvm to y««MMm tbj t\nifty\n\ntoM»\n\nift»«tofi.\n\ntoto to\ntMiift",
+        "timestamp": "2026-04-26T13:30:06Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:First principles. (IA firstprinciples00spenrich).pdf",
+        "pageid": 95215368,
+        "size": 825,
+        "wordcount": 7,
+        "snippet": "have already\n\nrepublication, with addi-\n\nsame part in the already-published <span class=\"searchmatch\">Pnw</span>-\n\nof Psychology.\nIV. Special Synthesis.\n\nciples\n\n—A\n—\n\nrepublication, with",
+        "timestamp": "2026-07-29T05:46:38Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1921-06-16) (IA victoriadailytimes19210616).pdf",
+        "pageid": 99896029,
+        "size": 818,
+        "wordcount": 1,
+        "snippet": ":•) $\n1 TIN PACIFIC MILK .\n1 pkt CREAM OF OATS\n\nAU for\n\n1.00\n\nAll for\n3 <span class=\"searchmatch\">pnw</span>ATJ. CANS PINEAPPLE.\n1 CAN LIBBY PEACHES ...1\n$1.00\n1 CAN PEANUT BUTTER .",
+        "timestamp": "2022-10-30T12:18:33Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wheat outlook & situation (IA wheatoutlooksitu258unit).pdf",
+        "pageid": 91770011,
+        "size": 1435,
+        "wordcount": 33,
+        "snippet": "developed under ideal conditions, particularly\nin the Pacific Northwest (<span class=\"searchmatch\">PNW</span>). Although production of\nspring-planted White wheat was down over a fourth",
+        "timestamp": "2024-08-24T13:18:46Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1906-03-12) (IA victoriadailytimes19060312).pdf",
+        "pageid": 99790305,
+        "size": 819,
+        "wordcount": 0,
+        "snippet": "that a call sounded from an­ Philadelphia A R^gtiing Coal *\nt»ark purport* <span class=\"searchmatch\">pnw</span>*e«y through all it* &lt;another eoyoFtltuenry up rrr thirty : ion. «rmthrr long",
+        "timestamp": "2021-03-07T15:31:50Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Romance - being the tales of the New York Story Club (IA romancebeingtale5189unse).pdf",
+        "pageid": 197501591,
+        "size": 1025,
+        "wordcount": 21,
+        "snippet": "teNa tele wha lehetatsyy Ne tala seherent\npak a repet Hee ten oe ow SP Lela <span class=\"searchmatch\">pnw</span> tate Dathaihg SartayHar\n\nAde Beihnhe Sy Seeeee se\n\nOe ae he Sate NsTee egthe",
+        "timestamp": "2026-08-26T12:44:53Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Specimens of the job room types, Government printing office. (IA specimensofjobro00unit).pdf",
+        "pageid": 92523411,
+        "size": 878,
+        "wordcount": 0,
+        "snippet": "press ; either the ivriting is illegible, the spelling incorrect, in- the <span class=\"searchmatch\">pnw</span>-tnatinn defeetire.\n\nThe compositor has often\n\nto rend sentences of his copt/",
+        "timestamp": "2021-05-17T14:38:25Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1902-01-07) (IA victoriadailytimes19020107).pdf",
+        "pageid": 99776556,
+        "size": 821,
+        "wordcount": 7,
+        "snippet": "(1902-01-07)   (  ) Title Victoria Daily Times (1902-01-07) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2026-08-15T09:49:17Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Predigten; (IA bub gb Y4guAAAAYAAJ).pdf",
+        "pageid": 98154868,
+        "size": 888,
+        "wordcount": 14,
+        "snippet": "&quot;ämakl unb [tritt gegen 3i^rae( tu ^efibtm.\nipxad)\n\nnis^öi\n\nmr irnj) b^irtr^\n<span class=\"searchmatch\">pnw</span> rp^ jitn\\ yrm\n\nrra oon imi\nns ny mot\nr« jnm» B6m\naro ntt^ V» &#039;n -üot\n&gt;JW3",
+        "timestamp": "2020-12-28T06:38:19Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Outlook and situation report (IA outlooksituation269unit).pdf",
+        "pageid": 91775597,
+        "size": 1317,
+        "wordcount": 39,
+        "snippet": "wheat producing areas, reaching above 60 bushels in the Pacific\nNorthwest (<span class=\"searchmatch\">PNW</span>) for the second consecutive season.\nWinter wheat harvested area will again",
+        "timestamp": "2026-07-20T10:17:49Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The complete writings of Henry Wadsworth Longfellow (IA completewritings01long).pdf",
+        "pageid": 196748125,
+        "size": 1046,
+        "wordcount": 14,
+        "snippet": "&quot;\n\n.\n\n_\n\n:\n\n:\n7\n\n¥\n\n5\n.\nge f\n7\n\n24\n\n!\n\n:\n\n“4\n\n«\n\n4\n\n:\n\n,\n\né\n\n&gt;\n\n,\n\n‘\n\n&#039;\n\n<span class=\"searchmatch\">PNW</span>\n\nBey\n\nf\n\nF\n\n=A\n\nf\n:\n\n(a)\n\n§\n\nH\n\n¥\n\n;\n\n5\n\nye\nWEYok aes\na\neee\n\nhe\n\n“ss\n\n&quot;\n",
+        "timestamp": "2026-10-03T05:42:27Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:New York Evangelist 1830-05-15- Vol 1 Iss 7 (IA sim evangelist-and-religious-review 1830-05-15 1 7).pdf",
+        "pageid": 98254730,
+        "size": 1627,
+        "wordcount": 21,
+        "snippet": "of his\nfsniily who have now taken up their cross, but we devoutly\nhom and <span class=\"searchmatch\">pnw</span> that he may not be the least in the kingdom\nof heaven. The evidence he gives",
+        "timestamp": "2026-09-04T12:10:28Z",
+        "query": "pnw banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Catalogue of a collection of valuable American together with very choice specimens of English Silver and copper coins (IA catalogueofcolle00coga 2).pdf",
+        "pageid": 99087670,
+        "size": 1093,
+        "wordcount": 21,
+        "snippet": "Catalogue <span class=\"searchmatch\">of</span> a collection <span class=\"searchmatch\">of</span> valuable American together with very choice specimens <span class=\"searchmatch\">of</span> English Silver and copper coins, being comprised almost entirely <span class=\"searchmatch\">of</span> the",
+        "timestamp": "2025-11-18T22:37:09Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Illustrations of one hundred manuscripts in the library of Henry Yates Thompson .. (IA illustrationsofo02thom).pdf",
+        "pageid": 95257989,
+        "size": 1301,
+        "wordcount": 1,
+        "snippet": "Illustrations <span class=\"searchmatch\">of</span> one hundred manuscripts in the library <span class=\"searchmatch\">of</span> Henry Yates Thompson ..   (  ) Author Thompson, Henry Yates, 1838-1928 Title Illustrations <span class=\"searchmatch\">of</span> one hundred",
+        "timestamp": "2023-06-30T11:59:05Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Encyclopædia of heraldry, or General armory of England, Scotland and Ireland comprising a registry of all armorial bearings from the earliest to the present time (IA encyclopdiaofher00burk).pdf",
+        "pageid": 95755103,
+        "size": 1161,
+        "wordcount": 1,
+        "snippet": "the College <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>   (  ) Author Burke, John, 1787-1848 Burke, Bernard, 1814-1892 Title Encyclopædia <span class=\"searchmatch\">of</span> heraldry, or General armory <span class=\"searchmatch\">of</span> England, Scotland",
+        "timestamp": "2026-06-23T11:41:37Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pleasure with profit- consisting of recreations of divers kinds, viz. numerical, geometrical, mechanical, statical, astronomical, horometrical, cryptographical, magnetical, automatical, (IA b30325894).pdf",
+        "pageid": 194864595,
+        "size": 1308,
+        "wordcount": 14,
+        "snippet": "Pleasure with profit: consisting <span class=\"searchmatch\">of</span> recreations <span class=\"searchmatch\">of</span> divers kinds, viz. numerical, geometrical, mechanical, statical, astronomical, horometrical, cryptographical",
+        "timestamp": "2026-06-30T11:10:43Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:(Diaries of Margaret Fitzhugh Browne), 1927-1970 (IA diariesofmargare00brow18).pdf",
+        "pageid": 196783354,
+        "size": 2806,
+        "wordcount": 14,
+        "snippet": "[Diaries <span class=\"searchmatch\">of</span> Margaret Fitzhugh Browne], 1927-1970   (  ) Author Browne, Margaret Fitzhugh, 1884-1972 Title [Diaries <span class=\"searchmatch\">of</span> Margaret Fitzhugh Browne], 1927-1970",
+        "timestamp": "2026-08-04T08:33:49Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Logbook of the Louisiana (Ship) of New Bedford, mastered by John A. Kelley, kept by Franklin Cammett, on voyage from 3 August 1858-5 June 1862 (IA KWM-427-1).pdf",
+        "pageid": 193441398,
+        "size": 1343,
+        "wordcount": 14,
+        "snippet": "Logbook <span class=\"searchmatch\">of</span> the Louisiana (Ship) <span class=\"searchmatch\">of</span> New Bedford, mastered by John A. Kelley, kept by Franklin Cammett, on voyage from 3 August 1858-5 June 1862   (  ) Author",
+        "timestamp": "2026-10-09T15:20:49Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Massachusetts soldiers and sailors of the revolutionary war - a compilation from the archives (IA massachusettssol41mass).pdf",
+        "pageid": 196963487,
+        "size": 1464,
+        "wordcount": 14,
+        "snippet": "soldiers and sailors <span class=\"searchmatch\">of</span> the revolutionary war : a compilation from the archives   (  ) Author Massachusetts. Office <span class=\"searchmatch\">of</span> the Secretary <span class=\"searchmatch\">of</span> State Title Massachusetts",
+        "timestamp": "2026-08-07T12:52:44Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Act for a company tradeing to Affrica, and the Indies. June 26. 1695. (IA actforcompanytra00scot 0).pdf",
+        "pageid": 193484989,
+        "size": 1829,
+        "wordcount": 21,
+        "snippet": "rule border; woodcut <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> England and Wales on title page; head piece; initial Purchase; 06035 Subjects: Company <span class=\"searchmatch\">of</span> Scotland Trading to Africa",
+        "timestamp": "2026-07-04T10:42:55Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-05-22) (IA victoriadailytimes19000522).pdf",
+        "pageid": 99770287,
+        "size": 817,
+        "wordcount": 1,
+        "snippet": "(1900-05-22)   (  ) Title Victoria Daily Times (1900-05-22) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2022-12-30T21:59:14Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Poems on several occasions (IA poemsonseveraloc00wesl).pdf",
+        "pageid": 196083206,
+        "size": 1701,
+        "wordcount": 15,
+        "snippet": "org/download/poemsonseveraloc00wesl/poemsonseveraloc00wesl.pdf IA contributor: Boston Public Library IA digitizing sponsor: Associates <span class=\"searchmatch\">of</span> the Boston Public Library",
+        "timestamp": "2026-07-27T06:21:28Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Paper Trade Journal 1872-05-27- Vol 1 Iss 1 (IA sim paper-trade-journal 1872-05-27 1 1).pdf",
+        "pageid": 98678398,
+        "size": 1320,
+        "wordcount": 21,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-09-02T18:16:52Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-03-01) (IA victoriadailytimes19000301).pdf",
+        "pageid": 99769046,
+        "size": 819,
+        "wordcount": 1,
+        "snippet": "(1900-03-01)   (  ) Title Victoria Daily Times (1900-03-01) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2022-12-30T22:13:26Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bridgeport Chronicle-Union 1881-04-09 (IA cammlsmh 000238).pdf",
+        "pageid": 98402559,
+        "size": 1335,
+        "wordcount": 21,
+        "snippet": "Bridgeport Chronicle-Union newspaper and its predecessors served the town <span class=\"searchmatch\">of</span> Bridgeport, CA from approximately 1880s-1950s. Microfilm provided by the California",
+        "timestamp": "2026-09-05T17:12:17Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1916-06-12) (IA victoriadailytimes19160612).pdf",
+        "pageid": 99858736,
+        "size": 818,
+        "wordcount": 7,
+        "snippet": "(1916-06-12)   (  ) Title Victoria Daily Times (1916-06-12) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2026-05-28T16:05:25Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-07-31) (IA victoriadailytimes19000731).pdf",
+        "pageid": 99771270,
+        "size": 818,
+        "wordcount": 1,
+        "snippet": "(1900-07-31)   (  ) Title Victoria Daily Times (1900-07-31) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2022-12-30T21:49:53Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Saul .. (IA saul00word).pdf",
+        "pageid": 92149940,
+        "size": 691,
+        "wordcount": 0,
+        "snippet": "QS:P577,+1881-00-00T00:00:00Z/9 Current location IA Collections: library_<span class=\"searchmatch\">of</span>_congress; americana Accession number saul00word Authority file  OCLC: 1084544858",
+        "timestamp": "2020-10-29T18:30:37Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monthly scrap book, for July.pdf",
+        "pageid": 91753230,
+        "size": 685,
+        "wordcount": 15,
+        "snippet": "book, for July   (  ) Title Monthly scrap book, for July Description Table <span class=\"searchmatch\">of</span> contents on title page. Dunfermline : Published by John Miller, (1832). Language",
+        "timestamp": "2020-09-13T18:21:14Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1906-03-14) (IA victoriadailytimes19060314).pdf",
+        "pageid": 99790337,
+        "size": 819,
+        "wordcount": 0,
+        "snippet": "(1906-03-14)   (  ) Title Victoria Daily Times (1906-03-14) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2021-03-07T15:31:50Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sediment production and downslope sediment transport from forest roads in granite watersheds (microform) (IA sedimentproducti486ketc).pdf",
+        "pageid": 92562142,
+        "size": 1446,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or standard: work <span class=\"searchmatch\">of</span> the federal government <span class=\"searchmatch\">of</span> the United States determination method or standard: SHA-1",
+        "timestamp": "2024-08-27T05:23:18Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Plant lists and field notes (IA plantlistsfield00ferna).pdf",
+        "pageid": 91516314,
+        "size": 1428,
+        "wordcount": 33,
+        "snippet": "Mark 1.0falsefalse English applies to jurisdiction: United States determination method or standard: work <span class=\"searchmatch\">of</span> the federal government <span class=\"searchmatch\">of</span> the United States",
+        "timestamp": "2024-08-26T21:00:53Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Moravians in Labrador (microform) (IA cihm 38364).pdf",
+        "pageid": 99393099,
+        "size": 1238,
+        "wordcount": 15,
+        "snippet": "icy mountains ...&quot;--Heber.&#039; Filmed from a copy <span class=\"searchmatch\">of</span> the original publication held by the National Library <span class=\"searchmatch\">of</span> Canada 43 Subjects: Bohemian Brethren; Frères",
+        "timestamp": "2023-11-21T21:19:37Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Examiner 1826-04-30- Iss 952 (IA sim examiner-a-weekly-paper-on-politics-literature-music 1826-04-30 952).pdf",
+        "pageid": 98226331,
+        "size": 1757,
+        "wordcount": 15,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-11-05T09:18:05Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria Daily Times (1900-03-03) (IA victoriadailytimes19000303).pdf",
+        "pageid": 99769076,
+        "size": 819,
+        "wordcount": 7,
+        "snippet": "(1900-03-03)   (  ) Title Victoria Daily Times (1900-03-03) Publisher University <span class=\"searchmatch\">of</span> Victoria Description Historic newspaper from British Columbia - Canada Subjects:",
+        "timestamp": "2026-01-12T07:58:02Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:British sea-weeds - drawn from Professor Harvey's \"Phycologia Britannica\" ... (IA britishseaweedsd01gatt 0).pdf",
+        "pageid": 195522526,
+        "size": 1155,
+        "wordcount": 14,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-08-28T03:39:39Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Wake Forest Student (1904-1905) (IA wakeforeststuden24wake).pdf",
+        "pageid": 95707972,
+        "size": 830,
+        "wordcount": 1,
+        "snippet": "1, 1931. Public domain works must be out <span class=\"searchmatch\">of</span> copyright in both the United States and in the source country <span class=\"searchmatch\">of</span> the work in order to be hosted on the Commons",
+        "timestamp": "2022-11-27T20:38:11Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Napanee Express February 17 1925 (IA napanee-express-february-17-1925).pdf",
+        "pageid": 202998437,
+        "size": 1648,
+        "wordcount": 14,
+        "snippet": "org/details/newspaperformatlacma If you have questions or require a different version <span class=\"searchmatch\">of</span> the newspaper, please contact the archivist: https://countymuseum.ca/explore/archives/",
+        "timestamp": "2026-11-09T09:50:26Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Vivarium naturae, or, The naturalist's miscellany, Volume 12 (IA CAT10707725010).pdf",
+        "pageid": 193432930,
+        "size": 1042,
+        "wordcount": 15,
+        "snippet": "org/download/CAT10707725010/CAT10707725010.pdf IA contributor: U.S. Department <span class=\"searchmatch\">of</span> Agriculture, National Agricultural Library Permission (Reusing this file)",
+        "timestamp": "2026-06-06T00:03:48Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sierra Madre News 1915-03-05 (IA csie 000504).pdf",
+        "pageid": 98600934,
+        "size": 1754,
+        "wordcount": 7,
+        "snippet": "Sierra Madre News is the longest, continuous running newspaper in the City <span class=\"searchmatch\">of</span> Sierra Madre. It was published from October 1906 to June 1999. The newspaper",
+        "timestamp": "2025-05-27T08:15:32Z",
+        "query": "pnw coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:VH-PNW (7822410804).jpg",
+        "pageid": 29381310,
+        "size": 758,
+        "wordcount": 164,
+        "snippet": "publication date: 20 August 2012 operator: Flickr described at URL: https://www.flickr.com/photos/awilson154/7822410804/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-16T20:47:53Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree.jpg",
+        "pageid": 155446866,
+        "size": 337,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2024-12-16T10:41:50Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 4.jpg",
+        "pageid": 155447621,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:53Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:VH-PNW Partenavia AP-68TP-600 A-Viator (6486141483).jpg",
+        "pageid": 32400333,
+        "size": 995,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-07T20:01:54Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 5.jpg",
+        "pageid": 155447725,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:56Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 3.jpg",
+        "pageid": 155447235,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:50Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:2024 PNW Bomb Cyclone Damage Tree 2.jpg",
+        "pageid": 155447066,
+        "size": 305,
+        "wordcount": 44,
+        "snippet": "publish it under the following license: English Tree uprooted during the 2024 <span class=\"searchmatch\">PNW</span> Bomb Cyclone author name string: MaximumMangoCloset Wikimedia username: MaximumMangoCloset",
+        "timestamp": "2025-04-18T13:06:48Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:GMT039 12 57 Loral OHara pnw-jamaica (53527160941 de237f224c o (1)).jpg",
+        "pageid": 151571559,
+        "size": 488,
+        "wordcount": 71,
+        "snippet": "English GMT039_12_57_Loral OHara_<span class=\"searchmatch\">pnw</span>-jamaica determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction:",
+        "timestamp": "2025-03-08T14:33:55Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:GMT039 12 57 Loral OHara pnw-jamaica (53526259537 0abec8b796 o).jpg",
+        "pageid": 145655480,
+        "size": 421,
+        "wordcount": 65,
+        "snippet": "English GMT039_12_57_Loral OHara_<span class=\"searchmatch\">pnw</span>-jamaica determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction:",
+        "timestamp": "2024-08-14T12:27:52Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:2024 PNW bomb cyclone.jpg",
+        "pageid": 155459418,
+        "size": 508,
+        "wordcount": 72,
+        "snippet": "19, 2024 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States described at URL:",
+        "timestamp": "2024-12-16T10:41:55Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:USFS PNW lab.jpg",
+        "pageid": 6868765,
+        "size": 511,
+        "wordcount": 25,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-05T07:19:00Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PNW rainfall totals.jpg",
+        "pageid": 113553203,
+        "size": 591,
+        "wordcount": 19,
+        "snippet": "English applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States",
+        "timestamp": "2024-08-17T14:49:46Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pnw Sunset (19156933).jpeg",
+        "pageid": 71289158,
+        "size": 668,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-24T07:46:10Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pnw Beach (19155911).jpeg",
+        "pageid": 71283575,
+        "size": 663,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-19T03:18:14Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Montana Rainbow Rock in PNW Landscape.jpg",
+        "pageid": 173575567,
+        "size": 379,
+        "wordcount": 51,
+        "snippet": "author name string: Francee88 Wikimedia username: Francee88 URL: https://commons.wikimedia.org/wiki/User:Francee88 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-30T23:25:47Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Richter synth, PNW SynthFest 2013.jpg",
+        "pageid": 25914728,
+        "size": 564,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-09T16:05:18Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:P1936 Logging in the PNW, WA (22767650331).jpg",
+        "pageid": 72694549,
+        "size": 1095,
+        "wordcount": 59,
+        "snippet": "com/people/forestservicenw/ publication date: 3 November 2015 determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described at URL: https://www.flickr.com/photos/forestservicenw/22767650331/",
+        "timestamp": "2025-06-07T19:45:55Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Avies BN-2T ES-PNW.jpg",
+        "pageid": 6943463,
+        "size": 768,
+        "wordcount": 140,
+        "snippet": "BN-2T Islander Pärnus maandumas. Autor Paavo Pihelgas, 2008-12-29. Kasutamine ainult viitega autorile. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-10-06T09:22:31Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Dec 2007 PNW rainfall.jpg",
+        "pageid": 3721320,
+        "size": 1321,
+        "wordcount": 92,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-14T12:57:37Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PNW (Unsplash).jpg",
+        "pageid": 61826316,
+        "size": 1074,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-20T12:44:21Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:DisabilityAdvocate-PNW-001 (51924782849).jpg",
+        "pageid": 185440469,
+        "size": 969,
+        "wordcount": 68,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-03-03T20:24:17Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:95-PNW-034-DSC00033 - DPLA - beb12c4618292631c29e948e02445fa0.JPG",
+        "pageid": 96644844,
+        "size": 1038,
+        "wordcount": 513,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-01-30T12:47:48Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:95-PNW-034-DSC00041 - DPLA - b7e170b44b22c1f49e5cbe056a8bf3c2.JPG",
+        "pageid": 96484215,
+        "size": 982,
+        "wordcount": 515,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-02-03T15:07:02Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Free table, PNW SynthFest 2013.jpg",
+        "pageid": 25914377,
+        "size": 636,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-13T15:30:32Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:95-PNW-037-011 - DPLA - 6e21e0d48292d8c89e09bc830218d9a6.jpg",
+        "pageid": 96647656,
+        "size": 982,
+        "wordcount": 517,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-02-03T15:07:05Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:95-PNW-039-0148 - DPLA - 6da4bacd632a720a3933e736d837715e.JPG",
+        "pageid": 96638806,
+        "size": 1014,
+        "wordcount": 513,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-01-30T12:48:13Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:95-PNW-040-0042 - DPLA - ff96c5180be822b4b7ae67a485efed61.JPG",
+        "pageid": 96331560,
+        "size": 903,
+        "wordcount": 517,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-01-30T12:48:16Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:ARP 2600, PNW SynthFest 2013.jpg",
+        "pageid": 25914508,
+        "size": 606,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-07T18:36:28Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PSM Syntar Case, PNW SynthFest 2013.jpg",
+        "pageid": 25914500,
+        "size": 636,
+        "wordcount": 50,
+        "snippet": "string: Daniel Spils described at URL: https://www.flickr.com/photos/danielspils/8565326521/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-17T18:57:20Z",
+        "query": "pnw standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:95-PNW-039-0123 - DPLA - 1c086131a7401aabc51fdd8a85db81f6.JPG",
+        "pageid": 96366708,
+        "size": 1044,
+        "wordcount": 513,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: determined by GLAM institution and stated at its website author name string: Department of Agriculture. Forest",
+        "timestamp": "2025-02-03T15:07:08Z",
+        "query": "pnw standard"
+      }
+    }
+  ],
+  "name": "Banjima"
+}

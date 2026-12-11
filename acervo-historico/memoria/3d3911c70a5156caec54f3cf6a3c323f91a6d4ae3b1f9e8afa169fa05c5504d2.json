@@ -1,0 +1,59 @@
+{
+  "discovery": {
+    "hits": {},
+    "claims": {},
+    "commons": [],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [],
+    "expanded_done": [],
+    "commons_queries_done": [
+      "Killaka Asanajaqi flag",
+      "Killaka Asanajaqi banner",
+      "Killaka Asanajaqi coat of arms",
+      "Killaka Asanajaqi standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Killaka Asanajaqi",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Killaka Asanajaqi",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Killaka Asanajaqi"
+}

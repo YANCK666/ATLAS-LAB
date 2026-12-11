@@ -1,0 +1,3595 @@
+{
+  "discovery": {
+    "hits": {
+      "Q51782": {
+        "labels": {
+          "en": "Calusa",
+          "pt": "Calusa",
+          "es": "Calusa",
+          "fr": "Calusa",
+          "de": "Calusa",
+          "ru": "Calusa",
+          "ar": "Calusa",
+          "zh": "Calusa",
+          "ja": "Calusa",
+          "ko": "Calusa",
+          "it": "Calusa",
+          "fa": "Calusa",
+          "tr": "Calusa",
+          "nl": "Calusa",
+          "pl": "Calusa",
+          "hi": "Calusa"
+        },
+        "descriptions": {
+          "en": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "pt": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "es": "tribu amerindia de la costa de Florida",
+          "fr": "ancienne tribu amérindienne de Floride",
+          "de": "ehemaliger Indianerstamm in Florida",
+          "ru": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "ar": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "zh": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "ja": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "ko": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "it": "Popolo di nativi americani che viveva nell'attuale Florida",
+          "fa": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "tr": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "nl": "etnische groep",
+          "pl": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast",
+          "hi": "Native American people who lived on the coast and along the inner waterways of Florida's southwest coast"
+        },
+        "exact": true
+      },
+      "Q124392511": {
+        "labels": {
+          "en": "Calusa",
+          "pt": "Calusa",
+          "es": "Calusa",
+          "fr": "Calusa",
+          "de": "Calusa",
+          "ru": "Calusa",
+          "ar": "Calusa",
+          "zh": "Calusa",
+          "ja": "Calusa",
+          "ko": "Calusa",
+          "it": "Calusa",
+          "fa": "Calusa",
+          "tr": "Calusa",
+          "nl": "Calusa",
+          "pl": "Calusa",
+          "hi": "Calusa"
+        },
+        "descriptions": {
+          "en": "extinct language of Florida, United States",
+          "pt": "extinct language of Florida, United States",
+          "es": "extinct language of Florida, United States",
+          "fr": "extinct language of Florida, United States",
+          "de": "extinct language of Florida, United States",
+          "ru": "extinct language of Florida, United States",
+          "ar": "extinct language of Florida, United States",
+          "zh": "extinct language of Florida, United States",
+          "ja": "extinct language of Florida, United States",
+          "ko": "extinct language of Florida, United States",
+          "it": "extinct language of Florida, United States",
+          "fa": "extinct language of Florida, United States",
+          "tr": "extinct language of Florida, United States",
+          "nl": "extinct language of Florida, United States",
+          "pl": "extinct language of Florida, United States",
+          "hi": "extinct language of Florida, United States"
+        },
+        "exact": true
+      },
+      "Q21228615": {
+        "labels": {
+          "en": "Calusamyia",
+          "pt": "Calusamyia",
+          "es": "Calusamyia",
+          "fr": "Calusamyia",
+          "de": "Calusamyia",
+          "ru": "Calusamyia",
+          "ar": "Calusamyia",
+          "zh": "Calusamyia",
+          "ja": "Calusamyia",
+          "ko": "Calusamyia",
+          "it": "Calusamyia",
+          "fa": "Calusamyia",
+          "tr": "Calusamyia",
+          "nl": "Calusamyia",
+          "pl": "Calusamyia",
+          "hi": "Calusamyia"
+        },
+        "descriptions": {
+          "en": "genus of insects",
+          "pt": "género de insetos",
+          "es": "género de insectos",
+          "fr": "genre d'insectes",
+          "de": "genus of insects",
+          "ru": "род насекомых",
+          "ar": "جنس من الحشرات",
+          "zh": "genus of insects",
+          "ja": "genus of insects",
+          "ko": "genus of insects",
+          "it": "genere di insetti",
+          "fa": "genus of insects",
+          "tr": "genus of insects",
+          "nl": "taxon, geslacht van insecten",
+          "pl": "genus of insects",
+          "hi": "genus of insects"
+        },
+        "exact": false
+      },
+      "Q107281901": {
+        "labels": {
+          "en": "Calusacypraea",
+          "pt": "Calusacypraea",
+          "es": "Calusacypraea",
+          "fr": "Calusacypraea",
+          "de": "Calusacypraea",
+          "ru": "Calusacypraea",
+          "ar": "Calusacypraea",
+          "zh": "Calusacypraea",
+          "ja": "Calusacypraea",
+          "ko": "Calusacypraea",
+          "it": "Calusacypraea",
+          "fa": "Calusacypraea",
+          "tr": "Calusacypraea",
+          "nl": "Calusacypraea",
+          "pl": "Calusacypraea",
+          "hi": "Calusacypraea"
+        },
+        "descriptions": {
+          "en": "",
+          "pt": "",
+          "es": "",
+          "fr": "",
+          "de": "",
+          "ru": "",
+          "ar": "",
+          "zh": "",
+          "ja": "",
+          "ko": "",
+          "it": "",
+          "fa": "",
+          "tr": "",
+          "nl": "",
+          "pl": "",
+          "hi": ""
+        },
+        "exact": false
+      },
+      "Q134945567": {
+        "labels": {
+          "en": "Calusaconus",
+          "pt": "Calusaconus",
+          "es": "Calusaconus",
+          "fr": "Calusaconus",
+          "de": "Calusaconus",
+          "ru": "Calusaconus",
+          "ar": "Calusaconus",
+          "zh": "Calusaconus",
+          "ja": "Calusaconus",
+          "ko": "Calusaconus",
+          "it": "Calusaconus",
+          "fa": "Calusaconus",
+          "tr": "Calusaconus",
+          "nl": "Calusaconus",
+          "pl": "Calusaconus",
+          "hi": "Calusaconus"
+        },
+        "descriptions": {
+          "en": "genus of molluscs",
+          "pt": "genus of molluscs",
+          "es": "genus of molluscs",
+          "fr": "genus of molluscs",
+          "de": "genus of molluscs",
+          "ru": "genus of molluscs",
+          "ar": "genus of molluscs",
+          "zh": "芋螺科的一属软体动物",
+          "ja": "genus of molluscs",
+          "ko": "genus of molluscs",
+          "it": "genus of molluscs",
+          "fa": "genus of molluscs",
+          "tr": "genus of molluscs",
+          "nl": "genus of molluscs",
+          "pl": "genus of molluscs",
+          "hi": "genus of molluscs"
+        },
+        "exact": false
+      },
+      "Q369261": {
+        "labels": {
+          "en": "Căluşari",
+          "pt": "Căluşari",
+          "es": "Căluşari",
+          "fr": "Căluşari",
+          "de": "Căluşari",
+          "ru": "Căluşari",
+          "ar": "Căluşari",
+          "zh": "Căluşari",
+          "ja": "Căluşari",
+          "ko": "Căluşari",
+          "it": "Căluşari",
+          "fa": "Căluşari",
+          "tr": "Căluşari",
+          "nl": "Căluşari",
+          "pl": "Căluşari",
+          "hi": "Căluşari"
+        },
+        "descriptions": {
+          "en": "type of dance",
+          "pt": "type of dance",
+          "es": "type of dance",
+          "fr": "type of dance",
+          "de": "Mitglieder eines rumänischen Geheimbundes",
+          "ru": "type of dance",
+          "ar": "type of dance",
+          "zh": "type of dance",
+          "ja": "type of dance",
+          "ko": "type of dance",
+          "it": "type of dance",
+          "fa": "type of dance",
+          "tr": "type of dance",
+          "nl": "type of dance",
+          "pl": "type of dance",
+          "hi": "type of dance"
+        },
+        "exact": false
+      },
+      "Q2934444": {
+        "labels": {
+          "en": "Calusa Keys",
+          "pt": "Calusa Keys",
+          "es": "Calusa Keys",
+          "fr": "Calusa Keys",
+          "de": "Calusa Keys",
+          "ru": "Calusa Keys",
+          "ar": "Calusa Keys",
+          "zh": "Calusa Keys",
+          "ja": "Calusa Keys",
+          "ko": "Calusa Keys",
+          "it": "Calusa Keys",
+          "fa": "Calusa Keys",
+          "tr": "Calusa Keys",
+          "nl": "Calusa Keys",
+          "pl": "Calusa Keys",
+          "hi": "Calusa Keys"
+        },
+        "descriptions": {
+          "en": "island group in the United States of America",
+          "pt": "island group in the United States of America",
+          "es": "island group in the United States of America",
+          "fr": "îles états-uniennes",
+          "de": "amerikanische Inselgruppe",
+          "ru": "island group in the United States of America",
+          "ar": "island group in the United States of America",
+          "zh": "island group in the United States of America",
+          "ja": "island group in the United States of America",
+          "ko": "island group in the United States of America",
+          "it": "island group in the United States of America",
+          "fa": "island group in the United States of America",
+          "tr": "island group in the United States of America",
+          "nl": "island group in the United States of America",
+          "pl": "island group in the United States of America",
+          "hi": "island group in the United States of America"
+        },
+        "exact": false
+      },
+      "Q107206856": {
+        "labels": {
+          "en": "Călușaru",
+          "pt": "Călușaru",
+          "es": "Călușaru",
+          "fr": "Călușaru",
+          "de": "Călușaru",
+          "ru": "Călușaru",
+          "ar": "Călușaru",
+          "zh": "Călușaru",
+          "ja": "Călușaru",
+          "ko": "Călușaru",
+          "it": "Călușaru",
+          "fa": "Călușaru",
+          "tr": "Călușaru",
+          "nl": "Călușaru",
+          "pl": "Călușaru",
+          "hi": "Călușaru"
+        },
+        "descriptions": {
+          "en": "family name",
+          "pt": "sobrenome",
+          "es": "apellido",
+          "fr": "nom de famille",
+          "de": "Familienname",
+          "ru": "фамилия",
+          "ar": "اسم العائلة",
+          "zh": "姓氏",
+          "ja": "姓",
+          "ko": "성씨",
+          "it": "cognome",
+          "fa": "نام خانوادگی",
+          "tr": "soyadı",
+          "nl": "achternaam",
+          "pl": "nazwisko",
+          "hi": "उपनाम"
+        },
+        "exact": false
+      },
+      "Q31529075": {
+        "labels": {
+          "en": "Calusa Island",
+          "pt": "Calusa Island",
+          "de": "Calusa Island",
+          "ru": "Calusa Island",
+          "ar": "Calusa Island",
+          "zh": "Calusa Island",
+          "ja": "Calusa Island",
+          "ko": "Calusa Island",
+          "it": "Calusa Island",
+          "fa": "Calusa Island",
+          "tr": "Calusa Island",
+          "nl": "Calusa Island",
+          "pl": "Calusa Island",
+          "hi": "Calusa Island"
+        },
+        "descriptions": {
+          "en": "island in the Philippines",
+          "pt": "island in the Philippines",
+          "de": "Insel auf den Philippinen",
+          "ru": "island in the Philippines",
+          "ar": "island in the Philippines",
+          "zh": "island in the Philippines",
+          "ja": "island in the Philippines",
+          "ko": "island in the Philippines",
+          "it": "island in the Philippines",
+          "fa": "island in the Philippines",
+          "tr": "island in the Philippines",
+          "nl": "eiland in Filipijnen",
+          "pl": "island in the Philippines",
+          "hi": "island in the Philippines"
+        },
+        "exact": false
+      },
+      "Q29580980": {
+        "labels": {
+          "en": "Călușarii din Bârla",
+          "pt": "Călușarii din Bârla",
+          "es": "Călușarii din Bârla",
+          "fr": "Călușarii din Bârla",
+          "de": "Călușarii din Bârla",
+          "ru": "Călușarii din Bârla",
+          "ar": "Călușarii din Bârla",
+          "zh": "Călușarii din Bârla",
+          "ja": "Călușarii din Bârla",
+          "ko": "Călușarii din Bârla",
+          "it": "Călușarii din Bârla",
+          "fa": "Călușarii din Bârla",
+          "tr": "Călușarii din Bârla",
+          "nl": "Călușarii din Bârla",
+          "pl": "Călușarii din Bârla",
+          "hi": "Călușarii din Bârla"
+        },
+        "descriptions": {
+          "en": "Romanian film",
+          "pt": "Romanian film",
+          "es": "Romanian film",
+          "fr": "Romanian film",
+          "de": "Romanian film",
+          "ru": "румынский фильм",
+          "ar": "Romanian film",
+          "zh": "Romanian film",
+          "ja": "ルーマニアの映画",
+          "ko": "Romanian film",
+          "it": "Romanian film",
+          "fa": "Romanian film",
+          "tr": "Romanian film",
+          "nl": "film",
+          "pl": "Romanian film",
+          "hi": "Romanian film"
+        },
+        "exact": false
+      },
+      "Q71476750": {
+        "labels": {
+          "es": "Călușandra",
+          "fr": "Călușandra",
+          "en": "Călușandra"
+        },
+        "descriptions": {
+          "es": "EP de Pasărea Rock",
+          "fr": "EP de Pasărea Rock"
+        },
+        "exact": false
+      },
+      "Q2749928": {
+        "labels": {
+          "ru": "Caloosahatchee River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q2444930": {
+        "labels": {
+          "ru": "Colusa"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5755785": {
+        "labels": {
+          "ru": "Kalusa"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q24438732": {
+        "labels": {
+          "ru": "Kalusaari"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q22514273": {
+        "labels": {
+          "ru": "Kalusamba"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q22514285": {
+        "labels": {
+          "ru": "Kalusasa"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q22514291": {
+        "labels": {
+          "ru": "Kalusaze"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q122442738": {
+        "labels": {
+          "en": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "pt": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "es": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "fr": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "de": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "ru": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "it": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "nl": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida",
+          "pl": "Calusacypraea, a new, possibly neotenic genus of cowries (Gastropoda: Cypraeidae) from the Pliocene of Southern Florida"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q9131": {
+        "labels": {
+          "es": "Caluso",
+          "fr": "Caluso"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q862547": {
+        "labels": {
+          "es": "Chalus",
+          "fr": "Chalus"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q100128": {
+        "labels": {
+          "es": "Calusco d'Adda",
+          "fr": "Calusco d'Adda"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q37075957": {
+        "labels": {
+          "es": "Calus"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q107206855": {
+        "labels": {
+          "es": "Căluș"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q1282160": {
+        "labels": {
+          "es": "Chalus County"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q714358": {
+        "labels": {
+          "fr": "Călușeri"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q20972994": {
+        "labels": {
+          "fr": "Caluso railway station"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q3969165": {
+        "labels": {
+          "fr": "Calusco railway station"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q51782": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Calusa"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Calusa"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "calusa"
+          },
+          "en-ca": {
+            "language": "en-ca",
+            "value": "Calusa"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Calusa"
+          },
+          "es": {
+            "language": "es",
+            "value": "calusa"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Calusa hizkuntza"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Calusa"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Калуса"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Калуса"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Calusa"
+          },
+          "de": {
+            "language": "de",
+            "value": "Calusa"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Calusa"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Calusa"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Калуса"
+          },
+          "he": {
+            "language": "he",
+            "value": "קאלוסה"
+          },
+          "it": {
+            "language": "it",
+            "value": "Calusa"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "卡錄薩族"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "całuza"
+          },
+          "be": {
+            "language": "be",
+            "value": "Калуса"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "calusa"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "calusa"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Calusa"
+          },
+          "bn": {
+            "language": "bn",
+            "value": "কালুসা"
+          }
+        },
+        "aliases": {
+          "zh": [
+            {
+              "language": "zh",
+              "value": "卡盧薩人"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q51782$4401B0AE-AE50-4948-AE38-9ED18AD5F56B",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q124392511": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Calusa"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "کلوسا"
+          },
+          "pa": {
+            "language": "pa",
+            "value": "ਕਲੂਸਾ"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Мова калуса"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Calusa language"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 38058796,
+                    "id": "Q38058796"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124392511$7a106d0e-9d83-435e-8c2b-907127e7dac8",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "fa404f5c2de9720c4791f3bcba31295d0f3f388e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 33742,
+                    "id": "Q33742"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124392511$8f322770-4592-6079-1a00-a10d712badde",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "5a81bb08f702f2b4b6f91cbbbf4c04c88b2e8188",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 33956,
+                    "id": "Q33956"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124392511$e06e919a-4b9a-6db5-fe07-88f53423c7d6",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q21228615": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Calusamyia"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Calusamyia"
+          },
+          "de": {
+            "language": "de",
+            "value": "Calusamyia"
+          },
+          "it": {
+            "language": "it",
+            "value": "Calusamyia"
+          },
+          "es": {
+            "language": "es",
+            "value": "Calusamyia"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Calusamyia"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Calusamyia"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Calusamyia"
+          },
+          "la": {
+            "language": "la",
+            "value": "Calusamyia"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Calusamyia"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Calusamyia"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Calusamyia"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Calusamyia"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Calusamyia"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Calusamyia"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Calusamyia"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Calusamyia"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Calusamyia"
+          },
+          "war": {
+            "language": "war",
+            "value": "Calusamyia"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Calusamyia"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Calusamyia"
+          },
+          "an": {
+            "language": "an",
+            "value": "Calusamyia"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Calusamyia"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Calusamyia"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Calusamyia"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Calusamyia"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Calusamyia"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Calusamyia"
+          },
+          "ext": {
+            "language": "ext",
+            "value": "Calusamyia"
+          },
+          "io": {
+            "language": "io",
+            "value": "Calusamyia"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Calusamyia"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Calusamyia"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Calusamyia"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "06629d890d7ab0ff85c403d8aadf57ce9809c01f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16521,
+                    "id": "Q16521"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q21228615$DEE9DDAB-D957-459B-902A-BD2DE9C29C45",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q107281901": {
+        "labels": {
+          "de": {
+            "language": "de",
+            "value": "Calusacypraea"
+          },
+          "en": {
+            "language": "en",
+            "value": "Calusacypraea"
+          },
+          "it": {
+            "language": "it",
+            "value": "Calusacypraea"
+          },
+          "es": {
+            "language": "es",
+            "value": "Calusacypraea"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Calusacypraea"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Calusacypraea"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Calusacypraea"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Calusacypraea"
+          },
+          "la": {
+            "language": "la",
+            "value": "Calusacypraea"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Calusacypraea"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Calusacypraea"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Calusacypraea"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Calusacypraea"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Calusacypraea"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Calusacypraea"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Calusacypraea"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Calusacypraea"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Calusacypraea"
+          },
+          "war": {
+            "language": "war",
+            "value": "Calusacypraea"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Calusacypraea"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Calusacypraea"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "a06a81eb9afa9c328e3d8538d6bc05200e95df6b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 23038290,
+                    "id": "Q23038290"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q107281901$4615E20B-2066-4F56-9419-A59E87EEB70F",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q134945567": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Calusaconus"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Calusaconus"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "a06a81eb9afa9c328e3d8538d6bc05200e95df6b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 23038290,
+                    "id": "Q23038290"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q134945567$c0ab2f26-41cf-16f6-8e14-f1e5b8866959",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q369261": {
+        "labels": {
+          "de": {
+            "language": "de",
+            "value": "Călușari"
+          },
+          "en": {
+            "language": "en",
+            "value": "Căluşari"
+          },
+          "es": {
+            "language": "es",
+            "value": "Călușari"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Căluș"
+          },
+          "he": {
+            "language": "he",
+            "value": "קלושרי"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Căluş"
+          },
+          "it": {
+            "language": "it",
+            "value": "Călușari"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Călușari"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Căluşari"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Călușarii"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Калушары"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Căluş"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Călușari"
+          },
+          "be": {
+            "language": "be",
+            "value": "Калушары"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Калушари"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "カルシャリ"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Călușari"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "卡鲁斯仪式舞蹈"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Калуш (ритуал)"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "كالوش"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Калушари"
+          },
+          "dga": {
+            "language": "dga",
+            "value": "Căluşari"
+          },
+          "gur": {
+            "language": "gur",
+            "value": "Căluşari"
+          },
+          "gpe": {
+            "language": "gpe",
+            "value": "Căluşari"
+          },
+          "ha": {
+            "language": "ha",
+            "value": "Căluşari"
+          },
+          "dag": {
+            "language": "dag",
+            "value": "Căluşari"
+          },
+          "fat": {
+            "language": "fat",
+            "value": "Călușari"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Călușari"
+          },
+          "mos": {
+            "language": "mos",
+            "value": "Călușari"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Călușari"
+          }
+        },
+        "aliases": {
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Calusari"
+            }
+          ],
+          "arz": [
+            {
+              "language": "arz",
+              "value": "كالوش (رقصه)"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Căluș"
+            }
+          ]
+        },
+        "claims": {
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "affe4eb9feeb01cd2f1f30a2ca1723e5f199c808",
+                "datavalue": {
+                  "value": "Căluşari Cristian, Sibiu.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q369261$19ED1A21-5EB9-4D3A-A92B-E26B2C9E08A3",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "3705210ebc963af0e7fee80772c3acc7d92622df",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 217,
+                    "id": "Q217"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P131": [
+                  {
+                    "snaktype": "value",
+                    "property": "P131",
+                    "hash": "248129918c0ac70c45e6b9d3956aa8080aa2ff9d",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 164819,
+                        "id": "Q164819"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P131"
+              ],
+              "id": "Q369261$2d89a789-4898-ed05-eb59-bb4088b0f54d",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "8ef322efb0810d012f9b4799c2413f3721f6387a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 218,
+                    "id": "Q218"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q369261$887eeeca-485c-ac8c-604b-8b64beccde0a",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "9ac9411445a4489d011f680b11c0963503225fa5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 219,
+                    "id": "Q219"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q369261$5c16c572-4936-bf40-b06d-0f3df1116760",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "c5ddd5904fdd637c45d907b7633471cc4f8b41c1",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 221,
+                    "id": "Q221"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q369261$dbaaeb18-45bd-2365-51a7-5251896e2370",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "d3a4bc340967e5625d02e49560cc72a4b843fbed",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 628455,
+                    "id": "Q628455"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q369261$b7b8cb19-48d1-154e-e953-2ac02cbd015c",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "a5b338f2e99f9001146d0174b66b09500f705ecb",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 189819,
+                    "id": "Q189819"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q369261$023cd3f7-4f7c-a129-45c4-e1d67fbea5d7",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "fab74a9dc78aab9e32faacb6ff6c2dc026c4faee",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 107357104,
+                    "id": "Q107357104"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q369261$F5766A69-0C31-431E-9ED6-EDC7D36C3174",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q2934444": {
+        "labels": {
+          "fr": {
+            "language": "fr",
+            "value": "Calusa Keys"
+          },
+          "en": {
+            "language": "en",
+            "value": "Calusa Keys"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Calusa Keys"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2934444$F3F51B7E-6471-4FC3-B700-1C5186365036",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "43a0088c51fd85e5a85d1b46412c3a635e6d4edc",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "d8fbf8671e3c630db61bfac691068cfb6857f243",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 837615,
+                            "id": "Q837615"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "b6ea800afae1be24134770e69a3a2ff663a76ac3",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 263742,
+                    "id": "Q263742"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2934444$8A4E2C8A-48F1-4EC8-B01B-C3A8FD09086D",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "929e1b4807f9e8e6a0dd3dc4d694cca38330fffb",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "d8fbf8671e3c630db61bfac691068cfb6857f243",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 837615,
+                            "id": "Q837615"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P4656": [
+                      {
+                        "snaktype": "value",
+                        "property": "P4656",
+                        "hash": "283d38b3792c42253d454911cf1d72c2edb9f7d2",
+                        "datavalue": {
+                          "value": "https://ceb.wikipedia.org/w/index.php?title=Calusa_Keys&oldid=28412867",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143",
+                    "P4656"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "a10c1f7b3c7033d4ee91344acde9e2e17f394ae3",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1402592,
+                    "id": "Q1402592"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2934444$6acc470f-4f01-84fb-e9af-91336e670470",
+              "rank": "normal"
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "a498ec9435d1c7a98eff3bda85ef446049f8115b",
+                "datavalue": {
+                  "value": {
+                    "latitude": 25.629553,
+                    "longitude": -81.266189,
+                    "altitude": null,
+                    "precision": 2.77777777778e-06,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q2934444$BE8CC3D0-8C18-4A10-AAB3-9FE8E900BB74",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "d4bd87b862b12d99d26e86472d44f26858dee639",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "f30cbd35620c4ea6d0633aaf0210a8916130469b",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 8447,
+                            "id": "Q8447"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q107206856": {
+        "labels": {
+          "mul": {
+            "language": "mul",
+            "value": "Călușaru"
+          }
+        },
+        "aliases": {
+          "mk": [
+            {
+              "language": "mk",
+              "value": "Călușaru"
+            }
+          ],
+          "kk": [
+            {
+              "language": "kk",
+              "value": "Călușaru"
+            }
+          ],
+          "ne": [
+            {
+              "language": "ne",
+              "value": "Călușaru"
+            }
+          ],
+          "yi": [
+            {
+              "language": "yi",
+              "value": "Călușaru"
+            }
+          ],
+          "yue": [
+            {
+              "language": "yue",
+              "value": "Călușaru"
+            }
+          ],
+          "az": [
+            {
+              "language": "az",
+              "value": "Călușaru"
+            }
+          ],
+          "ko": [
+            {
+              "language": "ko",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-hant": [
+            {
+              "language": "zh-hant",
+              "value": "Călușaru"
+            }
+          ],
+          "cv": [
+            {
+              "language": "cv",
+              "value": "Călușaru"
+            }
+          ],
+          "bg": [
+            {
+              "language": "bg",
+              "value": "Călușaru"
+            }
+          ],
+          "mhr": [
+            {
+              "language": "mhr",
+              "value": "Călușaru"
+            }
+          ],
+          "fa": [
+            {
+              "language": "fa",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-tw": [
+            {
+              "language": "zh-tw",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-sg": [
+            {
+              "language": "zh-sg",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-cn": [
+            {
+              "language": "zh-cn",
+              "value": "Călușaru"
+            }
+          ],
+          "ta": [
+            {
+              "language": "ta",
+              "value": "Călușaru"
+            }
+          ],
+          "be": [
+            {
+              "language": "be",
+              "value": "Călușaru"
+            }
+          ],
+          "gan": [
+            {
+              "language": "gan",
+              "value": "Călușaru"
+            }
+          ],
+          "tg": [
+            {
+              "language": "tg",
+              "value": "Călușaru"
+            }
+          ],
+          "os": [
+            {
+              "language": "os",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-mo": [
+            {
+              "language": "zh-mo",
+              "value": "Călușaru"
+            }
+          ],
+          "ka": [
+            {
+              "language": "ka",
+              "value": "Călușaru"
+            }
+          ],
+          "new": [
+            {
+              "language": "new",
+              "value": "Călușaru"
+            }
+          ],
+          "uz": [
+            {
+              "language": "uz",
+              "value": "Călușaru"
+            }
+          ],
+          "ml": [
+            {
+              "language": "ml",
+              "value": "Călușaru"
+            }
+          ],
+          "el": [
+            {
+              "language": "el",
+              "value": "Călușaru"
+            }
+          ],
+          "sh": [
+            {
+              "language": "sh",
+              "value": "Călușaru"
+            }
+          ],
+          "gu": [
+            {
+              "language": "gu",
+              "value": "Călușaru"
+            }
+          ],
+          "sr-ec": [
+            {
+              "language": "sr-ec",
+              "value": "Călușaru"
+            }
+          ],
+          "uk": [
+            {
+              "language": "uk",
+              "value": "Călușaru"
+            }
+          ],
+          "bn": [
+            {
+              "language": "bn",
+              "value": "Călușaru"
+            }
+          ],
+          "gan-hant": [
+            {
+              "language": "gan-hant",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-hk": [
+            {
+              "language": "zh-hk",
+              "value": "Călușaru"
+            }
+          ],
+          "rue": [
+            {
+              "language": "rue",
+              "value": "Călușaru"
+            }
+          ],
+          "kk-kz": [
+            {
+              "language": "kk-kz",
+              "value": "Călușaru"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Călușaru"
+            }
+          ],
+          "th": [
+            {
+              "language": "th",
+              "value": "Călușaru"
+            }
+          ],
+          "mn": [
+            {
+              "language": "mn",
+              "value": "Călușaru"
+            }
+          ],
+          "hi": [
+            {
+              "language": "hi",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-hans": [
+            {
+              "language": "zh-hans",
+              "value": "Călușaru"
+            }
+          ],
+          "or": [
+            {
+              "language": "or",
+              "value": "Călușaru"
+            }
+          ],
+          "ar": [
+            {
+              "language": "ar",
+              "value": "Călușaru"
+            }
+          ],
+          "tl": [
+            {
+              "language": "tl",
+              "value": "Călușaru"
+            }
+          ],
+          "lzh": [
+            {
+              "language": "lzh",
+              "value": "Călușaru"
+            }
+          ],
+          "gan-hans": [
+            {
+              "language": "gan-hans",
+              "value": "Călușaru"
+            }
+          ],
+          "te": [
+            {
+              "language": "te",
+              "value": "Călușaru"
+            }
+          ],
+          "tg-cyrl": [
+            {
+              "language": "tg-cyrl",
+              "value": "Călușaru"
+            }
+          ],
+          "sr": [
+            {
+              "language": "sr",
+              "value": "Călușaru"
+            }
+          ],
+          "zh": [
+            {
+              "language": "zh",
+              "value": "Călușaru"
+            }
+          ],
+          "hy": [
+            {
+              "language": "hy",
+              "value": "Călușaru"
+            }
+          ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "Călușaru"
+            }
+          ],
+          "he": [
+            {
+              "language": "he",
+              "value": "Călușaru"
+            }
+          ],
+          "kk-cyrl": [
+            {
+              "language": "kk-cyrl",
+              "value": "Călușaru"
+            }
+          ],
+          "zh-my": [
+            {
+              "language": "zh-my",
+              "value": "Călușaru"
+            }
+          ],
+          "be-tarask": [
+            {
+              "language": "be-tarask",
+              "value": "Călușaru"
+            }
+          ],
+          "lv": [
+            {
+              "language": "lv",
+              "value": "Călușaru"
+            }
+          ]
+        },
+        "claims": {
+          "P1705": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P1705",
+                "hash": "8c8da4ede1583e6d833eb8c722f7ea91da138db7",
+                "datavalue": {
+                  "value": {
+                    "text": "Călușaru",
+                    "language": "ro"
+                  },
+                  "type": "monolingualtext"
+                },
+                "datatype": "monolingualtext"
+              },
+              "type": "statement",
+              "id": "Q107206856$4dc6a6b0-5149-42ee-897c-28ba6af7825a",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "3a01d0950849b76433d9aeec3107b57e86bb6378",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 101352,
+                    "id": "Q101352"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q107206856$9b4e9f04-332d-4dd0-98f1-7c00d9086213",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q31529075": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Calusa Island"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Calusa Island"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Calusa Island"
+          },
+          "de": {
+            "language": "de",
+            "value": "Calusa Island"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "1da1ec0f02413324771c48bbbab5b72ef6dd3184",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 928,
+                    "id": "Q928"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q31529075$DD703CA3-4AE2-4B97-AE7E-E9C43FAF6616",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "69194e8cf798a43b0aa39103502dce0aeafbb25a",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "7648f66055f57f6227dd1f872bc4ed26c70da7c6",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 1194038,
+                            "id": "Q1194038"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P577": [
+                      {
+                        "snaktype": "value",
+                        "property": "P577",
+                        "hash": "a372c95b03a3464736c5fd1d7ed86176f0c04973",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2018-06-11T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ],
+                    "P2326": [
+                      {
+                        "snaktype": "value",
+                        "property": "P2326",
+                        "hash": "feed914a067548dd41347240d4de143be1f2dcd8",
+                        "datavalue": {
+                          "value": "-2419375",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P577",
+                    "P2326"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "c174e76ec670d2cb330e8c686013b130662b5a01",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13869,
+                    "id": "Q13869"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q31529075$0EB5D8AE-FD7A-4951-B664-2284D71C07C3",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "69194e8cf798a43b0aa39103502dce0aeafbb25a",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "7648f66055f57f6227dd1f872bc4ed26c70da7c6",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 1194038,
+                            "id": "Q1194038"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P577": [
+                      {
+                        "snaktype": "value",
+                        "property": "P577",
+                        "hash": "a372c95b03a3464736c5fd1d7ed86176f0c04973",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2018-06-11T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ],
+                    "P2326": [
+                      {
+                        "snaktype": "value",
+                        "property": "P2326",
+                        "hash": "feed914a067548dd41347240d4de143be1f2dcd8",
+                        "datavalue": {
+                          "value": "-2419375",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P577",
+                    "P2326"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "fb95cfb799cca38198ce77e0596dddb6aef12202",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 23442,
+                    "id": "Q23442"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q31529075$12D38BE6-7FB5-441F-A124-0F765297BE3D",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "69194e8cf798a43b0aa39103502dce0aeafbb25a",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "7648f66055f57f6227dd1f872bc4ed26c70da7c6",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 1194038,
+                            "id": "Q1194038"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P577": [
+                      {
+                        "snaktype": "value",
+                        "property": "P577",
+                        "hash": "a372c95b03a3464736c5fd1d7ed86176f0c04973",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2018-06-11T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ],
+                    "P2326": [
+                      {
+                        "snaktype": "value",
+                        "property": "P2326",
+                        "hash": "feed914a067548dd41347240d4de143be1f2dcd8",
+                        "datavalue": {
+                          "value": "-2419375",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P577",
+                    "P2326"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "8cef140327763640c084e1863b727c73eb6e331b",
+                "datavalue": {
+                  "value": {
+                    "latitude": 9.61222,
+                    "longitude": 121.02278,
+                    "altitude": null,
+                    "precision": 1e-05,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q31529075$26670D19-423C-4F76-A63F-F432DD8B506B",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q29580980": {
+        "labels": {
+          "ro": {
+            "language": "ro",
+            "value": "Călușarii din Bârla"
+          },
+          "cy": {
+            "language": "cy",
+            "value": "Călușarii Din Bârla"
+          }
+        },
+        "aliases": {
+          "de": [
+            {
+              "language": "de",
+              "value": "Călușarii din Bârla"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Călușarii din Bârla"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Călușarii din Bârla"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Călușarii din Bârla"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Călușarii din Bârla"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 11424,
+                    "id": "Q11424"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q29580980$F3A34E09-B57B-4D64-A84A-8478DD71F8B2",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q71476750": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Călușandra"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Călușandra"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Călușandra"
+          },
+          "es": {
+            "language": "es",
+            "value": "Călușandra"
+          },
+          "en-us": {
+            "language": "en-us",
+            "value": "Călușandra"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "5d6afdec0d3d20f81a75a6abf3ed9258163f861f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 169930,
+                    "id": "Q169930"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q71476750$c5d74af0-43aa-328b-6d6b-1424722d2589",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "partial",
+      "records": [],
+      "errors": [
+        "loc: The read operation timed out"
+      ]
+    },
+    "equivalences": [
+      {
+        "text": "Calusa",
+        "language": "en",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "calusa",
+        "language": "es",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa",
+        "language": "fr",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa",
+        "language": "de",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "Калуса",
+        "language": "ru",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "卡錄薩族",
+        "language": "zh",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "卡盧薩人",
+        "language": "zh",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa",
+        "language": "it",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa",
+        "language": "nl",
+        "entity": "Q51782",
+        "source": "https://www.wikidata.org/wiki/Q51782",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa",
+        "language": "en",
+        "entity": "Q124392511",
+        "source": "https://www.wikidata.org/wiki/Q124392511",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa language",
+        "language": "en",
+        "entity": "Q124392511",
+        "source": "https://www.wikidata.org/wiki/Q124392511",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "en",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "pt",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "es",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "fr",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "de",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "ru",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "it",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "nl",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusamyia",
+        "language": "pl",
+        "entity": "Q21228615",
+        "source": "https://www.wikidata.org/wiki/Q21228615",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "en",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "pt",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "es",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "fr",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "de",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "ru",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "it",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "nl",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusacypraea",
+        "language": "pl",
+        "entity": "Q107281901",
+        "source": "https://www.wikidata.org/wiki/Q107281901",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusaconus",
+        "language": "en",
+        "entity": "Q134945567",
+        "source": "https://www.wikidata.org/wiki/Q134945567",
+        "status": "candidate"
+      },
+      {
+        "text": "Căluşari",
+        "language": "en",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Căluşari",
+        "language": "pt",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușari",
+        "language": "es",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Căluș",
+        "language": "es",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Căluș",
+        "language": "fr",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușari",
+        "language": "de",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Калушары",
+        "language": "ru",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "卡鲁斯仪式舞蹈",
+        "language": "zh",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "カルシャリ",
+        "language": "ja",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușari",
+        "language": "it",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușari",
+        "language": "tr",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușari",
+        "language": "nl",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusari",
+        "language": "nl",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușari",
+        "language": "pl",
+        "entity": "Q369261",
+        "source": "https://www.wikidata.org/wiki/Q369261",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa Keys",
+        "language": "en",
+        "entity": "Q2934444",
+        "source": "https://www.wikidata.org/wiki/Q2934444",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa Keys",
+        "language": "fr",
+        "entity": "Q2934444",
+        "source": "https://www.wikidata.org/wiki/Q2934444",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "ru",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "ar",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "zh",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "ja",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "ko",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "fa",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușaru",
+        "language": "hi",
+        "entity": "Q107206856",
+        "source": "https://www.wikidata.org/wiki/Q107206856",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa Island",
+        "language": "en",
+        "entity": "Q31529075",
+        "source": "https://www.wikidata.org/wiki/Q31529075",
+        "status": "candidate"
+      },
+      {
+        "text": "Calusa Island",
+        "language": "de",
+        "entity": "Q31529075",
+        "source": "https://www.wikidata.org/wiki/Q31529075",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușarii din Bârla",
+        "language": "en",
+        "entity": "Q29580980",
+        "source": "https://www.wikidata.org/wiki/Q29580980",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușarii din Bârla",
+        "language": "pt",
+        "entity": "Q29580980",
+        "source": "https://www.wikidata.org/wiki/Q29580980",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușarii din Bârla",
+        "language": "es",
+        "entity": "Q29580980",
+        "source": "https://www.wikidata.org/wiki/Q29580980",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușarii din Bârla",
+        "language": "fr",
+        "entity": "Q29580980",
+        "source": "https://www.wikidata.org/wiki/Q29580980",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușarii din Bârla",
+        "language": "de",
+        "entity": "Q29580980",
+        "source": "https://www.wikidata.org/wiki/Q29580980",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușandra",
+        "language": "en",
+        "entity": "Q71476750",
+        "source": "https://www.wikidata.org/wiki/Q71476750",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușandra",
+        "language": "es",
+        "entity": "Q71476750",
+        "source": "https://www.wikidata.org/wiki/Q71476750",
+        "status": "candidate"
+      },
+      {
+        "text": "Călușandra",
+        "language": "fr",
+        "entity": "Q71476750",
+        "source": "https://www.wikidata.org/wiki/Q71476750",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Calusa",
+      "es|calusa",
+      "fr|Calusa",
+      "de|Calusa",
+      "ru|Калуса",
+      "zh|卡錄薩族",
+      "zh|卡盧薩人",
+      "it|Calusa",
+      "nl|Calusa",
+      "en|Calusa language",
+      "en|Calusamyia",
+      "pt|Calusamyia",
+      "es|Calusamyia",
+      "fr|Calusamyia",
+      "de|Calusamyia",
+      "ru|Calusamyia",
+      "it|Calusamyia",
+      "nl|Calusamyia",
+      "pl|Calusamyia",
+      "en|Calusacypraea",
+      "pt|Calusacypraea",
+      "es|Calusacypraea",
+      "fr|Calusacypraea",
+      "de|Calusacypraea",
+      "ru|Calusacypraea",
+      "it|Calusacypraea",
+      "nl|Calusacypraea",
+      "pl|Calusacypraea",
+      "en|Calusaconus",
+      "en|Căluşari",
+      "pt|Căluşari",
+      "es|Călușari",
+      "es|Căluș",
+      "fr|Căluș",
+      "de|Călușari",
+      "ru|Калушары",
+      "zh|卡鲁斯仪式舞蹈",
+      "ja|カルシャリ",
+      "it|Călușari",
+      "tr|Călușari",
+      "nl|Călușari",
+      "nl|Calusari",
+      "pl|Călușari",
+      "en|Calusa Keys",
+      "fr|Calusa Keys",
+      "ru|Călușaru",
+      "ar|Călușaru",
+      "zh|Călușaru",
+      "ja|Călușaru",
+      "ko|Călușaru",
+      "fa|Călușaru",
+      "hi|Călușaru",
+      "en|Calusa Island",
+      "de|Calusa Island",
+      "en|Călușarii din Bârla",
+      "pt|Călușarii din Bârla",
+      "es|Călușarii din Bârla",
+      "fr|Călușarii din Bârla",
+      "de|Călușarii din Bârla",
+      "en|Călușandra",
+      "es|Călușandra",
+      "fr|Călușandra"
+    ],
+    "commons_done": true
+  },
+  "evidence": [
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    }
+  ],
+  "name": "Calusa"
+}

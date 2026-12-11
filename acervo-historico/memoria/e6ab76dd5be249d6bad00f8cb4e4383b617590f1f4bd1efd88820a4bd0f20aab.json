@@ -1,0 +1,1940 @@
+{
+  "discovery": {
+    "hits": {
+      "Q20832": {
+        "labels": {
+          "en": "Wailaki",
+          "pt": "Wailaki",
+          "es": "Wailaki",
+          "fr": "Wailaki",
+          "de": "Wailaki",
+          "ru": "Wailaki",
+          "ar": "Wailaki",
+          "zh": "Wailaki",
+          "ja": "Wailaki",
+          "ko": "Wailaki",
+          "it": "Wailaki",
+          "fa": "Wailaki",
+          "tr": "Wailaki",
+          "nl": "Wailaki",
+          "pl": "Wailaki",
+          "hi": "Wailaki"
+        },
+        "descriptions": {
+          "en": "extinct Athabaskan language",
+          "pt": "extinct Athabaskan language",
+          "es": "lengua atabascana extinta",
+          "fr": "extinct Athabaskan language",
+          "de": "ausgestorbene athapaskische Sprache",
+          "ru": "extinct Athabaskan language",
+          "ar": "extinct Athabaskan language",
+          "zh": "extinct Athabaskan language",
+          "ja": "extinct Athabaskan language",
+          "ko": "extinct Athabaskan language",
+          "it": "lingua nativo americana",
+          "fa": "extinct Athabaskan language",
+          "tr": "ABD'nin Kaliforniya eyaletinde artık konuşulmayan ölü Eyak-Athabaska dili",
+          "nl": "extinct Athabaskan language",
+          "pl": "extinct Athabaskan language",
+          "hi": "extinct Athabaskan language"
+        },
+        "exact": true
+      },
+      "Q4300644": {
+        "labels": {
+          "en": "Eel River Athapaskan peoples",
+          "pt": "Eel River Athapaskan peoples",
+          "es": "Eel River Athapaskan peoples",
+          "fr": "Eel River Athapaskan peoples",
+          "de": "Eel River Athapaskan peoples",
+          "ru": "Eel River Athapaskan peoples",
+          "ar": "Eel River Athapaskan peoples",
+          "zh": "Eel River Athapaskan peoples",
+          "ja": "Eel River Athapaskan peoples",
+          "ko": "Eel River Athapaskan peoples",
+          "it": "Eel River Athapaskan peoples",
+          "fa": "Eel River Athapaskan peoples",
+          "tr": "Eel River Athapaskan peoples",
+          "nl": "Eel River Athapaskan peoples",
+          "pl": "Eel River Athapaskan peoples",
+          "hi": "Eel River Athapaskan peoples"
+        },
+        "descriptions": {
+          "en": "group of closely related tribal peoples in California, United States",
+          "pt": "group of closely related tribal peoples in California, United States",
+          "es": "group of closely related tribal peoples in California, United States",
+          "fr": "group of closely related tribal peoples in California, United States",
+          "de": "group of closely related tribal peoples in California, United States",
+          "ru": "group of closely related tribal peoples in California, United States",
+          "ar": "group of closely related tribal peoples in California, United States",
+          "zh": "group of closely related tribal peoples in California, United States",
+          "ja": "group of closely related tribal peoples in California, United States",
+          "ko": "group of closely related tribal peoples in California, United States",
+          "it": "nativi Americani della California",
+          "fa": "group of closely related tribal peoples in California, United States",
+          "tr": "group of closely related tribal peoples in California, United States",
+          "nl": "etnische groep",
+          "pl": "group of closely related tribal peoples in California, United States",
+          "hi": "group of closely related tribal peoples in California, United States"
+        },
+        "exact": true
+      },
+      "Q9370034": {
+        "labels": {
+          "en": "Wailaki",
+          "pt": "Wailaki",
+          "es": "Wailaki",
+          "fr": "Wailaki",
+          "de": "Wailaki",
+          "ru": "Wailaki",
+          "ar": "Wailaki",
+          "zh": "Wailaki",
+          "ja": "Wailaki",
+          "ko": "Wailaki",
+          "it": "Wailaki",
+          "fa": "Wailaki",
+          "tr": "Wailaki",
+          "nl": "Wailaki",
+          "pl": "Wailaki",
+          "hi": "Wailaki"
+        },
+        "descriptions": {
+          "en": "Wikimedia disambiguation page",
+          "pt": "página de desambiguação de um projeto da Wikimedia",
+          "es": "página de desambiguación de Wikimedia",
+          "fr": "page d'homonymie de Wikimédia",
+          "de": "Wikimedia-Begriffsklärungsseite",
+          "ru": "страница значений в проекте Викимедиа",
+          "ar": "صفحة توضيح لويكيميديا",
+          "zh": "维基媒体消歧义页",
+          "ja": "ウィキメディアの曖昧さ回避ページ",
+          "ko": "위키미디어 동음이의어 문서",
+          "it": "pagina di disambiguazione di un progetto Wikimedia",
+          "fa": "یک صفحهٔ ابهام‌زدایی در ویکی‌مدیا",
+          "tr": "Wikimedia anlam ayrımı sayfası",
+          "nl": "Wikimedia-doorverwijspagina",
+          "pl": "strona ujednoznaczniająca w projekcie Wikimedia",
+          "hi": "बहुविकल्पी पृष्ठ"
+        },
+        "exact": true
+      },
+      "Q3048862": {
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5347057": {
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5347058": {
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q3048861": {
+        "labels": {
+          "en": "Eel River Crossing"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5347056": {
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q22373824": {
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q56421538": {
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q41506645": {
+        "labels": {
+          "ru": "Вайлаки"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5347055": {
+        "labels": {
+          "pl": "Eel River"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5347060": {
+        "labels": {
+          "en": "Eel River Athapaskan traditional narratives"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q12638538": {
+        "labels": {
+          "tr": "Nongatl"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25681531": {
+        "labels": {
+          "tr": "Nongatl spriak"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q16110731": {
+        "labels": {
+          "tr": "Sinkyone"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q7524621": {
+        "labels": {
+          "tr": "Sinkyone Wilderness State Park"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25681532": {
+        "labels": {
+          "tr": "Sinkyone spriak"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q24537986": {
+        "labels": {
+          "tr": "Lassikka"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q104472648": {
+        "labels": {
+          "tr": "Lassik"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q1806679": {
+        "labels": {
+          "tr": "Lassik"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25681533": {
+        "labels": {
+          "tr": "Lassik spriak"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q20832": {
+        "labels": {
+          "pms": {
+            "language": "pms",
+            "value": "Lenga wailaki"
+          },
+          "en": {
+            "language": "en",
+            "value": "Wailaki"
+          },
+          "frr": {
+            "language": "frr",
+            "value": "Wailaki spriak"
+          },
+          "en-ca": {
+            "language": "en-ca",
+            "value": "Wailaki"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Wailaki"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Wailaki"
+          },
+          "es": {
+            "language": "es",
+            "value": "atabasco del río Eel"
+          },
+          "de": {
+            "language": "de",
+            "value": "Wailaki"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "wailaki"
+          },
+          "it": {
+            "language": "it",
+            "value": "wailaki"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Вайлаки"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "wailaki"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "język wailaki"
+          },
+          "et": {
+            "language": "et",
+            "value": "vailaki keel"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Wailaki"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Wailaki"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "wailaki"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ವೈಲಾಕಿ"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Eel River language"
+            },
+            {
+              "language": "en",
+              "value": "Wailaki language"
+            },
+            {
+              "language": "en",
+              "value": "Eel River"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "wailaki"
+            },
+            {
+              "language": "es",
+              "value": "idioma atabasco del rio Eel"
+            },
+            {
+              "language": "es",
+              "value": "idioma atabasco del río Eel"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "lingua wailaki"
+            }
+          ],
+          "mul": [
+            {
+              "language": "mul",
+              "value": "wlk"
+            }
+          ],
+          "pl": [
+            {
+              "language": "pl",
+              "value": "Eel River"
+            }
+          ],
+          "kn": [
+            {
+              "language": "kn",
+              "value": "ವೈಲಾಕಿ ಭಾಷೆ"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q20832$DDFA46A0-50D4-407B-9B35-E674BACD476A",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "53c7143f2934cc1e089435f3082e2adaa249c59c",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "eacaade3002ec31f7fb81d3592943238429bae4c",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/US",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "fe490676dfca4d1715f252cfa72ba6bcae8a5f60",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - United States",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "c440785a2008a11dd4d479cc54a091c8dc5f89d5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 45762,
+                    "id": "Q45762"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q20832$09DEFE5B-13AB-44D7-85A3-C38D7784EBC1",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "10c7a76ce944650dc26527caa9f6c86a52c5a297",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "7b75a508e5448baa4be1fe5f9f00785c0340b15b",
+                        "datavalue": {
+                          "value": "https://www.ethnologue.com/language/wlk",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 38058796,
+                    "id": "Q38058796"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q20832$FC0749D0-A326-4754-842F-2AE50C6EB1AF",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "23e6448bb701c7d2b978405ed9e43527cdc0809f",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "9a9b14de5ea7b15abc1b425e3dcfe0ad60710f6c",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/wlk",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q4300644": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Eel River Athapaskan peoples"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Eel Nehri Atabaskları"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Wailaki"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "atapascans del riu Eel"
+          },
+          "it": {
+            "language": "it",
+            "value": "Confederazione dei popoli Eel River"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Ийл Ривър Атабаски"
+          },
+          "be": {
+            "language": "be",
+            "value": "Атабаскі Вугровай ракі"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "confederasion dei pòpołi Eel River"
+          },
+          "he": {
+            "language": "he",
+            "value": "העמים האתבסקים של הנהר איל"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "atapaška ljudstva reke Eel"
+          }
+        },
+        "aliases": {
+          "tr": [
+            {
+              "language": "tr",
+              "value": "Nongatl"
+            },
+            {
+              "language": "tr",
+              "value": "Wailaki"
+            },
+            {
+              "language": "tr",
+              "value": "Sinkyone"
+            },
+            {
+              "language": "tr",
+              "value": "Lassik"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Eel River Athapaskan"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q4300644$D6CC396B-BD47-4961-A62D-7969496E39FE",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q9370034": {
+        "labels": {
+          "pl": {
+            "language": "pl",
+            "value": "Wailaki"
+          },
+          "it": {
+            "language": "it",
+            "value": "Wailaki"
+          },
+          "es": {
+            "language": "es",
+            "value": "Wailaki"
+          },
+          "en": {
+            "language": "en",
+            "value": "Wailaki"
+          },
+          "de": {
+            "language": "de",
+            "value": "Wailaki"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Wailaki"
+          },
+          "af": {
+            "language": "af",
+            "value": "Wailaki"
+          },
+          "an": {
+            "language": "an",
+            "value": "Wailaki"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Wailaki"
+          },
+          "bar": {
+            "language": "bar",
+            "value": "Wailaki"
+          },
+          "br": {
+            "language": "br",
+            "value": "Wailaki"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Wailaki"
+          },
+          "co": {
+            "language": "co",
+            "value": "Wailaki"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Wailaki"
+          },
+          "cy": {
+            "language": "cy",
+            "value": "Wailaki"
+          },
+          "da": {
+            "language": "da",
+            "value": "Wailaki"
+          },
+          "de-at": {
+            "language": "de-at",
+            "value": "Wailaki"
+          },
+          "de-ch": {
+            "language": "de-ch",
+            "value": "Wailaki"
+          },
+          "en-ca": {
+            "language": "en-ca",
+            "value": "Wailaki"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Wailaki"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Wailaki"
+          },
+          "et": {
+            "language": "et",
+            "value": "Wailaki"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Wailaki"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Wailaki"
+          },
+          "frp": {
+            "language": "frp",
+            "value": "Wailaki"
+          },
+          "fur": {
+            "language": "fur",
+            "value": "Wailaki"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Wailaki"
+          },
+          "gd": {
+            "language": "gd",
+            "value": "Wailaki"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Wailaki"
+          },
+          "gsw": {
+            "language": "gsw",
+            "value": "Wailaki"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Wailaki"
+          },
+          "ia": {
+            "language": "ia",
+            "value": "Wailaki"
+          },
+          "id": {
+            "language": "id",
+            "value": "Wailaki"
+          },
+          "ie": {
+            "language": "ie",
+            "value": "Wailaki"
+          },
+          "is": {
+            "language": "is",
+            "value": "Wailaki"
+          },
+          "io": {
+            "language": "io",
+            "value": "Wailaki"
+          },
+          "kg": {
+            "language": "kg",
+            "value": "Wailaki"
+          },
+          "lb": {
+            "language": "lb",
+            "value": "Wailaki"
+          },
+          "li": {
+            "language": "li",
+            "value": "Wailaki"
+          },
+          "lij": {
+            "language": "lij",
+            "value": "Wailaki"
+          },
+          "mg": {
+            "language": "mg",
+            "value": "Wailaki"
+          },
+          "min": {
+            "language": "min",
+            "value": "Wailaki"
+          },
+          "ms": {
+            "language": "ms",
+            "value": "Wailaki"
+          },
+          "nap": {
+            "language": "nap",
+            "value": "Wailaki"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Wailaki"
+          },
+          "nds": {
+            "language": "nds",
+            "value": "Wailaki"
+          },
+          "nds-nl": {
+            "language": "nds-nl",
+            "value": "Wailaki"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Wailaki"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Wailaki"
+          },
+          "nrm": {
+            "language": "nrm",
+            "value": "Wailaki"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Wailaki"
+          },
+          "pcd": {
+            "language": "pcd",
+            "value": "Wailaki"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Wailaki"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Wailaki"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Wailaki"
+          },
+          "rm": {
+            "language": "rm",
+            "value": "Wailaki"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Wailaki"
+          },
+          "sc": {
+            "language": "sc",
+            "value": "Wailaki"
+          },
+          "scn": {
+            "language": "scn",
+            "value": "Wailaki"
+          },
+          "sco": {
+            "language": "sco",
+            "value": "Wailaki"
+          },
+          "sk": {
+            "language": "sk",
+            "value": "Wailaki"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Wailaki"
+          },
+          "sr-el": {
+            "language": "sr-el",
+            "value": "Wailaki"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Wailaki"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Wailaki"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "Wailaki"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Wailaki"
+          },
+          "vls": {
+            "language": "vls",
+            "value": "Wailaki"
+          },
+          "vo": {
+            "language": "vo",
+            "value": "Wailaki"
+          },
+          "wa": {
+            "language": "wa",
+            "value": "Wailaki"
+          },
+          "wo": {
+            "language": "wo",
+            "value": "Wailaki"
+          },
+          "zu": {
+            "language": "zu",
+            "value": "Wailaki"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4167410,
+                    "id": "Q4167410"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q9370034$B1069997-19F1-4E50-A601-DBF67F74D3CF",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Wailaki",
+        "language": "en",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River language",
+        "language": "en",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki language",
+        "language": "en",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River",
+        "language": "en",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "atabasco del río Eel",
+        "language": "es",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "wailaki",
+        "language": "es",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "idioma atabasco del rio Eel",
+        "language": "es",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "idioma atabasco del río Eel",
+        "language": "es",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "wailaki",
+        "language": "fr",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "de",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Вайлаки",
+        "language": "ru",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "wailaki",
+        "language": "it",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "lingua wailaki",
+        "language": "it",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "tr",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "język wailaki",
+        "language": "pl",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River",
+        "language": "pl",
+        "entity": "Q20832",
+        "source": "https://www.wikidata.org/wiki/Q20832",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River Athapaskan peoples",
+        "language": "en",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River Athapaskan",
+        "language": "en",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Confederazione dei popoli Eel River",
+        "language": "it",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel Nehri Atabaskları",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Nongatl",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Sinkyone",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Lassik",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "en",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "pt",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "es",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "fr",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "de",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "it",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "nl",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "pl",
+        "entity": "Q9370034",
+        "source": "https://www.wikidata.org/wiki/Q9370034",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Wailaki",
+      "en|Eel River language",
+      "en|Wailaki language",
+      "en|Eel River",
+      "es|atabasco del río Eel",
+      "es|wailaki",
+      "es|idioma atabasco del rio Eel",
+      "es|idioma atabasco del río Eel",
+      "fr|wailaki",
+      "de|Wailaki",
+      "ru|Вайлаки",
+      "it|wailaki",
+      "it|lingua wailaki",
+      "tr|Wailaki",
+      "pl|język wailaki",
+      "pl|Eel River",
+      "en|Eel River Athapaskan peoples",
+      "en|Eel River Athapaskan",
+      "it|Confederazione dei popoli Eel River",
+      "tr|Eel Nehri Atabaskları",
+      "tr|Nongatl",
+      "tr|Sinkyone",
+      "tr|Lassik",
+      "pt|Wailaki",
+      "es|Wailaki",
+      "fr|Wailaki",
+      "it|Wailaki",
+      "nl|Wailaki",
+      "pl|Wailaki"
+    ],
+    "commons_done": true
+  },
+  "evidence": [
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    }
+  ],
+  "name": "Wailaki"
+}

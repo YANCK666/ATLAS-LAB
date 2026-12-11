@@ -1,0 +1,1088 @@
+{
+  "discovery": {
+    "hits": {
+      "Q1167192": {
+        "labels": {
+          "en": "Hesquiaht First Nation",
+          "pt": "Hesquiaht First Nation",
+          "es": "Hesquiaht First Nation",
+          "fr": "Hesquiaht First Nation",
+          "de": "Hesquiaht First Nation",
+          "ru": "Hesquiaht First Nation",
+          "ar": "Hesquiaht First Nation",
+          "zh": "Hesquiaht First Nation",
+          "ja": "Hesquiaht First Nation",
+          "ko": "Hesquiaht First Nation",
+          "it": "Hesquiaht First Nation",
+          "fa": "Hesquiaht First Nation",
+          "tr": "Hesquiaht First Nation",
+          "nl": "Hesquiaht First Nation",
+          "pl": "Hesquiaht First Nation",
+          "hi": "Hesquiaht First Nation"
+        },
+        "descriptions": {
+          "en": "First Nation in British Columbia, Canada",
+          "pt": "First Nation in British Columbia, Canada",
+          "es": "First Nation in British Columbia, Canada",
+          "fr": "First Nation in British Columbia, Canada",
+          "de": "First Nation in British Columbia, Canada",
+          "ru": "First Nation in British Columbia, Canada",
+          "ar": "First Nation in British Columbia, Canada",
+          "zh": "First Nation in British Columbia, Canada",
+          "ja": "First Nation in British Columbia, Canada",
+          "ko": "First Nation in British Columbia, Canada",
+          "it": "First Nation in British Columbia, Canada",
+          "fa": "First Nation in British Columbia, Canada",
+          "tr": "First Nation in British Columbia, Canada",
+          "nl": "etnische groep",
+          "pl": "First Nation in British Columbia, Canada",
+          "hi": "First Nation in British Columbia, Canada"
+        },
+        "exact": true
+      },
+      "Q16210821": {
+        "labels": {
+          "en": "Hesquiaht",
+          "pt": "Hesquiaht",
+          "es": "Hesquiaht",
+          "fr": "Hesquiaht",
+          "de": "Hesquiaht",
+          "ru": "Hesquiaht",
+          "ar": "Hesquiaht",
+          "zh": "Hesquiaht",
+          "ja": "Hesquiaht",
+          "ko": "Hesquiaht",
+          "it": "Hesquiaht",
+          "fa": "Hesquiaht",
+          "tr": "Hesquiaht",
+          "nl": "Hesquiaht",
+          "pl": "Hesquiaht",
+          "hi": "Hesquiaht"
+        },
+        "descriptions": {
+          "en": "Nuu-chah-nulth group on Vancouver Island",
+          "pt": "Nuu-chah-nulth group on Vancouver Island",
+          "es": "Nuu-chah-nulth group on Vancouver Island",
+          "fr": "Nuu-chah-nulth group on Vancouver Island",
+          "de": "Nuu-chah-nulth group on Vancouver Island",
+          "ru": "Nuu-chah-nulth group on Vancouver Island",
+          "ar": "Nuu-chah-nulth group on Vancouver Island",
+          "zh": "Nuu-chah-nulth group on Vancouver Island",
+          "ja": "Nuu-chah-nulth group on Vancouver Island",
+          "ko": "Nuu-chah-nulth group on Vancouver Island",
+          "it": "Nuu-chah-nulth group on Vancouver Island",
+          "fa": "Nuu-chah-nulth group on Vancouver Island",
+          "tr": "Nuu-chah-nulth group on Vancouver Island",
+          "nl": "Nuu-chah-nulth group on Vancouver Island",
+          "pl": "Nuu-chah-nulth group on Vancouver Island",
+          "hi": "Nuu-chah-nulth group on Vancouver Island"
+        },
+        "exact": true
+      },
+      "Q118571836": {
+        "labels": {
+          "en": "Hesquiaht—a people,a place and a language",
+          "pt": "Hesquiaht—a people,a place and a language",
+          "es": "Hesquiaht—a people,a place and a language",
+          "fr": "Hesquiaht—a people,a place and a language",
+          "de": "Hesquiaht—a people,a place and a language",
+          "ru": "Hesquiaht—a people,a place and a language",
+          "ar": "Hesquiaht—a people,a place and a language",
+          "zh": "Hesquiaht—a people,a place and a language",
+          "ja": "Hesquiaht—a people,a place and a language",
+          "ko": "Hesquiaht—a people,a place and a language",
+          "it": "Hesquiaht—a people,a place and a language",
+          "fa": "Hesquiaht—a people,a place and a language",
+          "tr": "Hesquiaht—a people,a place and a language",
+          "nl": "Hesquiaht—a people,a place and a language",
+          "pl": "Hesquiaht—a people,a place and a language",
+          "hi": "Hesquiaht—a people,a place and a language"
+        },
+        "descriptions": {
+          "en": "scientific article published in 2007",
+          "pt": "scientific article published in 2007",
+          "es": "artículo científico publicado en 2007",
+          "fr": "article scientifique publié en 2007",
+          "de": "scientific article published in 2007",
+          "ru": "scientific article published in 2007",
+          "ar": "scientific article published in 2007",
+          "zh": "2007年学术文章",
+          "ja": "2007年の論文",
+          "ko": "2007년 논문",
+          "it": "scientific article published in 2007",
+          "fa": "scientific article published in 2007",
+          "tr": "scientific article published in 2007",
+          "nl": "scientific article published in 2007",
+          "pl": "scientific article published in 2007",
+          "hi": "scientific article published in 2007"
+        },
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q1167192": {
+        "labels": {
+          "de": {
+            "language": "de",
+            "value": "Hesquiaht"
+          },
+          "en": {
+            "language": "en",
+            "value": "Hesquiaht First Nation"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Hesquiaht"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Hesquiaht"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Hesquiat First Nation"
+            }
+          ]
+        },
+        "claims": {
+          "P242": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P242",
+                "hash": "828435c4f5e035a34a7ebc15978200012f9fc9d7",
+                "datavalue": {
+                  "value": "Hesquiaht.png",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q1167192$16136C32-18ED-4197-95B1-A78F3D0A284C",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "a3723c4c3601569aebcc86e0f0c5c3697821da1b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16,
+                    "id": "Q16"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1167192$ebf5c644-4ec1-d44b-999c-27d1a67153de",
+              "rank": "normal"
+            }
+          ],
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "bf2bd27c68c57ec553d3c3fa566765051cfcf1d6",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1973,
+                    "id": "Q1973"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1167192$47fd31a1-4de5-64b7-a781-6846ec7951ca",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0aa90b473f76dd3f61efd992a98f195390ea5606",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 2882257,
+                    "id": "Q2882257"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1167192$1DCDD1A7-CC14-4184-B48B-F86B06619DCC",
+              "rank": "normal"
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "2c46c18cd9f042b2be5702582587347ee4f6de1a",
+                "datavalue": {
+                  "value": {
+                    "latitude": 49.3683572,
+                    "longitude": -126.2720923,
+                    "altitude": null,
+                    "precision": 1e-07,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q1167192$851af0f4-461a-b511-e46f-e8f1dd91e2ce",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q16210821": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Hesquiaht"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "a3723c4c3601569aebcc86e0f0c5c3697821da1b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 16,
+                    "id": "Q16"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q16210821$A6D4DCCE-27DD-4D92-AA14-151805417B57",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q16210821$14996f2d-4d02-9be3-9304-fc88380ad053",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q118571836": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Hesquiaht—a people,a place and a language"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "赫什奎亚特——民族、地域和语言的统一体"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q118571836$B1C9FD1C-B395-40AB-A9CF-2FB74B3CF7A9",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Hesquiaht First Nation",
+        "language": "en",
+        "entity": "Q1167192",
+        "source": "https://www.wikidata.org/wiki/Q1167192",
+        "status": "candidate"
+      },
+      {
+        "text": "Hesquiat First Nation",
+        "language": "en",
+        "entity": "Q1167192",
+        "source": "https://www.wikidata.org/wiki/Q1167192",
+        "status": "candidate"
+      },
+      {
+        "text": "Hesquiaht",
+        "language": "de",
+        "entity": "Q1167192",
+        "source": "https://www.wikidata.org/wiki/Q1167192",
+        "status": "candidate"
+      },
+      {
+        "text": "Hesquiaht",
+        "language": "en",
+        "entity": "Q16210821",
+        "source": "https://www.wikidata.org/wiki/Q16210821",
+        "status": "candidate"
+      },
+      {
+        "text": "Hesquiaht—a people,a place and a language",
+        "language": "en",
+        "entity": "Q118571836",
+        "source": "https://www.wikidata.org/wiki/Q118571836",
+        "status": "candidate"
+      },
+      {
+        "text": "赫什奎亚特——民族、地域和语言的统一体",
+        "language": "zh",
+        "entity": "Q118571836",
+        "source": "https://www.wikidata.org/wiki/Q118571836",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Hesquiaht First Nation",
+      "en|Hesquiat First Nation",
+      "de|Hesquiaht",
+      "en|Hesquiaht",
+      "en|Hesquiaht—a people,a place and a language",
+      "zh|赫什奎亚特——民族、地域和语言的统一体"
+    ],
+    "commons_done": true
+  },
+  "evidence": [
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Mexico.svg",
+        "pageid": 2638888,
+        "size": 2918,
+        "wordcount": 91,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico British English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Mexico Welsh Arfbais Mecsico German Wappen von Mexiko French Emblème du Mexique Icelandic",
+        "timestamp": "2026-11-16T06:27:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Seychelles.svg",
+        "pageid": 19418383,
+        "size": 2156,
+        "wordcount": 159,
+        "snippet": "3.0 Creative Commons Attribution-Share Alike 3.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Seychelles Vietnamese Quốc huy của Cộng hòa Seychelles. Hindi सेशेल्स",
+        "timestamp": "2026-11-16T19:00:06Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+        "pageid": 21101265,
+        "size": 8908,
+        "wordcount": 340,
+        "snippet": "rose, shamrock and thistle engrafted on the same stem English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the United Kingdom Russian Королевский герб Соединённого Королевства",
+        "timestamp": "2026-11-16T19:20:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Siam (greater).svg",
+        "pageid": 6046685,
+        "size": 3190,
+        "wordcount": 20,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-07-02T09:31:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of the Kingdom of Scotland.svg",
+        "pageid": 10952193,
+        "size": 5772,
+        "wordcount": 27,
+        "snippet": "English Royal <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Scotland Hindi स्कॉटलैंड के राज्य का शाही ध्वज applies to part: Scotland determination method or standard:",
+        "timestamp": "2026-11-16T10:59:38Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser coat of arms of the Russian Empire.svg",
+        "pageid": 11482393,
+        "size": 10836,
+        "wordcount": 307,
+        "snippet": "<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the Kingdom <span class=\"searchmatch\">of</span> Kazan Deutsch: Wappen des Königreichs Kasan 370 168 45 53 470 568 Русский: Герб царства Астраханского English: <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span>",
+        "timestamp": "2026-11-16T11:12:15Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Trinidad and Tobago (1962-2025).svg",
+        "pageid": 18484190,
+        "size": 2212,
+        "wordcount": 28,
+        "snippet": "Description<span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Trinidad and Tobago (1962-2025).svg English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Republic <span class=\"searchmatch\">of</span> Trinidad and Tobago The palm tree at the top <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">coat</span>",
+        "timestamp": "2025-12-17T09:28:37Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser Coat of Arms of Ukraine.svg",
+        "pageid": 1843080,
+        "size": 1167,
+        "wordcount": 29,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Ukraine Ukrainian Герб України Russian Герб Украины Turkish Ukrayna arması German Ukrainischen Staatswappen Finnish Ukrainan vaakuna",
+        "timestamp": "2026-10-24T21:42:55Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Stained Glass Coat of Arms dated 1674, Sforza Castle, Milan.jpg",
+        "pageid": 175645062,
+        "size": 2101,
+        "wordcount": 87,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English A 1674 stained glass <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> in Sforza Castle, Milan",
+        "timestamp": "2026-11-21T13:08:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Blair castle - coat of arms.jpg",
+        "pageid": 9789643,
+        "size": 1352,
+        "wordcount": 137,
+        "snippet": "== Summary == I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution",
+        "timestamp": "2025-12-20T16:33:01Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Kentucky state coat of arms (illustrated, 1876).jpg",
+        "pageid": 31905257,
+        "size": 6242,
+        "wordcount": 174,
+        "snippet": "English Commonwealth <span class=\"searchmatch\">of</span> Kentucky <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span>, also known as the Kentucky Colonel <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> is one <span class=\"searchmatch\">of</span> 38 states that have a &quot;<span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>&quot; is created for",
+        "timestamp": "2026-07-14T16:53:02Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the British Antarctic Territory.svg",
+        "pageid": 1979604,
+        "size": 1841,
+        "wordcount": 164,
+        "snippet": "2.5 Creative Commons Attribution-Share Alike 2.5 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> the British Antarctic Territory.svg Hindi ब्रिटिश अंटार्कटिक क्षेत्र",
+        "timestamp": "2026-11-16T06:06:45Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Imperial Coat of Arms of the Empire of Austria.svg",
+        "pageid": 22838831,
+        "size": 4460,
+        "wordcount": 222,
+        "snippet": "1608 Order <span class=\"searchmatch\">of</span> the Golden Fleece 599 985 107 99 1305 1608 Austrian Imperial Order <span class=\"searchmatch\">of</span> Leopold English Imperial <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Empire <span class=\"searchmatch\">of</span> Austria-Hungary",
+        "timestamp": "2026-11-29T18:03:00Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Saint-Malo - armes de Bretagne.jpg",
+        "pageid": 8794776,
+        "size": 1232,
+        "wordcount": 137,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution 3.0 Unported",
+        "timestamp": "2026-04-26T15:36:52Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Paul Henri Delatte.svg",
+        "pageid": 53539642,
+        "size": 1547,
+        "wordcount": 166,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-11T17:40:33Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nova Scotia.svg",
+        "pageid": 8667810,
+        "size": 1767,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-07-05T14:15:49Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Guatemala.svg",
+        "pageid": 975110,
+        "size": 903,
+        "wordcount": 24,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Guatemala Turkish Guatemala Arması Hindi ग्वाटेमाला का ध्वज start time: 29 September 2022 determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T20:21:04Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Trump International Golf Club.svg",
+        "pageid": 65853186,
+        "size": 3319,
+        "wordcount": 236,
+        "snippet": "truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. Guest (January 17, 2012). &quot;Donald Trump awarded Scottish <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> after four year battle&quot;. Deadline",
+        "timestamp": "2025-10-20T16:30:59Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of the Polish-Lithuanian Commonwealth.svg",
+        "pageid": 8507656,
+        "size": 999,
+        "wordcount": 180,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select the license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> the Polish-Lithuanian Commonwealth Hindi पोलिश-लिथुआनियाई",
+        "timestamp": "2026-11-16T09:02:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Royal Coat of Arms of France & Navarre.svg",
+        "pageid": 8072931,
+        "size": 9039,
+        "wordcount": 193,
+        "snippet": "d&#039;or&#039; 411 858 378 514 1190 1542 Chain <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> Saint Michael 324 799 547 709 1190 1542 Collar <span class=\"searchmatch\">of</span> the Order <span class=\"searchmatch\">of</span> the Holy Spirit 3 329 406 1043 1190",
+        "timestamp": "2026-09-16T01:33:53Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Grand Coat of Arms of Grand Duchy of Poznań.svg",
+        "pageid": 9394032,
+        "size": 2321,
+        "wordcount": 157,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following licenses: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-09-15T21:15:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Georgian Orthodox Church.svg",
+        "pageid": 10822840,
+        "size": 2231,
+        "wordcount": 54,
+        "snippet": "Grapevine cross.svg 136 307 23 55 512 517 Grapevine cross.svg English object <span class=\"searchmatch\">of</span> statement has role: photographer URL: https://commons.wikimedia.org/wiki/User:Rastrelli_F",
+        "timestamp": "2026-03-28T20:52:54Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Nauru (2020).svg",
+        "pageid": 195050950,
+        "size": 1998,
+        "wordcount": 62,
+        "snippet": "vectorization I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Republic <span class=\"searchmatch\">of</span> Nauru, as specified in Naoero",
+        "timestamp": "2026-11-11T01:47:26Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Greece.svg",
+        "pageid": 9732894,
+        "size": 8704,
+        "wordcount": 175,
+        "snippet": "Schleswig-Holstein-Sonderburg-Glücksburg 167 996 716 218 1050 1235 The motto <span class=\"searchmatch\">of</span> the <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> and <span class=\"searchmatch\">of</span> the dynasty, depicted on a golden ribbon below the pedestal reads:",
+        "timestamp": "2026-10-20T14:56:25Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:PFA Coat of Arms.jpg",
+        "pageid": 134326941,
+        "size": 1247,
+        "wordcount": 379,
+        "snippet": "your use. https://creativecommons.org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Argentina used by PFA",
+        "timestamp": "2024-07-20T17:28:03Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Yeniseysk.svg",
+        "pageid": 47697281,
+        "size": 1706,
+        "wordcount": 19,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> Yeniseysk Russian Герб Енисейска Hindi येनिसेस्क का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-17T02:55:07Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Dresden Germany Door-with-Coat-of-Arms-01.jpg",
+        "pageid": 34873455,
+        "size": 1135,
+        "wordcount": 177,
+        "snippet": "I, the copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-04-12T17:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Gagauzia.svg",
+        "pageid": 4140976,
+        "size": 1421,
+        "wordcount": 15,
+        "snippet": "LAW <span class=\"searchmatch\">OF</span> GAGAUZIA Title I – Legal status <span class=\"searchmatch\">of</span> Gagauzia within the Republic <span class=\"searchmatch\">of</span> Moldova Article 14 (3) The <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> represents an image <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">heraldic</span> shield",
+        "timestamp": "2025-10-23T13:07:10Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Hong Kong (1959–1997).svg",
+        "pageid": 4816350,
+        "size": 1391,
+        "wordcount": 36,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Arms</span> <span class=\"searchmatch\">of</span> Hong Kong (1959–1997) Hindi हांगकांग का ध्वज (१९५९ से १९९७) determination",
+        "timestamp": "2026-11-16T07:37:23Z"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Hawaii.svg",
+        "pageid": 18442383,
+        "size": 2128,
+        "wordcount": 32,
+        "snippet": "(Reusing this file) This image shows a <span class=\"searchmatch\">flag</span>, a <span class=\"searchmatch\">coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span>, a seal or some other official insignia. The use <span class=\"searchmatch\">of</span> such symbols is restricted in many countries",
+        "timestamp": "2026-08-12T07:19:56Z"
+      }
+    }
+  ],
+  "name": "Hesquiaht"
+}

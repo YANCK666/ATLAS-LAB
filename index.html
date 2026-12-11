@@ -6054,7 +6054,7 @@ const atlasLocalSymbols=[{"names":["Imperial Japan","Empire of Japan","Japanese 
 const atlasCatalogStates=new Map();
 function atlasLoadCatalog(){
  const sources=['catalogo.json','adquiridos.json'];
- return Promise.all(sources.map(file=>{
+ const pendingSources=sources.map(file=>{
   const existing=atlasCatalogStates.get(file);
   if(existing)return existing;
   const pending=Promise.resolve().then(()=>fetch('./acervo-historico/'+file,{cache:'no-store',signal:AbortSignal.timeout(8000)})).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(c=>{
@@ -6067,7 +6067,8 @@ function atlasLoadCatalog(){
    return c;
   }).catch(e=>{atlasCatalogStates.delete(file);console.warn('Atlas: falha recuperável no acervo',file,e);return null;});
   atlasCatalogStates.set(file,pending);return pending;
- })).then(([catalog])=>catalog);
+ });
+ return pendingSources[0];
 }
 
 async function atlasTerritoryFlags(name,date,aliases=[],record={}){
@@ -6076,7 +6077,8 @@ async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  const keys=new Set(aliases.map(atlasIdentityKey));
  const known=record.id||atlasHistoricalIndex.get(atlasIdentityKey(name));
  const ids=new Set([known,record.relatedId,...aliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
- const candidates=atlasLocalSymbols.filter(x=>x.names.some(n=>keys.has(atlasIdentityKey(n)))||ids.has(x.entity)).map(x=>[x.entity||known||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']);
+ const collectLocal=()=>atlasLocalSymbols.filter(x=>x.names.some(n=>keys.has(atlasIdentityKey(n)))||ids.has(x.entity)).map(x=>[x.entity||known||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']);
+ const candidates=collectLocal();
  for(const id of ids)if(Array.isArray(atlasArchive.flags[id]))candidates.push(...atlasArchive.flags[id]);
 
  const day=v=>{const n=atlasDateNumber(v);if(n==null)return null;const a=Math.abs(n),t=new Date(0);t.setUTCFullYear(Math.floor(a/10000)*(n<0?-1:1),Math.floor(a/100)%100-1,a%100);return t.getTime()/86400000;};
@@ -6092,6 +6094,8 @@ async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  };
  const local=select();
  if(local.length){void Promise.resolve().then(()=>atlasFlagRows()).catch(()=>{});return local;}
+ const pending=atlasCatalogStates.get('adquiridos.json');
+ if(pending){await pending;candidates.push(...collectLocal());const acquired=select();if(acquired.length)return acquired;}
  try{candidates.push(...(await atlasFlagRows()).filter(r=>ids.has(r[0])));}catch(e){console.warn('Atlas: falha ao carregar índice de símbolos',e);}
  const extra=select();if(extra.length)return extra;
  try{return await atlasFlagsFor(name,date,aliases);}catch(e){console.warn('Atlas: consulta externa falhou',e);return [];}

@@ -33,18 +33,7 @@ jobs:
             echo "::warning::Backup anterior indisponível"
           fi
       - run: python acervo-historico/importar.py
-      - continue-on-error: true
-        run: pip install argostranslate
-      - continue-on-error: true
-        run: |
-          python -m py_compile acervo-historico/*.py
-          python - <<'PY'
-          from argostranslate import package
-          package.update_package_index()
-          for p in package.get_available_packages():
-              if (p.from_code,p.to_code) in [('en','ja'),('ja','en'),('en','pt'),('en','fr'),('fr','en')]:
-                  package.install_from_path(p.download())
-          PY
+      - run: python -m py_compile acervo-historico/*.py
       - run: python acervo-historico/adquirir.py
         env:
           ATLAS_BUDGET_SECONDS: '900'

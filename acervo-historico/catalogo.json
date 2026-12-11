@@ -253,6 +253,35 @@
       "license": "Public domain",
       "entity": "Q79",
       "from": 19720101
+    },
+    {
+      "names": [
+        "Manchu Empire",
+        "Manchu — Império",
+        "Qing Dynasty",
+        "Qing Empire",
+        "大清"
+      ],
+      "from": 18620101,
+      "to": 18891231,
+      "file": "Flag of China (1862–1889).svg",
+      "source": "Commons · referência histórica · https://commons.wikimedia.org/wiki/Category:National_flag_of_the_Qing_Dynasty",
+      "status": "referencia"
+    },
+    {
+      "names": [
+        "Korea",
+        "Coreia",
+        "Joseon",
+        "Joseon Dynasty",
+        "조선",
+        "朝鮮"
+      ],
+      "from": 18560101,
+      "to": 18711231,
+      "file": "Flag of the King of Korea (1856–1871).png",
+      "source": "Commons · estandarte real, não bandeira nacional · https://commons.wikimedia.org/wiki/Category:Royal_Standards_of_Korea",
+      "status": "referencia"
     }
   ],
   "sources": [

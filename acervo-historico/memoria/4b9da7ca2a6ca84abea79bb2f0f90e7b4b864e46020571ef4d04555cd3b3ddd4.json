@@ -1,6 +1,5 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [
       {
@@ -14,6 +13,23 @@
         "query": "Secwepemcúl'ecw (Secwépemc) standard"
       }
     ],
+    "commons_queries_done": [
+      "Secwepemcúl'ecw (Secwépemc) flag",
+      "Secwepemcúl'ecw (Secwépemc) banner",
+      "Secwepemcúl'ecw (Secwépemc) coat of arms",
+      "Secwepemcúl'ecw (Secwépemc) standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Secwepemcúl'ecw (Secwépemc)",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -33,26 +49,10 @@
       "hi"
     ],
     "local": {
-      "status": "provider_not_configured",
+      "errors": [],
       "records": [],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_queries_done": [
-      "Secwepemcúl'ecw (Secwépemc) flag",
-      "Secwepemcúl'ecw (Secwépemc) banner",
-      "Secwepemcúl'ecw (Secwépemc) coat of arms",
-      "Secwepemcúl'ecw (Secwépemc) standard"
-    ],
-    "external_references": [
-      {
-        "source": "Flags of the World",
-        "url": "https://www.crwflags.com/fotw/flags/",
-        "query": "Secwepemcúl'ecw (Secwépemc)",
-        "status": "manual_review"
-      }
-    ]
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

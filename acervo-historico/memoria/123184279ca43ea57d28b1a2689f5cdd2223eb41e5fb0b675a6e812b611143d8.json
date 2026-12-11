@@ -1,0 +1,3546 @@
+{
+  "discovery": {
+    "hits": {
+      "Q3339380": {
+        "labels": {
+          "en": "Nhanda",
+          "pt": "Nhanda",
+          "es": "Nhanda",
+          "fr": "Nhanda",
+          "de": "Nhanda",
+          "ru": "Nhanda",
+          "ar": "Nhanda",
+          "zh": "Nhanda",
+          "ja": "Nhanda",
+          "ko": "Nhanda",
+          "it": "Nhanda",
+          "fa": "Nhanda",
+          "tr": "Nhanda",
+          "nl": "Nhanda",
+          "pl": "Nhanda",
+          "hi": "Nhanda"
+        },
+        "descriptions": {
+          "en": "language of Western Australia",
+          "pt": "language of Western Australia",
+          "es": "lengua",
+          "fr": "langue pama-nyungan",
+          "de": "Sprache",
+          "ru": "language of Western Australia",
+          "ar": "language of Western Australia",
+          "zh": "language of Western Australia",
+          "ja": "language of Western Australia",
+          "ko": "language of Western Australia",
+          "it": "lingua",
+          "fa": "language of Western Australia",
+          "tr": "Avustralya'da konuşulan Pama-Nyunga dili",
+          "nl": "taal",
+          "pl": "language of Western Australia",
+          "hi": "language of Western Australia"
+        },
+        "exact": true
+      },
+      "Q29392917": {
+        "labels": {
+          "en": "Nhanta and Its Position within Pama-Nyungan",
+          "pt": "Nhanta and Its Position within Pama-Nyungan",
+          "es": "Nhanta and Its Position within Pama-Nyungan",
+          "fr": "Nhanta and Its Position within Pama-Nyungan",
+          "de": "Nhanta and Its Position within Pama-Nyungan",
+          "ru": "Nhanta and Its Position within Pama-Nyungan",
+          "ar": "Nhanta and Its Position within Pama-Nyungan",
+          "zh": "Nhanta and Its Position within Pama-Nyungan",
+          "ja": "Nhanta and Its Position within Pama-Nyungan",
+          "ko": "Nhanta and Its Position within Pama-Nyungan",
+          "it": "Nhanta and Its Position within Pama-Nyungan",
+          "fa": "Nhanta and Its Position within Pama-Nyungan",
+          "tr": "Nhanta and Its Position within Pama-Nyungan",
+          "nl": "Nhanta and Its Position within Pama-Nyungan",
+          "pl": "Nhanta and Its Position within Pama-Nyungan",
+          "hi": "Nhanta and Its Position within Pama-Nyungan"
+        },
+        "descriptions": {
+          "en": "scientific article (publication date: December 1999)",
+          "pt": "artigo científico",
+          "es": "artículo científico publicado en 1999",
+          "fr": "article scientifique",
+          "de": "wissenschaftlicher Artikel",
+          "ru": "научная статья",
+          "ar": "مقالة علمية (نشرت في ديسمبر 1999)",
+          "zh": "1999年论文",
+          "ja": "1999年の論文",
+          "ko": "1999년 논문",
+          "it": "articolo scientifico",
+          "fa": "scientific article (publication date: December 1999)",
+          "tr": "bilimsel makale",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "hi": "scientific article (publication date: December 1999)"
+        },
+        "exact": false
+      },
+      "Q65443934": {
+        "labels": {
+          "en": "Nhandara",
+          "fr": "Nhandara",
+          "tr": "Nhandara"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25697906": {
+        "labels": {
+          "en": "Nhandare",
+          "fr": "Nhandare",
+          "tr": "Nhandare"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q29436170": {
+        "labels": {
+          "en": "Nhandare",
+          "fr": "Nhandare",
+          "tr": "Nhandare"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q19491": {
+        "labels": {
+          "tr": "Nha Trang"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q641900": {
+        "labels": {
+          "tr": "National Hockey Association"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q962519": {
+        "labels": {
+          "tr": "8895 Nha"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q6973351": {
+        "labels": {
+          "tr": "National Highway Authority"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q17077742": {
+        "labels": {
+          "tr": "Natural Heritage Area"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q83186459": {
+        "labels": {
+          "tr": "National Health Authority"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q96395261": {
+        "labels": {
+          "tr": "Neuchâtel Hockey Academy"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q3339380": {
+        "labels": {
+          "fr": {
+            "language": "fr",
+            "value": "nhanta"
+          },
+          "en": {
+            "language": "en",
+            "value": "Nhanda"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Nhanda"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Nhanda"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kinhanda"
+          },
+          "et": {
+            "language": "et",
+            "value": "nhanda keel"
+          },
+          "es": {
+            "language": "es",
+            "value": "idioma nhanda"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Nhanda"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Nhanda language"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "nhanda"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "nha"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3339380$E113EF67-62CA-41A6-AEF9-48DC366B8724",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "e867a77647d1ba932f790bf1915a4b3657effc44",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/AU",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Australia",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3339380$6F53AA4E-C661-4645-A66E-6251F80F6FA5",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "ddb9b1f71b8234c6e94b81f84ff4c053dc2475d3",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "ed7bd6fbfa74bf2fc45f4f096bc4fcc9b23a8262",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/nha",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q29392917": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Nhanta and Its Position within Pama-Nyungan"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Nhanta and Its Position within Pama-Nyungan"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q29392917$AE7DC00E-4D88-40DC-B16D-9EC07F6D7707",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Books from the Library of Congress (IA mayflowerpilgrim02howe).pdf",
+        "pageid": 93357899,
+        "size": 1275,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-27T15:11:44Z",
+        "query": "nhanta standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Brasil-Portugal (N142).pdf",
+        "pageid": 172289479,
+        "size": 383,
+        "wordcount": 14,
+        "snippet": "English Portuguese Edição 142 da revista &quot;Brasil-Portugal&quot; determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-08T00:19:54Z",
+        "query": "nhanta standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Report of the Nagpore Exhibition of Arts, Manufactures and Produce, December 1865 (IA dli.granth.92820).pdf",
+        "pageid": 105093299,
+        "size": 1043,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-16T04:29:44Z",
+        "query": "nhanda standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Photo 3 - Bowes River Flats.jpg",
+        "pageid": 19260427,
+        "size": 527,
+        "wordcount": 161,
+        "snippet": "wikimedia.org/wiki/user:Rupert_Gerritsen author name string: Rupert Gerritsen Wikimedia username: Rupert Gerritsen determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-03T09:50:07Z",
+        "query": "nhanda standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Fig 2 - Cabanes des Naturales.JPG",
+        "pageid": 19260242,
+        "size": 542,
+        "wordcount": 158,
+        "snippet": "of statement has role: photographer author name string: Rupert Gerritsen Wikimedia username: Rupert Gerritsen determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-26T23:40:57Z",
+        "query": "nhanda standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Om reumatism och gikt - samt deras behandling med elektricitet, massage och vatten (IA b28100189).pdf",
+        "pageid": 93441826,
+        "size": 987,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-22T15:26:38Z",
+        "query": "nhanda standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag of Portugal.svg",
+        "pageid": 433235,
+        "size": 2904,
+        "wordcount": 156,
+        "snippet": "Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Portugal</span> <span class=\"searchmatch\">Portuguese</span> A bandeira nacional de <span class=\"searchmatch\">Portugal</span>, criada por Columbano Bordalo Pinheiro, adotada",
+        "timestamp": "2026-11-14T19:51:03Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag of Portugal (official).svg",
+        "pageid": 92861585,
+        "size": 1090,
+        "wordcount": 55,
+        "snippet": "0falsefalse English <span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Portugal</span> Swedish <span class=\"searchmatch\">Portugals</span> officiella flagga Bangla পর্তুগালের জাতীয় পতাকা Spanish Bandera de <span class=\"searchmatch\">Portugal</span> determination method",
+        "timestamp": "2026-11-17T18:09:04Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag of Portugal and Luxembourg.jpg",
+        "pageid": 195041548,
+        "size": 544,
+        "wordcount": 40,
+        "snippet": "under the following license: English <span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Portugal</span> and Luxembourg. French Drapeau du Luxembourg et du <span class=\"searchmatch\">Portugal</span> scindés en deux puis superposés en diagonales",
+        "timestamp": "2026-07-30T09:29:09Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portugal flag (1).jpg",
+        "pageid": 9486167,
+        "size": 1245,
+        "wordcount": 164,
+        "snippet": "Description<span class=\"searchmatch\">Portugal</span> <span class=\"searchmatch\">flag</span> (1).jpg La actual bandera de <span class=\"searchmatch\">Portugal</span> se utiliza desde 1910 con la ca�da de la monarqu�a y el inicio de la Rep�blica. Sin embargo",
+        "timestamp": "2026-08-12T14:11:29Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Algarve - Silves - Portuguese flag at the castle (25829310495).jpg",
+        "pageid": 48252869,
+        "size": 708,
+        "wordcount": 135,
+        "snippet": "DescriptionAlgarve - Silves - <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> at the castle (25829310495).jpg Algarve - Silves - <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> at the castle Date 27 February 2016, 15:31",
+        "timestamp": "2026-02-01T05:54:51Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portuguese Flag (14777915629).jpg",
+        "pageid": 96689895,
+        "size": 932,
+        "wordcount": 130,
+        "snippet": "Description<span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> (14777915629).jpg The <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> flaps above a ferry leaving Madalena on Pico Island, Azores. Date Taken on 16 May 2014",
+        "timestamp": "2025-06-14T15:51:53Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flags In The Wild Portugal In Hamburg (165237355).jpeg",
+        "pageid": 73620580,
+        "size": 1001,
+        "wordcount": 7,
+        "snippet": "<span class=\"searchmatch\">Flags</span> In The Wild <span class=\"searchmatch\">Portugal</span> In Hamburg Photographer Santiago Quintero Title <span class=\"searchmatch\">Flags</span> In The Wild <span class=\"searchmatch\">Portugal</span> In Hamburg Description 500px provided description:",
+        "timestamp": "2026-07-30T15:56:07Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portuguese flag in Sesimbra sea.jpg",
+        "pageid": 34275666,
+        "size": 867,
+        "wordcount": 142,
+        "snippet": "Description<span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> in Sesimbra sea.jpg HORIZONTE Date 22 May 2010, 16:53 Source HORIZONTE Author Rui Ornelas from Lisboa, <span class=\"searchmatch\">Portugal</span>",
+        "timestamp": "2026-04-06T03:35:12Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:CGI Portugal Flag.png",
+        "pageid": 157300481,
+        "size": 328,
+        "wordcount": 319,
+        "snippet": "English This is the <span class=\"searchmatch\">flag</span> of the <span class=\"searchmatch\">Portuguese</span> Republic, made in CGI. Hindi यह सीजीआई में बना पुर्तगाली गणराज्य का झंडा है। German Dies ist die Flagge der",
+        "timestamp": "2025-11-01T06:32:56Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portuguese flag on the \"Netos de José Augusto\" whale watching boat, São Miguel Island, Azores, Portugal (PPL1-Corrected).jpg",
+        "pageid": 118482744,
+        "size": 1108,
+        "wordcount": 147,
+        "snippet": "Alike 4.0 truetrue English <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> on the &quot;Netos de José Augusto&quot; whale watching boat, São Miguel Island, Azores, <span class=\"searchmatch\">Portugal</span> (PPL1-Corrected) determination",
+        "timestamp": "2026-06-17T10:19:37Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag of Nha Trang Naval Training Center.png",
+        "pageid": 30770618,
+        "size": 861,
+        "wordcount": 168,
+        "snippet": "Description<span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Nha</span> Trang Naval Training Center.png Tiếng Việt: The <span class=\"searchmatch\">flag</span> of <span class=\"searchmatch\">Nha</span> Trang Naval Training Center (Trung tâm Huấn luyện Hải quân <span class=\"searchmatch\">Nha</span> Trang),",
+        "timestamp": "2025-07-04T01:44:40Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag of the Kingdom of Spain.svg",
+        "pageid": 99805564,
+        "size": 602,
+        "wordcount": 160,
+        "snippet": "Bandera del Reino de España <span class=\"searchmatch\">Portuguese</span> Bandeira da Espanha Galician Bandeira de España Southern Kurdish The &quot;Rojigualda&quot;, the <span class=\"searchmatch\">flag</span> of Spain German Flagge von",
+        "timestamp": "2026-10-18T18:59:57Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bandeira de Portugal foto.JPG",
+        "pageid": 161402,
+        "size": 472,
+        "wordcount": 21,
+        "snippet": "DescriptionBandeira de <span class=\"searchmatch\">Portugal</span> foto.JPG Español: La bandera de <span class=\"searchmatch\">Portugal</span> ondeando. English: Photo of the <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span>. Date 22 May 2005 (original upload",
+        "timestamp": "2026-07-28T07:22:13Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bandera de Portugal flameando.jpg",
+        "pageid": 56722286,
+        "size": 424,
+        "wordcount": 22,
+        "snippet": "DescriptionBandera de <span class=\"searchmatch\">Portugal</span> flameando.jpg English: The <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> waving. Español: Foto de bandera de <span class=\"searchmatch\">Portugal</span> ondeando. Date circa 2005 date QS:P",
+        "timestamp": "2026-06-10T19:43:56Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portuguese Flag (9609543640).jpg",
+        "pageid": 27907125,
+        "size": 581,
+        "wordcount": 132,
+        "snippet": "Description<span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> (9609543640).jpg <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> Date 19 July 2013, 20:11 Source <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> Uploaded by tm Author fdecomite",
+        "timestamp": "2026-04-27T00:28:56Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:US and Portuguese flags, during President Ramalho Eanes's official visit 1983-09-15.png",
+        "pageid": 61286145,
+        "size": 946,
+        "wordcount": 166,
+        "snippet": "DescriptionUS and <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flags</span>, during President Ramalho Eanes&#039;s official visit 1983-09-15.png English: The United States and <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flags</span>, during President",
+        "timestamp": "2026-05-29T14:08:03Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:A member of the Folkloric Rancho of the Portuguese Social Club, Pawtucket, in the Bristol Fourth of July Parade.jpg",
+        "pageid": 107397491,
+        "size": 675,
+        "wordcount": 160,
+        "snippet": "Folkloric Rancho of the Portuguese Social Club, Pawtucket, carries a <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> in the Bristol Fourth of July Parade, held July 5, 2021. Date 5 July",
+        "timestamp": "2026-03-02T00:00:44Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Palacio de Comunicaciones - 47.jpg",
+        "pageid": 33723175,
+        "size": 2443,
+        "wordcount": 198,
+        "snippet": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. Attribution: Carlos Delgado You are free: to share – to",
+        "timestamp": "2026-11-16T22:27:43Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portuguese Flag - File Comparison.pdf",
+        "pageid": 105041236,
+        "size": 302,
+        "wordcount": 162,
+        "snippet": "4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> - File Comparison Wikimedia username: C1618 author name string: C1618",
+        "timestamp": "2025-05-07T13:08:57Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Porto 03 (18334919896).jpg",
+        "pageid": 41171849,
+        "size": 867,
+        "wordcount": 130,
+        "snippet": "DescriptionPorto 03 (18334919896).jpg <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flags</span> Date 26 May 2015, 08:46 Source Porto 03 Author Ronnie Macdonald from Chelmsford and Largs, United",
+        "timestamp": "2026-07-24T17:14:41Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:American man punches Vietnamese man during Nha Trang evacuation.jpg",
+        "pageid": 190589934,
+        "size": 1626,
+        "wordcount": 7,
+        "snippet": "DescriptionAmerican man punches Vietnamese man during <span class=\"searchmatch\">Nha</span> Trang evacuation.jpg English: An American man (later identified as pilot Robert Hedrix) punches",
+        "timestamp": "2026-12-06T22:07:05Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Supportrice du Portugal match de rugby contre l'Australie.jpg",
+        "pageid": 139589312,
+        "size": 766,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-12-06T23:02:13Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lisbon BW 2018-10-03 11-19-15.jpg",
+        "pageid": 79276637,
+        "size": 852,
+        "wordcount": 193,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-12-06T12:40:59Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lisbon BW 2018-10-03 11-19-06.jpg",
+        "pageid": 79276629,
+        "size": 850,
+        "wordcount": 193,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-12-06T12:51:50Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:NHA Symposium Flag Panel 150514-N-ZZ999-002.jpg",
+        "pageid": 52155721,
+        "size": 924,
+        "wordcount": 33,
+        "snippet": "Description<span class=\"searchmatch\">NHA</span> Symposium <span class=\"searchmatch\">Flag</span> Panel 150514-N-ZZ999-002.jpg English: 150514-N-ZZ999-002 SAN DIEGO (May 14, 2015) - Vice Adm. Mike Shoemaker and Rear Adm",
+        "timestamp": "2025-04-01T02:50:46Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag map of Portugal.svg",
+        "pageid": 2170833,
+        "size": 410,
+        "wordcount": 14,
+        "snippet": "Description<span class=\"searchmatch\">Flag</span> map of <span class=\"searchmatch\">Portugal</span>.svg English: <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span>-Map Date 28 May 2007 Source Own work Author en.wiki: Aivazovsky commons: Aivazovsky based",
+        "timestamp": "2024-11-07T02:41:02Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Entwined Portuguese flag, Parque Eduardo VII, Lisbon, Portugal julesvernex2.jpg",
+        "pageid": 158496274,
+        "size": 1035,
+        "wordcount": 155,
+        "snippet": "Attribution-Share Alike 4.0 truetrue English Entwined <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span>, Parque Eduardo VII, Lisbon, <span class=\"searchmatch\">Portugal</span> author name string: Jules Verne Times Two Wikimedia",
+        "timestamp": "2026-06-14T15:04:55Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Phillips Street Restaurant, East Providence, Rhode Island.jpg",
+        "pageid": 65811293,
+        "size": 778,
+        "wordcount": 154,
+        "snippet": "DescriptionPhillips Street Restaurant, East Providence, Rhode Island.jpg English: <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> flies over the Phillips Street Restaurant in East Providence, Rhode",
+        "timestamp": "2025-06-16T01:00:50Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Portugal flag waving icon.svg",
+        "pageid": 170263452,
+        "size": 391,
+        "wordcount": 44,
+        "snippet": " hereby publish it under the following license: English Vietnamese <span class=\"searchmatch\">Portugal</span> <span class=\"searchmatch\">flag</span> waving icon applies to jurisdiction: United States determination method",
+        "timestamp": "2026-06-12T06:49:25Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Flag of Light League.svg",
+        "pageid": 143857000,
+        "size": 1043,
+        "wordcount": 30,
+        "snippet": "of this work, hereby publish it under the following license: English The <span class=\"searchmatch\">flag</span> of Light League from 1937 to 1943 determination method or standard: SHA-1",
+        "timestamp": "2026-07-30T07:14:01Z",
+        "query": "nha flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Plain Blue Banner.svg",
+        "pageid": 61588351,
+        "size": 423,
+        "wordcount": 16,
+        "snippet": "Description<span class=\"searchmatch\">Plain</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Banner</span>.svg English: Eight <span class=\"searchmatch\">Banners</span> of the Qing Dynasty. <span class=\"searchmatch\">Plain</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Banner</span> Date 10 August 2017 Source Own work Author Sodacan Permission",
+        "timestamp": "2026-04-14T11:44:09Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Parco nazionale Phong Nha banner.jpg",
+        "pageid": 28030937,
+        "size": 1039,
+        "wordcount": 67,
+        "snippet": "Genghiskhanviet 3072x2304 (1926910 Bytes) {{Information |Description=Phong <span class=\"searchmatch\">Nha</span>-Ke Bang National Park, Vietnam |Source=self-made |Date=10 July 2007 |Author=",
+        "timestamp": "2026-02-20T00:28:08Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha Trang banner2.jpg",
+        "pageid": 28175806,
+        "size": 1109,
+        "wordcount": 101,
+        "snippet": "your choice. This image is a derivative work of the following images: File:<span class=\"searchmatch\">Nha</span>_Trang_Rooftop_Panorama.jpg licensed with Cc-by-sa-3.0-migrated, GFDL 2007-08-06T02:47:13Z",
+        "timestamp": "2025-11-23T08:13:22Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha Trang banner.jpg",
+        "pageid": 20462951,
+        "size": 539,
+        "wordcount": 172,
+        "snippet": "Alike 3.0 truetrue 1 -1 695 229 698 849 https://en.wikipedia.org/wiki/File:<span class=\"searchmatch\">Nha</span>_Trang_skyline.jpg English object of statement has role: photographer author",
+        "timestamp": "2026-02-05T21:48:11Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Toronto NHA banner and Harry Cameron artifacts at IHHOF.JPG",
+        "pageid": 20129240,
+        "size": 395,
+        "wordcount": 152,
+        "snippet": "DescriptionToronto <span class=\"searchmatch\">NHA</span> <span class=\"searchmatch\">banner</span> and Harry Cameron artifacts at IHHOF.JPG English: <span class=\"searchmatch\">Banner</span> for Toronto <span class=\"searchmatch\">NHA</span> Stanley Cup champions, plus stick and skates of",
+        "timestamp": "2026-09-29T13:18:15Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner3.jpg",
+        "pageid": 153004719,
+        "size": 437,
+        "wordcount": 7,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner3.jpg English: Hòn Nội, <span class=\"searchmatch\">Nha</span> Trang Bay, Vietnam Date 14 June 2016, 09:00:15 Source https://www.flickr.com/photos/134281331@N02/27820032956/",
+        "timestamp": "2026-05-24T02:39:36Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner5.jpg",
+        "pageid": 153004847,
+        "size": 501,
+        "wordcount": 154,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner5.jpg <span class=\"searchmatch\">Nha</span> Trang look from <span class=\"searchmatch\">Nha</span> Trang sea Date 2 October 2020, 10:50 Source <span class=\"searchmatch\">Nha</span> Trang Author Hoàng Thạch Other versions This",
+        "timestamp": "2026-05-02T16:35:00Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner4.jpg",
+        "pageid": 153004769,
+        "size": 293,
+        "wordcount": 169,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner4.jpg <span class=\"searchmatch\">Nha</span> Trang Date 25 February 2013 Source Own work Author Phạm Thúy An",
+        "timestamp": "2025-10-04T05:30:16Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner1.jpg",
+        "pageid": 153004660,
+        "size": 273,
+        "wordcount": 158,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner1.jpg <span class=\"searchmatch\">Nha</span> Trang Date 10 June 2016 Source Own work Author Phanmin",
+        "timestamp": "2025-10-14T04:40:41Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner2.jpg",
+        "pageid": 153004687,
+        "size": 705,
+        "wordcount": 7,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner2.jpg Cho Dam in Sunset Date Taken on 19 August 2015 Source https://web.archive.org/web/20161101053635/http://www.panoramio",
+        "timestamp": "2026-03-30T01:04:07Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Eswatini banner Traditional houses.jpg",
+        "pageid": 26882808,
+        "size": 2368,
+        "wordcount": 180,
+        "snippet": "DescriptionEswatini <span class=\"searchmatch\">banner</span> Traditional houses.jpg English: Traditional homes in Eswatini and still widely used outside of the towns Deutsch: Traditionelle",
+        "timestamp": "2026-04-08T22:18:25Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:User plain blue banner.png",
+        "pageid": 20549438,
+        "size": 278,
+        "wordcount": 162,
+        "snippet": "DescriptionUser <span class=\"searchmatch\">plain</span> <span class=\"searchmatch\">blue</span> <span class=\"searchmatch\">banner</span>.png English: User <span class=\"searchmatch\">plain</span> <span class=\"searchmatch\">blue</span> <span class=\"searchmatch\">banner</span> Date 5 August 2012 Source Own work Author Šolon",
+        "timestamp": "2025-05-18T12:36:11Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Banner of France (10th century-12th century).svg",
+        "pageid": 81194211,
+        "size": 486,
+        "wordcount": 7,
+        "snippet": "Description<span class=\"searchmatch\">Banner</span> of France (10th century-12th century).svg English: <span class=\"searchmatch\">Plain</span> <span class=\"searchmatch\">blue</span> <span class=\"searchmatch\">banner</span> of France. Used from late 10th century until early 12th century",
+        "timestamp": "2025-09-04T05:32:32Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Peterborough Cathedral Central Tower Ceiling.jpg",
+        "pageid": 59002964,
+        "size": 1170,
+        "wordcount": 61,
+        "snippet": "following license: English Vietnamese Trần của tòa tháp trung tâm bên trong <span class=\"searchmatch\">Nhà</span> thờ chính tòa Peterborough tại Peterborough, Anh Wikimedia username: Mdbeckwith",
+        "timestamp": "2024-12-27T10:51:36Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (4).jpg",
+        "pageid": 118427998,
+        "size": 312,
+        "wordcount": 164,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (4).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:41 Source Own work Author Phương Huy",
+        "timestamp": "2022-07-26T13:53:09Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (6).jpg",
+        "pageid": 118428010,
+        "size": 312,
+        "wordcount": 170,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (6).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:30 Source Own work Author Phương Huy",
+        "timestamp": "2026-06-24T04:49:01Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (3).jpg",
+        "pageid": 118428000,
+        "size": 312,
+        "wordcount": 170,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (3).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:43 Source Own work Author Phương Huy",
+        "timestamp": "2026-01-30T05:05:42Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (8).jpg",
+        "pageid": 118428017,
+        "size": 312,
+        "wordcount": 170,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (8).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:24 Source Own work Author Phương Huy",
+        "timestamp": "2024-07-12T10:40:39Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (7).jpg",
+        "pageid": 118428019,
+        "size": 312,
+        "wordcount": 164,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (7).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:28 Source Own work Author Phương Huy",
+        "timestamp": "2022-07-26T13:48:04Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (2).jpg",
+        "pageid": 118427999,
+        "size": 312,
+        "wordcount": 164,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (2).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:48 Source Own work Author Phương Huy",
+        "timestamp": "2022-07-26T13:52:51Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Banner-home-vi-2.png",
+        "pageid": 79518443,
+        "size": 285,
+        "wordcount": 150,
+        "snippet": "Description<span class=\"searchmatch\">Banner</span>-home-vi-2.png Tiếng Việt: <span class=\"searchmatch\">Nhà</span> máy sản xuat nhựa Rạng Đông Date 15 May 2019 Source Own work Author Rangdonglongan2018",
+        "timestamp": "2025-09-07T15:00:14Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:COLLECTIE MUSEUM VOLKENKUNDE De audiëntie van de keizer - RV Nr RV-360-1122.tif",
+        "pageid": 90063755,
+        "size": 518,
+        "wordcount": 138,
+        "snippet": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit",
+        "timestamp": "2024-01-22T12:05:43Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Fanfare V, Inventarisnummer NL-HlmNHA Hmr 07292.JPG",
+        "pageid": 93715043,
+        "size": 1130,
+        "wordcount": 7,
+        "snippet": "NL-Hlm<span class=\"searchmatch\">NHA</span> Hmr 07292.JPG Nederlands: Collectie: Beeldcollectie van het Historisch Archief Haarlemmermeer te Hoofddorp Inventarisnummer: NL-Hlm<span class=\"searchmatch\">NHA</span>_Hmr_07292",
+        "timestamp": "2026-07-02T01:07:41Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wv Tan Son Nhat International Airport banner.jpg",
+        "pageid": 170856712,
+        "size": 852,
+        "wordcount": 1,
+        "snippet": "DescriptionWv Tan Son Nhat International Airport <span class=\"searchmatch\">banner</span>.jpg <span class=\"searchmatch\">nhà</span> ga đi, sân bay tân sơn nhất, vn Date Taken on 7 October 2011 Source https://web.archive",
+        "timestamp": "2025-09-29T18:19:48Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:No live without Beatles. De fans zijn in volle verwachting van hun idolen. NL-HlmNHA 1478 02577 01 K 04.JPG",
+        "pageid": 78102437,
+        "size": 1043,
+        "wordcount": 7,
+        "snippet": "verwachting van hun idolen. NL-Hlm<span class=\"searchmatch\">NHA</span> 1478 02577 01 K 04.JPG Collectie Collectie Fotoburo de Boer Inventarisnummer NL-Hlm<span class=\"searchmatch\">NHA</span>_1478_02577_01 K_04 Beschrijving",
+        "timestamp": "2025-10-01T10:00:07Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Madrid - Biblioteca Nacional 01.jpg",
+        "pageid": 23044131,
+        "size": 930,
+        "wordcount": 164,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-08-21T15:40:11Z",
+        "query": "nha banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Escudo de España.svg",
+        "pageid": 392331,
+        "size": 2070,
+        "wordcount": 22,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> <span class=\"searchmatch\">Spanish</span> <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Hindi स्पेन का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T19:48:48Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Spain.svg",
+        "pageid": 11621198,
+        "size": 1552,
+        "wordcount": 182,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select <span class=\"searchmatch\">the</span> license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Slovenian Grb Španije Russian Герб Испании (официальный)",
+        "timestamp": "2026-11-16T11:14:49Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Spain-1868 Proposal with the Civic Crown.svg",
+        "pageid": 15258298,
+        "size": 1161,
+        "wordcount": 184,
+        "snippet": "Heralder, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publishes it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-10-23T16:06:00Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Spain coat of arms detailed.png",
+        "pageid": 139701853,
+        "size": 753,
+        "wordcount": 166,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-01-05T23:52:54Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Portugal.svg",
+        "pageid": 3498969,
+        "size": 5445,
+        "wordcount": 63,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Portugal</span> Turkish Portekizim translate&#039;den yazıyorum hatam varlsa düzeltirsiniz",
+        "timestamp": "2026-11-16T06:56:43Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Escudo de España.png",
+        "pageid": 96955,
+        "size": 595,
+        "wordcount": 35,
+        "snippet": "Español: Escudo de España con corona real English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Source: Extracted from <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">spanish</span> flag: Author: Myriam Thyes Benutzer:Thyes Original",
+        "timestamp": "2026-02-02T10:13:55Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Escudo de España (mazonado).svg",
+        "pageid": 2856072,
+        "size": 7846,
+        "wordcount": 64,
+        "snippet": "Spanien <span class=\"searchmatch\">Spanish</span> (formal address) <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Italian Emblema della Spagna Traditional Chinese 西班牙國徽 Vietnamese Quốc huy Tây Ban <span class=\"searchmatch\">Nha</span> Korean 스페인의",
+        "timestamp": "2026-11-16T06:34:47Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain.png",
+        "pageid": 96862792,
+        "size": 293,
+        "wordcount": 129,
+        "snippet": "to remix – to adapt <span class=\"searchmatch\">the</span> work Under <span class=\"searchmatch\">the</span> following conditions: attribution – You must give appropriate credit, provide a link to <span class=\"searchmatch\">the</span> license, and indicate",
+        "timestamp": "2024-03-23T13:18:31Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Escudo de España (variant).svg",
+        "pageid": 151575838,
+        "size": 7936,
+        "wordcount": 34,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Korean 스페인의 국장 Galician Escudo de España author name string: Vichycombo Wikimedia username: Vichycombo URL: https://commons",
+        "timestamp": "2026-06-17T04:15:46Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain (1945–1977).svg",
+        "pageid": 15851711,
+        "size": 894,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-05-14T22:25:31Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Giuse Huynh Van Sy.png",
+        "pageid": 131730251,
+        "size": 369,
+        "wordcount": 166,
+        "snippet": "4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English <span class=\"searchmatch\">Coat</span>_<span class=\"searchmatch\">of</span>_<span class=\"searchmatch\">arms</span>_<span class=\"searchmatch\">of</span>_Giuse_Huynh_Van_Sy author name string: Hoanghoang24 Wikimedia username:",
+        "timestamp": "2024-03-23T11:28:26Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Galicia (Spain), 16th Century.svg",
+        "pageid": 15056477,
+        "size": 3716,
+        "wordcount": 176,
+        "snippet": "}} I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-05-08T00:41:06Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Spain (1868–1870 and 1873–1874).svg",
+        "pageid": 15254960,
+        "size": 1487,
+        "wordcount": 183,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-08-31T01:15:44Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Infanta Cristina of Spain (2001-2015).svg",
+        "pageid": 40910226,
+        "size": 1996,
+        "wordcount": 179,
+        "snippet": "Commons Attribution-Share Alike 4.0 truetrue English A juxtaposition <span class=\"searchmatch\">of</span> various <span class=\"searchmatch\">coats</span> <span class=\"searchmatch\">of</span> ams (cities and provinces). Hindi एम्स (शहरों और प्रांतों) के विभिन्न",
+        "timestamp": "2026-11-17T01:20:33Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Spain (1580-1668) - Navarre.svg",
+        "pageid": 20463056,
+        "size": 4088,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-11-15T07:12:22Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Infanta Elena of Spain (2001-2010).svg",
+        "pageid": 43729529,
+        "size": 2316,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T11:41:48Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Charles I of Spain (1516-1518).svg",
+        "pageid": 15187342,
+        "size": 2757,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T07:17:58Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Infanta María Cristina of Spain, Countess Marone-Cinzano.svg",
+        "pageid": 43818445,
+        "size": 1108,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-10-28T08:04:35Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Isabella of Spain (1851–1931) as Princess of Asturias.svg",
+        "pageid": 15354242,
+        "size": 1965,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-08-18T22:03:28Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Infanta Pilar of Spain (1991-2001).svg",
+        "pageid": 43730435,
+        "size": 2508,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T11:42:00Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Antoine and Luisa Fernanda of Spain, Duke and Duchess of Montpensier.svg",
+        "pageid": 15423536,
+        "size": 2303,
+        "wordcount": 185,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T06:56:01Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain (alt).png",
+        "pageid": 149395277,
+        "size": 299,
+        "wordcount": 50,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spanish</span> author name string: That Northern",
+        "timestamp": "2025-12-10T23:25:05Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Chales I of Spain with the Eagle of St. John (1516-1518).svg",
+        "pageid": 53742383,
+        "size": 1626,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T07:16:58Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Sigismund I of Poland (Order of the Golden Fleece).svg",
+        "pageid": 76168613,
+        "size": 1256,
+        "wordcount": 143,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-05-21T06:57:20Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms of Juan Carlos I of Spain (Member of the Garter Variant).svg",
+        "pageid": 30227349,
+        "size": 908,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-10-30T14:03:17Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of Arms with the Badge of the Spanish East Indies.svg",
+        "pageid": 107929905,
+        "size": 863,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-05-17T21:13:26Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lesser Royal Coat of Arms of Spain (c.1504-1700) Preference for Leon.svg",
+        "pageid": 52878711,
+        "size": 1211,
+        "wordcount": 152,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-12-30T18:04:34Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Arms of Anjou- Coat of Arms of Spain Template.svg",
+        "pageid": 15150867,
+        "size": 705,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-12-26T19:14:09Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain (1871-1873)-Version of the Colours.svg",
+        "pageid": 40406942,
+        "size": 1223,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T13:18:33Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain under Franco.svg",
+        "pageid": 3036775,
+        "size": 505,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T13:18:38Z",
+        "query": "nha coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pasteur-Instituto en Nha Trang 02.jpg",
+        "pageid": 98845844,
+        "size": 524,
+        "wordcount": 173,
+        "snippet": "Alike 4.0 truetrue English Pasteur <span class=\"searchmatch\">Nha</span> Trang Institute Esperanto Pasteur-Instituto en <span class=\"searchmatch\">Nha</span> Trang Vietnamese Viện Pasteur <span class=\"searchmatch\">Nha</span> Trang author name string: RG72",
+        "timestamp": "2026-09-24T15:53:51Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Phong Nha-Ke Bang cave3.jpg",
+        "pageid": 61938434,
+        "size": 1277,
+        "wordcount": 165,
+        "snippet": "English Vietnamese Một góc trong động Phong <span class=\"searchmatch\">Nha</span> thuộc vườn quốc gia Phong <span class=\"searchmatch\">Nha</span> - Kẻ Bàng tại Quảng Bình, Việt Nam. determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-09T15:08:27Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha-trang-3039566.jpg",
+        "pageid": 108101207,
+        "size": 394,
+        "wordcount": 10,
+        "snippet": "English <span class=\"searchmatch\">Nha</span> Trang, Vietnam determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-31T22:23:03Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Trần Phú Nha Trang.jpg",
+        "pageid": 87006381,
+        "size": 466,
+        "wordcount": 168,
+        "snippet": "Commons Attribution-Share Alike 4.0 truetrue English Diamond Bay Hotel, <span class=\"searchmatch\">Nha</span> Trang Center author name string: Christophe95 URL: https://commons.wikimedia",
+        "timestamp": "2026-09-27T11:35:04Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Cầu Trần Phú, Nha Trang.jpg",
+        "pageid": 4431247,
+        "size": 633,
+        "wordcount": 42,
+        "snippet": "com/people/9850401@N06/ publication date: 21 July 2008 determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described at URL: https://www.flickr.com/photos/9850401@N06/2689062554/",
+        "timestamp": "2025-09-09T02:03:15Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha Be Base, January 1967.png",
+        "pageid": 90624931,
+        "size": 868,
+        "wordcount": 45,
+        "snippet": "Mark 1.0falsefalse English <span class=\"searchmatch\">Nha</span> Be Base, 29 January 1967 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government",
+        "timestamp": "2026-03-27T04:03:37Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha Trang skyline.jpg",
+        "pageid": 20341965,
+        "size": 449,
+        "wordcount": 137,
+        "snippet": "Creative Commons Attribution 2.0 truetrue English Beach and skylines in <span class=\"searchmatch\">Nha</span>Trang Flickr user ID: 50178625@N00 author name string: Ken Marshall URL: https://www",
+        "timestamp": "2026-03-24T05:56:54Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Aerial view of Nha Trang in 1962.jpg",
+        "pageid": 147689453,
+        "size": 454,
+        "wordcount": 32,
+        "snippet": "English Aerial view of <span class=\"searchmatch\">Nha</span> Trang in 1962 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the",
+        "timestamp": "2026-03-07T11:46:43Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Biciklantoj en Nha Trang 01.jpg",
+        "pageid": 98859176,
+        "size": 397,
+        "wordcount": 163,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T10:46:47Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Plaĝo en Nha Trang 04.jpg",
+        "pageid": 98815205,
+        "size": 432,
+        "wordcount": 163,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang URL: https://commons.wikimedia.org/wiki/user:RG72 author name string: RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-24T11:22:53Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Panorámica de Las Médulas.jpg",
+        "pageid": 477666,
+        "size": 1353,
+        "wordcount": 86,
+        "snippet": "gold mines in the Roman Empire Vietnamese Las Médulas, tỉnh León, Tây Ban <span class=\"searchmatch\">Nha</span>. Russian Древний римский золотой рудник Лас-Медулас, Испания URL: https://commons",
+        "timestamp": "2026-05-20T12:03:02Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Restoracio Champa (Nha Trang) 01.jpg",
+        "pageid": 98845880,
+        "size": 429,
+        "wordcount": 163,
+        "snippet": "Champa (<span class=\"searchmatch\">Nha</span> Trang) author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T08:09:56Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Air Vietnam DC-6 crash in Nha Trang.jpg",
+        "pageid": 146410762,
+        "size": 660,
+        "wordcount": 33,
+        "snippet": "English Air Vietnam DC-6 crash in <span class=\"searchmatch\">Nha</span> Trang applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of",
+        "timestamp": "2026-09-09T04:19:13Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Barge off-loading facility at Nha Trang.jpg",
+        "pageid": 147689492,
+        "size": 570,
+        "wordcount": 32,
+        "snippet": "English Barge off-loading facility at <span class=\"searchmatch\">Nha</span> Trang applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of",
+        "timestamp": "2025-11-08T07:38:16Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Ly Nha Ky & Xuan Bac 2021.jpg",
+        "pageid": 114223668,
+        "size": 393,
+        "wordcount": 162,
+        "snippet": "BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English Ly <span class=\"searchmatch\">Nha</span> Ky &amp; Xuan Bac 2021 object of statement has role: photographer author name",
+        "timestamp": "2025-12-03T09:47:18Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Piedira ponto en Nha Trang 01.jpg",
+        "pageid": 98845875,
+        "size": 455,
+        "wordcount": 164,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T04:59:57Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Promenejo en Vinpearl Nha Trang 02.jpg",
+        "pageid": 98859248,
+        "size": 369,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:57:40Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:POL tank farm at Nha Trang.jpg",
+        "pageid": 147689527,
+        "size": 480,
+        "wordcount": 31,
+        "snippet": "English POL tank farm at <span class=\"searchmatch\">Nha</span> Trang applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United",
+        "timestamp": "2025-10-25T12:05:18Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Viro akvumas porkojn en kamioneto (Nha Trang).jpg",
+        "pageid": 98845856,
+        "size": 704,
+        "wordcount": 166,
+        "snippet": "kamioneto (<span class=\"searchmatch\">Nha</span> Trang) author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T05:12:41Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha Trang-Tran Phu.JPG",
+        "pageid": 49613,
+        "size": 279,
+        "wordcount": 26,
+        "snippet": "Phu, rue principale de <span class=\"searchmatch\">Nha</span> Trang Auteur: Nicolas Raymond License: English road with tall <span class=\"searchmatch\">buildings</span> in <span class=\"searchmatch\">Nha</span> Trang determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-05-10T05:57:33Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Ĉinaj turistoj ssurplaĝe en Vinpearl Nha Trang 01.jpg",
+        "pageid": 98859231,
+        "size": 594,
+        "wordcount": 166,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:07:53Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pado en Vinpearl Nha Trang 01.jpg",
+        "pageid": 98859201,
+        "size": 364,
+        "wordcount": 162,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T05:42:43Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Kulturdomo en Nha Trang 01.jpg",
+        "pageid": 98815217,
+        "size": 425,
+        "wordcount": 163,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang URL: https://commons.wikimedia.org/wiki/user:RG72 author name string: RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T09:10:36Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Naĝejo en Vinpearl Nha Trang 05.jpg",
+        "pageid": 98859226,
+        "size": 523,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-02T08:20:39Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Piedira ponto en Nha Trang 02.jpg",
+        "pageid": 98845876,
+        "size": 455,
+        "wordcount": 164,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T05:03:58Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Naĝejo en Vinpearl Nha Trang 06.jpg",
+        "pageid": 98859249,
+        "size": 505,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:32:37Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nha Trang base development plan, 1966.jpg",
+        "pageid": 90356869,
+        "size": 343,
+        "wordcount": 45,
+        "snippet": "0falsefalse English <span class=\"searchmatch\">Nha</span> Trang base development plan, 1966 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal",
+        "timestamp": "2025-12-07T13:23:15Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Rusaj turistoj en Nha Trang 01.jpg",
+        "pageid": 98859189,
+        "size": 498,
+        "wordcount": 164,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T09:56:46Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Pado en Vinpearl Nha Trang 02.jpg",
+        "pageid": 98859238,
+        "size": 435,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:50:50Z",
+        "query": "nha standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Blanka aŭto Lada-2103 parkumita en Nha Trang 02.jpg",
+        "pageid": 98845890,
+        "size": 534,
+        "wordcount": 167,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-20T08:32:04Z",
+        "query": "nha standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Nhanda",
+        "language": "en",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "Nhanda language",
+        "language": "en",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "idioma nhanda",
+        "language": "es",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "nhanta",
+        "language": "fr",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "nhanda",
+        "language": "fr",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "Nhanda",
+        "language": "tr",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "nha",
+        "language": "tr",
+        "entity": "Q3339380",
+        "source": "https://www.wikidata.org/wiki/Q3339380",
+        "status": "candidate"
+      },
+      {
+        "text": "Nhanta and Its Position within Pama-Nyungan",
+        "language": "en",
+        "entity": "Q29392917",
+        "source": "https://www.wikidata.org/wiki/Q29392917",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Nhanda",
+      "en|Nhanda language",
+      "es|idioma nhanda",
+      "fr|nhanta",
+      "fr|nhanda",
+      "tr|Nhanda",
+      "tr|nha",
+      "en|Nhanta and Its Position within Pama-Nyungan"
+    ],
+    "commons_queries_done": [
+      "Nhanta flag",
+      "Nhanta banner",
+      "Nhanta coat of arms",
+      "Nhanta standard",
+      "Nhanda flag",
+      "Nhanda banner",
+      "Nhanda coat of arms",
+      "Nhanda standard",
+      "Nhanda language flag",
+      "Nhanda language banner",
+      "Nhanda language coat of arms",
+      "Nhanda language standard",
+      "idioma nhanda flag",
+      "idioma nhanda banner",
+      "idioma nhanda coat of arms",
+      "idioma nhanda standard",
+      "nhanta flag",
+      "nhanta banner",
+      "nhanta coat of arms",
+      "nhanta standard",
+      "nhanda flag",
+      "nhanda banner",
+      "nhanda coat of arms",
+      "nhanda standard",
+      "nha flag",
+      "nha banner",
+      "nha coat of arms",
+      "nha standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nhanta",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nhanda",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nhanda language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "idioma nhanda",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nhanta",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nhanda",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nha",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nhanta",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nhanda",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nhanda language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "idioma nhanda",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nhanta",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nhanda",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nha",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Books from the Library of Congress (IA mayflowerpilgrim02howe).pdf",
+        "pageid": 93357899,
+        "size": 1275,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-27T15:11:44Z",
+        "query": "nhanta standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Brasil-Portugal (N142).pdf",
+        "pageid": 172289479,
+        "size": 383,
+        "wordcount": 14,
+        "snippet": "English Portuguese Edição 142 da revista &quot;Brasil-Portugal&quot; determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-08T00:19:54Z",
+        "query": "nhanta standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Report of the Nagpore Exhibition of Arts, Manufactures and Produce, December 1865 (IA dli.granth.92820).pdf",
+        "pageid": 105093299,
+        "size": 1043,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-16T04:29:44Z",
+        "query": "nhanda standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Photo 3 - Bowes River Flats.jpg",
+        "pageid": 19260427,
+        "size": 527,
+        "wordcount": 161,
+        "snippet": "wikimedia.org/wiki/user:Rupert_Gerritsen author name string: Rupert Gerritsen Wikimedia username: Rupert Gerritsen determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-03T09:50:07Z",
+        "query": "nhanda standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Fig 2 - Cabanes des Naturales.JPG",
+        "pageid": 19260242,
+        "size": 542,
+        "wordcount": 158,
+        "snippet": "of statement has role: photographer author name string: Rupert Gerritsen Wikimedia username: Rupert Gerritsen determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-26T23:40:57Z",
+        "query": "nhanda standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Om reumatism och gikt - samt deras behandling med elektricitet, massage och vatten (IA b28100189).pdf",
+        "pageid": 93441826,
+        "size": 987,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-22T15:26:38Z",
+        "query": "nhanda standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag of Portugal.svg",
+        "pageid": 433235,
+        "size": 2904,
+        "wordcount": 156,
+        "snippet": "Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Portugal</span> <span class=\"searchmatch\">Portuguese</span> A bandeira nacional de <span class=\"searchmatch\">Portugal</span>, criada por Columbano Bordalo Pinheiro, adotada",
+        "timestamp": "2026-11-14T19:51:03Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag of Portugal (official).svg",
+        "pageid": 92861585,
+        "size": 1090,
+        "wordcount": 55,
+        "snippet": "0falsefalse English <span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Portugal</span> Swedish <span class=\"searchmatch\">Portugals</span> officiella flagga Bangla পর্তুগালের জাতীয় পতাকা Spanish Bandera de <span class=\"searchmatch\">Portugal</span> determination method",
+        "timestamp": "2026-11-17T18:09:04Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag of Portugal and Luxembourg.jpg",
+        "pageid": 195041548,
+        "size": 544,
+        "wordcount": 40,
+        "snippet": "under the following license: English <span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Portugal</span> and Luxembourg. French Drapeau du Luxembourg et du <span class=\"searchmatch\">Portugal</span> scindés en deux puis superposés en diagonales",
+        "timestamp": "2026-07-30T09:29:09Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portugal flag (1).jpg",
+        "pageid": 9486167,
+        "size": 1245,
+        "wordcount": 164,
+        "snippet": "Description<span class=\"searchmatch\">Portugal</span> <span class=\"searchmatch\">flag</span> (1).jpg La actual bandera de <span class=\"searchmatch\">Portugal</span> se utiliza desde 1910 con la ca�da de la monarqu�a y el inicio de la Rep�blica. Sin embargo",
+        "timestamp": "2026-08-12T14:11:29Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Algarve - Silves - Portuguese flag at the castle (25829310495).jpg",
+        "pageid": 48252869,
+        "size": 708,
+        "wordcount": 135,
+        "snippet": "DescriptionAlgarve - Silves - <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> at the castle (25829310495).jpg Algarve - Silves - <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> at the castle Date 27 February 2016, 15:31",
+        "timestamp": "2026-02-01T05:54:51Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portuguese Flag (14777915629).jpg",
+        "pageid": 96689895,
+        "size": 932,
+        "wordcount": 130,
+        "snippet": "Description<span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> (14777915629).jpg The <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> flaps above a ferry leaving Madalena on Pico Island, Azores. Date Taken on 16 May 2014",
+        "timestamp": "2025-06-14T15:51:53Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flags In The Wild Portugal In Hamburg (165237355).jpeg",
+        "pageid": 73620580,
+        "size": 1001,
+        "wordcount": 7,
+        "snippet": "<span class=\"searchmatch\">Flags</span> In The Wild <span class=\"searchmatch\">Portugal</span> In Hamburg Photographer Santiago Quintero Title <span class=\"searchmatch\">Flags</span> In The Wild <span class=\"searchmatch\">Portugal</span> In Hamburg Description 500px provided description:",
+        "timestamp": "2026-07-30T15:56:07Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portuguese flag in Sesimbra sea.jpg",
+        "pageid": 34275666,
+        "size": 867,
+        "wordcount": 142,
+        "snippet": "Description<span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> in Sesimbra sea.jpg HORIZONTE Date 22 May 2010, 16:53 Source HORIZONTE Author Rui Ornelas from Lisboa, <span class=\"searchmatch\">Portugal</span>",
+        "timestamp": "2026-04-06T03:35:12Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:CGI Portugal Flag.png",
+        "pageid": 157300481,
+        "size": 328,
+        "wordcount": 319,
+        "snippet": "English This is the <span class=\"searchmatch\">flag</span> of the <span class=\"searchmatch\">Portuguese</span> Republic, made in CGI. Hindi यह सीजीआई में बना पुर्तगाली गणराज्य का झंडा है। German Dies ist die Flagge der",
+        "timestamp": "2025-11-01T06:32:56Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portuguese flag on the \"Netos de José Augusto\" whale watching boat, São Miguel Island, Azores, Portugal (PPL1-Corrected).jpg",
+        "pageid": 118482744,
+        "size": 1108,
+        "wordcount": 147,
+        "snippet": "Alike 4.0 truetrue English <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> on the &quot;Netos de José Augusto&quot; whale watching boat, São Miguel Island, Azores, <span class=\"searchmatch\">Portugal</span> (PPL1-Corrected) determination",
+        "timestamp": "2026-06-17T10:19:37Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag of Nha Trang Naval Training Center.png",
+        "pageid": 30770618,
+        "size": 861,
+        "wordcount": 168,
+        "snippet": "Description<span class=\"searchmatch\">Flag</span> of <span class=\"searchmatch\">Nha</span> Trang Naval Training Center.png Tiếng Việt: The <span class=\"searchmatch\">flag</span> of <span class=\"searchmatch\">Nha</span> Trang Naval Training Center (Trung tâm Huấn luyện Hải quân <span class=\"searchmatch\">Nha</span> Trang),",
+        "timestamp": "2025-07-04T01:44:40Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag of the Kingdom of Spain.svg",
+        "pageid": 99805564,
+        "size": 602,
+        "wordcount": 160,
+        "snippet": "Bandera del Reino de España <span class=\"searchmatch\">Portuguese</span> Bandeira da Espanha Galician Bandeira de España Southern Kurdish The &quot;Rojigualda&quot;, the <span class=\"searchmatch\">flag</span> of Spain German Flagge von",
+        "timestamp": "2026-10-18T18:59:57Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bandeira de Portugal foto.JPG",
+        "pageid": 161402,
+        "size": 472,
+        "wordcount": 21,
+        "snippet": "DescriptionBandeira de <span class=\"searchmatch\">Portugal</span> foto.JPG Español: La bandera de <span class=\"searchmatch\">Portugal</span> ondeando. English: Photo of the <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span>. Date 22 May 2005 (original upload",
+        "timestamp": "2026-07-28T07:22:13Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bandera de Portugal flameando.jpg",
+        "pageid": 56722286,
+        "size": 424,
+        "wordcount": 22,
+        "snippet": "DescriptionBandera de <span class=\"searchmatch\">Portugal</span> flameando.jpg English: The <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> waving. Español: Foto de bandera de <span class=\"searchmatch\">Portugal</span> ondeando. Date circa 2005 date QS:P",
+        "timestamp": "2026-06-10T19:43:56Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portuguese Flag (9609543640).jpg",
+        "pageid": 27907125,
+        "size": 581,
+        "wordcount": 132,
+        "snippet": "Description<span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> (9609543640).jpg <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> Date 19 July 2013, 20:11 Source <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> Uploaded by tm Author fdecomite",
+        "timestamp": "2026-04-27T00:28:56Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:US and Portuguese flags, during President Ramalho Eanes's official visit 1983-09-15.png",
+        "pageid": 61286145,
+        "size": 946,
+        "wordcount": 166,
+        "snippet": "DescriptionUS and <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flags</span>, during President Ramalho Eanes&#039;s official visit 1983-09-15.png English: The United States and <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flags</span>, during President",
+        "timestamp": "2026-05-29T14:08:03Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A member of the Folkloric Rancho of the Portuguese Social Club, Pawtucket, in the Bristol Fourth of July Parade.jpg",
+        "pageid": 107397491,
+        "size": 675,
+        "wordcount": 160,
+        "snippet": "Folkloric Rancho of the Portuguese Social Club, Pawtucket, carries a <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> in the Bristol Fourth of July Parade, held July 5, 2021. Date 5 July",
+        "timestamp": "2026-03-02T00:00:44Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Palacio de Comunicaciones - 47.jpg",
+        "pageid": 33723175,
+        "size": 2443,
+        "wordcount": 198,
+        "snippet": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. Attribution: Carlos Delgado You are free: to share – to",
+        "timestamp": "2026-11-16T22:27:43Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portuguese Flag - File Comparison.pdf",
+        "pageid": 105041236,
+        "size": 302,
+        "wordcount": 162,
+        "snippet": "4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span> - File Comparison Wikimedia username: C1618 author name string: C1618",
+        "timestamp": "2025-05-07T13:08:57Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Porto 03 (18334919896).jpg",
+        "pageid": 41171849,
+        "size": 867,
+        "wordcount": 130,
+        "snippet": "DescriptionPorto 03 (18334919896).jpg <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flags</span> Date 26 May 2015, 08:46 Source Porto 03 Author Ronnie Macdonald from Chelmsford and Largs, United",
+        "timestamp": "2026-07-24T17:14:41Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:American man punches Vietnamese man during Nha Trang evacuation.jpg",
+        "pageid": 190589934,
+        "size": 1626,
+        "wordcount": 7,
+        "snippet": "DescriptionAmerican man punches Vietnamese man during <span class=\"searchmatch\">Nha</span> Trang evacuation.jpg English: An American man (later identified as pilot Robert Hedrix) punches",
+        "timestamp": "2026-12-06T22:07:05Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Supportrice du Portugal match de rugby contre l'Australie.jpg",
+        "pageid": 139589312,
+        "size": 766,
+        "wordcount": 182,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-12-06T23:02:13Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lisbon BW 2018-10-03 11-19-15.jpg",
+        "pageid": 79276637,
+        "size": 852,
+        "wordcount": 193,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-12-06T12:40:59Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lisbon BW 2018-10-03 11-19-06.jpg",
+        "pageid": 79276629,
+        "size": 850,
+        "wordcount": 193,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-12-06T12:51:50Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NHA Symposium Flag Panel 150514-N-ZZ999-002.jpg",
+        "pageid": 52155721,
+        "size": 924,
+        "wordcount": 33,
+        "snippet": "Description<span class=\"searchmatch\">NHA</span> Symposium <span class=\"searchmatch\">Flag</span> Panel 150514-N-ZZ999-002.jpg English: 150514-N-ZZ999-002 SAN DIEGO (May 14, 2015) - Vice Adm. Mike Shoemaker and Rear Adm",
+        "timestamp": "2025-04-01T02:50:46Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag map of Portugal.svg",
+        "pageid": 2170833,
+        "size": 410,
+        "wordcount": 14,
+        "snippet": "Description<span class=\"searchmatch\">Flag</span> map of <span class=\"searchmatch\">Portugal</span>.svg English: <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">Flag</span>-Map Date 28 May 2007 Source Own work Author en.wiki: Aivazovsky commons: Aivazovsky based",
+        "timestamp": "2024-11-07T02:41:02Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Entwined Portuguese flag, Parque Eduardo VII, Lisbon, Portugal julesvernex2.jpg",
+        "pageid": 158496274,
+        "size": 1035,
+        "wordcount": 155,
+        "snippet": "Attribution-Share Alike 4.0 truetrue English Entwined <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span>, Parque Eduardo VII, Lisbon, <span class=\"searchmatch\">Portugal</span> author name string: Jules Verne Times Two Wikimedia",
+        "timestamp": "2026-06-14T15:04:55Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Phillips Street Restaurant, East Providence, Rhode Island.jpg",
+        "pageid": 65811293,
+        "size": 778,
+        "wordcount": 154,
+        "snippet": "DescriptionPhillips Street Restaurant, East Providence, Rhode Island.jpg English: <span class=\"searchmatch\">Portuguese</span> <span class=\"searchmatch\">flag</span> flies over the Phillips Street Restaurant in East Providence, Rhode",
+        "timestamp": "2025-06-16T01:00:50Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Portugal flag waving icon.svg",
+        "pageid": 170263452,
+        "size": 391,
+        "wordcount": 44,
+        "snippet": " hereby publish it under the following license: English Vietnamese <span class=\"searchmatch\">Portugal</span> <span class=\"searchmatch\">flag</span> waving icon applies to jurisdiction: United States determination method",
+        "timestamp": "2026-06-12T06:49:25Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Flag of Light League.svg",
+        "pageid": 143857000,
+        "size": 1043,
+        "wordcount": 30,
+        "snippet": "of this work, hereby publish it under the following license: English The <span class=\"searchmatch\">flag</span> of Light League from 1937 to 1943 determination method or standard: SHA-1",
+        "timestamp": "2026-07-30T07:14:01Z",
+        "query": "nha flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Plain Blue Banner.svg",
+        "pageid": 61588351,
+        "size": 423,
+        "wordcount": 16,
+        "snippet": "Description<span class=\"searchmatch\">Plain</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Banner</span>.svg English: Eight <span class=\"searchmatch\">Banners</span> of the Qing Dynasty. <span class=\"searchmatch\">Plain</span> <span class=\"searchmatch\">Blue</span> <span class=\"searchmatch\">Banner</span> Date 10 August 2017 Source Own work Author Sodacan Permission",
+        "timestamp": "2026-04-14T11:44:09Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Parco nazionale Phong Nha banner.jpg",
+        "pageid": 28030937,
+        "size": 1039,
+        "wordcount": 67,
+        "snippet": "Genghiskhanviet 3072x2304 (1926910 Bytes) {{Information |Description=Phong <span class=\"searchmatch\">Nha</span>-Ke Bang National Park, Vietnam |Source=self-made |Date=10 July 2007 |Author=",
+        "timestamp": "2026-02-20T00:28:08Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha Trang banner2.jpg",
+        "pageid": 28175806,
+        "size": 1109,
+        "wordcount": 101,
+        "snippet": "your choice. This image is a derivative work of the following images: File:<span class=\"searchmatch\">Nha</span>_Trang_Rooftop_Panorama.jpg licensed with Cc-by-sa-3.0-migrated, GFDL 2007-08-06T02:47:13Z",
+        "timestamp": "2025-11-23T08:13:22Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha Trang banner.jpg",
+        "pageid": 20462951,
+        "size": 539,
+        "wordcount": 172,
+        "snippet": "Alike 3.0 truetrue 1 -1 695 229 698 849 https://en.wikipedia.org/wiki/File:<span class=\"searchmatch\">Nha</span>_Trang_skyline.jpg English object of statement has role: photographer author",
+        "timestamp": "2026-02-05T21:48:11Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Toronto NHA banner and Harry Cameron artifacts at IHHOF.JPG",
+        "pageid": 20129240,
+        "size": 395,
+        "wordcount": 152,
+        "snippet": "DescriptionToronto <span class=\"searchmatch\">NHA</span> <span class=\"searchmatch\">banner</span> and Harry Cameron artifacts at IHHOF.JPG English: <span class=\"searchmatch\">Banner</span> for Toronto <span class=\"searchmatch\">NHA</span> Stanley Cup champions, plus stick and skates of",
+        "timestamp": "2026-09-29T13:18:15Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner3.jpg",
+        "pageid": 153004719,
+        "size": 437,
+        "wordcount": 7,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner3.jpg English: Hòn Nội, <span class=\"searchmatch\">Nha</span> Trang Bay, Vietnam Date 14 June 2016, 09:00:15 Source https://www.flickr.com/photos/134281331@N02/27820032956/",
+        "timestamp": "2026-05-24T02:39:36Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner5.jpg",
+        "pageid": 153004847,
+        "size": 501,
+        "wordcount": 154,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner5.jpg <span class=\"searchmatch\">Nha</span> Trang look from <span class=\"searchmatch\">Nha</span> Trang sea Date 2 October 2020, 10:50 Source <span class=\"searchmatch\">Nha</span> Trang Author Hoàng Thạch Other versions This",
+        "timestamp": "2026-05-02T16:35:00Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner4.jpg",
+        "pageid": 153004769,
+        "size": 293,
+        "wordcount": 169,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner4.jpg <span class=\"searchmatch\">Nha</span> Trang Date 25 February 2013 Source Own work Author Phạm Thúy An",
+        "timestamp": "2025-10-04T05:30:16Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner1.jpg",
+        "pageid": 153004660,
+        "size": 273,
+        "wordcount": 158,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner1.jpg <span class=\"searchmatch\">Nha</span> Trang Date 10 June 2016 Source Own work Author Phanmin",
+        "timestamp": "2025-10-14T04:40:41Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha-Trang-banner2.jpg",
+        "pageid": 153004687,
+        "size": 705,
+        "wordcount": 7,
+        "snippet": "Description<span class=\"searchmatch\">Nha</span>-Trang-banner2.jpg Cho Dam in Sunset Date Taken on 19 August 2015 Source https://web.archive.org/web/20161101053635/http://www.panoramio",
+        "timestamp": "2026-03-30T01:04:07Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Eswatini banner Traditional houses.jpg",
+        "pageid": 26882808,
+        "size": 2368,
+        "wordcount": 180,
+        "snippet": "DescriptionEswatini <span class=\"searchmatch\">banner</span> Traditional houses.jpg English: Traditional homes in Eswatini and still widely used outside of the towns Deutsch: Traditionelle",
+        "timestamp": "2026-04-08T22:18:25Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:User plain blue banner.png",
+        "pageid": 20549438,
+        "size": 278,
+        "wordcount": 162,
+        "snippet": "DescriptionUser <span class=\"searchmatch\">plain</span> <span class=\"searchmatch\">blue</span> <span class=\"searchmatch\">banner</span>.png English: User <span class=\"searchmatch\">plain</span> <span class=\"searchmatch\">blue</span> <span class=\"searchmatch\">banner</span> Date 5 August 2012 Source Own work Author Šolon",
+        "timestamp": "2025-05-18T12:36:11Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Banner of France (10th century-12th century).svg",
+        "pageid": 81194211,
+        "size": 486,
+        "wordcount": 7,
+        "snippet": "Description<span class=\"searchmatch\">Banner</span> of France (10th century-12th century).svg English: <span class=\"searchmatch\">Plain</span> <span class=\"searchmatch\">blue</span> <span class=\"searchmatch\">banner</span> of France. Used from late 10th century until early 12th century",
+        "timestamp": "2025-09-04T05:32:32Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Peterborough Cathedral Central Tower Ceiling.jpg",
+        "pageid": 59002964,
+        "size": 1170,
+        "wordcount": 61,
+        "snippet": "following license: English Vietnamese Trần của tòa tháp trung tâm bên trong <span class=\"searchmatch\">Nhà</span> thờ chính tòa Peterborough tại Peterborough, Anh Wikimedia username: Mdbeckwith",
+        "timestamp": "2024-12-27T10:51:36Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (4).jpg",
+        "pageid": 118427998,
+        "size": 312,
+        "wordcount": 164,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (4).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:41 Source Own work Author Phương Huy",
+        "timestamp": "2022-07-26T13:53:09Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (6).jpg",
+        "pageid": 118428010,
+        "size": 312,
+        "wordcount": 170,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (6).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:30 Source Own work Author Phương Huy",
+        "timestamp": "2026-06-24T04:49:01Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (3).jpg",
+        "pageid": 118428000,
+        "size": 312,
+        "wordcount": 170,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (3).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:43 Source Own work Author Phương Huy",
+        "timestamp": "2026-01-30T05:05:42Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (8).jpg",
+        "pageid": 118428017,
+        "size": 312,
+        "wordcount": 170,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (8).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:24 Source Own work Author Phương Huy",
+        "timestamp": "2024-07-12T10:40:39Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (7).jpg",
+        "pageid": 118428019,
+        "size": 312,
+        "wordcount": 164,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (7).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:28 Source Own work Author Phương Huy",
+        "timestamp": "2022-07-26T13:48:04Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Đông Hà (tòa nhà công viên) (2).jpg",
+        "pageid": 118427999,
+        "size": 312,
+        "wordcount": 164,
+        "snippet": "DescriptionĐông Hà (tòa <span class=\"searchmatch\">nhà</span> công viên) (2).jpg Tiếng Việt: Buildings in Dong Ha Date 29 January 2022, 08:48:48 Source Own work Author Phương Huy",
+        "timestamp": "2022-07-26T13:52:51Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Banner-home-vi-2.png",
+        "pageid": 79518443,
+        "size": 285,
+        "wordcount": 150,
+        "snippet": "Description<span class=\"searchmatch\">Banner</span>-home-vi-2.png Tiếng Việt: <span class=\"searchmatch\">Nhà</span> máy sản xuat nhựa Rạng Đông Date 15 May 2019 Source Own work Author Rangdonglongan2018",
+        "timestamp": "2025-09-07T15:00:14Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:COLLECTIE MUSEUM VOLKENKUNDE De audiëntie van de keizer - RV Nr RV-360-1122.tif",
+        "pageid": 90063755,
+        "size": 518,
+        "wordcount": 138,
+        "snippet": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit",
+        "timestamp": "2024-01-22T12:05:43Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Fanfare V, Inventarisnummer NL-HlmNHA Hmr 07292.JPG",
+        "pageid": 93715043,
+        "size": 1130,
+        "wordcount": 7,
+        "snippet": "NL-Hlm<span class=\"searchmatch\">NHA</span> Hmr 07292.JPG Nederlands: Collectie: Beeldcollectie van het Historisch Archief Haarlemmermeer te Hoofddorp Inventarisnummer: NL-Hlm<span class=\"searchmatch\">NHA</span>_Hmr_07292",
+        "timestamp": "2026-07-02T01:07:41Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wv Tan Son Nhat International Airport banner.jpg",
+        "pageid": 170856712,
+        "size": 852,
+        "wordcount": 1,
+        "snippet": "DescriptionWv Tan Son Nhat International Airport <span class=\"searchmatch\">banner</span>.jpg <span class=\"searchmatch\">nhà</span> ga đi, sân bay tân sơn nhất, vn Date Taken on 7 October 2011 Source https://web.archive",
+        "timestamp": "2025-09-29T18:19:48Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:No live without Beatles. De fans zijn in volle verwachting van hun idolen. NL-HlmNHA 1478 02577 01 K 04.JPG",
+        "pageid": 78102437,
+        "size": 1043,
+        "wordcount": 7,
+        "snippet": "verwachting van hun idolen. NL-Hlm<span class=\"searchmatch\">NHA</span> 1478 02577 01 K 04.JPG Collectie Collectie Fotoburo de Boer Inventarisnummer NL-Hlm<span class=\"searchmatch\">NHA</span>_1478_02577_01 K_04 Beschrijving",
+        "timestamp": "2025-10-01T10:00:07Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Madrid - Biblioteca Nacional 01.jpg",
+        "pageid": 23044131,
+        "size": 930,
+        "wordcount": 164,
+        "snippet": "I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share",
+        "timestamp": "2026-08-21T15:40:11Z",
+        "query": "nha banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Escudo de España.svg",
+        "pageid": 392331,
+        "size": 2070,
+        "wordcount": 22,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> <span class=\"searchmatch\">Spanish</span> <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Hindi स्पेन का ध्वज determination method or standard: SHA-1",
+        "timestamp": "2026-11-14T19:48:48Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Spain.svg",
+        "pageid": 11621198,
+        "size": 1552,
+        "wordcount": 182,
+        "snippet": "Attribution-Share Alike 3.0 truetrue You may select <span class=\"searchmatch\">the</span> license <span class=\"searchmatch\">of</span> your choice. English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Slovenian Grb Španije Russian Герб Испании (официальный)",
+        "timestamp": "2026-11-16T11:14:49Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Spain-1868 Proposal with the Civic Crown.svg",
+        "pageid": 15258298,
+        "size": 1161,
+        "wordcount": 184,
+        "snippet": "Heralder, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publishes it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-10-23T16:06:00Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Spain coat of arms detailed.png",
+        "pageid": 139701853,
+        "size": 753,
+        "wordcount": 166,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-01-05T23:52:54Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Portugal.svg",
+        "pageid": 3498969,
+        "size": 5445,
+        "wordcount": 63,
+        "snippet": "0/PDMCreative Commons Public Domain Mark 1.0falsefalse English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Portugal</span> Turkish Portekizim translate&#039;den yazıyorum hatam varlsa düzeltirsiniz",
+        "timestamp": "2026-11-16T06:56:43Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Escudo de España.png",
+        "pageid": 96955,
+        "size": 595,
+        "wordcount": 35,
+        "snippet": "Español: Escudo de España con corona real English: <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Source: Extracted from <span class=\"searchmatch\">the</span> <span class=\"searchmatch\">spanish</span> flag: Author: Myriam Thyes Benutzer:Thyes Original",
+        "timestamp": "2026-02-02T10:13:55Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Escudo de España (mazonado).svg",
+        "pageid": 2856072,
+        "size": 7846,
+        "wordcount": 64,
+        "snippet": "Spanien <span class=\"searchmatch\">Spanish</span> (formal address) <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Italian Emblema della Spagna Traditional Chinese 西班牙國徽 Vietnamese Quốc huy Tây Ban <span class=\"searchmatch\">Nha</span> Korean 스페인의",
+        "timestamp": "2026-11-16T06:34:47Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain.png",
+        "pageid": 96862792,
+        "size": 293,
+        "wordcount": 129,
+        "snippet": "to remix – to adapt <span class=\"searchmatch\">the</span> work Under <span class=\"searchmatch\">the</span> following conditions: attribution – You must give appropriate credit, provide a link to <span class=\"searchmatch\">the</span> license, and indicate",
+        "timestamp": "2024-03-23T13:18:31Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Escudo de España (variant).svg",
+        "pageid": 151575838,
+        "size": 7936,
+        "wordcount": 34,
+        "snippet": "English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spain</span> Korean 스페인의 국장 Galician Escudo de España author name string: Vichycombo Wikimedia username: Vichycombo URL: https://commons",
+        "timestamp": "2026-06-17T04:15:46Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain (1945–1977).svg",
+        "pageid": 15851711,
+        "size": 894,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-05-14T22:25:31Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Giuse Huynh Van Sy.png",
+        "pageid": 131730251,
+        "size": 369,
+        "wordcount": 166,
+        "snippet": "4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English <span class=\"searchmatch\">Coat</span>_<span class=\"searchmatch\">of</span>_<span class=\"searchmatch\">arms</span>_<span class=\"searchmatch\">of</span>_Giuse_Huynh_Van_Sy author name string: Hoanghoang24 Wikimedia username:",
+        "timestamp": "2024-03-23T11:28:26Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Galicia (Spain), 16th Century.svg",
+        "pageid": 15056477,
+        "size": 3716,
+        "wordcount": 176,
+        "snippet": "}} I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-05-08T00:41:06Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Spain (1868–1870 and 1873–1874).svg",
+        "pageid": 15254960,
+        "size": 1487,
+        "wordcount": 183,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-08-31T01:15:44Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Infanta Cristina of Spain (2001-2015).svg",
+        "pageid": 40910226,
+        "size": 1996,
+        "wordcount": 179,
+        "snippet": "Commons Attribution-Share Alike 4.0 truetrue English A juxtaposition <span class=\"searchmatch\">of</span> various <span class=\"searchmatch\">coats</span> <span class=\"searchmatch\">of</span> ams (cities and provinces). Hindi एम्स (शहरों और प्रांतों) के विभिन्न",
+        "timestamp": "2026-11-17T01:20:33Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Royal Coat of Arms of Spain (1580-1668) - Navarre.svg",
+        "pageid": 20463056,
+        "size": 4088,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-11-15T07:12:22Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Infanta Elena of Spain (2001-2010).svg",
+        "pageid": 43729529,
+        "size": 2316,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T11:41:48Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Charles I of Spain (1516-1518).svg",
+        "pageid": 15187342,
+        "size": 2757,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T07:17:58Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Infanta María Cristina of Spain, Countess Marone-Cinzano.svg",
+        "pageid": 43818445,
+        "size": 1108,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-10-28T08:04:35Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Isabella of Spain (1851–1931) as Princess of Asturias.svg",
+        "pageid": 15354242,
+        "size": 1965,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-08-18T22:03:28Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Infanta Pilar of Spain (1991-2001).svg",
+        "pageid": 43730435,
+        "size": 2508,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T11:42:00Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Antoine and Luisa Fernanda of Spain, Duke and Duchess of Montpensier.svg",
+        "pageid": 15423536,
+        "size": 2303,
+        "wordcount": 185,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T06:56:01Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain (alt).png",
+        "pageid": 149395277,
+        "size": 299,
+        "wordcount": 50,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: English <span class=\"searchmatch\">Coat</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">arms</span> <span class=\"searchmatch\">of</span> <span class=\"searchmatch\">Spanish</span> author name string: That Northern",
+        "timestamp": "2025-12-10T23:25:05Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Chales I of Spain with the Eagle of St. John (1516-1518).svg",
+        "pageid": 53742383,
+        "size": 1626,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T07:16:58Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Sigismund I of Poland (Order of the Golden Fleece).svg",
+        "pageid": 76168613,
+        "size": 1256,
+        "wordcount": 143,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-05-21T06:57:20Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms of Juan Carlos I of Spain (Member of the Garter Variant).svg",
+        "pageid": 30227349,
+        "size": 908,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2026-10-30T14:03:17Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of Arms with the Badge of the Spanish East Indies.svg",
+        "pageid": 107929905,
+        "size": 863,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-05-17T21:13:26Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lesser Royal Coat of Arms of Spain (c.1504-1700) Preference for Leon.svg",
+        "pageid": 52878711,
+        "size": 1211,
+        "wordcount": 152,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-12-30T18:04:34Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Arms of Anjou- Coat of Arms of Spain Template.svg",
+        "pageid": 15150867,
+        "size": 705,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2025-12-26T19:14:09Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain (1871-1873)-Version of the Colours.svg",
+        "pageid": 40406942,
+        "size": 1223,
+        "wordcount": 158,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following license: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T13:18:33Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Coat of arms of Spain under Franco.svg",
+        "pageid": 3036775,
+        "size": 505,
+        "wordcount": 176,
+        "snippet": "I, <span class=\"searchmatch\">the</span> copyright holder <span class=\"searchmatch\">of</span> this work, hereby publish it under <span class=\"searchmatch\">the</span> following licenses: This file is licensed under <span class=\"searchmatch\">the</span> Creative Commons Attribution-Share",
+        "timestamp": "2024-03-23T13:18:38Z",
+        "query": "nha coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pasteur-Instituto en Nha Trang 02.jpg",
+        "pageid": 98845844,
+        "size": 524,
+        "wordcount": 173,
+        "snippet": "Alike 4.0 truetrue English Pasteur <span class=\"searchmatch\">Nha</span> Trang Institute Esperanto Pasteur-Instituto en <span class=\"searchmatch\">Nha</span> Trang Vietnamese Viện Pasteur <span class=\"searchmatch\">Nha</span> Trang author name string: RG72",
+        "timestamp": "2026-09-24T15:53:51Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Phong Nha-Ke Bang cave3.jpg",
+        "pageid": 61938434,
+        "size": 1277,
+        "wordcount": 165,
+        "snippet": "English Vietnamese Một góc trong động Phong <span class=\"searchmatch\">Nha</span> thuộc vườn quốc gia Phong <span class=\"searchmatch\">Nha</span> - Kẻ Bàng tại Quảng Bình, Việt Nam. determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-09T15:08:27Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha-trang-3039566.jpg",
+        "pageid": 108101207,
+        "size": 394,
+        "wordcount": 10,
+        "snippet": "English <span class=\"searchmatch\">Nha</span> Trang, Vietnam determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-31T22:23:03Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Trần Phú Nha Trang.jpg",
+        "pageid": 87006381,
+        "size": 466,
+        "wordcount": 168,
+        "snippet": "Commons Attribution-Share Alike 4.0 truetrue English Diamond Bay Hotel, <span class=\"searchmatch\">Nha</span> Trang Center author name string: Christophe95 URL: https://commons.wikimedia",
+        "timestamp": "2026-09-27T11:35:04Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Cầu Trần Phú, Nha Trang.jpg",
+        "pageid": 4431247,
+        "size": 633,
+        "wordcount": 42,
+        "snippet": "com/people/9850401@N06/ publication date: 21 July 2008 determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described at URL: https://www.flickr.com/photos/9850401@N06/2689062554/",
+        "timestamp": "2025-09-09T02:03:15Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha Be Base, January 1967.png",
+        "pageid": 90624931,
+        "size": 868,
+        "wordcount": 45,
+        "snippet": "Mark 1.0falsefalse English <span class=\"searchmatch\">Nha</span> Be Base, 29 January 1967 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government",
+        "timestamp": "2026-03-27T04:03:37Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha Trang skyline.jpg",
+        "pageid": 20341965,
+        "size": 449,
+        "wordcount": 137,
+        "snippet": "Creative Commons Attribution 2.0 truetrue English Beach and skylines in <span class=\"searchmatch\">Nha</span>Trang Flickr user ID: 50178625@N00 author name string: Ken Marshall URL: https://www",
+        "timestamp": "2026-03-24T05:56:54Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Aerial view of Nha Trang in 1962.jpg",
+        "pageid": 147689453,
+        "size": 454,
+        "wordcount": 32,
+        "snippet": "English Aerial view of <span class=\"searchmatch\">Nha</span> Trang in 1962 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the",
+        "timestamp": "2026-03-07T11:46:43Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Biciklantoj en Nha Trang 01.jpg",
+        "pageid": 98859176,
+        "size": 397,
+        "wordcount": 163,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T10:46:47Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Plaĝo en Nha Trang 04.jpg",
+        "pageid": 98815205,
+        "size": 432,
+        "wordcount": 163,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang URL: https://commons.wikimedia.org/wiki/user:RG72 author name string: RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-24T11:22:53Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Panorámica de Las Médulas.jpg",
+        "pageid": 477666,
+        "size": 1353,
+        "wordcount": 86,
+        "snippet": "gold mines in the Roman Empire Vietnamese Las Médulas, tỉnh León, Tây Ban <span class=\"searchmatch\">Nha</span>. Russian Древний римский золотой рудник Лас-Медулас, Испания URL: https://commons",
+        "timestamp": "2026-05-20T12:03:02Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Restoracio Champa (Nha Trang) 01.jpg",
+        "pageid": 98845880,
+        "size": 429,
+        "wordcount": 163,
+        "snippet": "Champa (<span class=\"searchmatch\">Nha</span> Trang) author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T08:09:56Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Air Vietnam DC-6 crash in Nha Trang.jpg",
+        "pageid": 146410762,
+        "size": 660,
+        "wordcount": 33,
+        "snippet": "English Air Vietnam DC-6 crash in <span class=\"searchmatch\">Nha</span> Trang applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of",
+        "timestamp": "2026-09-09T04:19:13Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Barge off-loading facility at Nha Trang.jpg",
+        "pageid": 147689492,
+        "size": 570,
+        "wordcount": 32,
+        "snippet": "English Barge off-loading facility at <span class=\"searchmatch\">Nha</span> Trang applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of",
+        "timestamp": "2025-11-08T07:38:16Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Ly Nha Ky & Xuan Bac 2021.jpg",
+        "pageid": 114223668,
+        "size": 393,
+        "wordcount": 162,
+        "snippet": "BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English Ly <span class=\"searchmatch\">Nha</span> Ky &amp; Xuan Bac 2021 object of statement has role: photographer author name",
+        "timestamp": "2025-12-03T09:47:18Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Piedira ponto en Nha Trang 01.jpg",
+        "pageid": 98845875,
+        "size": 455,
+        "wordcount": 164,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T04:59:57Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Promenejo en Vinpearl Nha Trang 02.jpg",
+        "pageid": 98859248,
+        "size": 369,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:57:40Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:POL tank farm at Nha Trang.jpg",
+        "pageid": 147689527,
+        "size": 480,
+        "wordcount": 31,
+        "snippet": "English POL tank farm at <span class=\"searchmatch\">Nha</span> Trang applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United",
+        "timestamp": "2025-10-25T12:05:18Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Viro akvumas porkojn en kamioneto (Nha Trang).jpg",
+        "pageid": 98845856,
+        "size": 704,
+        "wordcount": 166,
+        "snippet": "kamioneto (<span class=\"searchmatch\">Nha</span> Trang) author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T05:12:41Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha Trang-Tran Phu.JPG",
+        "pageid": 49613,
+        "size": 279,
+        "wordcount": 26,
+        "snippet": "Phu, rue principale de <span class=\"searchmatch\">Nha</span> Trang Auteur: Nicolas Raymond License: English road with tall <span class=\"searchmatch\">buildings</span> in <span class=\"searchmatch\">Nha</span> Trang determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-05-10T05:57:33Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Ĉinaj turistoj ssurplaĝe en Vinpearl Nha Trang 01.jpg",
+        "pageid": 98859231,
+        "size": 594,
+        "wordcount": 166,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:07:53Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pado en Vinpearl Nha Trang 01.jpg",
+        "pageid": 98859201,
+        "size": 364,
+        "wordcount": 162,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T05:42:43Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Kulturdomo en Nha Trang 01.jpg",
+        "pageid": 98815217,
+        "size": 425,
+        "wordcount": 163,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang URL: https://commons.wikimedia.org/wiki/user:RG72 author name string: RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T09:10:36Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Naĝejo en Vinpearl Nha Trang 05.jpg",
+        "pageid": 98859226,
+        "size": 523,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-02T08:20:39Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Piedira ponto en Nha Trang 02.jpg",
+        "pageid": 98845876,
+        "size": 455,
+        "wordcount": 164,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T05:03:58Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Naĝejo en Vinpearl Nha Trang 06.jpg",
+        "pageid": 98859249,
+        "size": 505,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:32:37Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nha Trang base development plan, 1966.jpg",
+        "pageid": 90356869,
+        "size": 343,
+        "wordcount": 45,
+        "snippet": "0falsefalse English <span class=\"searchmatch\">Nha</span> Trang base development plan, 1966 applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal",
+        "timestamp": "2025-12-07T13:23:15Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Rusaj turistoj en Nha Trang 01.jpg",
+        "pageid": 98859189,
+        "size": 498,
+        "wordcount": 164,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-24T09:56:46Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Pado en Vinpearl Nha Trang 02.jpg",
+        "pageid": 98859238,
+        "size": 435,
+        "wordcount": 164,
+        "snippet": "Vinpearl <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-25T06:50:50Z",
+        "query": "nha standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Blanka aŭto Lada-2103 parkumita en Nha Trang 02.jpg",
+        "pageid": 98845890,
+        "size": 534,
+        "wordcount": 167,
+        "snippet": "en <span class=\"searchmatch\">Nha</span> Trang author name string: RG72 URL: https://commons.wikimedia.org/wiki/user:RG72 Wikimedia username: RG72 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-20T08:32:04Z",
+        "query": "nha standard"
+      }
+    }
+  ],
+  "name": "Nhanta"
+}

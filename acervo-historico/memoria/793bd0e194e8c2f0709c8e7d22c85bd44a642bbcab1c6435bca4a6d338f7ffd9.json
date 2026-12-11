@@ -1,0 +1,59 @@
+{
+  "discovery": {
+    "hits": {},
+    "claims": {},
+    "commons": [],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [],
+    "expanded_done": [],
+    "commons_queries_done": [
+      "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie) flag",
+      "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie) banner",
+      "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie) coat of arms",
+      "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie) standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie)",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie)",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie)"
+}

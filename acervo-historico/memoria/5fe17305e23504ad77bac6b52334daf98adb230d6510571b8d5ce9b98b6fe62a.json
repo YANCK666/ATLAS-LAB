@@ -1,8 +1,24 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [],
+    "commons_queries_done": [
+      "Ijku (Arhuaco) flag",
+      "Ijku (Arhuaco) banner",
+      "Ijku (Arhuaco) coat of arms",
+      "Ijku (Arhuaco) standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ijku (Arhuaco)",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -18,26 +34,10 @@
       "hi"
     ],
     "local": {
-      "status": "provider_not_configured",
+      "errors": [],
       "records": [],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_queries_done": [
-      "Ijku (Arhuaco) flag",
-      "Ijku (Arhuaco) banner",
-      "Ijku (Arhuaco) coat of arms",
-      "Ijku (Arhuaco) standard"
-    ],
-    "external_references": [
-      {
-        "source": "Flags of the World",
-        "url": "https://www.crwflags.com/fotw/flags/",
-        "query": "Ijku (Arhuaco)",
-        "status": "manual_review"
-      }
-    ]
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

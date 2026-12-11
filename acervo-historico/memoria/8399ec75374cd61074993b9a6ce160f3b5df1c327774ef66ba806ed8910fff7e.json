@@ -1,536 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q3913830": {
-        "labels": {
-          "en": "Panyjima",
-          "pt": "Panyjima",
-          "es": "Panyjima",
-          "fr": "Panyjima",
-          "de": "Panyjima",
-          "ru": "Panyjima",
-          "ar": "Panyjima",
-          "zh": "Panyjima",
-          "ja": "Panyjima",
-          "ko": "Panyjima",
-          "it": "Panyjima",
-          "fa": "Panyjima",
-          "tr": "Panyjima",
-          "nl": "Panyjima",
-          "pl": "Panyjima",
-          "hi": "Panyjima"
-        },
-        "descriptions": {
-          "en": "language",
-          "pt": "language",
-          "es": "lengua",
-          "fr": "langue pama-nyungan",
-          "de": "Sprache",
-          "ru": "language",
-          "ar": "language",
-          "zh": "language",
-          "ja": "language",
-          "ko": "language",
-          "it": "lingua",
-          "fa": "language",
-          "tr": "language",
-          "nl": "taal",
-          "pl": "language",
-          "hi": "language"
-        },
-        "exact": true
-      },
-      "Q48797663": {
-        "labels": {
-          "en": "Panyjima people",
-          "pt": "Panyjima people",
-          "es": "Panyjima people",
-          "fr": "Panyjima people",
-          "de": "Panyjima people",
-          "ru": "Panyjima people",
-          "ar": "Panyjima people",
-          "zh": "Panyjima people",
-          "ja": "Panyjima people",
-          "ko": "Panyjima people",
-          "it": "Panyjima people",
-          "fa": "Panyjima people",
-          "tr": "Panyjima people",
-          "nl": "Panyjima people",
-          "pl": "Panyjima people",
-          "hi": "Panyjima people"
-        },
-        "descriptions": {
-          "en": "aboriginal people of Western Australia",
-          "pt": "aboriginal people of Western Australia",
-          "es": "aboriginal people of Western Australia",
-          "fr": "aboriginal people of Western Australia",
-          "de": "aboriginal people of Western Australia",
-          "ru": "aboriginal people of Western Australia",
-          "ar": "aboriginal people of Western Australia",
-          "zh": "aboriginal people of Western Australia",
-          "ja": "aboriginal people of Western Australia",
-          "ko": "aboriginal people of Western Australia",
-          "it": "aboriginal people of Western Australia",
-          "fa": "aboriginal people of Western Australia",
-          "tr": "aboriginal people of Western Australia",
-          "nl": "inheems volk in Australië",
-          "pl": "aboriginal people of Western Australia",
-          "hi": "aboriginal people of Western Australia"
-        },
-        "exact": true
-      },
-      "Q136717483": {
-        "labels": {
-          "en": "Banjima Charitable Trust",
-          "pt": "Banjima Charitable Trust",
-          "es": "Banjima Charitable Trust",
-          "fr": "Banjima Charitable Trust",
-          "de": "Banjima Charitable Trust",
-          "ru": "Banjima Charitable Trust",
-          "ar": "Banjima Charitable Trust",
-          "zh": "Banjima Charitable Trust",
-          "ja": "Banjima Charitable Trust",
-          "ko": "Banjima Charitable Trust",
-          "it": "Banjima Charitable Trust",
-          "fa": "Banjima Charitable Trust",
-          "tr": "Banjima Charitable Trust",
-          "nl": "Banjima Charitable Trust",
-          "pl": "Banjima Charitable Trust",
-          "hi": "Banjima Charitable Trust"
-        },
-        "descriptions": {
-          "en": "nonprofit organisation from Australia",
-          "pt": "nonprofit organisation from Australia",
-          "es": "nonprofit organisation from Australia",
-          "fr": "nonprofit organisation from Australia",
-          "de": "nonprofit organisation from Australia",
-          "ru": "nonprofit organisation from Australia",
-          "ar": "nonprofit organisation from Australia",
-          "zh": "nonprofit organisation from Australia",
-          "ja": "nonprofit organisation from Australia",
-          "ko": "nonprofit organisation from Australia",
-          "it": "nonprofit organisation from Australia",
-          "fa": "nonprofit organisation from Australia",
-          "tr": "nonprofit organisation from Australia",
-          "nl": "nonprofit organisation from Australia",
-          "pl": "nonprofit organisation from Australia",
-          "hi": "nonprofit organisation from Australia"
-        },
-        "exact": false
-      },
-      "Q61441134": {
-        "labels": {
-          "en": "Panyjima",
-          "nl": "Panyjima"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q109433603": {
-        "labels": {
-          "en": "Panji Masyarakat",
-          "nl": "Panji Masyarakat"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12603": {
-        "labels": {
-          "tr": "Pacific Northwest"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2389053": {
-        "labels": {
-          "tr": "Penge West railway station"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q20709782": {
-        "labels": {
-          "tr": "Purdue University Northwest"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q55454308": {
-        "labels": {
-          "tr": "Pacific Northwest Research Station"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7122705": {
-        "labels": {
-          "tr": "Pacific Star Network"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q106925909": {
-        "labels": {
-          "tr": "Purdue Northwest Lions"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3359767": {
-        "labels": {
-          "tr": "PNW"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q3913830": {
-        "labels": {
-          "pms": {
-            "language": "pms",
-            "value": "Lenga panytyima"
-          },
-          "en": {
-            "language": "en",
-            "value": "Panyjima"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Panytyima"
-          },
-          "sw": {
-            "language": "sw",
-            "value": "Kipanytyima"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "panytyima"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Panyjima"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Panyjima"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Panytyima"
-            },
-            {
-              "language": "en",
-              "value": "Panyjima language"
-            },
-            {
-              "language": "en",
-              "value": "Bandjima"
-            },
-            {
-              "language": "en",
-              "value": "Banjima"
-            },
-            {
-              "language": "en",
-              "value": "Banyjima"
-            },
-            {
-              "language": "en",
-              "value": "Paanjima"
-            },
-            {
-              "language": "en",
-              "value": "Pandjima"
-            },
-            {
-              "language": "en",
-              "value": "Panjima"
-            },
-            {
-              "language": "en",
-              "value": "Panjtjima"
-            }
-          ],
-          "sw": [
-            {
-              "language": "sw",
-              "value": "Kibanyjima"
-            }
-          ],
-          "tr": [
-            {
-              "language": "tr",
-              "value": "pnw"
-            }
-          ],
-          "mul": [
-            {
-              "language": "mul",
-              "value": "Banjima"
-            },
-            {
-              "language": "mul",
-              "value": "Banyjima"
-            },
-            {
-              "language": "mul",
-              "value": "Panjima"
-            }
-          ],
-          "en-gb": [
-            {
-              "language": "en-gb",
-              "value": "Banjima"
-            },
-            {
-              "language": "en-gb",
-              "value": "Banyjima"
-            },
-            {
-              "language": "en-gb",
-              "value": "Panjima"
-            }
-          ],
-          "nl": [
-            {
-              "language": "nl",
-              "value": "Banjima"
-            },
-            {
-              "language": "nl",
-              "value": "Banyjima"
-            },
-            {
-              "language": "nl",
-              "value": "Panjima"
-            }
-          ]
-        },
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 408,
-                    "id": "Q408"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3913830$9C7B5595-2F85-474C-9EBF-855177F6EB42",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "e867a77647d1ba932f790bf1915a4b3657effc44",
-                        "datavalue": {
-                          "value": "https://scriptsource.org/country/AU",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ],
-                    "P1476": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1476",
-                        "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19",
-                        "datavalue": {
-                          "value": {
-                            "text": "ScriptSource - Australia",
-                            "language": "en"
-                          },
-                          "type": "monolingualtext"
-                        },
-                        "datatype": "monolingualtext"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2023-08-21T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854",
-                    "P1476",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1288568,
-                    "id": "Q1288568"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3913830$1CB97FB1-9AD4-4AAC-9512-91ADC1DD6EC6",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "87fbefd04e1e8d10afd6a4343261a6180c0a20dc",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "fe15175c2a1dcc5919698b433f00bce5d25560ec",
-                        "datavalue": {
-                          "value": "https://iso639-3.sil.org/code/pnw",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q48797663": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Panyjima people"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Panyjima people"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Banjimavolk"
-          }
-        },
-        "aliases": {
-          "en-gb": [
-            {
-              "language": "en-gb",
-              "value": "Banyjima people"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Banyjima people"
-            }
-          ],
-          "nl": [
-            {
-              "language": "nl",
-              "value": "Banyjimavolk"
-            },
-            {
-              "language": "nl",
-              "value": "Panyjimavolk"
-            }
-          ],
-          "mul": [
-            {
-              "language": "mul",
-              "value": "Pandjima"
-            },
-            {
-              "language": "mul",
-              "value": "Banyjima"
-            },
-            {
-              "language": "mul",
-              "value": "Panyjima"
-            },
-            {
-              "language": "mul",
-              "value": "Bandjima"
-            },
-            {
-              "language": "mul",
-              "value": "Panjima"
-            },
-            {
-              "language": "mul",
-              "value": "Banjima"
-            }
-          ]
-        },
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "aafeb487708c837828783185f818c2e267e444de",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 41710,
-                    "id": "Q41710"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q48797663$9790D227-EF10-4B32-B5B9-8CFCB9691F10",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
       "Q136717483": {
-        "labels": {
-          "mul": {
-            "language": "mul",
-            "value": "Banjima Charitable Trust"
-          }
-        },
         "aliases": {},
         "claims": {
           "P1448": [
@@ -666,6 +137,73 @@
               ]
             }
           ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "5b555715d82fb2edce40e2f5a3854aa5b5ea0f76",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 163740,
+                    "id": "Q163740"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q136717483$21CCE1CA-E6D7-4CD1-876F-957C41A1CB98",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a791dca68b669d1bcb96e5f51a5d1b52bec38736",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "319d80c43e928b2b2f2afc7384507e99f79be7e5",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 109306571,
+                            "id": "Q109306571"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "aeeab80896cd4abb7e41a8d9a842ebf813716ac2",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2025-11-06T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
           "P571": [
             {
               "mainsnak": {
@@ -735,54 +273,169 @@
                 }
               ]
             }
+          ]
+        },
+        "labels": {
+          "mul": {
+            "language": "mul",
+            "value": "Banjima Charitable Trust"
+          }
+        }
+      },
+      "Q3913830": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Panytyima"
+            },
+            {
+              "language": "en",
+              "value": "Panyjima language"
+            },
+            {
+              "language": "en",
+              "value": "Bandjima"
+            },
+            {
+              "language": "en",
+              "value": "Banjima"
+            },
+            {
+              "language": "en",
+              "value": "Banyjima"
+            },
+            {
+              "language": "en",
+              "value": "Paanjima"
+            },
+            {
+              "language": "en",
+              "value": "Pandjima"
+            },
+            {
+              "language": "en",
+              "value": "Panjima"
+            },
+            {
+              "language": "en",
+              "value": "Panjtjima"
+            }
           ],
-          "P31": [
+          "en-gb": [
+            {
+              "language": "en-gb",
+              "value": "Banjima"
+            },
+            {
+              "language": "en-gb",
+              "value": "Banyjima"
+            },
+            {
+              "language": "en-gb",
+              "value": "Panjima"
+            }
+          ],
+          "mul": [
+            {
+              "language": "mul",
+              "value": "Banjima"
+            },
+            {
+              "language": "mul",
+              "value": "Banyjima"
+            },
+            {
+              "language": "mul",
+              "value": "Panjima"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Banjima"
+            },
+            {
+              "language": "nl",
+              "value": "Banyjima"
+            },
+            {
+              "language": "nl",
+              "value": "Panjima"
+            }
+          ],
+          "sw": [
+            {
+              "language": "sw",
+              "value": "Kibanyjima"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "pnw"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P31",
-                "hash": "5b555715d82fb2edce40e2f5a3854aa5b5ea0f76",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 163740,
-                    "id": "Q163740"
+                    "numeric-id": 408,
+                    "id": "Q408"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q136717483$21CCE1CA-E6D7-4CD1-876F-957C41A1CB98",
+              "id": "Q3913830$9C7B5595-2F85-474C-9EBF-855177F6EB42",
               "rank": "normal",
               "references": [
                 {
-                  "hash": "a791dca68b669d1bcb96e5f51a5d1b52bec38736",
+                  "hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5",
                   "snaks": {
-                    "P248": [
+                    "P854": [
                       {
                         "snaktype": "value",
-                        "property": "P248",
-                        "hash": "319d80c43e928b2b2f2afc7384507e99f79be7e5",
+                        "property": "P854",
+                        "hash": "e867a77647d1ba932f790bf1915a4b3657effc44",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/AU",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19",
                         "datavalue": {
                           "value": {
-                            "entity-type": "item",
-                            "numeric-id": 109306571,
-                            "id": "Q109306571"
+                            "text": "ScriptSource - Australia",
+                            "language": "en"
                           },
-                          "type": "wikibase-entityid"
+                          "type": "monolingualtext"
                         },
-                        "datatype": "wikibase-item"
+                        "datatype": "monolingualtext"
                       }
                     ],
                     "P813": [
                       {
                         "snaktype": "value",
                         "property": "P813",
-                        "hash": "aeeab80896cd4abb7e41a8d9a842ebf813716ac2",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
                         "datavalue": {
                           "value": {
-                            "time": "+2025-11-06T00:00:00Z",
+                            "time": "+2023-08-21T00:00:00Z",
                             "timezone": 0,
                             "before": 0,
                             "after": 0,
@@ -796,13 +449,176 @@
                     ]
                   },
                   "snaks-order": [
-                    "P248",
+                    "P854",
+                    "P1476",
                     "P813"
                   ]
                 }
               ]
             }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3913830$1CB97FB1-9AD4-4AAC-9512-91ADC1DD6EC6",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "87fbefd04e1e8d10afd6a4343261a6180c0a20dc",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "fe15175c2a1dcc5919698b433f00bce5d25560ec",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/pnw",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Panyjima"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Panyjima"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "panytyima"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Panyjima"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga panytyima"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Panytyima"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kipanytyima"
+          }
+        }
+      },
+      "Q48797663": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Banyjima people"
+            }
+          ],
+          "en-gb": [
+            {
+              "language": "en-gb",
+              "value": "Banyjima people"
+            }
+          ],
+          "mul": [
+            {
+              "language": "mul",
+              "value": "Pandjima"
+            },
+            {
+              "language": "mul",
+              "value": "Banyjima"
+            },
+            {
+              "language": "mul",
+              "value": "Panyjima"
+            },
+            {
+              "language": "mul",
+              "value": "Bandjima"
+            },
+            {
+              "language": "mul",
+              "value": "Panjima"
+            },
+            {
+              "language": "mul",
+              "value": "Banjima"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Banyjimavolk"
+            },
+            {
+              "language": "nl",
+              "value": "Panyjimavolk"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q48797663$9790D227-EF10-4B32-B5B9-8CFCB9691F10",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Panyjima people"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Panyjima people"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Banjimavolk"
+          }
         }
       }
     },
@@ -2108,29 +1924,72 @@
         "query": "pnw standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Banjima flag",
+      "Banjima banner",
+      "Banjima coat of arms",
+      "Banjima standard",
+      "Panyjima flag",
+      "Panyjima banner",
+      "Panyjima coat of arms",
+      "Panyjima standard",
+      "Panytyima flag",
+      "Panytyima banner",
+      "Panytyima coat of arms",
+      "Panytyima standard",
+      "Panyjima language flag",
+      "Panyjima language banner",
+      "Panyjima language coat of arms",
+      "Panyjima language standard",
+      "Bandjima flag",
+      "Bandjima banner",
+      "Bandjima coat of arms",
+      "Bandjima standard",
+      "Banyjima flag",
+      "Banyjima banner",
+      "Banyjima coat of arms",
+      "Banyjima standard",
+      "Paanjima flag",
+      "Paanjima banner",
+      "Paanjima coat of arms",
+      "Paanjima standard",
+      "Pandjima flag",
+      "Pandjima banner",
+      "Pandjima coat of arms",
+      "Pandjima standard",
+      "Panjima flag",
+      "Panjima banner",
+      "Panjima coat of arms",
+      "Panjima standard",
+      "Panjtjima flag",
+      "Panjtjima banner",
+      "Panjtjima coat of arms",
+      "Panjtjima standard",
+      "panytyima flag",
+      "panytyima banner",
+      "panytyima coat of arms",
+      "panytyima standard",
+      "pnw flag",
+      "pnw banner",
+      "pnw coat of arms",
+      "pnw standard",
+      "Panyjima people flag",
+      "Panyjima people banner",
+      "Panyjima people coat of arms",
+      "Panyjima people standard",
+      "Banyjima people flag",
+      "Banyjima people banner",
+      "Banyjima people coat of arms",
+      "Banyjima people standard",
+      "Banjimavolk flag",
+      "Banjimavolk banner",
+      "Banjimavolk coat of arms",
+      "Banjimavolk standard",
+      "Banyjimavolk flag",
+      "Banyjimavolk banner",
+      "Banyjimavolk coat of arms",
+      "Banyjimavolk standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Panyjima",
@@ -2303,72 +2162,6 @@
       "nl|Banyjimavolk",
       "nl|Panyjimavolk"
     ],
-    "commons_queries_done": [
-      "Banjima flag",
-      "Banjima banner",
-      "Banjima coat of arms",
-      "Banjima standard",
-      "Panyjima flag",
-      "Panyjima banner",
-      "Panyjima coat of arms",
-      "Panyjima standard",
-      "Panytyima flag",
-      "Panytyima banner",
-      "Panytyima coat of arms",
-      "Panytyima standard",
-      "Panyjima language flag",
-      "Panyjima language banner",
-      "Panyjima language coat of arms",
-      "Panyjima language standard",
-      "Bandjima flag",
-      "Bandjima banner",
-      "Bandjima coat of arms",
-      "Bandjima standard",
-      "Banyjima flag",
-      "Banyjima banner",
-      "Banyjima coat of arms",
-      "Banyjima standard",
-      "Paanjima flag",
-      "Paanjima banner",
-      "Paanjima coat of arms",
-      "Paanjima standard",
-      "Pandjima flag",
-      "Pandjima banner",
-      "Pandjima coat of arms",
-      "Pandjima standard",
-      "Panjima flag",
-      "Panjima banner",
-      "Panjima coat of arms",
-      "Panjima standard",
-      "Panjtjima flag",
-      "Panjtjima banner",
-      "Panjtjima coat of arms",
-      "Panjtjima standard",
-      "panytyima flag",
-      "panytyima banner",
-      "panytyima coat of arms",
-      "panytyima standard",
-      "pnw flag",
-      "pnw banner",
-      "pnw coat of arms",
-      "pnw standard",
-      "Panyjima people flag",
-      "Panyjima people banner",
-      "Panyjima people coat of arms",
-      "Panyjima people standard",
-      "Banyjima people flag",
-      "Banyjima people banner",
-      "Banyjima people coat of arms",
-      "Banyjima people standard",
-      "Banjimavolk flag",
-      "Banjimavolk banner",
-      "Banjimavolk coat of arms",
-      "Banjimavolk standard",
-      "Banyjimavolk flag",
-      "Banyjimavolk banner",
-      "Banyjimavolk coat of arms",
-      "Banyjimavolk standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -2466,7 +2259,214 @@
         "query": "Banyjimavolk",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q106925909": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Purdue Northwest Lions"
+        }
+      },
+      "Q109433603": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Panji Masyarakat",
+          "nl": "Panji Masyarakat"
+        }
+      },
+      "Q12603": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Pacific Northwest"
+        }
+      },
+      "Q136717483": {
+        "descriptions": {
+          "ar": "nonprofit organisation from Australia",
+          "de": "nonprofit organisation from Australia",
+          "en": "nonprofit organisation from Australia",
+          "es": "nonprofit organisation from Australia",
+          "fa": "nonprofit organisation from Australia",
+          "fr": "nonprofit organisation from Australia",
+          "hi": "nonprofit organisation from Australia",
+          "it": "nonprofit organisation from Australia",
+          "ja": "nonprofit organisation from Australia",
+          "ko": "nonprofit organisation from Australia",
+          "nl": "nonprofit organisation from Australia",
+          "pl": "nonprofit organisation from Australia",
+          "pt": "nonprofit organisation from Australia",
+          "ru": "nonprofit organisation from Australia",
+          "tr": "nonprofit organisation from Australia",
+          "zh": "nonprofit organisation from Australia"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Banjima Charitable Trust",
+          "de": "Banjima Charitable Trust",
+          "en": "Banjima Charitable Trust",
+          "es": "Banjima Charitable Trust",
+          "fa": "Banjima Charitable Trust",
+          "fr": "Banjima Charitable Trust",
+          "hi": "Banjima Charitable Trust",
+          "it": "Banjima Charitable Trust",
+          "ja": "Banjima Charitable Trust",
+          "ko": "Banjima Charitable Trust",
+          "nl": "Banjima Charitable Trust",
+          "pl": "Banjima Charitable Trust",
+          "pt": "Banjima Charitable Trust",
+          "ru": "Banjima Charitable Trust",
+          "tr": "Banjima Charitable Trust",
+          "zh": "Banjima Charitable Trust"
+        }
+      },
+      "Q20709782": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Purdue University Northwest"
+        }
+      },
+      "Q2389053": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Penge West railway station"
+        }
+      },
+      "Q3359767": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "PNW"
+        }
+      },
+      "Q3913830": {
+        "descriptions": {
+          "ar": "language",
+          "de": "Sprache",
+          "en": "language",
+          "es": "lengua",
+          "fa": "language",
+          "fr": "langue pama-nyungan",
+          "hi": "language",
+          "it": "lingua",
+          "ja": "language",
+          "ko": "language",
+          "nl": "taal",
+          "pl": "language",
+          "pt": "language",
+          "ru": "language",
+          "tr": "language",
+          "zh": "language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Panyjima",
+          "de": "Panyjima",
+          "en": "Panyjima",
+          "es": "Panyjima",
+          "fa": "Panyjima",
+          "fr": "Panyjima",
+          "hi": "Panyjima",
+          "it": "Panyjima",
+          "ja": "Panyjima",
+          "ko": "Panyjima",
+          "nl": "Panyjima",
+          "pl": "Panyjima",
+          "pt": "Panyjima",
+          "ru": "Panyjima",
+          "tr": "Panyjima",
+          "zh": "Panyjima"
+        }
+      },
+      "Q48797663": {
+        "descriptions": {
+          "ar": "aboriginal people of Western Australia",
+          "de": "aboriginal people of Western Australia",
+          "en": "aboriginal people of Western Australia",
+          "es": "aboriginal people of Western Australia",
+          "fa": "aboriginal people of Western Australia",
+          "fr": "aboriginal people of Western Australia",
+          "hi": "aboriginal people of Western Australia",
+          "it": "aboriginal people of Western Australia",
+          "ja": "aboriginal people of Western Australia",
+          "ko": "aboriginal people of Western Australia",
+          "nl": "inheems volk in Australië",
+          "pl": "aboriginal people of Western Australia",
+          "pt": "aboriginal people of Western Australia",
+          "ru": "aboriginal people of Western Australia",
+          "tr": "aboriginal people of Western Australia",
+          "zh": "aboriginal people of Western Australia"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Panyjima people",
+          "de": "Panyjima people",
+          "en": "Panyjima people",
+          "es": "Panyjima people",
+          "fa": "Panyjima people",
+          "fr": "Panyjima people",
+          "hi": "Panyjima people",
+          "it": "Panyjima people",
+          "ja": "Panyjima people",
+          "ko": "Panyjima people",
+          "nl": "Panyjima people",
+          "pl": "Panyjima people",
+          "pt": "Panyjima people",
+          "ru": "Panyjima people",
+          "tr": "Panyjima people",
+          "zh": "Panyjima people"
+        }
+      },
+      "Q55454308": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Pacific Northwest Research Station"
+        }
+      },
+      "Q61441134": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Panyjima",
+          "nl": "Panyjima"
+        }
+      },
+      "Q7122705": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Pacific Star Network"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

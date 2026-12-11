@@ -1,97 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q3913800": {
-        "labels": {
-          "en": "Anewan",
-          "pt": "Anewan",
-          "es": "Anewan",
-          "fr": "Anewan",
-          "de": "Anewan",
-          "ru": "Anewan",
-          "ar": "Anewan",
-          "zh": "Anewan",
-          "ja": "Anewan",
-          "ko": "Anewan",
-          "it": "Anewan",
-          "fa": "Anewan",
-          "tr": "Anewan",
-          "nl": "Anewan",
-          "pl": "Anewan",
-          "hi": "Anewan"
-        },
-        "descriptions": {
-          "en": "language",
-          "pt": "language",
-          "es": "lengua aborigen australiana extinta",
-          "fr": "langue pama-nyungan",
-          "de": "Sprache",
-          "ru": "language",
-          "ar": "language",
-          "zh": "language",
-          "ja": "language",
-          "ko": "language",
-          "it": "lingua",
-          "fa": "language",
-          "tr": "language",
-          "nl": "taal",
-          "pl": "language",
-          "hi": "language"
-        },
-        "exact": true
-      },
-      "Q17985547": {
-        "labels": {
-          "en": "Anēwan"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q3913800": {
-        "labels": {
-          "pms": {
-            "language": "pms",
-            "value": "Lenga nganyaywana"
-          },
-          "en": {
-            "language": "en",
-            "value": "Anewan"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Nganyaywana"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "アネワン語"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Nganyaywana"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "nganyaywana"
-          },
-          "sw": {
-            "language": "sw",
-            "value": "Kinganyaywana"
-          },
-          "es": {
-            "language": "es",
-            "value": "Idioma anewan"
-          },
-          "ig": {
-            "language": "ig",
-            "value": "Asụsụ Anewan"
-          },
-          "kn": {
-            "language": "kn",
-            "value": "ಅನೇವಾನ್ ಭಾಷೆ"
-          }
-        },
         "aliases": {
           "en": [
             {
@@ -280,6 +190,48 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Anewan"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Nganyaywana"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma anewan"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "nganyaywana"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Asụsụ Anewan"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "アネワン語"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ಅನೇವಾನ್ ಭಾಷೆ"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga nganyaywana"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Nganyaywana"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kinganyaywana"
+          }
         }
       }
     },
@@ -345,29 +297,44 @@
         "query": "Anaiwan standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Nganyaywana flag",
+      "Nganyaywana banner",
+      "Nganyaywana coat of arms",
+      "Nganyaywana standard",
+      "Anewan flag",
+      "Anewan banner",
+      "Anewan coat of arms",
+      "Anewan standard",
+      "Nganyaywana language flag",
+      "Nganyaywana language banner",
+      "Nganyaywana language coat of arms",
+      "Nganyaywana language standard",
+      "Anaiwan flag",
+      "Anaiwan banner",
+      "Anaiwan coat of arms",
+      "Anaiwan standard",
+      "Anewan language flag",
+      "Anewan language banner",
+      "Anewan language coat of arms",
+      "Anewan language standard",
+      "Enneewin flag",
+      "Enneewin banner",
+      "Enneewin coat of arms",
+      "Enneewin standard",
+      "Idioma anewan flag",
+      "Idioma anewan banner",
+      "Idioma anewan coat of arms",
+      "Idioma anewan standard",
+      "nganyaywana flag",
+      "nganyaywana banner",
+      "nganyaywana coat of arms",
+      "nganyaywana standard",
+      "アネワン語 flag",
+      "アネワン語 banner",
+      "アネワン語 coat of arms",
+      "アネワン語 standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Anewan",
@@ -444,44 +411,6 @@
       "fr|nganyaywana",
       "ja|アネワン語"
     ],
-    "commons_queries_done": [
-      "Nganyaywana flag",
-      "Nganyaywana banner",
-      "Nganyaywana coat of arms",
-      "Nganyaywana standard",
-      "Anewan flag",
-      "Anewan banner",
-      "Anewan coat of arms",
-      "Anewan standard",
-      "Nganyaywana language flag",
-      "Nganyaywana language banner",
-      "Nganyaywana language coat of arms",
-      "Nganyaywana language standard",
-      "Anaiwan flag",
-      "Anaiwan banner",
-      "Anaiwan coat of arms",
-      "Anaiwan standard",
-      "Anewan language flag",
-      "Anewan language banner",
-      "Anewan language coat of arms",
-      "Anewan language standard",
-      "Enneewin flag",
-      "Enneewin banner",
-      "Enneewin coat of arms",
-      "Enneewin standard",
-      "Idioma anewan flag",
-      "Idioma anewan banner",
-      "Idioma anewan coat of arms",
-      "Idioma anewan standard",
-      "nganyaywana flag",
-      "nganyaywana banner",
-      "nganyaywana coat of arms",
-      "nganyaywana standard",
-      "アネワン語 flag",
-      "アネワン語 banner",
-      "アネワン語 coat of arms",
-      "アネワン語 standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -537,7 +466,78 @@
         "query": "アネワン語",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q17985547": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Anēwan"
+        }
+      },
+      "Q3913800": {
+        "descriptions": {
+          "ar": "language",
+          "de": "Sprache",
+          "en": "language",
+          "es": "lengua aborigen australiana extinta",
+          "fa": "language",
+          "fr": "langue pama-nyungan",
+          "hi": "language",
+          "it": "lingua",
+          "ja": "language",
+          "ko": "language",
+          "nl": "taal",
+          "pl": "language",
+          "pt": "language",
+          "ru": "language",
+          "tr": "language",
+          "zh": "language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Anewan",
+          "de": "Anewan",
+          "en": "Anewan",
+          "es": "Anewan",
+          "fa": "Anewan",
+          "fr": "Anewan",
+          "hi": "Anewan",
+          "it": "Anewan",
+          "ja": "Anewan",
+          "ko": "Anewan",
+          "nl": "Anewan",
+          "pl": "Anewan",
+          "pt": "Anewan",
+          "ru": "Anewan",
+          "tr": "Anewan",
+          "zh": "Anewan"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

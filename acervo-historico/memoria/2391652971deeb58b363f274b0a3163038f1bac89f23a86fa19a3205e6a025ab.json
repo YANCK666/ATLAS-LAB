@@ -1,0 +1,3220 @@
+{
+  "discovery": {
+    "hits": {
+      "Q16110731": {
+        "labels": {
+          "en": "Sinkyone",
+          "pt": "Sinkyone",
+          "es": "Sinkyone",
+          "fr": "Sinkyone",
+          "de": "Sinkyone",
+          "ru": "Sinkyone",
+          "ar": "Sinkyone",
+          "zh": "Sinkyone",
+          "ja": "Sinkyone",
+          "ko": "Sinkyone",
+          "it": "Sinkyone",
+          "fa": "Sinkyone",
+          "tr": "Sinkyone",
+          "nl": "Sinkyone",
+          "pl": "Sinkyone",
+          "hi": "Sinkyone"
+        },
+        "descriptions": {
+          "en": "Athabaskan tribe",
+          "pt": "Athabaskan tribe",
+          "es": "Athabaskan tribe",
+          "fr": "Tribu athabascane",
+          "de": "Stamm der Athabasken",
+          "ru": "Athabaskan tribe",
+          "ar": "Athabaskan tribe",
+          "zh": "Athabaskan tribe",
+          "ja": "Athabaskan tribe",
+          "ko": "Athabaskan tribe",
+          "it": "Athabaskan tribe",
+          "fa": "Athabaskan tribe",
+          "tr": "Athabaskan tribe",
+          "nl": "Athabaskan tribe",
+          "pl": "Athabaskan tribe",
+          "hi": "Athabaskan tribe"
+        },
+        "exact": true
+      },
+      "Q7524621": {
+        "labels": {
+          "en": "Sinkyone Wilderness State Park",
+          "pt": "Sinkyone Wilderness State Park",
+          "es": "Sinkyone Wilderness State Park",
+          "fr": "Sinkyone Wilderness State Park",
+          "de": "Sinkyone Wilderness State Park",
+          "ru": "Sinkyone Wilderness State Park",
+          "ar": "Sinkyone Wilderness State Park",
+          "zh": "Sinkyone Wilderness State Park",
+          "ja": "Sinkyone Wilderness State Park",
+          "ko": "Sinkyone Wilderness State Park",
+          "it": "Sinkyone Wilderness State Park",
+          "fa": "Sinkyone Wilderness State Park",
+          "tr": "Sinkyone Wilderness State Park",
+          "nl": "Sinkyone Wilderness State Park",
+          "pl": "Sinkyone Wilderness State Park",
+          "hi": "Sinkyone Wilderness State Park"
+        },
+        "descriptions": {
+          "en": "state park in Humboldt and Mendocino Counties, California, United States",
+          "pt": "state park in Humboldt and Mendocino Counties, California, United States",
+          "es": "state park in Humboldt and Mendocino Counties, California, United States",
+          "fr": "espace naturel protégé américain",
+          "de": "state park in Humboldt and Mendocino Counties, California, United States",
+          "ru": "state park in Humboldt and Mendocino Counties, California, United States",
+          "ar": "state park in Humboldt and Mendocino Counties, California, United States",
+          "zh": "state park in Humboldt and Mendocino Counties, California, United States",
+          "ja": "state park in Humboldt and Mendocino Counties, California, United States",
+          "ko": "state park in Humboldt and Mendocino Counties, California, United States",
+          "it": "state park in Humboldt and Mendocino Counties, California, United States",
+          "fa": "state park in Humboldt and Mendocino Counties, California, United States",
+          "tr": "state park in Humboldt and Mendocino Counties, California, United States",
+          "nl": "state park in Humboldt and Mendocino Counties, California, United States",
+          "pl": "state park in Humboldt and Mendocino Counties, California, United States",
+          "hi": "state park in Humboldt and Mendocino Counties, California, United States"
+        },
+        "exact": false
+      },
+      "Q4300644": {
+        "labels": {
+          "en": "Eel River Athapaskan peoples",
+          "pt": "Eel River Athapaskan peoples",
+          "es": "Eel River Athapaskan peoples",
+          "fr": "Eel River Athapaskan peoples",
+          "de": "Eel River Athapaskan peoples",
+          "ru": "Eel River Athapaskan peoples",
+          "ar": "Eel River Athapaskan peoples",
+          "zh": "Eel River Athapaskan peoples",
+          "ja": "Eel River Athapaskan peoples",
+          "ko": "Eel River Athapaskan peoples",
+          "it": "Eel River Athapaskan peoples",
+          "fa": "Eel River Athapaskan peoples",
+          "tr": "Eel River Athapaskan peoples",
+          "nl": "Eel River Athapaskan peoples",
+          "pl": "Eel River Athapaskan peoples",
+          "hi": "Eel River Athapaskan peoples"
+        },
+        "descriptions": {
+          "en": "group of closely related tribal peoples in California, United States",
+          "pt": "group of closely related tribal peoples in California, United States",
+          "es": "group of closely related tribal peoples in California, United States",
+          "fr": "group of closely related tribal peoples in California, United States",
+          "de": "group of closely related tribal peoples in California, United States",
+          "ru": "group of closely related tribal peoples in California, United States",
+          "ar": "group of closely related tribal peoples in California, United States",
+          "zh": "group of closely related tribal peoples in California, United States",
+          "ja": "group of closely related tribal peoples in California, United States",
+          "ko": "group of closely related tribal peoples in California, United States",
+          "it": "nativi Americani della California",
+          "fa": "group of closely related tribal peoples in California, United States",
+          "tr": "group of closely related tribal peoples in California, United States",
+          "nl": "etnische groep",
+          "pl": "group of closely related tribal peoples in California, United States",
+          "hi": "group of closely related tribal peoples in California, United States"
+        },
+        "exact": true
+      },
+      "Q25681532": {
+        "labels": {
+          "en": "Sinkyone spriak",
+          "pt": "Sinkyone spriak",
+          "es": "Sinkyone spriak",
+          "fr": "Sinkyone spriak",
+          "de": "Sinkyone spriak",
+          "ru": "Sinkyone spriak",
+          "ar": "Sinkyone spriak",
+          "zh": "Sinkyone spriak",
+          "ja": "Sinkyone spriak",
+          "ko": "Sinkyone spriak",
+          "it": "Sinkyone spriak",
+          "fa": "Sinkyone spriak",
+          "tr": "Sinkyone spriak",
+          "nl": "Sinkyone spriak",
+          "pl": "Sinkyone spriak",
+          "hi": "Sinkyone spriak"
+        },
+        "descriptions": {
+          "en": "",
+          "pt": "",
+          "es": "",
+          "fr": "",
+          "de": "",
+          "ru": "",
+          "ar": "",
+          "zh": "",
+          "ja": "",
+          "ko": "",
+          "it": "",
+          "fa": "",
+          "tr": "",
+          "nl": "",
+          "pl": "",
+          "hi": ""
+        },
+        "exact": false
+      },
+      "Q5347060": {
+        "labels": {
+          "en": "Eel River Athapaskan traditional narratives"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q12638538": {
+        "labels": {
+          "tr": "Nongatl"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25681531": {
+        "labels": {
+          "tr": "Nongatl spriak"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q20832": {
+        "labels": {
+          "tr": "Wailaki"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q9370034": {
+        "labels": {
+          "tr": "Wailaki"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q24537986": {
+        "labels": {
+          "tr": "Lassikka"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q104472648": {
+        "labels": {
+          "tr": "Lassik"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q1806679": {
+        "labels": {
+          "tr": "Lassik"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q25681533": {
+        "labels": {
+          "tr": "Lassik spriak"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q16110731": {
+        "labels": {
+          "hr": {
+            "language": "hr",
+            "value": "Sinkyone"
+          },
+          "de": {
+            "language": "de",
+            "value": "Sinkyone"
+          },
+          "en": {
+            "language": "en",
+            "value": "Sinkyone"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Sinkyone"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q16110731$ea1f7649-4d16-d20e-d9be-ccb2ad34f0a4",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "42deebcf34a441bfba00b1ec6a9f96ddc0f8f27d",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 133311,
+                    "id": "Q133311"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q16110731$ceed64bd-45e9-f919-3843-59ba90425362",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q4300644": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Eel River Athapaskan peoples"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Eel Nehri Atabaskları"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Wailaki"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "atapascans del riu Eel"
+          },
+          "it": {
+            "language": "it",
+            "value": "Confederazione dei popoli Eel River"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Ийл Ривър Атабаски"
+          },
+          "be": {
+            "language": "be",
+            "value": "Атабаскі Вугровай ракі"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "confederasion dei pòpołi Eel River"
+          },
+          "he": {
+            "language": "he",
+            "value": "העמים האתבסקים של הנהר איל"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "atapaška ljudstva reke Eel"
+          }
+        },
+        "aliases": {
+          "tr": [
+            {
+              "language": "tr",
+              "value": "Nongatl"
+            },
+            {
+              "language": "tr",
+              "value": "Wailaki"
+            },
+            {
+              "language": "tr",
+              "value": "Sinkyone"
+            },
+            {
+              "language": "tr",
+              "value": "Lassik"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Eel River Athapaskan"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q4300644$D6CC396B-BD47-4961-A62D-7969496E39FE",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q7524621": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Sinkyone Wilderness State Park"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Sinkyone Wilderness State Park"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Công viên Tiểu bang Hoang dã Sinkyone"
+          }
+        },
+        "aliases": {
+          "vi": [
+            {
+              "language": "vi",
+              "value": "Công viên Tiểu bang Sinkyone Wilderness"
+            }
+          ]
+        },
+        "claims": {
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "3971bf2f9c410242887fcce28ef253b0645ace30",
+                "datavalue": {
+                  "value": "Bear Harbor.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q7524621$6F05AD87-540F-4F72-95B9-B441845D7086",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q7524621$E392BD5F-D2B6-4DA1-8C23-DD9842324FF7",
+              "rank": "normal"
+            }
+          ],
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "ffe546c1eb70af9fdd4b31dd8d7b614b6248a1c2",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 108087,
+                    "id": "Q108087"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7524621$5E6A3078-7C85-440E-8269-53E056874DEF",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "62a44a6710f4a817edb3394d1aedeccc0f2189ee",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 28399100,
+                    "id": "Q28399100"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7524621$E89919A9-8B34-4DDA-8796-66805778DCF9",
+              "rank": "normal"
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "09d33aca8d5fe767e077926ebc669602a2f3f2c7",
+                "datavalue": {
+                  "value": {
+                    "latitude": 39.92,
+                    "longitude": -123.94,
+                    "altitude": null,
+                    "precision": 0.00027777777777778,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "q7524621$D07499C2-911F-4C04-841A-14B4AB1AD630",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q25681532": {
+        "labels": {
+          "frr": {
+            "language": "frr",
+            "value": "Sinkyone spriak"
+          }
+        },
+        "aliases": {},
+        "claims": {}
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Honeydew Creek Watershed analysis - (a report on the fourth largest tributary to the Mattole River (IA honeydewcreek47895usbu).pdf",
+        "pageid": 92461276,
+        "size": 1189,
+        "wordcount": 39,
+        "snippet": "but apparently the\n\nwatershed included\n\na possible\n\nindicate that the <span class=\"searchmatch\">Wailaki</span>, inhabitants of the Eel River watershed, also utilized the\n\nCreek watershed",
+        "timestamp": "2026-11-16T14:53:00Z",
+        "query": "Wailaki flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Library of Congress Classification Classes E-F.pdf",
+        "pageid": 112853147,
+        "size": 385,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-29T17:31:33Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sinkyone State Wilderness , Bear Harbor, CA, USA - panoramio.jpg",
+        "pageid": 53755065,
+        "size": 879,
+        "wordcount": 51,
+        "snippet": "Panoramio described at URL: https://web.archive.org/web/20161014035526/http://www.panoramio.com/photo/26969825 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-13T08:19:59Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sinkyone State Wilderness, Lost Coast Trail, CA, USA - panoramio (2).jpg",
+        "pageid": 53755062,
+        "size": 907,
+        "wordcount": 51,
+        "snippet": "Panoramio described at URL: https://web.archive.org/web/20161014054350/http://www.panoramio.com/photo/26969770 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-13T07:56:22Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sinkyone State Wilderness, Lost Coast Trail, CA, USA - panoramio.jpg",
+        "pageid": 53755023,
+        "size": 863,
+        "wordcount": 51,
+        "snippet": "Panoramio described at URL: https://web.archive.org/web/20161013160014/http://www.panoramio.com/photo/26969746 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-13T08:19:59Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bear Harbor.jpg",
+        "pageid": 23111295,
+        "size": 522,
+        "wordcount": 165,
+        "snippet": "date: 1 September 2009 operator: Flickr described at URL: https://www.flickr.com/photos/tracyshaun/3875802283 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-08-28T01:21:38Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NakedLadies.jpg",
+        "pageid": 265490,
+        "size": 472,
+        "wordcount": 68,
+        "snippet": "author name string: Stephen Lea Wikimedia username: Seglea URL: http://commons.wikimedia.org/wiki/User:Seglea determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-24T15:03:32Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lost Coast backpacking.JPG",
+        "pageid": 29748781,
+        "size": 659,
+        "wordcount": 162,
+        "snippet": "string: Melanienacouzi URL: https://commons.wikimedia.org/wiki/user:Melanienacouzi heading: 142.8350877193 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-02T19:00:23Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Clupea pallasii California 02.jpg",
+        "pageid": 156753955,
+        "size": 591,
+        "wordcount": 119,
+        "snippet": "string: Mark Wagner iNaturalist user ID: 794812 described at URL: https://www.inaturalist.org/observations/77234244 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-10T09:23:59Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Clupea pallasii California 01.jpg",
+        "pageid": 156753956,
+        "size": 591,
+        "wordcount": 116,
+        "snippet": "string: Mark Wagner iNaturalist user ID: 794812 described at URL: https://www.inaturalist.org/observations/77234244 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-10T09:23:58Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:California women's tattoos.png",
+        "pageid": 79774250,
+        "size": 589,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-01-27T07:40:24Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18993742005).jpg",
+        "pageid": 42086765,
+        "size": 1741,
+        "wordcount": 148,
+        "snippet": "com/photos/mypubliclands/18993742005/ operator: Flickr URL: https://live.staticflickr.com/3672/18993742005_1cf8397752_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-11-29T06:01:55Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Horse Mountain Creek Trail (54103789059).jpg",
+        "pageid": 159394744,
+        "size": 2280,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:26Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Moon over King Range National Conservation Area (54103804808).jpg",
+        "pageid": 159393930,
+        "size": 2233,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-19T07:53:52Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (54104017230).jpg",
+        "pageid": 159393641,
+        "size": 2264,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-07-29T06:08:31Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wailaki Campground (54103564221).jpg",
+        "pageid": 159393604,
+        "size": 2291,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:35:10Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Mushroom at Nadelos Tenting Area (54104019935).jpg",
+        "pageid": 159393582,
+        "size": 2216,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:35:37Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nadelos Tenting Area (54103568916).jpg",
+        "pageid": 159393514,
+        "size": 2225,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-19T07:13:30Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wailaki Campground (54104018780).jpg",
+        "pageid": 159393593,
+        "size": 2228,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-18T18:06:13Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18967562436).jpg",
+        "pageid": 42086761,
+        "size": 1741,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 operator: Flickr described at URL: https://www.flickr.com/photos/mypubliclands/18967562436/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-01-07T05:57:27Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18806109170).jpg",
+        "pageid": 42086771,
+        "size": 1772,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 operator: Flickr described at URL: https://www.flickr.com/photos/mypubliclands/18806109170/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-03-02T07:18:17Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18372912993).jpg",
+        "pageid": 42086659,
+        "size": 1741,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18372912993/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-10T04:11:40Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18371241104).jpg",
+        "pageid": 42086779,
+        "size": 1741,
+        "wordcount": 147,
+        "snippet": "com/photos/mypubliclands/18371241104/ operator: Flickr URL: https://live.staticflickr.com/298/18371241104_3c5d635ee8_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-31T08:19:06Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18967504886).jpg",
+        "pageid": 42086734,
+        "size": 1779,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18967504886/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-23T07:08:16Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Mattole Beach (54103917465).jpg",
+        "pageid": 159394528,
+        "size": 2154,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-19T08:38:52Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18806049650).jpg",
+        "pageid": 42086732,
+        "size": 1742,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18806049650/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-03T14:50:57Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18988107802).jpg",
+        "pageid": 42086658,
+        "size": 1741,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18988107802/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-10T02:23:58Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18371191364).jpg",
+        "pageid": 42086701,
+        "size": 1766,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18371191364/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-12T02:40:50Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18993757015).jpg",
+        "pageid": 42086740,
+        "size": 1772,
+        "wordcount": 147,
+        "snippet": "com/photos/mypubliclands/18993757015/ operator: Flickr URL: https://live.staticflickr.com/3843/18993757015_e7515b2bbe_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-13T23:40:44Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (26972505784).jpg",
+        "pageid": 159556973,
+        "size": 2141,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-24T10:07:47Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Horse Mountain Creek Trail (54103995660).jpg",
+        "pageid": 159393948,
+        "size": 2283,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:45Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Cape Mendocino Lighthouse, King Range NCA (54103399691).jpg",
+        "pageid": 159395078,
+        "size": 2263,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:44Z",
+        "query": "Sinkyone standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Archeological excavations in the Llaves area, Santa Fe National Forest, New Mexico, 1972-1974 (IA CAT82766175).pdf",
+        "pageid": 91549919,
+        "size": 1171,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-11-12T13:12:17Z",
+        "query": "Eel River Athapaskan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bibliography of the Athapascan languages (IA athapascanlang00pillrich).pdf",
+        "pageid": 94817590,
+        "size": 852,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-11-18T19:55:33Z",
+        "query": "Eel River Athapaskan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lucy Young.jpg",
+        "pageid": 79536319,
+        "size": 438,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-15T05:16:50Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:California-athabaskan.svg",
+        "pageid": 93054155,
+        "size": 721,
+        "wordcount": 158,
+        "snippet": "English URL: https://commons.wikimedia.org/wiki/user:Babbage author name string: Babbage Wikimedia username: Babbage determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-08T16:12:08Z",
+        "query": "Eel River Athapaskan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:California fish and game (20512714845).jpg",
+        "pageid": 44001170,
+        "size": 5949,
+        "wordcount": 66,
+        "snippet": "vebookimages/20512714845/ operator: Flickr URL: https://live.staticflickr.com/539/20512714845_cb032cceb1_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-06-19T16:11:38Z",
+        "query": "Nongatl standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Buckskull Site, CA-HUM-718 - an upland middle chert processing camp (IA buckskullsitecah00gree).pdf",
+        "pageid": 92265613,
+        "size": 2028,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-31T14:03:32Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bulletin (IA bulletin781925smit).pdf",
+        "pageid": 97589813,
+        "size": 1109,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-09T10:17:22Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Ethnogeography and archaeology of the Wiyot territory (IA ethnogeographyar00loud 0).pdf",
+        "pageid": 95015986,
+        "size": 924,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-28T16:40:08Z",
+        "query": "Nongatl standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Radical words of the Mohawk language with their derivatives (microform) (IA cihm 50901).pdf",
+        "pageid": 99530185,
+        "size": 1242,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-21T02:01:45Z",
+        "query": "Nongatl standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Indian basketry - studies in a textile art without machinery (IA indianbasketryst02maso).pdf",
+        "pageid": 95265379,
+        "size": 1533,
+        "wordcount": 1,
+        "snippet": "Reservation,\n\nOregon.\n\nRound\n\nSee Concow, Little Lakes, Nomelaki, Pit\nRedwoods, <span class=\"searchmatch\">Wailaki</span>, and Yuki.\n\nValley tribes.\n\nRivers,\n\nSaboba Mission, Shoshonean, southern",
+        "timestamp": "2025-08-29T05:04:54Z",
+        "query": "Wailaki flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wailaki man, head-and-shoulders portrait, facing front by Edward S. Curtis.jpeg",
+        "pageid": 92030851,
+        "size": 527,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-19T13:53:24Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919036405).jpg",
+        "pageid": 159545665,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:49Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28633787200).jpg",
+        "pageid": 159545733,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:38Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28301252604).jpg",
+        "pageid": 159545742,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-09T16:54:26Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28813935732).jpg",
+        "pageid": 159545717,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:10Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887507906).jpg",
+        "pageid": 159545766,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:41Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887501836).jpg",
+        "pageid": 159545796,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:40Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28301253634).jpg",
+        "pageid": 159545738,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:33Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28301255584).jpg",
+        "pageid": 159545725,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:35Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28633765840).jpg",
+        "pageid": 159545824,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:37Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887504876).jpg",
+        "pageid": 159545775,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-06T00:35:49Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919027445).jpg",
+        "pageid": 159545713,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:45Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28843213971).jpg",
+        "pageid": 159545845,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:36:25Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919032175).jpg",
+        "pageid": 159545681,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:36:26Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887498696).jpg",
+        "pageid": 159545810,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:35Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Captain Jim's wife Wailaki.jpg",
+        "pageid": 79536087,
+        "size": 304,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-02-02T03:35:43Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887489886).jpg",
+        "pageid": 159545835,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:39Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919037815).jpg",
+        "pageid": 159545659,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:50Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919033885).jpg",
+        "pageid": 159545672,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:36:21Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919014455).jpg",
+        "pageid": 159545802,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:44Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887509976).jpg",
+        "pageid": 159545750,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:42Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919020035).jpg",
+        "pageid": 159545756,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:44Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28813938242).jpg",
+        "pageid": 159545690,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-05-06T14:50:53Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919011595).jpg",
+        "pageid": 159545817,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:43Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919029775).jpg",
+        "pageid": 159545704,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:48Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919006815).jpg",
+        "pageid": 159545831,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:22Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28813937152).jpg",
+        "pageid": 159545709,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:38Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919016835).jpg",
+        "pageid": 159545786,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:25Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Wailaki Campground (54104015675).jpg",
+        "pageid": 159393680,
+        "size": 2242,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:41Z",
+        "query": "Wailaki standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:An etymological dictionary of the Scottish language (IA etymologicaldict03jamiuoft).pdf",
+        "pageid": 201947452,
+        "size": 1167,
+        "wordcount": 14,
+        "snippet": "An etymological dictionary <span class=\"searchmatch\">of</span> the Scottish language; to which is prefixed, a dissertation on the origin <span class=\"searchmatch\">of</span> the Scottish language. New ed., carefully rev",
+        "timestamp": "2026-10-18T10:19:37Z",
+        "query": "Lassik coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Aymen lassik 2017.jpg",
+        "pageid": 60535011,
+        "size": 310,
+        "wordcount": 164,
+        "snippet": "string: Zeinebtakouti Wikimedia username: Zeinebtakouti URL: http://commons.wikimedia.org/wiki/User:Zeinebtakouti determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-15T13:11:27Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Soirée Aymen lassik 2017.jpg",
+        "pageid": 60535014,
+        "size": 383,
+        "wordcount": 164,
+        "snippet": "string: Zeinebtakouti Wikimedia username: Zeinebtakouti URL: http://commons.wikimedia.org/wiki/User:Zeinebtakouti determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-15T13:11:30Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Soirée Aymen lassik Ramadan 2017.jpg",
+        "pageid": 60535015,
+        "size": 310,
+        "wordcount": 164,
+        "snippet": "string: Zeinebtakouti Wikimedia username: Zeinebtakouti URL: http://commons.wikimedia.org/wiki/User:Zeinebtakouti determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-15T13:11:30Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Die Kultur der kalifornischen Indianer in ihrer Bedeutung für die Ethnologie und die nordamerikanische Völkerkunde (IA diekulturder00kraurich).pdf",
+        "pageid": 95072940,
+        "size": 905,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-28T08:30:36Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Heather and harebell (microform) - songs and lyrics (IA cihm 09472).pdf",
+        "pageid": 109511692,
+        "size": 1122,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-13T05:19:03Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Elements of culture in native California (IA elementsculture00kroerich).pdf",
+        "pageid": 95114518,
+        "size": 999,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-07T22:13:53Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:The morphology of the Hupa language (IA morphologyhupa00goddrich).pdf",
+        "pageid": 95822501,
+        "size": 757,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-01-08T05:46:03Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Chilula texts (IA chilulatextsearle00goddrich).pdf",
+        "pageid": 94930450,
+        "size": 796,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-02-27T10:04:53Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:California place names of Indian origin (IA californiaplacen00kroerich).pdf",
+        "pageid": 94885885,
+        "size": 1041,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-31T05:24:31Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Morphology of the Hupa Language.pdf",
+        "pageid": 79861213,
+        "size": 416,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-07T05:00:45Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:WikiReader Digest 2005-12.pdf",
+        "pageid": 66177082,
+        "size": 705,
+        "wordcount": 46,
+        "snippet": "here. All following user names refer to de.wikipedia. 2005-07-08 21:39:56 FEXX (4061102 Bytes) GNU FDL English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-27T07:56:58Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - BG Bulgarian.pdf",
+        "pageid": 168763275,
+        "size": 1757,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/BG/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/BG/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-14T19:56:44Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - EN English.pdf",
+        "pageid": 168732437,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EN/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:03:54Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - NL Dutch.pdf",
+        "pageid": 168763299,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/NL/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/NL/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:37Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - ES Spanish.pdf",
+        "pageid": 168763403,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/ES/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:50:02Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - DE German.pdf",
+        "pageid": 168763324,
+        "size": 1754,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/DE/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:45Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - EN English.pdf",
+        "pageid": 168763303,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EN/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:38Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - EL Greek.pdf",
+        "pageid": 168732468,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EL/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/EL/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:01Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - LT Lithuanian.pdf",
+        "pageid": 168763360,
+        "size": 1758,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/LT/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/LT/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-06T14:36:57Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - LV Latvian.pdf",
+        "pageid": 168732487,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/LV/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/LV/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:06Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - NL Dutch.pdf",
+        "pageid": 168732428,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/NL/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/NL/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:03:53Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - DE German.pdf",
+        "pageid": 168732462,
+        "size": 1754,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/DE/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:00Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - LV Latvian.pdf",
+        "pageid": 168763353,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/LV/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/LV/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:50Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - HU Hungarian.pdf",
+        "pageid": 168732473,
+        "size": 1757,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/HU/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:03Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - EL Greek.pdf",
+        "pageid": 168763331,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EL/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/EL/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:46Z",
+        "query": "Lassik standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - HU Hungarian.pdf",
+        "pageid": 168763336,
+        "size": 1757,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/HU/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:47Z",
+        "query": "Lassik standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Sinkyone",
+        "language": "en",
+        "entity": "Q16110731",
+        "source": "https://www.wikidata.org/wiki/Q16110731",
+        "status": "candidate"
+      },
+      {
+        "text": "Sinkyone",
+        "language": "fr",
+        "entity": "Q16110731",
+        "source": "https://www.wikidata.org/wiki/Q16110731",
+        "status": "candidate"
+      },
+      {
+        "text": "Sinkyone",
+        "language": "de",
+        "entity": "Q16110731",
+        "source": "https://www.wikidata.org/wiki/Q16110731",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River Athapaskan peoples",
+        "language": "en",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel River Athapaskan",
+        "language": "en",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Confederazione dei popoli Eel River",
+        "language": "it",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Eel Nehri Atabaskları",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Nongatl",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Wailaki",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Sinkyone",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Lassik",
+        "language": "tr",
+        "entity": "Q4300644",
+        "source": "https://www.wikidata.org/wiki/Q4300644",
+        "status": "candidate"
+      },
+      {
+        "text": "Sinkyone Wilderness State Park",
+        "language": "en",
+        "entity": "Q7524621",
+        "source": "https://www.wikidata.org/wiki/Q7524621",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Sinkyone",
+      "fr|Sinkyone",
+      "de|Sinkyone",
+      "en|Eel River Athapaskan peoples",
+      "en|Eel River Athapaskan",
+      "it|Confederazione dei popoli Eel River",
+      "tr|Eel Nehri Atabaskları",
+      "tr|Nongatl",
+      "tr|Wailaki",
+      "tr|Sinkyone",
+      "tr|Lassik",
+      "en|Sinkyone Wilderness State Park"
+    ],
+    "commons_queries_done": [
+      "Sinkyone flag",
+      "Sinkyone banner",
+      "Sinkyone coat of arms",
+      "Sinkyone standard",
+      "Eel River Athapaskan peoples flag",
+      "Eel River Athapaskan peoples banner",
+      "Eel River Athapaskan peoples coat of arms",
+      "Eel River Athapaskan peoples standard",
+      "Eel River Athapaskan flag",
+      "Eel River Athapaskan banner",
+      "Eel River Athapaskan coat of arms",
+      "Eel River Athapaskan standard",
+      "Confederazione dei popoli Eel River flag",
+      "Confederazione dei popoli Eel River banner",
+      "Confederazione dei popoli Eel River coat of arms",
+      "Confederazione dei popoli Eel River standard",
+      "Eel Nehri Atabaskları flag",
+      "Eel Nehri Atabaskları banner",
+      "Eel Nehri Atabaskları coat of arms",
+      "Eel Nehri Atabaskları standard",
+      "Nongatl flag",
+      "Nongatl banner",
+      "Nongatl coat of arms",
+      "Nongatl standard",
+      "Wailaki flag",
+      "Wailaki banner",
+      "Wailaki coat of arms",
+      "Wailaki standard",
+      "Lassik flag",
+      "Lassik banner",
+      "Lassik coat of arms",
+      "Lassik standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Sinkyone",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Eel River Athapaskan peoples",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Eel River Athapaskan",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Confederazione dei popoli Eel River",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Eel Nehri Atabaskları",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nongatl",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Wailaki",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Lassik",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Sinkyone",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Eel River Athapaskan peoples",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Eel River Athapaskan",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Confederazione dei popoli Eel River",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Eel Nehri Atabaskları",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nongatl",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Wailaki",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Lassik",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Honeydew Creek Watershed analysis - (a report on the fourth largest tributary to the Mattole River (IA honeydewcreek47895usbu).pdf",
+        "pageid": 92461276,
+        "size": 1189,
+        "wordcount": 39,
+        "snippet": "but apparently the\n\nwatershed included\n\na possible\n\nindicate that the <span class=\"searchmatch\">Wailaki</span>, inhabitants of the Eel River watershed, also utilized the\n\nCreek watershed",
+        "timestamp": "2026-11-16T14:53:00Z",
+        "query": "Wailaki flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Library of Congress Classification Classes E-F.pdf",
+        "pageid": 112853147,
+        "size": 385,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-29T17:31:33Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sinkyone State Wilderness , Bear Harbor, CA, USA - panoramio.jpg",
+        "pageid": 53755065,
+        "size": 879,
+        "wordcount": 51,
+        "snippet": "Panoramio described at URL: https://web.archive.org/web/20161014035526/http://www.panoramio.com/photo/26969825 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-13T08:19:59Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sinkyone State Wilderness, Lost Coast Trail, CA, USA - panoramio (2).jpg",
+        "pageid": 53755062,
+        "size": 907,
+        "wordcount": 51,
+        "snippet": "Panoramio described at URL: https://web.archive.org/web/20161014054350/http://www.panoramio.com/photo/26969770 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-13T07:56:22Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sinkyone State Wilderness, Lost Coast Trail, CA, USA - panoramio.jpg",
+        "pageid": 53755023,
+        "size": 863,
+        "wordcount": 51,
+        "snippet": "Panoramio described at URL: https://web.archive.org/web/20161013160014/http://www.panoramio.com/photo/26969746 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-13T08:19:59Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bear Harbor.jpg",
+        "pageid": 23111295,
+        "size": 522,
+        "wordcount": 165,
+        "snippet": "date: 1 September 2009 operator: Flickr described at URL: https://www.flickr.com/photos/tracyshaun/3875802283 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-08-28T01:21:38Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NakedLadies.jpg",
+        "pageid": 265490,
+        "size": 472,
+        "wordcount": 68,
+        "snippet": "author name string: Stephen Lea Wikimedia username: Seglea URL: http://commons.wikimedia.org/wiki/User:Seglea determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-24T15:03:32Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lost Coast backpacking.JPG",
+        "pageid": 29748781,
+        "size": 659,
+        "wordcount": 162,
+        "snippet": "string: Melanienacouzi URL: https://commons.wikimedia.org/wiki/user:Melanienacouzi heading: 142.8350877193 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-02T19:00:23Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Clupea pallasii California 02.jpg",
+        "pageid": 156753955,
+        "size": 591,
+        "wordcount": 119,
+        "snippet": "string: Mark Wagner iNaturalist user ID: 794812 described at URL: https://www.inaturalist.org/observations/77234244 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-10T09:23:59Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Clupea pallasii California 01.jpg",
+        "pageid": 156753956,
+        "size": 591,
+        "wordcount": 116,
+        "snippet": "string: Mark Wagner iNaturalist user ID: 794812 described at URL: https://www.inaturalist.org/observations/77234244 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-10T09:23:58Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:California women's tattoos.png",
+        "pageid": 79774250,
+        "size": 589,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-01-27T07:40:24Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18993742005).jpg",
+        "pageid": 42086765,
+        "size": 1741,
+        "wordcount": 148,
+        "snippet": "com/photos/mypubliclands/18993742005/ operator: Flickr URL: https://live.staticflickr.com/3672/18993742005_1cf8397752_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-11-29T06:01:55Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Horse Mountain Creek Trail (54103789059).jpg",
+        "pageid": 159394744,
+        "size": 2280,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:26Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Moon over King Range National Conservation Area (54103804808).jpg",
+        "pageid": 159393930,
+        "size": 2233,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-19T07:53:52Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (54104017230).jpg",
+        "pageid": 159393641,
+        "size": 2264,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-07-29T06:08:31Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wailaki Campground (54103564221).jpg",
+        "pageid": 159393604,
+        "size": 2291,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:35:10Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Mushroom at Nadelos Tenting Area (54104019935).jpg",
+        "pageid": 159393582,
+        "size": 2216,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:35:37Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nadelos Tenting Area (54103568916).jpg",
+        "pageid": 159393514,
+        "size": 2225,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-19T07:13:30Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wailaki Campground (54104018780).jpg",
+        "pageid": 159393593,
+        "size": 2228,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-18T18:06:13Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18967562436).jpg",
+        "pageid": 42086761,
+        "size": 1741,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 operator: Flickr described at URL: https://www.flickr.com/photos/mypubliclands/18967562436/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-01-07T05:57:27Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18806109170).jpg",
+        "pageid": 42086771,
+        "size": 1772,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 operator: Flickr described at URL: https://www.flickr.com/photos/mypubliclands/18806109170/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-03-02T07:18:17Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18372912993).jpg",
+        "pageid": 42086659,
+        "size": 1741,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18372912993/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-10T04:11:40Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18371241104).jpg",
+        "pageid": 42086779,
+        "size": 1741,
+        "wordcount": 147,
+        "snippet": "com/photos/mypubliclands/18371241104/ operator: Flickr URL: https://live.staticflickr.com/298/18371241104_3c5d635ee8_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-31T08:19:06Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18967504886).jpg",
+        "pageid": 42086734,
+        "size": 1779,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18967504886/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-23T07:08:16Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Mattole Beach (54103917465).jpg",
+        "pageid": 159394528,
+        "size": 2154,
+        "wordcount": 120,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-10-19T08:38:52Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18806049650).jpg",
+        "pageid": 42086732,
+        "size": 1742,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18806049650/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-03T14:50:57Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18988107802).jpg",
+        "pageid": 42086658,
+        "size": 1741,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18988107802/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-10T02:23:58Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18371191364).jpg",
+        "pageid": 42086701,
+        "size": 1766,
+        "wordcount": 138,
+        "snippet": "date: 20 June 2015 described at URL: https://www.flickr.com/photos/mypubliclands/18371191364/ operator: Flickr determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-12T02:40:50Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (18993757015).jpg",
+        "pageid": 42086740,
+        "size": 1772,
+        "wordcount": 147,
+        "snippet": "com/photos/mypubliclands/18993757015/ operator: Flickr URL: https://live.staticflickr.com/3843/18993757015_e7515b2bbe_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-13T23:40:44Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:King Range National Conservation Area (26972505784).jpg",
+        "pageid": 159556973,
+        "size": 2141,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-24T10:07:47Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Horse Mountain Creek Trail (54103995660).jpg",
+        "pageid": 159393948,
+        "size": 2283,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:45Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Cape Mendocino Lighthouse, King Range NCA (54103399691).jpg",
+        "pageid": 159395078,
+        "size": 2263,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:44Z",
+        "query": "Sinkyone standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Archeological excavations in the Llaves area, Santa Fe National Forest, New Mexico, 1972-1974 (IA CAT82766175).pdf",
+        "pageid": 91549919,
+        "size": 1171,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-11-12T13:12:17Z",
+        "query": "Eel River Athapaskan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bibliography of the Athapascan languages (IA athapascanlang00pillrich).pdf",
+        "pageid": 94817590,
+        "size": 852,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-11-18T19:55:33Z",
+        "query": "Eel River Athapaskan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lucy Young.jpg",
+        "pageid": 79536319,
+        "size": 438,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-15T05:16:50Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:California-athabaskan.svg",
+        "pageid": 93054155,
+        "size": 721,
+        "wordcount": 158,
+        "snippet": "English URL: https://commons.wikimedia.org/wiki/user:Babbage author name string: Babbage Wikimedia username: Babbage determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-08T16:12:08Z",
+        "query": "Eel River Athapaskan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:California fish and game (20512714845).jpg",
+        "pageid": 44001170,
+        "size": 5949,
+        "wordcount": 66,
+        "snippet": "vebookimages/20512714845/ operator: Flickr URL: https://live.staticflickr.com/539/20512714845_cb032cceb1_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-06-19T16:11:38Z",
+        "query": "Nongatl standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Buckskull Site, CA-HUM-718 - an upland middle chert processing camp (IA buckskullsitecah00gree).pdf",
+        "pageid": 92265613,
+        "size": 2028,
+        "wordcount": 39,
+        "snippet": "jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-31T14:03:32Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bulletin (IA bulletin781925smit).pdf",
+        "pageid": 97589813,
+        "size": 1109,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-09T10:17:22Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Ethnogeography and archaeology of the Wiyot territory (IA ethnogeographyar00loud 0).pdf",
+        "pageid": 95015986,
+        "size": 924,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-28T16:40:08Z",
+        "query": "Nongatl standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Radical words of the Mohawk language with their derivatives (microform) (IA cihm 50901).pdf",
+        "pageid": 99530185,
+        "size": 1242,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-21T02:01:45Z",
+        "query": "Nongatl standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Indian basketry - studies in a textile art without machinery (IA indianbasketryst02maso).pdf",
+        "pageid": 95265379,
+        "size": 1533,
+        "wordcount": 1,
+        "snippet": "Reservation,\n\nOregon.\n\nRound\n\nSee Concow, Little Lakes, Nomelaki, Pit\nRedwoods, <span class=\"searchmatch\">Wailaki</span>, and Yuki.\n\nValley tribes.\n\nRivers,\n\nSaboba Mission, Shoshonean, southern",
+        "timestamp": "2025-08-29T05:04:54Z",
+        "query": "Wailaki flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wailaki man, head-and-shoulders portrait, facing front by Edward S. Curtis.jpeg",
+        "pageid": 92030851,
+        "size": 527,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-19T13:53:24Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919036405).jpg",
+        "pageid": 159545665,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:49Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28633787200).jpg",
+        "pageid": 159545733,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:38Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28301252604).jpg",
+        "pageid": 159545742,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-09T16:54:26Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28813935732).jpg",
+        "pageid": 159545717,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:10Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887507906).jpg",
+        "pageid": 159545766,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:41Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887501836).jpg",
+        "pageid": 159545796,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:40Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28301253634).jpg",
+        "pageid": 159545738,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:33Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28301255584).jpg",
+        "pageid": 159545725,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:35Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28633765840).jpg",
+        "pageid": 159545824,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:37Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887504876).jpg",
+        "pageid": 159545775,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-06T00:35:49Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919027445).jpg",
+        "pageid": 159545713,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:45Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28843213971).jpg",
+        "pageid": 159545845,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:36:25Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919032175).jpg",
+        "pageid": 159545681,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:36:26Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887498696).jpg",
+        "pageid": 159545810,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:35Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Captain Jim's wife Wailaki.jpg",
+        "pageid": 79536087,
+        "size": 304,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-02-02T03:35:43Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887489886).jpg",
+        "pageid": 159545835,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:39Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919037815).jpg",
+        "pageid": 159545659,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:50Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919033885).jpg",
+        "pageid": 159545672,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:36:21Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919014455).jpg",
+        "pageid": 159545802,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:44Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28887509976).jpg",
+        "pageid": 159545750,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:42Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919020035).jpg",
+        "pageid": 159545756,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:44Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28813938242).jpg",
+        "pageid": 159545690,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-05-06T14:50:53Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919011595).jpg",
+        "pageid": 159545817,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:43Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919029775).jpg",
+        "pageid": 159545704,
+        "size": 1451,
+        "wordcount": 104,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:48Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919006815).jpg",
+        "pageid": 159545831,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:22Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28813937152).jpg",
+        "pageid": 159545709,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-06-24T09:57:38Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Exploring Wailaki Campground (28919016835).jpg",
+        "pageid": 159545786,
+        "size": 1451,
+        "wordcount": 109,
+        "snippet": "11 February 2025 English <span class=\"searchmatch\">Wailaki</span> Campground is in the southern section of the King Range National Conservation Area along Chemise Mountain Road. There",
+        "timestamp": "2026-04-30T08:35:25Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Wailaki Campground (54104015675).jpg",
+        "pageid": 159393680,
+        "size": 2242,
+        "wordcount": 115,
+        "snippet": "method or <span class=\"searchmatch\">standard</span>: work of the federal government of the United States applies to jurisdiction: United States determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described",
+        "timestamp": "2026-04-30T08:36:41Z",
+        "query": "Wailaki standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:An etymological dictionary of the Scottish language (IA etymologicaldict03jamiuoft).pdf",
+        "pageid": 201947452,
+        "size": 1167,
+        "wordcount": 14,
+        "snippet": "An etymological dictionary <span class=\"searchmatch\">of</span> the Scottish language; to which is prefixed, a dissertation on the origin <span class=\"searchmatch\">of</span> the Scottish language. New ed., carefully rev",
+        "timestamp": "2026-10-18T10:19:37Z",
+        "query": "Lassik coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Aymen lassik 2017.jpg",
+        "pageid": 60535011,
+        "size": 310,
+        "wordcount": 164,
+        "snippet": "string: Zeinebtakouti Wikimedia username: Zeinebtakouti URL: http://commons.wikimedia.org/wiki/User:Zeinebtakouti determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-15T13:11:27Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Soirée Aymen lassik 2017.jpg",
+        "pageid": 60535014,
+        "size": 383,
+        "wordcount": 164,
+        "snippet": "string: Zeinebtakouti Wikimedia username: Zeinebtakouti URL: http://commons.wikimedia.org/wiki/User:Zeinebtakouti determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-15T13:11:30Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Soirée Aymen lassik Ramadan 2017.jpg",
+        "pageid": 60535015,
+        "size": 310,
+        "wordcount": 164,
+        "snippet": "string: Zeinebtakouti Wikimedia username: Zeinebtakouti URL: http://commons.wikimedia.org/wiki/User:Zeinebtakouti determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-15T13:11:30Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Die Kultur der kalifornischen Indianer in ihrer Bedeutung für die Ethnologie und die nordamerikanische Völkerkunde (IA diekulturder00kraurich).pdf",
+        "pageid": 95072940,
+        "size": 905,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-28T08:30:36Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Heather and harebell (microform) - songs and lyrics (IA cihm 09472).pdf",
+        "pageid": 109511692,
+        "size": 1122,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-13T05:19:03Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Elements of culture in native California (IA elementsculture00kroerich).pdf",
+        "pageid": 95114518,
+        "size": 999,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-07T22:13:53Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The morphology of the Hupa language (IA morphologyhupa00goddrich).pdf",
+        "pageid": 95822501,
+        "size": 757,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-01-08T05:46:03Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Chilula texts (IA chilulatextsearle00goddrich).pdf",
+        "pageid": 94930450,
+        "size": 796,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-02-27T10:04:53Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:California place names of Indian origin (IA californiaplacen00kroerich).pdf",
+        "pageid": 94885885,
+        "size": 1041,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-31T05:24:31Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Morphology of the Hupa Language.pdf",
+        "pageid": 79861213,
+        "size": 416,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-07T05:00:45Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:WikiReader Digest 2005-12.pdf",
+        "pageid": 66177082,
+        "size": 705,
+        "wordcount": 46,
+        "snippet": "here. All following user names refer to de.wikipedia. 2005-07-08 21:39:56 FEXX (4061102 Bytes) GNU FDL English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-27T07:56:58Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - BG Bulgarian.pdf",
+        "pageid": 168763275,
+        "size": 1757,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/BG/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/BG/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-14T19:56:44Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - EN English.pdf",
+        "pageid": 168732437,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EN/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:03:54Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - NL Dutch.pdf",
+        "pageid": 168763299,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/NL/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/NL/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:37Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - ES Spanish.pdf",
+        "pageid": 168763403,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/ES/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:50:02Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - DE German.pdf",
+        "pageid": 168763324,
+        "size": 1754,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/DE/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:45Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - EN English.pdf",
+        "pageid": 168763303,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EN/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:38Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - EL Greek.pdf",
+        "pageid": 168732468,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EL/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/EL/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:01Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - LT Lithuanian.pdf",
+        "pageid": 168763360,
+        "size": 1758,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/LT/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/LT/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-06T14:36:57Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - LV Latvian.pdf",
+        "pageid": 168732487,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/LV/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/LV/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:06Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - NL Dutch.pdf",
+        "pageid": 168732428,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/NL/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/NL/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:03:53Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - DE German.pdf",
+        "pageid": 168732462,
+        "size": 1754,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/DE/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:00Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - LV Latvian.pdf",
+        "pageid": 168763353,
+        "size": 1755,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/LV/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/LV/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:50Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 155 of 2020 - HU Hungarian.pdf",
+        "pageid": 168732473,
+        "size": 1757,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/HU/TXT/?uri=OJ:C:2020:155:TOC URL: https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=OJ:C:2020:155:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T02:04:03Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - EL Greek.pdf",
+        "pageid": 168763331,
+        "size": 1753,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/EL/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/EL/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:46Z",
+        "query": "Lassik standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:OJ C 237 of 2020 - HU Hungarian.pdf",
+        "pageid": 168763336,
+        "size": 1757,
+        "wordcount": 63,
+        "snippet": "eu/legal-content/HU/TXT/?uri=OJ:C:2020:237:TOC URL: https://eur-lex.europa.eu/legal-content/HU/TXT/PDF/?uri=OJ:C:2020:237:FULL determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-24T03:49:47Z",
+        "query": "Lassik standard"
+      }
+    }
+  ],
+  "name": "Sinkyone"
+}

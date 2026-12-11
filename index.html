@@ -6085,6 +6085,11 @@ let politicalIndex=null,politicalKey='',politicalRequest=0;let atlasShownPeriod=
       if(!politicalIndex)politicalIndex=await d3.json(historicalBase+'index.json');
       const years=politicalIndex.years.filter(v=>v.year>=-5000).sort((a,b)=>a.year-b.year);
       const entry=years.filter(v=>v.year<=civil).pop();
+      if(!window.atlasChronologyPromise)window.atlasChronologyPromise=d3.json('./acervo-historico/marcos-cronologicos.json').catch(()=>null);
+      const chronology=await window.atlasChronologyPromise; if(token!==politicalRequest)return;
+      function atlasChronologyAt(year,anchors){return anchors.filter(a=>a.year<=year).slice(-1)[0]||null;}
+      const anchor=atlasChronologyAt(civil,chronology?.anchors||[]);
+      politicalStatus.title=anchor?'Marco de referência (fonte pendente): '+anchor.year+' · '+anchor.label+' · Não define fronteiras.':'';
       if(token!==politicalRequest)return;
       if(!entry||civil>years[years.length-1].year){rootPolitical.selectAll('*').remove();historicalLookup=()=>null;atlasShownPeriod='';politicalStatus.textContent='Sem recorte histórico disponível para esta data.';if(typeof exploreCheck!=='undefined'&&exploreCheck.checked){politicalToggle.checked=false;exploreStatus.textContent='Sem recorte histórico; exploração atual disponível.';exploreRender();}return;}
       const data=await d3.json(historicalBase+'geojson/'+encodeURIComponent(entry.filename));

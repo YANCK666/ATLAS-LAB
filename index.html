@@ -6056,18 +6056,16 @@ function atlasLoadCatalog(){if(!atlasCatalogPromise)atlasCatalogPromise=fetch('.
 
 async function atlasTerritoryFlags(name,date,aliases,record){
  await atlasLoadCatalog();
- aliases=[...new Set([...aliases,...atlasMemoryNames(name)])];
- const local=atlasLocalSymbols.filter(x=>x.names.some(n=>[name,...aliases].filter(Boolean).some(a=>atlasIdentityKey(n)===atlasIdentityKey(a)))&&(x.from==null||date>=x.from)&&(x.to==null||date<x.to)).sort((a,b)=>Number(!!b.svg)-Number(!!a.svg));
- if(local.some(x=>x.svg))return local.filter(x=>x.svg).map(x=>[record.id||'local',x.file,null,null,x.source]);
- if(local.length)return local.map(x=>[record.id||'local',x.file,null,null,x.source]);
+ aliases=[...new Set([name,...aliases,record.modernAlias].filter(Boolean).flatMap(atlasMemoryNames))];
+ const keys=new Set(aliases.map(atlasIdentityKey));
  const known=record.id||atlasHistoricalIndex.get(atlasIdentityKey(name));
- if(known||!record.relatedId){const rows=await atlasFlagsFor(name,date,[...aliases,record.modernAlias].filter(Boolean));if(rows.length)return rows;}
- if(record.relatedId&&record.relatedId!==known){
-  const id=record.relatedId;let rows=atlasValidFlags(atlasArchive.flags[id],date);
-  if(!rows.length){try{const all=(await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData']);rows=atlasValidFlags(all,date);if(all.length){atlasArchive.flags[id]=[...new Map([...(atlasArchive.flags[id]||[]),...all].map(r=>[JSON.stringify(r),r])).values()];atlasSave();}}catch(e){}}
-  if(rows.length)return rows.map(r=>[...r.slice(0,4),'Referência histórica por continuidade territorial · '+(r[4]||'catálogo')]);
- }
- return known||!record.relatedId?[]:atlasFlagsFor(name,date,aliases);
+ const ids=new Set([known,record.relatedId,...aliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n)))].filter(Boolean));
+ const local=atlasLocalSymbols.filter(x=>(x.names.some(n=>keys.has(atlasIdentityKey(n)))||ids.has(x.entity))&&(x.from==null||date>=x.from)&&(x.to==null||date<x.to));
+ const rows=local.map(x=>[x.entity||known||'local',x.file,null,null,(x.source||'Acervo local')+(x.from==null?' · data inicial não documentada':'')]);
+ for(const id of ids)rows.push(...atlasValidFlags(atlasArchive.flags[id],date));
+ try{rows.push(...atlasValidFlags((await atlasFlagRows()).filter(r=>ids.has(r[0])).map(r=>[...r.slice(0,4),'Commons FlagsData']),date));}catch(e){}
+ if(!rows.length){try{rows.push(...await atlasFlagsFor(name,date,aliases));}catch(e){}}
+ return [...new Map(rows.map(r=>[r[1],r])).values()];
 }
 async function atlasFlagsFor(name,date,aliases=[]){const id=await atlasEntity(name,aliases);if(!id)return [];const k=id+'|'+date;if(atlasFlagCache.has(k))return atlasFlagCache.get(k);let rows=atlasArchive.flags[id];const cached=atlasValidFlags(rows,date);if(cached.length)return cached;try{const direct=atlasValidFlags((await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData']),date);if(direct.length){atlasArchive.flags[id]=[...new Map([...(rows||[]),...(await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData'])].map(r=>[JSON.stringify(r),r])).values()];atlasSave();return direct;}}catch(e){}if(!Array.isArray(rows)||!atlasValidFlags(rows,date).length){const combined=Array.isArray(rows)?rows.slice():[];try{combined.push(...(await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData']));}catch(e){}try{const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims%7Clabels&languages=pt&ids='+encodeURIComponent(id));const entity=j.entities[id];if(entity.labels?.pt?.value){atlasArchive.labels=atlasArchive.labels||{};atlasArchive.labels[name]=entity.labels.pt.value;}for(const claim of entity.claims?.P41||[]){if(claim.rank==='deprecated')continue;const file=claim.mainsnak?.datavalue?.value,from=claim.qualifiers?.P580?.[0]?.datavalue?.value?.time,to=claim.qualifiers?.P582?.[0]?.datavalue?.value?.time;if(file)combined.push([id,file,from||null,to||null,'Wikidata P41']);}}catch(e){}rows=[...new Map(combined.map(r=>[JSON.stringify(r),r])).values()];if(rows.length){atlasArchive.flags[id]=rows;atlasSave();}}const matches=(rows||[]).filter(r=>r[0]===id&&(atlasDateNumber(r[2])===null||atlasDateNumber(r[2])<=date)&&(atlasDateNumber(r[3])===null||date<atlasDateNumber(r[3])));const unique=[...new Map(matches.map(r=>[r[1],r])).values()];if(unique.length)atlasFlagCache.set(k,unique);if(atlasFlagCache.size>256)atlasFlagCache.delete(atlasFlagCache.keys().next().value);return unique;}
   function atlasFlagURL(file){const local=atlasLocalSymbols.find(x=>x.file===file&&x.svg);if(local?.svg)return 'data:image/svg+xml,'+encodeURIComponent(local.svg);if(file.startsWith('atlas-asset:'))return './acervo-historico/assets/'+encodeURIComponent(file.slice(12));return 'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file);}

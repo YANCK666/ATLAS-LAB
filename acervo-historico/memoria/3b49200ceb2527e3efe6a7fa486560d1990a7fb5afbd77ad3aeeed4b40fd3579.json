@@ -1,1 +1,34 @@
-{"name": "sdukʷalbixʷ (Snoqualmie)", "evidence": [], "discovery": {"hits": {}, "claims": {}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it", "fa", "tr", "nl", "pl", "hi"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [], "expanded_done": []}}
+{
+  "discovery": {
+    "claims": {},
+    "commons": [],
+    "equivalences": [],
+    "expanded_done": [],
+    "hits": {},
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [],
+  "name": "sdukʷalbixʷ (Snoqualmie)"
+}

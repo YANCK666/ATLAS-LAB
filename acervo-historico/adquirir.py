@@ -107,20 +107,31 @@ for name in pending:
                 d['commons_done']=True
                 save()
             except Exception as exc: error(name,'commons',exc)
-        exact=[qid for qid in ids if d['hits'][qid]['exact']]
         found=[]
-        if len(exact)==1:
-            qid=exact[0]
-            for c in d['claims'].get(qid,{}).get('claims',{}).get('P41',[]):
-                if c.get('rank')=='deprecated': continue
-                file=c.get('mainsnak',{}).get('datavalue',{}).get('value')
-                start=date(qualifier(c,'P580')); end=date(qualifier(c,'P582'))
-                if not isinstance(file,str) or start is None or (end is not None and end<=start): continue
-                found.append({'names':[name,query] if name!=query else [name],'from':start,'to':end or 99991231,'file':file,'source':'Wikidata P41 · https://www.wikidata.org/wiki/'+qid,'status':'candidate','entity':qid,'end_open':end is None})
+        for qid,entity in d['claims'].items():
+            for prop,kind in [('P41','flag'),('P94','coat_of_arms')]:
+                for c in entity.get('claims',{}).get(prop,[]):
+                    file=c.get('mainsnak',{}).get('datavalue',{}).get('value')
+                    if not isinstance(file,str): continue
+                    start=date(qualifier(c,'P580')); end=date(qualifier(c,'P582'))
+                    found.append({'names':[name,query],'from':start,'to':end,'file':file,'source':'https://www.wikidata.org/wiki/'+qid,'status':'unverified','entity':qid,'kind':kind,'rank':c.get('rank'),'identity_exact':d['hits'].get(qid,{}).get('exact',False)})
+        memory=root/'memoria'
+        memory.mkdir(exist_ok=True)
+        import hashlib
+        key=hashlib.sha256(name.encode()).hexdigest()
+        target=memory/(key+'.json')
+        previous=json.loads(target.read_text()) if target.exists() else {'evidence':[]}
+        evidence=found+[{'kind':'commons_candidate','status':'unverified','record':v} for v in d.get('commons',[])]+[{'kind':'document','status':'unverified','record':v} for v in d.get('local',{}).get('records',[])]
+        merged={json.dumps(v,sort_keys=True):v for v in previous['evidence']+evidence}
+        tmp=target.with_suffix('.tmp')
+        tmp.write_text(json.dumps({'name':name,'evidence':list(merged.values()),'discovery':d},ensure_ascii=False)+'\n')
+        tmp.replace(target)
+        # Unverified evidence is not a renderable flag.
+        found=[]
         existing={json.dumps(r,sort_keys=True):r for r in state['records']}
         existing.update({json.dumps(r,sort_keys=True):r for r in found})
         state['records']=list(existing.values())
-        state['entities'][name]={'status':'records' if found else 'investigation_pending','checked':now,'candidates':list(d['hits'])}
+        state['entities'][name]={'status':'evidence_saved' if evidence else 'investigation_pending','checked':now,'candidates':list(d['hits'])}
         save()
     except Exception as exc: error(name,'investigation',exc)
 save()

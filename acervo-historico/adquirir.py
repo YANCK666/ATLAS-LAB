@@ -54,9 +54,14 @@ for name in pending:
     d=state['discoveries'].setdefault(name,{'hits':{},'claims':{},'commons':[],'languages_done':[]})
     d.setdefault('languages_done',[])
     try:
-        if d.get('local',{}).get('status') not in ('queried','provider_not_configured'):
-            d['local']=local_search(name,d.get('equivalences',[]))
+        if d.get('local',{}).get('status') != 'queried':
+            local=local_search(name,d.get('equivalences',[]))
+            prior=d.get('local',{}).get('records',[])
+            local['records']=list({json.dumps(v,sort_keys=True):v for v in prior+local.get('records',[])}.values())
+            d['local']=local
             save()
+        if os.getenv('ATLAS_LOCAL_ONLY')=='1':
+            continue
         for lang in languages:
             if time.monotonic()>deadline: break
             if lang in d['languages_done']: continue

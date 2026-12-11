@@ -1,420 +1,22 @@
 {
   "discovery": {
-    "hits": {
-      "Q3114402": {
-        "labels": {
-          "en": "Zuruahá",
-          "pt": "Zuruahá",
-          "es": "Zuruahá",
-          "fr": "Zuruahá",
-          "de": "Zuruahá",
-          "ru": "Zuruahá",
-          "ar": "Zuruahá",
-          "zh": "Zuruahá",
-          "ja": "Zuruahá",
-          "ko": "Zuruahá",
-          "it": "Zuruahá",
-          "fa": "Zuruahá",
-          "tr": "Zuruahá",
-          "nl": "Zuruahá",
-          "pl": "Zuruahá",
-          "hi": "Zuruahá"
-        },
-        "descriptions": {
-          "en": "language",
-          "pt": "language",
-          "es": "lengua indígena brasileña",
-          "fr": "langue arawane parlée au Brésil",
-          "de": "Sprache",
-          "ru": "language",
-          "ar": "language",
-          "zh": "language",
-          "ja": "language",
-          "ko": "language",
-          "it": "lingua",
-          "fa": "language",
-          "tr": "language",
-          "nl": "taal",
-          "pl": "language",
-          "hi": "language"
-        },
-        "exact": true
-      },
-      "Q230469": {
-        "labels": {
-          "en": "Zuruahã people",
-          "pt": "Zuruahã people",
-          "es": "Zuruahã people",
-          "fr": "Zuruahã people",
-          "de": "Zuruahã people",
-          "ru": "Zuruahã people",
-          "ar": "Zuruahã people",
-          "zh": "Zuruahã people",
-          "ja": "Zuruahã people",
-          "ko": "Zuruahã people",
-          "it": "Zuruahã people",
-          "fa": "Zuruahã people",
-          "tr": "Zuruahã people",
-          "nl": "Zuruahã people",
-          "pl": "Zuruahã people",
-          "hi": "Zuruahã people"
-        },
-        "descriptions": {
-          "en": "indigenous people of Brazil",
-          "pt": "povo indígena Suruwaha",
-          "es": "indigenous people of Brazil",
-          "fr": "peuple indigène du Brésil",
-          "de": "indigenes Volk in Brasilien",
-          "ru": "indigenous people of Brazil",
-          "ar": "indigenous people of Brazil",
-          "zh": "indigenous people of Brazil",
-          "ja": "indigenous people of Brazil",
-          "ko": "indigenous people of Brazil",
-          "it": "indigenous people of Brazil",
-          "fa": "indigenous people of Brazil",
-          "tr": "indigenous people of Brazil",
-          "nl": "etnische groep",
-          "pl": "indigenous people of Brazil",
-          "hi": "indigenous people of Brazil"
-        },
-        "exact": true
-      }
-    },
     "claims": {
-      "Q3114402": {
-        "labels": {
-          "pms": {
-            "language": "pms",
-            "value": "Lenga suruahá"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "suruwahá"
-          },
-          "en": {
-            "language": "en",
-            "value": "Zuruahá"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Suruahá jezik"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Зуруахаски јазик"
-          },
-          "es": {
-            "language": "es",
-            "value": "sorowahá"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Суруаха"
-          },
-          "br": {
-            "language": "br",
-            "value": "zourouahaeg"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Zuruahá"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "祖魯阿哈語"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Zuruahá"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Zuruahá"
-          },
-          "ig": {
-            "language": "ig",
-            "value": "Asụsụ Zuruahá"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Zuruahá dili"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Língua zuruahã"
-          }
-        },
+      "Q230469": {
         "aliases": {
-          "es": [
-            {
-              "language": "es",
-              "value": "suruahá"
-            },
-            {
-              "language": "es",
-              "value": "zuruahá"
-            },
-            {
-              "language": "es",
-              "value": "suruwaha"
-            },
-            {
-              "language": "es",
-              "value": "zuruaha"
-            },
-            {
-              "language": "es",
-              "value": "sorowaha"
-            },
-            {
-              "language": "es",
-              "value": "suruaha"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Suruahá"
-            },
-            {
-              "language": "en",
-              "value": "Zuruahá language"
-            },
-            {
-              "language": "en",
-              "value": "Zuruaha"
-            },
-            {
-              "language": "en",
-              "value": "Suruaha"
-            },
-            {
-              "language": "en",
-              "value": "Zuruaha language"
-            }
-          ],
           "ca": [
             {
               "language": "ca",
-              "value": "Suruaha"
+              "value": "suruahá"
             },
             {
               "language": "ca",
-              "value": "Zuruaha"
+              "value": "indios do Coxodoá"
             },
             {
               "language": "ca",
-              "value": "Índios do Coxodoá"
-            },
-            {
-              "language": "ca",
-              "value": "Suruwaha"
+              "value": "suruwahá"
             }
           ],
-          "ig": [
-            {
-              "language": "ig",
-              "value": "Suruahá"
-            },
-            {
-              "language": "ig",
-              "value": "Zuruahá language"
-            },
-            {
-              "language": "ig",
-              "value": "Zuruaha"
-            },
-            {
-              "language": "ig",
-              "value": "Suruaha"
-            },
-            {
-              "language": "ig",
-              "value": "Zuruaha language"
-            }
-          ]
-        },
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 155,
-                    "id": "Q155"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3114402$BD61D081-657D-4C74-8A80-739B5E5AC1F9",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "ffe57bcd4571862162d28620887aea146cc90da2",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "e864c3751171f9abc8b58f8b8dcf7374e394acda",
-                        "datavalue": {
-                          "value": "https://scriptsource.org/country/BR",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ],
-                    "P1476": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1476",
-                        "hash": "9cdc4cfe7179a5595ad4ee7442e4a9518130ca7f",
-                        "datavalue": {
-                          "value": {
-                            "text": "ScriptSource - Brazil",
-                            "language": "en"
-                          },
-                          "type": "monolingualtext"
-                        },
-                        "datatype": "monolingualtext"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2023-08-21T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854",
-                    "P1476",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1288568,
-                    "id": "Q1288568"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3114402$EAD0EF55-346D-4B83-B63A-A35903FA0941",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "a3f4ebfded784647881c49e97d9561fbf95f93d9",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "b2532ea76fcaeed16312ea1644d08a326df35c2f",
-                        "datavalue": {
-                          "value": "https://iso639-3.sil.org/code/swx",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q230469": {
-        "labels": {
-          "hr": {
-            "language": "hr",
-            "value": "Zuruahã"
-          },
-          "de": {
-            "language": "de",
-            "value": "Zuruahã"
-          },
-          "en": {
-            "language": "en",
-            "value": "Zuruahã people"
-          },
-          "it": {
-            "language": "it",
-            "value": "Zuruahã"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Suruuarrás"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Zuruahã"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Zuruahã people"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Zuruaha"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Zuruahã"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "zuruahã"
-          },
-          "el": {
-            "language": "el",
-            "value": "Ζουρουάχα"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Suruwaha"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Zuruahã"
-          }
-        },
-        "aliases": {
           "de": [
             {
               "language": "de",
@@ -435,20 +37,6 @@
             {
               "language": "de",
               "value": "Índios do Coxodoá"
-            }
-          ],
-          "ca": [
-            {
-              "language": "ca",
-              "value": "suruahá"
-            },
-            {
-              "language": "ca",
-              "value": "indios do Coxodoá"
-            },
-            {
-              "language": "ca",
-              "value": "suruwahá"
             }
           ],
           "pt-br": [
@@ -613,6 +201,338 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "Zuruahã"
+          },
+          "de": {
+            "language": "de",
+            "value": "Zuruahã"
+          },
+          "el": {
+            "language": "el",
+            "value": "Ζουρουάχα"
+          },
+          "en": {
+            "language": "en",
+            "value": "Zuruahã people"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Zuruaha"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Zuruahã"
+          },
+          "it": {
+            "language": "it",
+            "value": "Zuruahã"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Zuruahã people"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Suruuarrás"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Suruwaha"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Zuruahã"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Zuruahã"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "zuruahã"
+          }
+        }
+      },
+      "Q3114402": {
+        "aliases": {
+          "ca": [
+            {
+              "language": "ca",
+              "value": "Suruaha"
+            },
+            {
+              "language": "ca",
+              "value": "Zuruaha"
+            },
+            {
+              "language": "ca",
+              "value": "Índios do Coxodoá"
+            },
+            {
+              "language": "ca",
+              "value": "Suruwaha"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Suruahá"
+            },
+            {
+              "language": "en",
+              "value": "Zuruahá language"
+            },
+            {
+              "language": "en",
+              "value": "Zuruaha"
+            },
+            {
+              "language": "en",
+              "value": "Suruaha"
+            },
+            {
+              "language": "en",
+              "value": "Zuruaha language"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "suruahá"
+            },
+            {
+              "language": "es",
+              "value": "zuruahá"
+            },
+            {
+              "language": "es",
+              "value": "suruwaha"
+            },
+            {
+              "language": "es",
+              "value": "zuruaha"
+            },
+            {
+              "language": "es",
+              "value": "sorowaha"
+            },
+            {
+              "language": "es",
+              "value": "suruaha"
+            }
+          ],
+          "ig": [
+            {
+              "language": "ig",
+              "value": "Suruahá"
+            },
+            {
+              "language": "ig",
+              "value": "Zuruahá language"
+            },
+            {
+              "language": "ig",
+              "value": "Zuruaha"
+            },
+            {
+              "language": "ig",
+              "value": "Suruaha"
+            },
+            {
+              "language": "ig",
+              "value": "Zuruaha language"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 155,
+                    "id": "Q155"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3114402$BD61D081-657D-4C74-8A80-739B5E5AC1F9",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "ffe57bcd4571862162d28620887aea146cc90da2",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "e864c3751171f9abc8b58f8b8dcf7374e394acda",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/BR",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "9cdc4cfe7179a5595ad4ee7442e4a9518130ca7f",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Brazil",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3114402$EAD0EF55-346D-4B83-B63A-A35903FA0941",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a3f4ebfded784647881c49e97d9561fbf95f93d9",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "b2532ea76fcaeed16312ea1644d08a326df35c2f",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/swx",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "br": {
+            "language": "br",
+            "value": "zourouahaeg"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Zuruahá"
+          },
+          "en": {
+            "language": "en",
+            "value": "Zuruahá"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Zuruahá"
+          },
+          "es": {
+            "language": "es",
+            "value": "sorowahá"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "suruwahá"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Suruahá jezik"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Asụsụ Zuruahá"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Зуруахаски јазик"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga suruahá"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Língua zuruahã"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Суруаха"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Zuruahá"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Zuruahá dili"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "祖魯阿哈語"
+          }
         }
       }
     },
@@ -638,29 +558,72 @@
         "query": "suruaha standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Suruwaha flag",
+      "Suruwaha banner",
+      "Suruwaha coat of arms",
+      "Suruwaha standard",
+      "Zuruahá flag",
+      "Zuruahá banner",
+      "Zuruahá coat of arms",
+      "Zuruahá standard",
+      "Suruahá flag",
+      "Suruahá banner",
+      "Suruahá coat of arms",
+      "Suruahá standard",
+      "Zuruahá language flag",
+      "Zuruahá language banner",
+      "Zuruahá language coat of arms",
+      "Zuruahá language standard",
+      "Zuruaha flag",
+      "Zuruaha banner",
+      "Zuruaha coat of arms",
+      "Zuruaha standard",
+      "Suruaha flag",
+      "Suruaha banner",
+      "Suruaha coat of arms",
+      "Suruaha standard",
+      "Zuruaha language flag",
+      "Zuruaha language banner",
+      "Zuruaha language coat of arms",
+      "Zuruaha language standard",
+      "Língua zuruahã flag",
+      "Língua zuruahã banner",
+      "Língua zuruahã coat of arms",
+      "Língua zuruahã standard",
+      "sorowahá flag",
+      "sorowahá banner",
+      "sorowahá coat of arms",
+      "sorowahá standard",
+      "suruahá flag",
+      "suruahá banner",
+      "suruahá coat of arms",
+      "suruahá standard",
+      "zuruahá flag",
+      "zuruahá banner",
+      "zuruahá coat of arms",
+      "zuruahá standard",
+      "suruwaha flag",
+      "suruwaha banner",
+      "suruwaha coat of arms",
+      "suruwaha standard",
+      "zuruaha flag",
+      "zuruaha banner",
+      "zuruaha coat of arms",
+      "zuruaha standard",
+      "sorowaha flag",
+      "sorowaha banner",
+      "sorowaha coat of arms",
+      "sorowaha standard",
+      "suruaha flag",
+      "suruaha banner",
+      "suruaha coat of arms",
+      "suruaha standard",
+      "suruwahá flag",
+      "suruwahá banner",
+      "suruwahá coat of arms",
+      "suruwahá standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Zuruahá",
@@ -905,72 +868,6 @@
       "tr|Zuruahã",
       "nl|Zuruahã people"
     ],
-    "commons_queries_done": [
-      "Suruwaha flag",
-      "Suruwaha banner",
-      "Suruwaha coat of arms",
-      "Suruwaha standard",
-      "Zuruahá flag",
-      "Zuruahá banner",
-      "Zuruahá coat of arms",
-      "Zuruahá standard",
-      "Suruahá flag",
-      "Suruahá banner",
-      "Suruahá coat of arms",
-      "Suruahá standard",
-      "Zuruahá language flag",
-      "Zuruahá language banner",
-      "Zuruahá language coat of arms",
-      "Zuruahá language standard",
-      "Zuruaha flag",
-      "Zuruaha banner",
-      "Zuruaha coat of arms",
-      "Zuruaha standard",
-      "Suruaha flag",
-      "Suruaha banner",
-      "Suruaha coat of arms",
-      "Suruaha standard",
-      "Zuruaha language flag",
-      "Zuruaha language banner",
-      "Zuruaha language coat of arms",
-      "Zuruaha language standard",
-      "Língua zuruahã flag",
-      "Língua zuruahã banner",
-      "Língua zuruahã coat of arms",
-      "Língua zuruahã standard",
-      "sorowahá flag",
-      "sorowahá banner",
-      "sorowahá coat of arms",
-      "sorowahá standard",
-      "suruahá flag",
-      "suruahá banner",
-      "suruahá coat of arms",
-      "suruahá standard",
-      "zuruahá flag",
-      "zuruahá banner",
-      "zuruahá coat of arms",
-      "zuruahá standard",
-      "suruwaha flag",
-      "suruwaha banner",
-      "suruwaha coat of arms",
-      "suruwaha standard",
-      "zuruaha flag",
-      "zuruaha banner",
-      "zuruaha coat of arms",
-      "zuruaha standard",
-      "sorowaha flag",
-      "sorowaha banner",
-      "sorowaha coat of arms",
-      "sorowaha standard",
-      "suruaha flag",
-      "suruaha banner",
-      "suruaha coat of arms",
-      "suruaha standard",
-      "suruwahá flag",
-      "suruwahá banner",
-      "suruwahá coat of arms",
-      "suruwahá standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -1068,7 +965,110 @@
         "query": "suruwahá",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q230469": {
+        "descriptions": {
+          "ar": "indigenous people of Brazil",
+          "de": "indigenes Volk in Brasilien",
+          "en": "indigenous people of Brazil",
+          "es": "indigenous people of Brazil",
+          "fa": "indigenous people of Brazil",
+          "fr": "peuple indigène du Brésil",
+          "hi": "indigenous people of Brazil",
+          "it": "indigenous people of Brazil",
+          "ja": "indigenous people of Brazil",
+          "ko": "indigenous people of Brazil",
+          "nl": "etnische groep",
+          "pl": "indigenous people of Brazil",
+          "pt": "povo indígena Suruwaha",
+          "ru": "indigenous people of Brazil",
+          "tr": "indigenous people of Brazil",
+          "zh": "indigenous people of Brazil"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Zuruahã people",
+          "de": "Zuruahã people",
+          "en": "Zuruahã people",
+          "es": "Zuruahã people",
+          "fa": "Zuruahã people",
+          "fr": "Zuruahã people",
+          "hi": "Zuruahã people",
+          "it": "Zuruahã people",
+          "ja": "Zuruahã people",
+          "ko": "Zuruahã people",
+          "nl": "Zuruahã people",
+          "pl": "Zuruahã people",
+          "pt": "Zuruahã people",
+          "ru": "Zuruahã people",
+          "tr": "Zuruahã people",
+          "zh": "Zuruahã people"
+        }
+      },
+      "Q3114402": {
+        "descriptions": {
+          "ar": "language",
+          "de": "Sprache",
+          "en": "language",
+          "es": "lengua indígena brasileña",
+          "fa": "language",
+          "fr": "langue arawane parlée au Brésil",
+          "hi": "language",
+          "it": "lingua",
+          "ja": "language",
+          "ko": "language",
+          "nl": "taal",
+          "pl": "language",
+          "pt": "language",
+          "ru": "language",
+          "tr": "language",
+          "zh": "language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Zuruahá",
+          "de": "Zuruahá",
+          "en": "Zuruahá",
+          "es": "Zuruahá",
+          "fa": "Zuruahá",
+          "fr": "Zuruahá",
+          "hi": "Zuruahá",
+          "it": "Zuruahá",
+          "ja": "Zuruahá",
+          "ko": "Zuruahá",
+          "nl": "Zuruahá",
+          "pl": "Zuruahá",
+          "pt": "Zuruahá",
+          "ru": "Zuruahá",
+          "tr": "Zuruahá",
+          "zh": "Zuruahá"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

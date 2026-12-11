@@ -1,8 +1,24 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [],
+    "commons_queries_done": [
+      "Malyangaba flag",
+      "Malyangaba banner",
+      "Malyangaba coat of arms",
+      "Malyangaba standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Malyangaba",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -22,26 +38,10 @@
       "hi"
     ],
     "local": {
-      "status": "provider_not_configured",
+      "errors": [],
       "records": [],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_queries_done": [
-      "Malyangaba flag",
-      "Malyangaba banner",
-      "Malyangaba coat of arms",
-      "Malyangaba standard"
-    ],
-    "external_references": [
-      {
-        "source": "Flags of the World",
-        "url": "https://www.crwflags.com/fotw/flags/",
-        "query": "Malyangaba",
-        "status": "manual_review"
-      }
-    ]
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

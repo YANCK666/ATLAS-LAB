@@ -1,6 +1,5 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [
       {
@@ -274,6 +273,10 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
+    "commons_done": true,
+    "equivalences": [],
+    "expanded_done": [],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -293,13 +296,10 @@
       "hi"
     ],
     "local": {
-      "status": "provider_not_configured",
+      "errors": [],
       "records": [],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_done": true
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

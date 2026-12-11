@@ -1,663 +1,92 @@
 {
   "discovery": {
-    "hits": {
-      "Q35115": {
-        "labels": {
-          "en": "Kaqchikel",
-          "pt": "Kaqchikel",
-          "es": "Kaqchikel",
-          "fr": "Kaqchikel",
-          "de": "Kaqchikel",
-          "ru": "Kaqchikel",
-          "ar": "Kaqchikel",
-          "zh": "Kaqchikel",
-          "ja": "Kaqchikel",
-          "ko": "Kaqchikel",
-          "it": "Kaqchikel",
-          "fa": "Kaqchikel",
-          "tr": "Kaqchikel",
-          "nl": "Kaqchikel",
-          "pl": "Kaqchikel",
-          "hi": "Kaqchikel"
-        },
-        "descriptions": {
-          "en": "Mesoamerican language",
-          "pt": "Mesoamerican language",
-          "es": "Idioma hablado por la población kakchikel en la región centro occidental de Guatemala y en el sur de México",
-          "fr": "langue maya",
-          "de": "Sprache",
-          "ru": "Mesoamerican language",
-          "ar": "Mesoamerican language",
-          "zh": "语言",
-          "ja": "グアテマラ中西部を中心に話されるマヤ語族の言語",
-          "ko": "칵치켈족이 사용하는 마야어족 언어",
-          "it": "lingua",
-          "fa": "Mesoamerican language",
-          "tr": "Mesoamerican language",
-          "nl": "taal",
-          "pl": "Mesoamerican language",
-          "hi": "Mesoamerican language"
-        },
-        "exact": true
-      },
-      "Q1026107": {
-        "labels": {
-          "en": "Kaqchikel people",
-          "pt": "Kaqchikel people",
-          "es": "Kaqchikel people",
-          "fr": "Kaqchikel people",
-          "de": "Kaqchikel people",
-          "ru": "Kaqchikel people",
-          "ar": "Kaqchikel people",
-          "zh": "Kaqchikel people",
-          "ja": "Kaqchikel people",
-          "ko": "Kaqchikel people",
-          "it": "Kaqchikel people",
-          "fa": "Kaqchikel people",
-          "tr": "Kaqchikel people",
-          "nl": "Kaqchikel people",
-          "pl": "Kaqchikel people",
-          "hi": "Kaqchikel people"
-        },
-        "descriptions": {
-          "en": "ethnic group in Guatemala and Mexico",
-          "pt": "grupo étnico da Guatemala",
-          "es": "pueblo indígena de Guatemala y México",
-          "fr": "groupe ethnique amérindien du Guatemala",
-          "de": "indigenes Mayavolk in Guatemala",
-          "ru": "ethnic group in Guatemala and Mexico",
-          "ar": "ethnic group in Guatemala and Mexico",
-          "zh": "ethnic group in Guatemala and Mexico",
-          "ja": "ethnic group in Guatemala and Mexico",
-          "ko": "ethnic group in Guatemala and Mexico",
-          "it": "ethnic group in Guatemala and Mexico",
-          "fa": "ethnic group in Guatemala and Mexico",
-          "tr": "ethnic group in Guatemala and Mexico",
-          "nl": "volk",
-          "pl": "ethnic group in Guatemala and Mexico",
-          "hi": "ethnic group in Guatemala and Mexico"
-        },
-        "exact": true
-      },
-      "Q136285505": {
-        "labels": {
-          "en": "Kaqchikel Chronicles: The Definitive Edition",
-          "pt": "Kaqchikel Chronicles: The Definitive Edition",
-          "es": "Kaqchikel Chronicles: The Definitive Edition",
-          "fr": "Kaqchikel Chronicles: The Definitive Edition",
-          "de": "Kaqchikel Chronicles: The Definitive Edition",
-          "ru": "Kaqchikel Chronicles: The Definitive Edition",
-          "ar": "Kaqchikel Chronicles: The Definitive Edition",
-          "zh": "Kaqchikel Chronicles: The Definitive Edition",
-          "ja": "Kaqchikel Chronicles: The Definitive Edition",
-          "ko": "Kaqchikel Chronicles: The Definitive Edition",
-          "it": "Kaqchikel Chronicles: The Definitive Edition",
-          "fa": "Kaqchikel Chronicles: The Definitive Edition",
-          "tr": "Kaqchikel Chronicles: The Definitive Edition",
-          "nl": "Kaqchikel Chronicles: The Definitive Edition",
-          "pl": "Kaqchikel Chronicles: The Definitive Edition",
-          "hi": "Kaqchikel Chronicles: The Definitive Edition"
-        },
-        "descriptions": {
-          "en": "book 2006",
-          "pt": "book 2006",
-          "es": "book 2006",
-          "fr": "book 2006",
-          "de": "book 2006",
-          "ru": "book 2006",
-          "ar": "book 2006",
-          "zh": "book 2006",
-          "ja": "book 2006",
-          "ko": "book 2006",
-          "it": "book 2006",
-          "fa": "book 2006",
-          "tr": "book 2006",
-          "nl": "book 2006",
-          "pl": "book 2006",
-          "hi": "book 2006"
-        },
-        "exact": false
-      },
-      "Q47245118": {
-        "labels": {
-          "en": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "pt": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "es": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "fr": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "de": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "ru": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "ar": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "zh": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "ja": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "ko": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "it": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "fa": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "tr": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "nl": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "pl": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
-          "hi": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
-        },
-        "descriptions": {
-          "en": "scientific article",
-          "pt": "artigo científico (publicado na 2005)",
-          "es": "artículo científico publicado en 2005",
-          "fr": "article scientifique (publié 2005)",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة علمية",
-          "zh": "2005年學術文章",
-          "ja": "2005年の論文",
-          "ko": "2005년 논문",
-          "it": "articolo scientifico",
-          "fa": "مقالهٔ علمی",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scientific article"
-        },
-        "exact": false
-      },
-      "Q5054550": {
-        "labels": {
-          "en": "Cauque Mayan",
-          "pt": "Cauque Mayan",
-          "es": "Cauque Mayan",
-          "fr": "Cauque Mayan",
-          "de": "Cauque Mayan",
-          "ru": "Cauque Mayan",
-          "ar": "Cauque Mayan",
-          "zh": "Cauque Mayan",
-          "ja": "Cauque Mayan",
-          "ko": "Cauque Mayan",
-          "it": "Cauque Mayan",
-          "fa": "Cauque Mayan",
-          "tr": "Cauque Mayan",
-          "nl": "Cauque Mayan",
-          "pl": "Cauque Mayan",
-          "hi": "Cauque Mayan"
-        },
-        "descriptions": {
-          "en": "mixed Mayan language spoken in Guatemala",
-          "pt": "mixed Mayan language spoken in Guatemala",
-          "es": "mixed Mayan language spoken in Guatemala",
-          "fr": "langue mixte",
-          "de": "Sprache",
-          "ru": "mixed Mayan language spoken in Guatemala",
-          "ar": "mixed Mayan language spoken in Guatemala",
-          "zh": "mixed Mayan language spoken in Guatemala",
-          "ja": "mixed Mayan language spoken in Guatemala",
-          "ko": "mixed Mayan language spoken in Guatemala",
-          "it": "mixed Mayan language spoken in Guatemala",
-          "fa": "mixed Mayan language spoken in Guatemala",
-          "tr": "mixed Mayan language spoken in Guatemala",
-          "nl": "mixed Mayan language spoken in Guatemala",
-          "pl": "mixed Mayan language spoken in Guatemala",
-          "hi": "mixed Mayan language spoken in Guatemala"
-        },
-        "exact": false
-      },
-      "Q124443256": {
-        "labels": {
-          "en": "Kaqchikel Chronicles: The Definitive Edition",
-          "pt": "Kaqchikel Chronicles: The Definitive Edition",
-          "es": "Kaqchikel Chronicles: The Definitive Edition",
-          "fr": "Kaqchikel Chronicles: The Definitive Edition",
-          "de": "Kaqchikel Chronicles: The Definitive Edition",
-          "ru": "Kaqchikel Chronicles: The Definitive Edition",
-          "ar": "Kaqchikel Chronicles: The Definitive Edition",
-          "zh": "Kaqchikel Chronicles: The Definitive Edition",
-          "ja": "Kaqchikel Chronicles: The Definitive Edition",
-          "ko": "Kaqchikel Chronicles: The Definitive Edition",
-          "it": "Kaqchikel Chronicles: The Definitive Edition",
-          "fa": "Kaqchikel Chronicles: The Definitive Edition",
-          "tr": "Kaqchikel Chronicles: The Definitive Edition",
-          "nl": "Kaqchikel Chronicles: The Definitive Edition",
-          "pl": "Kaqchikel Chronicles: The Definitive Edition",
-          "hi": "Kaqchikel Chronicles: The Definitive Edition"
-        },
-        "descriptions": {
-          "en": "journal article from 'Ethnohistory' published in 2007",
-          "pt": "journal article from 'Ethnohistory' published in 2007",
-          "es": "journal article from 'Ethnohistory' published in 2007",
-          "fr": "article scientifique publié en 2007",
-          "de": "journal article from 'Ethnohistory' published in 2007",
-          "ru": "journal article from 'Ethnohistory' published in 2007",
-          "ar": "journal article from 'Ethnohistory' published in 2007",
-          "zh": "journal article from 'Ethnohistory' published in 2007",
-          "ja": "journal article from 'Ethnohistory' published in 2007",
-          "ko": "journal article from 'Ethnohistory' published in 2007",
-          "it": "journal article from 'Ethnohistory' published in 2007",
-          "fa": "journal article from 'Ethnohistory' published in 2007",
-          "tr": "journal article from 'Ethnohistory' published in 2007",
-          "nl": "journal article from 'Ethnohistory' published in 2007",
-          "pl": "journal article from 'Ethnohistory' published in 2007",
-          "hi": "journal article from 'Ethnohistory' published in 2007"
-        },
-        "exact": false
-      },
-      "Q140606947": {
-        "labels": {
-          "en": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "pt": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "es": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "fr": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "de": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "ru": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "ar": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "zh": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "ja": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "ko": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "it": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "fa": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "tr": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "nl": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "pl": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
-          "hi": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
-        },
-        "descriptions": {
-          "en": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
-          "pt": "artigo científico",
-          "es": "artículo científico publicado en 2008",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة بحثية نشرت في أكتوبر 2008",
-          "zh": "2008年学术文章",
-          "ja": "2008年の論文",
-          "ko": "2008년 논문",
-          "it": "articolo scientifico",
-          "fa": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)"
-        },
-        "exact": false
-      },
-      "Q397361": {
-        "labels": {
-          "en": "Kaqchikel",
-          "pt": "Kaqchikel",
-          "es": "Kaqchikel",
-          "fr": "Kaqchikel",
-          "de": "Kaqchikel",
-          "ru": "Kaqchikel",
-          "ar": "Kaqchikel",
-          "zh": "Kaqchikel",
-          "ja": "Kaqchikel",
-          "ko": "Kaqchikel",
-          "it": "Kaqchikel",
-          "fa": "Kaqchikel",
-          "tr": "Kaqchikel",
-          "nl": "Kaqchikel",
-          "pl": "Kaqchikel",
-          "hi": "Kaqchikel"
-        },
-        "descriptions": {
-          "en": "Wikimedia disambiguation page",
-          "pt": "página de desambiguação de um projeto da Wikimedia",
-          "es": "página de desambiguación de Wikimedia",
-          "fr": "page d'homonymie de Wikimédia",
-          "de": "Wikimedia-Begriffsklärungsseite",
-          "ru": "страница значений",
-          "ar": "صفحة توضيح لويكيميديا",
-          "zh": "维基媒体消歧义页",
-          "ja": "ウィキメディアの曖昧さ回避ページ",
-          "ko": "위키백과 동음이의어 문서",
-          "it": "pagina di disambiguazione di un progetto Wikimedia",
-          "fa": "یک صفحهٔ ابهام‌زدایی ویکی‌مدیا",
-          "tr": "Vikimedya anlam ayrımı sayfası",
-          "nl": "Wikimedia-doorverwijspagina",
-          "pl": "strona ujednoznaczniająca Wikipedii",
-          "hi": "बहुविकल्पी पृष्ठ"
-        },
-        "exact": true
-      },
-      "Q137504426": {
-        "labels": {
-          "en": "Cakchiquel Maya of San Antonio Palapo. 1991. A film by Bruce MacDonald"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12642167": {
-        "labels": {
-          "en": "Northern Cakchiquel",
-          "es": "Northern Cakchiquel",
-          "fr": "Northern Cakchiquel",
-          "pt": "Northern Cakchiquel",
-          "de": "Northern Cakchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12645389": {
-        "labels": {
-          "en": "Yepocapa Southwestern Cakchiquel",
-          "es": "Yepocapa Southwestern Cakchiquel",
-          "fr": "Yepocapa Southwestern Cakchiquel",
-          "pt": "Yepocapa Southwestern Cakchiquel",
-          "de": "Yepocapa Southwestern Cakchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25559638": {
-        "labels": {
-          "en": "South Central Cakchiquel",
-          "es": "South Central Cakchiquel",
-          "fr": "South Central Cakchiquel",
-          "pt": "South Central Cakchiquel",
-          "de": "South Central Cakchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12953613": {
-        "labels": {
-          "en": "Santa María De Jesús Cakchiquel",
-          "es": "Santa María De Jesús Cakchiquel",
-          "fr": "Santa María De Jesús Cakchiquel",
-          "pt": "Santa María De Jesús Cakchiquel",
-          "de": "Santa María De Jesús Cakchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q120113": {
-        "labels": {
-          "en": "Cák",
-          "tr": "Cák"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q167839": {
-        "labels": {
-          "en": "Čakovec"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q193398": {
-        "labels": {
-          "en": "Cakung"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q756704": {
-        "labels": {
-          "en": "Cake"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18021240": {
-        "labels": {
-          "en": "CDK7"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q589913": {
-        "labels": {
-          "en": "Cakile maritima"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18021153": {
-        "labels": {
-          "en": "CCNH"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25559649": {
-        "labels": {
-          "es": "Southern Cakchiquel",
-          "fr": "Southern Cakchiquel",
-          "pt": "Southern Cakchiquel",
-          "de": "Southern Cakchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q97176565": {
-        "labels": {
-          "es": "Kakchiquel",
-          "pt": "Kakchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3630": {
-        "labels": {
-          "tr": "Jakarta"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q43010": {
-        "labels": {
-          "tr": "quartz"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q182780": {
-        "labels": {
-          "tr": "dagger"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1342970": {
-        "labels": {
-          "tr": "Ferula"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q129018": {
-        "labels": {
-          "tr": "Prunus spinosa"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q83087": {
-        "labels": {
-          "tr": "flint"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q21415165": {
-        "labels": {
-          "es": "Cachiquela"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q9017028": {
-        "labels": {
-          "es": "Kackchiquel"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q35115": {
-        "labels": {
-          "zh": {
-            "language": "zh",
-            "value": "喀克其奎語"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Língua caqchiquel"
-          },
-          "pms": {
-            "language": "pms",
-            "value": "Lenga kaqchikel"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Język kaqchikel"
-          },
-          "qu": {
-            "language": "qu",
-            "value": "Kaqchikel simi"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "cakchiquel"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Какчикельский язык"
-          },
-          "en": {
-            "language": "en",
-            "value": "Kaqchikel"
-          },
-          "es": {
-            "language": "es",
-            "value": "Kaqchikel"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Kakçikelce"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Какчикелски јазик"
-          },
-          "de": {
-            "language": "de",
-            "value": "Cakchiquel-Sprache"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Cakchiquel jezik"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "Kakčikelių kalba"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "cakchiquel"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Kaqchikel"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "Kakchikel"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "kaqtxikel"
-          },
-          "nn": {
-            "language": "nn",
-            "value": "Kakchikel"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "カクチケル語"
-          },
-          "id": {
-            "language": "id",
-            "value": "Bahasa Kaqchikel"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Lingua kaqchikel"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Kaqchikel"
-          },
-          "et": {
-            "language": "et",
-            "value": "kaktšikeli keel"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Idioma kakchikel"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Kaqchikel"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Kaqchikel"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "kakĉikela lingvo"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Какчикель"
-          },
-          "ko": {
-            "language": "ko",
-            "value": "칵치켈어"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "kaqchikel"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "tiếng Kaqchikel"
-          },
-          "cs": {
-            "language": "cs",
-            "value": "kakčikelština"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "կակչիկելերեն"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "kakčikelščina"
-          },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "喀克其奎語"
-          },
-          "az": {
-            "language": "az",
-            "value": "Kakçikel dili"
-          },
-          "io": {
-            "language": "io",
-            "value": "Kakchikel-linguo"
-          },
-          "zh-hans": {
-            "language": "zh-hans",
-            "value": "喀克其奎语"
-          }
-        },
+      "Q1026107": {
         "aliases": {
-          "pl": [
+          "de": [
             {
-              "language": "pl",
-              "value": "Język kakczikel"
+              "language": "de",
+              "value": "Kaqchikel"
             },
             {
-              "language": "pl",
-              "value": "Język cakchiquel"
+              "language": "de",
+              "value": "Kakchikel"
+            },
+            {
+              "language": "de",
+              "value": "Cacchiquel"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Kachiquel"
+            },
+            {
+              "language": "en",
+              "value": "Kaqchikel"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Kaqchikel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "Caqchikel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "Cakchikel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "Cakchiquel (etnia)"
+            },
+            {
+              "language": "es",
+              "value": "cachiquel"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Kakchikels"
+            }
+          ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "カクチケル王国"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Cakchiquel (volk)"
+            },
+            {
+              "language": "nl",
+              "value": "Kaqchikel (volk)"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Kaqchikel"
+            },
+            {
+              "language": "pt",
+              "value": "Kakchiquel"
+            },
+            {
+              "language": "pt",
+              "value": "Cakchikel"
+            },
+            {
+              "language": "pt",
+              "value": "Cakchiquel"
             }
           ],
           "ru": [
@@ -666,28 +95,271 @@
               "value": "Какчикель"
             }
           ],
-          "es": [
+          "sh": [
             {
-              "language": "es",
-              "value": "Idioma cakchiquel"
-            },
-            {
-              "language": "es",
-              "value": "Cakchiquel"
-            },
-            {
-              "language": "es",
-              "value": "Kakchikel"
-            },
-            {
-              "language": "es",
-              "value": "Kakchiquel"
+              "language": "sh",
+              "value": "Cakchiquiel"
             }
           ],
-          "hr": [
+          "sl": [
             {
-              "language": "hr",
-              "value": "Centralni kaqchikel"
+              "language": "sl",
+              "value": "Kakčikelke"
+            },
+            {
+              "language": "sl",
+              "value": "Kakčikelec"
+            },
+            {
+              "language": "sl",
+              "value": "Kakčikelka"
+            },
+            {
+              "language": "sl",
+              "value": "kakčikelski"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1026107$D6BF0C48-3456-40CE-A583-F64A2BAB07D7",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "arz": {
+            "language": "arz",
+            "value": "شعب الكاكتشيكيل"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Какчикели"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "kaqtxikels"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Kakčikelové"
+          },
+          "de": {
+            "language": "de",
+            "value": "Cakchiquel"
+          },
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel people"
+          },
+          "es": {
+            "language": "es",
+            "value": "Kakchiquel (etnia)"
+          },
+          "et": {
+            "language": "et",
+            "value": "kaktšikelid"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Cakchiquel"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Pobo kaqchikel"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Cakchiquel"
+          },
+          "id": {
+            "language": "id",
+            "value": "Suku Kaqchikel"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "カクチケル族"
+          },
+          "ka": {
+            "language": "ka",
+            "value": "კაკჩიკელის ხალხი"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Какчикели"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Kakčikeliai"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Kaqchikel"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Kaqchikel"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Caqchiquel"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Kaqchikel"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Какчикели"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Kakčikeli"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Kakčikelci"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Kakçikeller"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "kakchichel (etnia)"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "卡克奇克尔人"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "卡克奇克尔人"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "卡克奇克爾人"
+          }
+        }
+      },
+      "Q124443256": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124443256$EEEB100A-450B-4556-8FE2-6CC85B72AC40",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel Chronicles: The Definitive Edition"
+          }
+        }
+      },
+      "Q136285505": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "7d261aaf92dd9be13f2bd79d7024b98d449f1f89",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 3331189,
+                    "id": "Q3331189"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q136285505$1D8B3107-E2E0-45B7-9EA2-566B07B4525D",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel Chronicles: The Definitive Edition"
+          }
+        }
+      },
+      "Q140606947": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q140606947$13B09682-8BBC-41A2-864D-9F90B43776C1",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
+          }
+        }
+      },
+      "Q35115": {
+        "aliases": {
+          "cak": [
+            {
+              "language": "cak",
+              "value": "cak"
             }
           ],
           "en": [
@@ -712,10 +384,22 @@
               "value": "Kaqchikel language"
             }
           ],
-          "nb": [
+          "es": [
             {
-              "language": "nb",
-              "value": "Kaqchikel"
+              "language": "es",
+              "value": "Idioma cakchiquel"
+            },
+            {
+              "language": "es",
+              "value": "Cakchiquel"
+            },
+            {
+              "language": "es",
+              "value": "Kakchikel"
+            },
+            {
+              "language": "es",
+              "value": "Kakchiquel"
             }
           ],
           "eu": [
@@ -724,10 +408,32 @@
               "value": "Kaktxikelera"
             }
           ],
-          "cak": [
+          "hr": [
             {
-              "language": "cak",
-              "value": "cak"
+              "language": "hr",
+              "value": "Centralni kaqchikel"
+            }
+          ],
+          "nb": [
+            {
+              "language": "nb",
+              "value": "Kaqchikel"
+            }
+          ],
+          "pl": [
+            {
+              "language": "pl",
+              "value": "Język kakczikel"
+            },
+            {
+              "language": "pl",
+              "value": "Język cakchiquel"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Какчикель"
             }
           ],
           "sl": [
@@ -744,26 +450,6 @@
           ]
         },
         "claims": {
-          "P1705": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P1705",
-                "hash": "f64ecfe991e282951309cca23b82bbea24d2b711",
-                "datavalue": {
-                  "value": {
-                    "text": "Kaqchikel Chʼabʼäl",
-                    "language": "cak"
-                  },
-                  "type": "monolingualtext"
-                },
-                "datatype": "monolingualtext"
-              },
-              "type": "statement",
-              "id": "Q35115$6aea3886-4eef-5b64-bf69-27c3db3a1e9c",
-              "rank": "normal"
-            }
-          ],
           "P17": [
             {
               "mainsnak": {
@@ -862,6 +548,26 @@
               "rank": "normal"
             }
           ],
+          "P1705": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P1705",
+                "hash": "f64ecfe991e282951309cca23b82bbea24d2b711",
+                "datavalue": {
+                  "value": {
+                    "text": "Kaqchikel Chʼabʼäl",
+                    "language": "cak"
+                  },
+                  "type": "monolingualtext"
+                },
+                "datatype": "monolingualtext"
+              },
+              "type": "statement",
+              "id": "Q35115$6aea3886-4eef-5b64-bf69-27c3db3a1e9c",
+              "rank": "normal"
+            }
+          ],
           "P31": [
             {
               "mainsnak": {
@@ -905,284 +611,167 @@
               ]
             }
           ]
-        }
-      },
-      "Q1026107": {
+        },
         "labels": {
-          "ru": {
-            "language": "ru",
-            "value": "Какчикели"
+          "ast": {
+            "language": "ast",
+            "value": "Idioma kakchikel"
           },
-          "lt": {
-            "language": "lt",
-            "value": "Kakčikeliai"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Kakčikeli"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Kaqchikel"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Cakchiquel"
-          },
-          "de": {
-            "language": "de",
-            "value": "Cakchiquel"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Kakçikeller"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Cakchiquel"
-          },
-          "es": {
-            "language": "es",
-            "value": "Kakchiquel (etnia)"
-          },
-          "en": {
-            "language": "en",
-            "value": "Kaqchikel people"
+          "az": {
+            "language": "az",
+            "value": "Kakçikel dili"
           },
           "ca": {
             "language": "ca",
-            "value": "kaqtxikels"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Какчикели"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "カクチケル族"
-          },
-          "ka": {
-            "language": "ka",
-            "value": "კაკჩიკელის ხალხი"
-          },
-          "qu": {
-            "language": "qu",
-            "value": "Kaqchikel"
-          },
-          "id": {
-            "language": "id",
-            "value": "Suku Kaqchikel"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Caqchiquel"
-          },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "卡克奇克爾人"
-          },
-          "zh-hans": {
-            "language": "zh-hans",
-            "value": "卡克奇克尔人"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Kaqchikel"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "卡克奇克尔人"
-          },
-          "et": {
-            "language": "et",
-            "value": "kaktšikelid"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "kakchichel (etnia)"
+            "value": "kaqtxikel"
           },
           "cs": {
             "language": "cs",
-            "value": "Kakčikelové"
+            "value": "kakčikelština"
           },
-          "kk": {
-            "language": "kk",
-            "value": "Какчикели"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Kakčikelci"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Pobo kaqchikel"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "شعب الكاكتشيكيل"
-          }
-        },
-        "aliases": {
-          "ru": [
-            {
-              "language": "ru",
-              "value": "Какчикель"
-            }
-          ],
-          "sh": [
-            {
-              "language": "sh",
-              "value": "Cakchiquiel"
-            }
-          ],
-          "nl": [
-            {
-              "language": "nl",
-              "value": "Cakchiquel (volk)"
-            },
-            {
-              "language": "nl",
-              "value": "Kaqchikel (volk)"
-            }
-          ],
-          "de": [
-            {
-              "language": "de",
-              "value": "Kaqchikel"
-            },
-            {
-              "language": "de",
-              "value": "Kakchikel"
-            },
-            {
-              "language": "de",
-              "value": "Cacchiquel"
-            }
-          ],
-          "fr": [
-            {
-              "language": "fr",
-              "value": "Kakchikels"
-            }
-          ],
-          "es": [
-            {
-              "language": "es",
-              "value": "Kaqchikel (etnia)"
-            },
-            {
-              "language": "es",
-              "value": "Caqchikel (etnia)"
-            },
-            {
-              "language": "es",
-              "value": "Cakchikel (etnia)"
-            },
-            {
-              "language": "es",
-              "value": "Cakchiquel (etnia)"
-            },
-            {
-              "language": "es",
-              "value": "cachiquel"
-            }
-          ],
-          "ja": [
-            {
-              "language": "ja",
-              "value": "カクチケル王国"
-            }
-          ],
-          "pt": [
-            {
-              "language": "pt",
-              "value": "Kaqchikel"
-            },
-            {
-              "language": "pt",
-              "value": "Kakchiquel"
-            },
-            {
-              "language": "pt",
-              "value": "Cakchikel"
-            },
-            {
-              "language": "pt",
-              "value": "Cakchiquel"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Kachiquel"
-            },
-            {
-              "language": "en",
-              "value": "Kaqchikel"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Kakčikelke"
-            },
-            {
-              "language": "sl",
-              "value": "Kakčikelec"
-            },
-            {
-              "language": "sl",
-              "value": "Kakčikelka"
-            },
-            {
-              "language": "sl",
-              "value": "kakčikelski"
-            }
-          ]
-        },
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "aafeb487708c837828783185f818c2e267e444de",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 41710,
-                    "id": "Q41710"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q1026107$D6BF0C48-3456-40CE-A583-F64A2BAB07D7",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q397361": {
-        "labels": {
-          "tr": {
-            "language": "tr",
-            "value": "Kakçikel"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Cakchiquel"
+          "de": {
+            "language": "de",
+            "value": "Cakchiquel-Sprache"
           },
           "en": {
             "language": "en",
             "value": "Kaqchikel"
           },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Kaqchikel"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "kakĉikela lingvo"
+          },
+          "es": {
+            "language": "es",
+            "value": "Kaqchikel"
+          },
+          "et": {
+            "language": "et",
+            "value": "kaktšikeli keel"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Kaqchikel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "cakchiquel"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Lingua kaqchikel"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Cakchiquel jezik"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "կակչիկելերեն"
+          },
+          "id": {
+            "language": "id",
+            "value": "Bahasa Kaqchikel"
+          },
+          "io": {
+            "language": "io",
+            "value": "Kakchikel-linguo"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "カクチケル語"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "칵치켈어"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Kakčikelių kalba"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Какчикелски јазик"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Kakchikel"
+          },
           "nl": {
             "language": "nl",
             "value": "Kaqchikel"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Kakchikel"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Język kaqchikel"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga kaqchikel"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Língua caqchiquel"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Kaqchikel simi"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Какчикельский язык"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "kakčikelščina"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "cakchiquel"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Kaqchikel"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Kakçikelce"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Какчикель"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "kaqchikel"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "tiếng Kaqchikel"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "喀克其奎語"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "喀克其奎语"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "喀克其奎語"
           }
-        },
+        }
+      },
+      "Q397361": {
         "aliases": {
           "fr": [
             {
@@ -1245,51 +834,27 @@
               ]
             }
           ]
-        }
-      },
-      "Q136285505": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Kaqchikel Chronicles: The Definitive Edition"
-          }
         },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "7d261aaf92dd9be13f2bd79d7024b98d449f1f89",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 3331189,
-                    "id": "Q3331189"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q136285505$1D8B3107-E2E0-45B7-9EA2-566B07B4525D",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q47245118": {
         "labels": {
           "en": {
             "language": "en",
-            "value": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
+            "value": "Kaqchikel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Cakchiquel"
           },
           "nl": {
             "language": "nl",
-            "value": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
+            "value": "Kaqchikel"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Kakçikel"
           }
-        },
+        }
+      },
+      "Q47245118": {
         "aliases": {},
         "claims": {
           "P31": [
@@ -1385,39 +950,19 @@
               ]
             }
           ]
-        }
-      },
-      "Q5054550": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Cauque Mayan"
+            "value": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
           },
-          "pms": {
-            "language": "pms",
-            "value": "Lenga kaqchikel-k'iche'"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Kaqchikel-K’iche’ miješani jezik"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "cakchiquel-quiché"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "kakčikelska majevščina"
-          },
-          "ig": {
-            "language": "ig",
-            "value": "Asụsụ Cauque Mayan"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Cauque Mayacası"
+          "nl": {
+            "language": "nl",
+            "value": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
           }
-        },
+        }
+      },
+      "Q5054550": {
         "aliases": {
           "en": [
             {
@@ -1576,70 +1121,36 @@
               ]
             }
           ]
-        }
-      },
-      "Q124443256": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Kaqchikel Chronicles: The Definitive Edition"
+            "value": "Cauque Mayan"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "cakchiquel-quiché"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Kaqchikel-K’iche’ miješani jezik"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Asụsụ Cauque Mayan"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga kaqchikel-k'iche'"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "kakčikelska majevščina"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Cauque Mayacası"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q124443256$EEEB100A-450B-4556-8FE2-6CC85B72AC40",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q140606947": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q140606947$13B09682-8BBC-41A2-864D-9F90B43776C1",
-              "rank": "normal"
-            }
-          ]
         }
       }
     },
@@ -1915,29 +1426,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Kaqchikel",
@@ -2511,7 +2000,518 @@
       "tr|Cauque Mayacası",
       "en|Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
     ],
-    "commons_done": true
+    "hits": {
+      "Q1026107": {
+        "descriptions": {
+          "ar": "ethnic group in Guatemala and Mexico",
+          "de": "indigenes Mayavolk in Guatemala",
+          "en": "ethnic group in Guatemala and Mexico",
+          "es": "pueblo indígena de Guatemala y México",
+          "fa": "ethnic group in Guatemala and Mexico",
+          "fr": "groupe ethnique amérindien du Guatemala",
+          "hi": "ethnic group in Guatemala and Mexico",
+          "it": "ethnic group in Guatemala and Mexico",
+          "ja": "ethnic group in Guatemala and Mexico",
+          "ko": "ethnic group in Guatemala and Mexico",
+          "nl": "volk",
+          "pl": "ethnic group in Guatemala and Mexico",
+          "pt": "grupo étnico da Guatemala",
+          "ru": "ethnic group in Guatemala and Mexico",
+          "tr": "ethnic group in Guatemala and Mexico",
+          "zh": "ethnic group in Guatemala and Mexico"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Kaqchikel people",
+          "de": "Kaqchikel people",
+          "en": "Kaqchikel people",
+          "es": "Kaqchikel people",
+          "fa": "Kaqchikel people",
+          "fr": "Kaqchikel people",
+          "hi": "Kaqchikel people",
+          "it": "Kaqchikel people",
+          "ja": "Kaqchikel people",
+          "ko": "Kaqchikel people",
+          "nl": "Kaqchikel people",
+          "pl": "Kaqchikel people",
+          "pt": "Kaqchikel people",
+          "ru": "Kaqchikel people",
+          "tr": "Kaqchikel people",
+          "zh": "Kaqchikel people"
+        }
+      },
+      "Q120113": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Cák",
+          "tr": "Cák"
+        }
+      },
+      "Q124443256": {
+        "descriptions": {
+          "ar": "journal article from 'Ethnohistory' published in 2007",
+          "de": "journal article from 'Ethnohistory' published in 2007",
+          "en": "journal article from 'Ethnohistory' published in 2007",
+          "es": "journal article from 'Ethnohistory' published in 2007",
+          "fa": "journal article from 'Ethnohistory' published in 2007",
+          "fr": "article scientifique publié en 2007",
+          "hi": "journal article from 'Ethnohistory' published in 2007",
+          "it": "journal article from 'Ethnohistory' published in 2007",
+          "ja": "journal article from 'Ethnohistory' published in 2007",
+          "ko": "journal article from 'Ethnohistory' published in 2007",
+          "nl": "journal article from 'Ethnohistory' published in 2007",
+          "pl": "journal article from 'Ethnohistory' published in 2007",
+          "pt": "journal article from 'Ethnohistory' published in 2007",
+          "ru": "journal article from 'Ethnohistory' published in 2007",
+          "tr": "journal article from 'Ethnohistory' published in 2007",
+          "zh": "journal article from 'Ethnohistory' published in 2007"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Kaqchikel Chronicles: The Definitive Edition",
+          "de": "Kaqchikel Chronicles: The Definitive Edition",
+          "en": "Kaqchikel Chronicles: The Definitive Edition",
+          "es": "Kaqchikel Chronicles: The Definitive Edition",
+          "fa": "Kaqchikel Chronicles: The Definitive Edition",
+          "fr": "Kaqchikel Chronicles: The Definitive Edition",
+          "hi": "Kaqchikel Chronicles: The Definitive Edition",
+          "it": "Kaqchikel Chronicles: The Definitive Edition",
+          "ja": "Kaqchikel Chronicles: The Definitive Edition",
+          "ko": "Kaqchikel Chronicles: The Definitive Edition",
+          "nl": "Kaqchikel Chronicles: The Definitive Edition",
+          "pl": "Kaqchikel Chronicles: The Definitive Edition",
+          "pt": "Kaqchikel Chronicles: The Definitive Edition",
+          "ru": "Kaqchikel Chronicles: The Definitive Edition",
+          "tr": "Kaqchikel Chronicles: The Definitive Edition",
+          "zh": "Kaqchikel Chronicles: The Definitive Edition"
+        }
+      },
+      "Q12642167": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Northern Cakchiquel",
+          "en": "Northern Cakchiquel",
+          "es": "Northern Cakchiquel",
+          "fr": "Northern Cakchiquel",
+          "pt": "Northern Cakchiquel"
+        }
+      },
+      "Q12645389": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Yepocapa Southwestern Cakchiquel",
+          "en": "Yepocapa Southwestern Cakchiquel",
+          "es": "Yepocapa Southwestern Cakchiquel",
+          "fr": "Yepocapa Southwestern Cakchiquel",
+          "pt": "Yepocapa Southwestern Cakchiquel"
+        }
+      },
+      "Q129018": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Prunus spinosa"
+        }
+      },
+      "Q12953613": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Santa María De Jesús Cakchiquel",
+          "en": "Santa María De Jesús Cakchiquel",
+          "es": "Santa María De Jesús Cakchiquel",
+          "fr": "Santa María De Jesús Cakchiquel",
+          "pt": "Santa María De Jesús Cakchiquel"
+        }
+      },
+      "Q1342970": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Ferula"
+        }
+      },
+      "Q136285505": {
+        "descriptions": {
+          "ar": "book 2006",
+          "de": "book 2006",
+          "en": "book 2006",
+          "es": "book 2006",
+          "fa": "book 2006",
+          "fr": "book 2006",
+          "hi": "book 2006",
+          "it": "book 2006",
+          "ja": "book 2006",
+          "ko": "book 2006",
+          "nl": "book 2006",
+          "pl": "book 2006",
+          "pt": "book 2006",
+          "ru": "book 2006",
+          "tr": "book 2006",
+          "zh": "book 2006"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Kaqchikel Chronicles: The Definitive Edition",
+          "de": "Kaqchikel Chronicles: The Definitive Edition",
+          "en": "Kaqchikel Chronicles: The Definitive Edition",
+          "es": "Kaqchikel Chronicles: The Definitive Edition",
+          "fa": "Kaqchikel Chronicles: The Definitive Edition",
+          "fr": "Kaqchikel Chronicles: The Definitive Edition",
+          "hi": "Kaqchikel Chronicles: The Definitive Edition",
+          "it": "Kaqchikel Chronicles: The Definitive Edition",
+          "ja": "Kaqchikel Chronicles: The Definitive Edition",
+          "ko": "Kaqchikel Chronicles: The Definitive Edition",
+          "nl": "Kaqchikel Chronicles: The Definitive Edition",
+          "pl": "Kaqchikel Chronicles: The Definitive Edition",
+          "pt": "Kaqchikel Chronicles: The Definitive Edition",
+          "ru": "Kaqchikel Chronicles: The Definitive Edition",
+          "tr": "Kaqchikel Chronicles: The Definitive Edition",
+          "zh": "Kaqchikel Chronicles: The Definitive Edition"
+        }
+      },
+      "Q137504426": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Cakchiquel Maya of San Antonio Palapo. 1991. A film by Bruce MacDonald"
+        }
+      },
+      "Q140606947": {
+        "descriptions": {
+          "ar": "مقالة بحثية نشرت في أكتوبر 2008",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
+          "es": "artículo científico publicado en 2008",
+          "fa": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
+          "fr": "article scientifique",
+          "hi": "scholarly article published in Journal of Anthropological Research, vol. 64, no. 3 (2008) (DOI: 10.1086/JAR.64.3.20371267)",
+          "it": "articolo scientifico",
+          "ja": "2008年の論文",
+          "ko": "2008년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "2008年学术文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "de": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "en": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "es": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "fa": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "fr": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "hi": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "it": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ja": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ko": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "nl": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "pl": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "pt": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "ru": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "tr": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II",
+          "zh": "Kaqchikel Chronicles: The Definitive Edition. Judith M. Maxwell , Robert M. Hill, II"
+        }
+      },
+      "Q167839": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Čakovec"
+        }
+      },
+      "Q18021153": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "CCNH"
+        }
+      },
+      "Q18021240": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "CDK7"
+        }
+      },
+      "Q182780": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "dagger"
+        }
+      },
+      "Q193398": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Cakung"
+        }
+      },
+      "Q21415165": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Cachiquela"
+        }
+      },
+      "Q25559638": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "South Central Cakchiquel",
+          "en": "South Central Cakchiquel",
+          "es": "South Central Cakchiquel",
+          "fr": "South Central Cakchiquel",
+          "pt": "South Central Cakchiquel"
+        }
+      },
+      "Q25559649": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Southern Cakchiquel",
+          "es": "Southern Cakchiquel",
+          "fr": "Southern Cakchiquel",
+          "pt": "Southern Cakchiquel"
+        }
+      },
+      "Q35115": {
+        "descriptions": {
+          "ar": "Mesoamerican language",
+          "de": "Sprache",
+          "en": "Mesoamerican language",
+          "es": "Idioma hablado por la población kakchikel en la región centro occidental de Guatemala y en el sur de México",
+          "fa": "Mesoamerican language",
+          "fr": "langue maya",
+          "hi": "Mesoamerican language",
+          "it": "lingua",
+          "ja": "グアテマラ中西部を中心に話されるマヤ語族の言語",
+          "ko": "칵치켈족이 사용하는 마야어족 언어",
+          "nl": "taal",
+          "pl": "Mesoamerican language",
+          "pt": "Mesoamerican language",
+          "ru": "Mesoamerican language",
+          "tr": "Mesoamerican language",
+          "zh": "语言"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Kaqchikel",
+          "de": "Kaqchikel",
+          "en": "Kaqchikel",
+          "es": "Kaqchikel",
+          "fa": "Kaqchikel",
+          "fr": "Kaqchikel",
+          "hi": "Kaqchikel",
+          "it": "Kaqchikel",
+          "ja": "Kaqchikel",
+          "ko": "Kaqchikel",
+          "nl": "Kaqchikel",
+          "pl": "Kaqchikel",
+          "pt": "Kaqchikel",
+          "ru": "Kaqchikel",
+          "tr": "Kaqchikel",
+          "zh": "Kaqchikel"
+        }
+      },
+      "Q3630": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Jakarta"
+        }
+      },
+      "Q397361": {
+        "descriptions": {
+          "ar": "صفحة توضيح لويكيميديا",
+          "de": "Wikimedia-Begriffsklärungsseite",
+          "en": "Wikimedia disambiguation page",
+          "es": "página de desambiguación de Wikimedia",
+          "fa": "یک صفحهٔ ابهام‌زدایی ویکی‌مدیا",
+          "fr": "page d'homonymie de Wikimédia",
+          "hi": "बहुविकल्पी पृष्ठ",
+          "it": "pagina di disambiguazione di un progetto Wikimedia",
+          "ja": "ウィキメディアの曖昧さ回避ページ",
+          "ko": "위키백과 동음이의어 문서",
+          "nl": "Wikimedia-doorverwijspagina",
+          "pl": "strona ujednoznaczniająca Wikipedii",
+          "pt": "página de desambiguação de um projeto da Wikimedia",
+          "ru": "страница значений",
+          "tr": "Vikimedya anlam ayrımı sayfası",
+          "zh": "维基媒体消歧义页"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Kaqchikel",
+          "de": "Kaqchikel",
+          "en": "Kaqchikel",
+          "es": "Kaqchikel",
+          "fa": "Kaqchikel",
+          "fr": "Kaqchikel",
+          "hi": "Kaqchikel",
+          "it": "Kaqchikel",
+          "ja": "Kaqchikel",
+          "ko": "Kaqchikel",
+          "nl": "Kaqchikel",
+          "pl": "Kaqchikel",
+          "pt": "Kaqchikel",
+          "ru": "Kaqchikel",
+          "tr": "Kaqchikel",
+          "zh": "Kaqchikel"
+        }
+      },
+      "Q43010": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "quartz"
+        }
+      },
+      "Q47245118": {
+        "descriptions": {
+          "ar": "مقالة علمية",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scientific article",
+          "es": "artículo científico publicado en 2005",
+          "fa": "مقالهٔ علمی",
+          "fr": "article scientifique (publié 2005)",
+          "hi": "scientific article",
+          "it": "articolo scientifico",
+          "ja": "2005年の論文",
+          "ko": "2005년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico (publicado na 2005)",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "2005年學術文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "de": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "en": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "es": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "fa": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "fr": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "hi": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "it": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ja": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ko": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "nl": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "pl": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "pt": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "ru": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "tr": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home",
+          "zh": "Kaqchikel midwives, home births, and emergency obstetric referrals in Guatemala: contextualizing the choice to stay at home"
+        }
+      },
+      "Q5054550": {
+        "descriptions": {
+          "ar": "mixed Mayan language spoken in Guatemala",
+          "de": "Sprache",
+          "en": "mixed Mayan language spoken in Guatemala",
+          "es": "mixed Mayan language spoken in Guatemala",
+          "fa": "mixed Mayan language spoken in Guatemala",
+          "fr": "langue mixte",
+          "hi": "mixed Mayan language spoken in Guatemala",
+          "it": "mixed Mayan language spoken in Guatemala",
+          "ja": "mixed Mayan language spoken in Guatemala",
+          "ko": "mixed Mayan language spoken in Guatemala",
+          "nl": "mixed Mayan language spoken in Guatemala",
+          "pl": "mixed Mayan language spoken in Guatemala",
+          "pt": "mixed Mayan language spoken in Guatemala",
+          "ru": "mixed Mayan language spoken in Guatemala",
+          "tr": "mixed Mayan language spoken in Guatemala",
+          "zh": "mixed Mayan language spoken in Guatemala"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Cauque Mayan",
+          "de": "Cauque Mayan",
+          "en": "Cauque Mayan",
+          "es": "Cauque Mayan",
+          "fa": "Cauque Mayan",
+          "fr": "Cauque Mayan",
+          "hi": "Cauque Mayan",
+          "it": "Cauque Mayan",
+          "ja": "Cauque Mayan",
+          "ko": "Cauque Mayan",
+          "nl": "Cauque Mayan",
+          "pl": "Cauque Mayan",
+          "pt": "Cauque Mayan",
+          "ru": "Cauque Mayan",
+          "tr": "Cauque Mayan",
+          "zh": "Cauque Mayan"
+        }
+      },
+      "Q589913": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Cakile maritima"
+        }
+      },
+      "Q756704": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Cake"
+        }
+      },
+      "Q83087": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "flint"
+        }
+      },
+      "Q9017028": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kackchiquel"
+        }
+      },
+      "Q97176565": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kakchiquel",
+          "pt": "Kakchiquel"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,0 +1,84 @@
+{
+  "discovery": {
+    "hits": {},
+    "claims": {},
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Secwepemcúl'ecw on Turtle Island.png",
+        "pageid": 70607317,
+        "size": 350,
+        "wordcount": 158,
+        "snippet": "URL: https://commons.wikimedia.org/wiki/user:Danachos Wikimedia username: Danachos author name string: Danachos determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-03T19:32:14Z",
+        "query": "Secwepemcúl'ecw (Secwépemc) standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [],
+    "expanded_done": [],
+    "commons_queries_done": [
+      "Secwepemcúl'ecw (Secwépemc) flag",
+      "Secwepemcúl'ecw (Secwépemc) banner",
+      "Secwepemcúl'ecw (Secwépemc) coat of arms",
+      "Secwepemcúl'ecw (Secwépemc) standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Secwepemcúl'ecw (Secwépemc)",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Secwepemcúl'ecw (Secwépemc)",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Secwepemcúl'ecw on Turtle Island.png",
+        "pageid": 70607317,
+        "size": 350,
+        "wordcount": 158,
+        "snippet": "URL: https://commons.wikimedia.org/wiki/user:Danachos Wikimedia username: Danachos author name string: Danachos determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-03T19:32:14Z",
+        "query": "Secwepemcúl'ecw (Secwépemc) standard"
+      }
+    }
+  ],
+  "name": "Secwepemcúl'ecw (Secwépemc)"
+}

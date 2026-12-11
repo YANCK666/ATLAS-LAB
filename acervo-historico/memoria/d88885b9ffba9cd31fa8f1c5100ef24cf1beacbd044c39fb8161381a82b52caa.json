@@ -1,0 +1,719 @@
+{
+  "discovery": {
+    "hits": {
+      "Q3913800": {
+        "labels": {
+          "en": "Anewan",
+          "pt": "Anewan",
+          "es": "Anewan",
+          "fr": "Anewan",
+          "de": "Anewan",
+          "ru": "Anewan",
+          "ar": "Anewan",
+          "zh": "Anewan",
+          "ja": "Anewan",
+          "ko": "Anewan",
+          "it": "Anewan",
+          "fa": "Anewan",
+          "tr": "Anewan",
+          "nl": "Anewan",
+          "pl": "Anewan",
+          "hi": "Anewan"
+        },
+        "descriptions": {
+          "en": "language",
+          "pt": "language",
+          "es": "lengua aborigen australiana extinta",
+          "fr": "langue pama-nyungan",
+          "de": "Sprache",
+          "ru": "language",
+          "ar": "language",
+          "zh": "language",
+          "ja": "language",
+          "ko": "language",
+          "it": "lingua",
+          "fa": "language",
+          "tr": "language",
+          "nl": "taal",
+          "pl": "language",
+          "hi": "language"
+        },
+        "exact": true
+      },
+      "Q17985547": {
+        "labels": {
+          "en": "Anēwan"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q3913800": {
+        "labels": {
+          "pms": {
+            "language": "pms",
+            "value": "Lenga nganyaywana"
+          },
+          "en": {
+            "language": "en",
+            "value": "Anewan"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Nganyaywana"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "アネワン語"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Nganyaywana"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "nganyaywana"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kinganyaywana"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma anewan"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Asụsụ Anewan"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ಅನೇವಾನ್ ಭಾಷೆ"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Nganyaywana language"
+            },
+            {
+              "language": "en",
+              "value": "Anaiwan"
+            },
+            {
+              "language": "en",
+              "value": "Nganyaywana"
+            },
+            {
+              "language": "en",
+              "value": "Anewan language"
+            },
+            {
+              "language": "en",
+              "value": "Enneewin"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3913800$A783A107-91DF-41A3-9E56-E18720662DF3",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "e867a77647d1ba932f790bf1915a4b3657effc44",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/AU",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Australia",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "c440785a2008a11dd4d479cc54a091c8dc5f89d5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 45762,
+                    "id": "Q45762"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3913800$D2A4BAD3-FDDC-4AD7-8DFF-61C456B84989",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "599bb6f5798bc2f7b6d2d58ded55c85c4cfc062f",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "f87ced8a0da68d3fe6bc668cf63e1db59a586044",
+                        "datavalue": {
+                          "value": "https://www.ethnologue.com/language/nyx",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 38058796,
+                    "id": "Q38058796"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q3913800$719A1334-D1B4-4AFB-A40A-C7D3616DF4B7",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ebe82a2682650dd3d1f062b669fe1a0feb33aba",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "ce2f7f13b8eedf0e48204f4efaf7c688143d1543",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/nyx",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Anaiwan language.png",
+        "pageid": 26936205,
+        "size": 997,
+        "wordcount": 206,
+        "snippet": "725×576× (60340 bytes) Uploading a self-made file using [[Wikipedia:File_Upload_Wizard|File Upload Wizard]] English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-08-10T08:38:33Z",
+        "query": "nganyaywana standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:The New York Times 1897-08-17- Vol 46 Iss 14351 (IA per new-york-times-magazine the-new-york-times 1897-08-17 46 14351).pdf",
+        "pageid": 196269856,
+        "size": 1701,
+        "wordcount": 14,
+        "snippet": "Subjects: General Interest Periodicals--United States; Magazines; microfilm <span class=\"searchmatch\">Language</span> English Publication date 17 August 1897 publication_date QS:P577,+1897-08-17T00:00:00Z/11",
+        "timestamp": "2026-07-31T06:38:33Z",
+        "query": "Anewan language flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Engineering and Mining Journal 1898-12-17- Vol 66 Iss 25 (IA sim engineering-and-mining-journal 1898-12-17 66 25).pdf",
+        "pageid": 98305612,
+        "size": 1625,
+        "wordcount": 14,
+        "snippet": "Engineering; Mines And Mining Industry; Scholarly Journals; microfilm <span class=\"searchmatch\">Language</span> English Publication date 17 December 1898 publication_date QS:P577",
+        "timestamp": "2026-09-05T14:59:28Z",
+        "query": "Anewan language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Southern New England banner.jpg",
+        "pageid": 112672448,
+        "size": 572,
+        "wordcount": 156,
+        "snippet": "object of statement has role: photographer author name string: BrisbaneBlacks Wikimedia username: BrisbaneBlacks determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-19T23:33:35Z",
+        "query": "Anaiwan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Inglebah Aboriginal Reserve.jpg",
+        "pageid": 33542771,
+        "size": 483,
+        "wordcount": 156,
+        "snippet": "object of statement has role: photographer author name string: BrisbaneBlacks Wikimedia username: BrisbaneBlacks determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-18T00:13:03Z",
+        "query": "Anaiwan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:SLNSW FL8868764.jpg",
+        "pageid": 154161066,
+        "size": 1500,
+        "wordcount": 24,
+        "snippet": "English Mary Ann Sullivan, with other First Nations People, Stoney Creek Mission, Ngoorumbah, New South Wales, 1909 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-06T18:25:48Z",
+        "query": "Anaiwan standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Anewan",
+        "language": "en",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "Nganyaywana language",
+        "language": "en",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "Anaiwan",
+        "language": "en",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "Nganyaywana",
+        "language": "en",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "Anewan language",
+        "language": "en",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "Enneewin",
+        "language": "en",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma anewan",
+        "language": "es",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "nganyaywana",
+        "language": "fr",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      },
+      {
+        "text": "アネワン語",
+        "language": "ja",
+        "entity": "Q3913800",
+        "source": "https://www.wikidata.org/wiki/Q3913800",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Anewan",
+      "en|Nganyaywana language",
+      "en|Anaiwan",
+      "en|Nganyaywana",
+      "en|Anewan language",
+      "en|Enneewin",
+      "es|Idioma anewan",
+      "fr|nganyaywana",
+      "ja|アネワン語"
+    ],
+    "commons_queries_done": [
+      "Nganyaywana flag",
+      "Nganyaywana banner",
+      "Nganyaywana coat of arms",
+      "Nganyaywana standard",
+      "Anewan flag",
+      "Anewan banner",
+      "Anewan coat of arms",
+      "Anewan standard",
+      "Nganyaywana language flag",
+      "Nganyaywana language banner",
+      "Nganyaywana language coat of arms",
+      "Nganyaywana language standard",
+      "Anaiwan flag",
+      "Anaiwan banner",
+      "Anaiwan coat of arms",
+      "Anaiwan standard",
+      "Anewan language flag",
+      "Anewan language banner",
+      "Anewan language coat of arms",
+      "Anewan language standard",
+      "Enneewin flag",
+      "Enneewin banner",
+      "Enneewin coat of arms",
+      "Enneewin standard",
+      "Idioma anewan flag",
+      "Idioma anewan banner",
+      "Idioma anewan coat of arms",
+      "Idioma anewan standard",
+      "nganyaywana flag",
+      "nganyaywana banner",
+      "nganyaywana coat of arms",
+      "nganyaywana standard",
+      "アネワン語 flag",
+      "アネワン語 banner",
+      "アネワン語 coat of arms",
+      "アネワン語 standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nganyaywana",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Anewan",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nganyaywana language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Anaiwan",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Anewan language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Enneewin",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma anewan",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nganyaywana",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "アネワン語",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nganyaywana",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Anewan",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nganyaywana language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Anaiwan",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Anewan language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Enneewin",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma anewan",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "nganyaywana",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "アネワン語",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Anaiwan language.png",
+        "pageid": 26936205,
+        "size": 997,
+        "wordcount": 206,
+        "snippet": "725×576× (60340 bytes) Uploading a self-made file using [[Wikipedia:File_Upload_Wizard|File Upload Wizard]] English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-08-10T08:38:33Z",
+        "query": "nganyaywana standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The New York Times 1897-08-17- Vol 46 Iss 14351 (IA per new-york-times-magazine the-new-york-times 1897-08-17 46 14351).pdf",
+        "pageid": 196269856,
+        "size": 1701,
+        "wordcount": 14,
+        "snippet": "Subjects: General Interest Periodicals--United States; Magazines; microfilm <span class=\"searchmatch\">Language</span> English Publication date 17 August 1897 publication_date QS:P577,+1897-08-17T00:00:00Z/11",
+        "timestamp": "2026-07-31T06:38:33Z",
+        "query": "Anewan language flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Engineering and Mining Journal 1898-12-17- Vol 66 Iss 25 (IA sim engineering-and-mining-journal 1898-12-17 66 25).pdf",
+        "pageid": 98305612,
+        "size": 1625,
+        "wordcount": 14,
+        "snippet": "Engineering; Mines And Mining Industry; Scholarly Journals; microfilm <span class=\"searchmatch\">Language</span> English Publication date 17 December 1898 publication_date QS:P577",
+        "timestamp": "2026-09-05T14:59:28Z",
+        "query": "Anewan language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Southern New England banner.jpg",
+        "pageid": 112672448,
+        "size": 572,
+        "wordcount": 156,
+        "snippet": "object of statement has role: photographer author name string: BrisbaneBlacks Wikimedia username: BrisbaneBlacks determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-19T23:33:35Z",
+        "query": "Anaiwan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Inglebah Aboriginal Reserve.jpg",
+        "pageid": 33542771,
+        "size": 483,
+        "wordcount": 156,
+        "snippet": "object of statement has role: photographer author name string: BrisbaneBlacks Wikimedia username: BrisbaneBlacks determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-18T00:13:03Z",
+        "query": "Anaiwan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:SLNSW FL8868764.jpg",
+        "pageid": 154161066,
+        "size": 1500,
+        "wordcount": 24,
+        "snippet": "English Mary Ann Sullivan, with other First Nations People, Stoney Creek Mission, Ngoorumbah, New South Wales, 1909 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-06T18:25:48Z",
+        "query": "Anaiwan standard"
+      }
+    }
+  ],
+  "name": "Nganyaywana"
+}

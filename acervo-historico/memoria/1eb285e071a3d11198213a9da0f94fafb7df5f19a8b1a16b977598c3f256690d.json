@@ -1,193 +1,8 @@
 {
   "discovery": {
-    "hits": {
-      "Q15736037": {
-        "labels": {
-          "en": "Angaité",
-          "pt": "Angaité",
-          "es": "Angaité",
-          "fr": "Angaité",
-          "de": "Angaité",
-          "ru": "Angaité",
-          "ar": "Angaité",
-          "zh": "Angaité",
-          "ja": "Angaité",
-          "ko": "Angaité",
-          "it": "Angaité",
-          "fa": "Angaité",
-          "tr": "Angaité",
-          "nl": "Angaité",
-          "pl": "Angaité",
-          "hi": "Angaité"
-        },
-        "descriptions": {
-          "en": "language",
-          "pt": "language",
-          "es": "lengua",
-          "fr": "langue lengua-mascoy",
-          "de": "Sprache",
-          "ru": "language",
-          "ar": "language",
-          "zh": "language",
-          "ja": "language",
-          "ko": "language",
-          "it": "lingua",
-          "fa": "language",
-          "tr": "language",
-          "nl": "taal",
-          "pl": "language",
-          "hi": "language"
-        },
-        "exact": true
-      },
-      "Q3509921": {
-        "labels": {
-          "en": "angaitè",
-          "pt": "angaitè",
-          "es": "Angaité",
-          "fr": "angaitè",
-          "de": "angaitè",
-          "ru": "angaitè",
-          "ar": "angaitè",
-          "zh": "angaitè",
-          "ja": "angaitè",
-          "ko": "angaitè",
-          "it": "angaitè",
-          "fa": "angaitè",
-          "tr": "angaitè",
-          "nl": "angaitè",
-          "pl": "angaitè",
-          "hi": "angaitè"
-        },
-        "descriptions": {
-          "en": "",
-          "pt": "",
-          "es": "",
-          "fr": "",
-          "de": "",
-          "ru": "",
-          "ar": "",
-          "zh": "",
-          "ja": "",
-          "ko": "",
-          "it": "",
-          "fa": "",
-          "tr": "",
-          "nl": "etnische groep",
-          "pl": "",
-          "hi": ""
-        },
-        "exact": true
-      },
-      "Q138755121": {
-        "labels": {
-          "tr": "AQT"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q103462962": {
-        "labels": {
-          "tr": "Alpine Quantum Technologies GmbH"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2045425": {
-        "labels": {
-          "tr": "Aqtübä"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q477232": {
-        "labels": {
-          "tr": "Aktobe"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q22477202": {
-        "labels": {
-          "tr": "Aqtagaqtalik"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q198989": {
-        "labels": {
-          "tr": "Aktau"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q127076": {
-        "labels": {
-          "tr": "vomiting"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q15736037": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Angaité"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Ангайте"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "անգաիտե"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "angaité"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Angaité"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Angaité"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "angaité"
-          },
-          "tt": {
-            "language": "tt",
-            "value": "ангайте теле"
-          },
-          "ig": {
-            "language": "ig",
-            "value": "Asụsụ Angaité"
-          },
-          "bn": {
-            "language": "bn",
-            "value": "আঙ্গাইতে"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Angaité dili"
-          },
-          "kn": {
-            "language": "kn",
-            "value": "ಅಂಗೈಥೆ ಭಾಷೆ"
-          }
-        },
         "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Angaité language"
-            }
-          ],
           "ca": [
             {
               "language": "ca",
@@ -200,6 +15,12 @@
             {
               "language": "ca",
               "value": "kyoma"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Angaité language"
             }
           ],
           "tr": [
@@ -332,35 +153,59 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "bn": {
+            "language": "bn",
+            "value": "আঙ্গাইতে"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "angaité"
+          },
+          "en": {
+            "language": "en",
+            "value": "Angaité"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Angaité"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "angaité"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "անգաիտե"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Asụsụ Angaité"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ಅಂಗೈಥೆ ಭಾಷೆ"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Ангайте"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Angaité"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Angaité dili"
+          },
+          "tt": {
+            "language": "tt",
+            "value": "ангайте теле"
+          }
         }
       },
       "Q3509921": {
-        "labels": {
-          "es": {
-            "language": "es",
-            "value": "Angaité"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Angaité"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "Angaitai"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Angaité"
-          },
-          "gn": {
-            "language": "gn",
-            "value": "Angaite"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "angaitè"
-          }
-        },
         "aliases": {
           "es": [
             {
@@ -391,6 +236,32 @@
               "rank": "normal"
             }
           ]
+        },
+        "labels": {
+          "es": {
+            "language": "es",
+            "value": "Angaité"
+          },
+          "gn": {
+            "language": "gn",
+            "value": "Angaite"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Angaité"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Angaitai"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Angaité"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "angaitè"
+          }
         }
       }
     },
@@ -666,29 +537,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Angaité",
@@ -757,7 +606,158 @@
       "es|Angaité",
       "es|Angaite"
     ],
-    "commons_done": true
+    "hits": {
+      "Q103462962": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Alpine Quantum Technologies GmbH"
+        }
+      },
+      "Q127076": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "vomiting"
+        }
+      },
+      "Q138755121": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "AQT"
+        }
+      },
+      "Q15736037": {
+        "descriptions": {
+          "ar": "language",
+          "de": "Sprache",
+          "en": "language",
+          "es": "lengua",
+          "fa": "language",
+          "fr": "langue lengua-mascoy",
+          "hi": "language",
+          "it": "lingua",
+          "ja": "language",
+          "ko": "language",
+          "nl": "taal",
+          "pl": "language",
+          "pt": "language",
+          "ru": "language",
+          "tr": "language",
+          "zh": "language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Angaité",
+          "de": "Angaité",
+          "en": "Angaité",
+          "es": "Angaité",
+          "fa": "Angaité",
+          "fr": "Angaité",
+          "hi": "Angaité",
+          "it": "Angaité",
+          "ja": "Angaité",
+          "ko": "Angaité",
+          "nl": "Angaité",
+          "pl": "Angaité",
+          "pt": "Angaité",
+          "ru": "Angaité",
+          "tr": "Angaité",
+          "zh": "Angaité"
+        }
+      },
+      "Q198989": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Aktau"
+        }
+      },
+      "Q2045425": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Aqtübä"
+        }
+      },
+      "Q22477202": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Aqtagaqtalik"
+        }
+      },
+      "Q3509921": {
+        "descriptions": {
+          "ar": "",
+          "de": "",
+          "en": "",
+          "es": "",
+          "fa": "",
+          "fr": "",
+          "hi": "",
+          "it": "",
+          "ja": "",
+          "ko": "",
+          "nl": "etnische groep",
+          "pl": "",
+          "pt": "",
+          "ru": "",
+          "tr": "",
+          "zh": ""
+        },
+        "exact": true,
+        "labels": {
+          "ar": "angaitè",
+          "de": "angaitè",
+          "en": "angaitè",
+          "es": "Angaité",
+          "fa": "angaitè",
+          "fr": "angaitè",
+          "hi": "angaitè",
+          "it": "angaitè",
+          "ja": "angaitè",
+          "ko": "angaitè",
+          "nl": "angaitè",
+          "pl": "angaitè",
+          "pt": "angaitè",
+          "ru": "angaitè",
+          "tr": "angaitè",
+          "zh": "angaitè"
+        }
+      },
+      "Q477232": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Aktobe"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

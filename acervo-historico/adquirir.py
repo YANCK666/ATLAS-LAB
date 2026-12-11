@@ -40,6 +40,12 @@ def save():
 languages=('en','pt','es','fr','de','ru','ar','zh','ja','ko','it','fa','tr','nl','pl','hi')
 state.setdefault('discoveries',{})
 state.setdefault('errors',[])
+index_path=root/'simbolos-index.json'
+local_symbols={}
+if index_path.exists():
+    for row in json.loads(index_path.read_text()).get('rows',[]):
+        if isinstance(row,list) and len(row)>=4:
+            local_symbols.setdefault(row[0],[]).append(row)
 def error(name,stage,exc):
     state['errors'].append({'name':name,'stage':stage,'error':str(exc),'time':int(time.time())})
     state['errors']=state['errors'][-5000:]
@@ -108,6 +114,10 @@ for name in pending:
                 save()
             except Exception as exc: error(name,'commons',exc)
         found=[]
+        # Reuse the imported index for known candidate identities.
+        for qid in d['hits']:
+            for row in local_symbols.get(qid,[]):
+                found.append({'names':[name,query],'from':date(row[2]),'to':date(row[3]),'file':row[1],'source':'https://commons.wikimedia.org/wiki/Data:FlagsData.tab','status':'unverified','entity':qid,'kind':'flag','identity_exact':d['hits'][qid].get('exact',False)})
         for qid,entity in d['claims'].items():
             for prop,kind in [('P41','flag'),('P94','coat_of_arms')]:
                 for c in entity.get('claims',{}).get(prop,[]):

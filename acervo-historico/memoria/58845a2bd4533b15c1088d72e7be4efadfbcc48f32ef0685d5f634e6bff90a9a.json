@@ -1,1085 +1,116 @@
 {
   "discovery": {
-    "hits": {
-      "Q978982": {
-        "labels": {
-          "en": "Xavante",
-          "pt": "Xavante",
-          "es": "Xavante",
-          "fr": "Xavante",
-          "de": "Xavante",
-          "ru": "Xavante",
-          "ar": "Xavante",
-          "zh": "Xavante",
-          "ja": "Xavante",
-          "ko": "Xavante",
-          "it": "Xavante",
-          "fa": "Xavante",
-          "tr": "Xavante",
-          "nl": "Xavante",
-          "pl": "Xavante",
-          "hi": "Xavante"
-        },
-        "descriptions": {
-          "en": "indiginous people in Mato Grosso, Brazil",
-          "pt": "Povo indígena do brasil",
-          "es": "etnia amerindia que habita en Mato Grosso, una región de Brasil",
-          "fr": "indiginous people in Mato Grosso, Brazil",
-          "de": "Indigenes Volk in Brasilien",
-          "ru": "indiginous people in Mato Grosso, Brazil",
-          "ar": "indiginous people in Mato Grosso, Brazil",
-          "zh": "indiginous people in Mato Grosso, Brazil",
-          "ja": "indiginous people in Mato Grosso, Brazil",
-          "ko": "indiginous people in Mato Grosso, Brazil",
-          "it": "indiginous people in Mato Grosso, Brazil",
-          "fa": "indiginous people in Mato Grosso, Brazil",
-          "tr": "indiginous people in Mato Grosso, Brazil",
-          "nl": "etnische groep",
-          "pl": "indiginous people in Mato Grosso, Brazil",
-          "hi": "indiginous people in Mato Grosso, Brazil"
-        },
-        "exact": true
-      },
-      "Q36962": {
-        "labels": {
-          "en": "Xavante",
-          "pt": "Xavante",
-          "es": "Xavante",
-          "fr": "Xavante",
-          "de": "Xavante",
-          "ru": "Xavante",
-          "ar": "Xavante",
-          "zh": "Xavante",
-          "ja": "Xavante",
-          "ko": "Xavante",
-          "it": "Xavante",
-          "fa": "Xavante",
-          "tr": "Xavante",
-          "nl": "Xavante",
-          "pl": "Xavante",
-          "hi": "Xavante"
-        },
-        "descriptions": {
-          "en": "language of the Xavante people in Brazil",
-          "pt": "language of the Xavante people in Brazil",
-          "es": "lengua hablada en alrededor de 170 municipios en el área este del Mato Grosso, en Brasil",
-          "fr": "langue",
-          "de": "Sprache",
-          "ru": "language of the Xavante people in Brazil",
-          "ar": "language of the Xavante people in Brazil",
-          "zh": "language of the Xavante people in Brazil",
-          "ja": "language of the Xavante people in Brazil",
-          "ko": "language of the Xavante people in Brazil",
-          "it": "lingua parlata dagli Xavante",
-          "fa": "language of the Xavante people in Brazil",
-          "tr": "language of the Xavante people in Brazil",
-          "nl": "taal",
-          "pl": "language of the Xavante people in Brazil",
-          "hi": "language of the Xavante people in Brazil"
-        },
-        "exact": false
-      },
-      "Q3607408": {
-        "labels": {
-          "en": "Akwen",
-          "pt": "Akwen",
-          "es": "Akwen",
-          "fr": "Akwen",
-          "de": "Akwen",
-          "ru": "Akwen",
-          "ar": "Akwen",
-          "zh": "Akwen",
-          "ja": "Akwen",
-          "ko": "Akwen",
-          "it": "Akwen",
-          "fa": "Akwen",
-          "tr": "Akwen",
-          "nl": "Akwen",
-          "pl": "Akwen",
-          "hi": "Akwen"
-        },
-        "descriptions": {
-          "en": "Brazilian ethnic group",
-          "pt": "Brazilian ethnic group",
-          "es": "Brazilian ethnic group",
-          "fr": "Brazilian ethnic group",
-          "de": "Brazilian ethnic group",
-          "ru": "Brazilian ethnic group",
-          "ar": "Brazilian ethnic group",
-          "zh": "Brazilian ethnic group",
-          "ja": "Brazilian ethnic group",
-          "ko": "Brazilian ethnic group",
-          "it": "gruppo etnico brasiliano",
-          "fa": "Brazilian ethnic group",
-          "tr": "Brazilian ethnic group",
-          "nl": "etnische groep",
-          "pl": "Brazilian ethnic group",
-          "hi": "Brazilian ethnic group"
-        },
-        "exact": true
-      },
-      "Q141343651": {
-        "labels": {
-          "en": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "pt": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "es": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "fr": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "de": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "ru": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "ar": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "zh": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "ja": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "ko": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "it": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "fa": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "tr": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "nl": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "pl": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
-          "hi": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado"
-        },
-        "descriptions": {
-          "en": "scholarly article published in Ethnobiology Letters, vol. 11, no. 1 (2020) (DOI: 10.14237/EBL.11.1.2020.1688)",
-          "pt": "artigo científico",
-          "es": "artículo científico publicado en 2020",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة بحثية نشرت في 4 يونيو 2020",
-          "zh": "2020年学术文章",
-          "ja": "2020年の論文",
-          "ko": "2020년 논문",
-          "it": "articolo scientifico",
-          "fa": "scholarly article published in Ethnobiology Letters, vol. 11, no. 1 (2020) (DOI: 10.14237/EBL.11.1.2020.1688)",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scholarly article published in Ethnobiology Letters, vol. 11, no. 1 (2020) (DOI: 10.14237/EBL.11.1.2020.1688)"
-        },
-        "exact": false
-      },
-      "Q124612543": {
-        "labels": {
-          "en": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "pt": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "es": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "fr": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "de": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "ru": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "ar": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "zh": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "ja": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "ko": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "it": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "fa": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "tr": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "nl": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "pl": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
-          "hi": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil"
-        },
-        "descriptions": {
-          "en": "journal article from 'Medical Anthropology' published in 2021",
-          "pt": "journal article from 'Medical Anthropology' published in 2021",
-          "es": "journal article from 'Medical Anthropology' published in 2021",
-          "fr": "journal article from 'Medical Anthropology' published in 2021",
-          "de": "journal article from 'Medical Anthropology' published in 2021",
-          "ru": "journal article from 'Medical Anthropology' published in 2021",
-          "ar": "journal article from 'Medical Anthropology' published in 2021",
-          "zh": "journal article from 'Medical Anthropology' published in 2021",
-          "ja": "journal article from 'Medical Anthropology' published in 2021",
-          "ko": "journal article from 'Medical Anthropology' published in 2021",
-          "it": "journal article from 'Medical Anthropology' published in 2021",
-          "fa": "journal article from 'Medical Anthropology' published in 2021",
-          "tr": "journal article from 'Medical Anthropology' published in 2021",
-          "nl": "journal article from 'Medical Anthropology' published in 2021",
-          "pl": "journal article from 'Medical Anthropology' published in 2021",
-          "hi": "journal article from 'Medical Anthropology' published in 2021"
-        },
-        "exact": false
-      },
-      "Q137459916": {
-        "labels": {
-          "en": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "pt": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "es": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "fr": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "de": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "ru": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "ar": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "zh": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "ja": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "ko": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "it": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "fa": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "tr": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "nl": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "pl": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
-          "hi": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables"
-        },
-        "descriptions": {
-          "en": "scholarly article published in Anthropology of Consciousness (2022)",
-          "pt": "artigo científico",
-          "es": "artículo científico publicado en 2022",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة بحثية نشرت في سبتمبر 2022",
-          "zh": "2022年学术文章",
-          "ja": "2022年の論文",
-          "ko": "2022년 논문",
-          "it": "articolo scientifico",
-          "fa": "scholarly article published in Anthropology of Consciousness (2022)",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scholarly article published in Anthropology of Consciousness (2022)"
-        },
-        "exact": false
-      },
-      "Q3357881": {
-        "labels": {
-          "en": "Oti",
-          "de": "Oti",
-          "it": "Oti",
-          "nl": "Oti",
-          "pt": "Oti",
-          "fr": "Oti"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10721852": {
-        "labels": {
-          "en": "Xavante",
-          "de": "Xavante",
-          "it": "Xavante",
-          "nl": "Xavante",
-          "pt": "Xavante",
-          "fr": "Xavante"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18011062": {
-        "labels": {
-          "en": "EMB 326 Xavante",
-          "de": "EMB 326 Xavante",
-          "it": "EMB 326 Xavante",
-          "nl": "EMB 326 Xavante",
-          "pt": "EMB 326 Xavante",
-          "fr": "EMB 326 Xavante"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q8043174": {
-        "labels": {
-          "en": "Xavante River",
-          "de": "Xavante River",
-          "fr": "Xavante River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q8043173": {
-        "labels": {
-          "en": "Xavante River",
-          "de": "Xavante River",
-          "it": "Xavante River",
-          "pt": "Xavante River",
-          "fr": "Xavante River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q142094929": {
-        "labels": {
-          "en": "Xavantes Aruanã Thermal Power Plant",
-          "pt": "Xavantes Aruanã Thermal Power Plant",
-          "es": "Xavantes Aruanã Thermal Power Plant",
-          "fr": "Xavantes Aruanã Thermal Power Plant",
-          "de": "Xavantes Aruanã Thermal Power Plant"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q130638225": {
-        "labels": {
-          "en": "Chavanté",
-          "fr": "Chavanté",
-          "it": "Chavanté"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1795758": {
-        "labels": {
-          "en": "Chavantes",
-          "pt": "Chavantes",
-          "es": "Chavantes",
-          "fr": "Chavantes",
-          "it": "Chavantes",
-          "nl": "Chavantes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q6105887": {
-        "labels": {
-          "en": "Chavantes Hydroelectric Power Plant",
-          "fr": "Chavantes Hydroelectric Power Plant",
-          "it": "Chavantes Hydroelectric Power Plant"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q22064365": {
-        "labels": {
-          "en": "Chavantes",
-          "fr": "Chavantes",
-          "it": "Chavantes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q135374206": {
-        "labels": {
-          "en": "Chavante Jamoia Marsh"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q115607428": {
-        "labels": {
-          "en": "Akueni L Davelaar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q395": {
-        "labels": {
-          "en": "mathematics"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q74333": {
-        "labels": {
-          "en": "Ekoi people",
-          "it": "Ekoi people"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q105907395": {
-        "labels": {
-          "en": "Akwele Suma Glory",
-          "it": "Akwele Suma Glory"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q72213745": {
-        "labels": {
-          "en": "Akwesi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q104065794": {
-        "labels": {
-          "en": "Akwe Nyabera"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q424379": {
-        "labels": {
-          "en": "Akwesasne",
-          "it": "Akwesasne"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q22377327": {
-        "labels": {
-          "en": "Akwesasne 15"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2737164": {
-        "labels": {
-          "en": "Awen"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q137374192": {
-        "labels": {
-          "en": "awen"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q135064760": {
-        "labels": {
-          "en": "Awen"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q131144468": {
-        "labels": {
-          "en": "Awen"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q67376934": {
-        "labels": {
-          "en": "Awen"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q15917907": {
-        "labels": {
-          "en": "Zheng Xiao"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q15711516": {
-        "labels": {
-          "en": "Awena"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q15324": {
-        "labels": {
-          "en": "body of water",
-          "it": "body of water",
-          "nl": "body of water"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q60848701": {
-        "labels": {
-          "en": "Akwen",
-          "it": "Akwen",
-          "nl": "Akwen"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q111530194": {
-        "labels": {
-          "en": "AKWEN",
-          "it": "AKWEN",
-          "nl": "AKWEN"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q131487364": {
-        "labels": {
-          "en": "Akwen Njue",
-          "it": "Akwen Njue",
-          "nl": "Akwen Njue"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q176203": {
-        "labels": {
-          "en": "Xerente people"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q9143817": {
-        "labels": {
-          "en": "Akwen Eldorado",
-          "it": "Akwen Eldorado"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10394278": {
-        "labels": {
-          "pt": "Xavantes",
-          "es": "Xavantes",
-          "fr": "Xavantes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q27789912": {
-        "labels": {
-          "it": "Xavante",
-          "nl": "Xavante",
-          "pt": "Xavante"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q108531208": {
-        "labels": {
-          "nl": "Xavante Ritual Hunting: Anthropogenic Fire, Reciprocity, and Collective Landscape Management in the Brazilian Cerrado"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q424384": {
-        "labels": {
-          "it": "Akwesasne Warriors"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q474": {
-        "labels": {
-          "it": "aqueduct"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q56305785": {
-        "labels": {
-          "it": "Akwenko",
-          "nl": "Akwenko"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q423662": {
-        "labels": {
-          "it": "Akua"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q30126735": {
-        "labels": {
-          "it": "Akua"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q61562742": {
-        "labels": {
-          "it": "akuA"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q86518021": {
-        "labels": {
-          "it": "Naomi Amofah-Serwaa"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q11282812": {
-        "labels": {
-          "it": "Akua"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q123518596": {
-        "labels": {
-          "it": "Arqua"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q137783534": {
-        "labels": {
-          "it": "Akua"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q583648": {
-        "labels": {
-          "it": "Aquem"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q623242": {
-        "labels": {
-          "it": "Aquemini"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q118385042": {
-        "labels": {
-          "it": "Aquemarropa"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q389688": {
-        "labels": {
-          "it": "Achaemenid Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q13527812": {
-        "labels": {
-          "it": "Achaemenid dynasty"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q312032": {
-        "labels": {
-          "it": "Achaemenes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q142327093": {
-        "labels": {
-          "it": "Aquemini"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q20914860": {
-        "labels": {
-          "nl": "Akwena Ridge"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18010843": {
-        "labels": {
-          "pt": "Akuwẽ"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q108622478": {
-        "labels": {
-          "fr": "Chavantes",
-          "it": "Chavantes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18994933": {
-        "labels": {
-          "ru": "Шаванте"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q978982": {
-        "labels": {
-          "it": {
-            "language": "it",
-            "value": "Xavante"
-          },
-          "de": {
-            "language": "de",
-            "value": "Xavante"
-          },
-          "en": {
-            "language": "en",
-            "value": "Xavante"
-          },
-          "es": {
-            "language": "es",
-            "value": "Xavantes"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Xavántes"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Xavánte"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "Šavante"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Xavante"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Xavantes"
-          },
-          "qu": {
-            "language": "qu",
-            "value": "Shawanti"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Ŝavantoj"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "シャバンテ族"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Xavante"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "沙凡特人"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Xavantes"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "xavante"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Xavante"
-          },
-          "kk": {
-            "language": "kk",
-            "value": "Шаванте"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Xavanteler"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Xavante people"
-            },
-            {
-              "language": "en",
-              "value": "Shavante"
-            },
-            {
-              "language": "en",
-              "value": "Chavante"
-            },
-            {
-              "language": "en",
-              "value": "Akuen"
-            },
-            {
-              "language": "en",
-              "value": "A'uwe"
-            },
-            {
-              "language": "en",
-              "value": "Akwe"
-            },
-            {
-              "language": "en",
-              "value": "Awen"
-            },
-            {
-              "language": "en",
-              "value": "Akwen"
-            }
-          ],
-          "ca": [
-            {
-              "language": "ca",
-              "value": "akwe"
-            }
-          ],
-          "pt-br": [
-            {
-              "language": "pt-br",
-              "value": "Akwe"
-            },
-            {
-              "language": "pt-br",
-              "value": "A´uwe"
-            }
-          ],
-          "ja": [
-            {
-              "language": "ja",
-              "value": "シャヴァンテ族"
-            }
-          ]
-        },
+      "Q124612543": {
+        "aliases": {},
         "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "c08788659a6a05433ae671d9b6ffc09c47ba8684",
-                "datavalue": {
-                  "value": "Luta indigena.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q978982$359e40ab-4354-c8bc-0d08-30acf07fae58",
-              "rank": "normal"
-            }
-          ],
-          "P1705": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P1705",
-                "hash": "afb03dff89251073c25b46c6104e0fd6beb5bb85",
-                "datavalue": {
-                  "value": {
-                    "text": "Xavante",
-                    "language": "mis"
-                  },
-                  "type": "monolingualtext"
-                },
-                "datatype": "monolingualtext"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P407": [
-                  {
-                    "snaktype": "value",
-                    "property": "P407",
-                    "hash": "ad837805777e5a3f0af184ce588c8f800645f419",
-                    "datavalue": {
-                      "value": {
-                        "entity-type": "item",
-                        "numeric-id": 1483594,
-                        "id": "Q1483594"
-                      },
-                      "type": "wikibase-entityid"
-                    },
-                    "datatype": "wikibase-item"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P407"
-              ],
-              "id": "Q978982$28A64824-F11C-478F-B1A0-DF2F4052D655",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "5ba459005ad9174c72e84da66f79181044eb3e03",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "85fda3d0b2f37160323dd0e0c6ab8551c0781425",
-                        "datavalue": {
-                          "value": "https://pib.socioambiental.org/pt/Quadro_Geral_dos_Povos",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "55dc85701a466fb941a0592ab70405b675fccada",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2023-01-23T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 155,
-                    "id": "Q155"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q978982$bcd78f51-4c0b-2eba-e4b7-dac066687d86",
-              "rank": "normal"
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "a09d2228a58b9d4f0ff94eadf7c959b6f8c15e0e",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 42824,
-                    "id": "Q42824"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q978982$23f93283-47f4-c708-7996-3d9e87dae6bc",
-              "rank": "normal"
-            }
-          ],
           "P31": [
             {
               "mainsnak": {
                 "snaktype": "value",
                 "property": "P31",
-                "hash": "2e5c00d017851096eb4b049c89cdc83871a03ec3",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 103817,
-                    "id": "Q103817"
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q978982$D26C0A80-BD3E-469B-8844-0F8A2DC74B10",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                },
-                {
-                  "hash": "5ba459005ad9174c72e84da66f79181044eb3e03",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "85fda3d0b2f37160323dd0e0c6ab8551c0781425",
-                        "datavalue": {
-                          "value": "https://pib.socioambiental.org/pt/Quadro_Geral_dos_Povos",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "55dc85701a466fb941a0592ab70405b675fccada",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2023-01-23T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854",
-                    "P813"
-                  ]
-                }
-              ]
+              "id": "Q124612543$E30E9579-CA18-47DA-B0DB-924275A39016",
+              "rank": "normal"
             }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil"
+          }
+        }
+      },
+      "Q137459916": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q137459916$4171A811-FD32-4429-8884-95FAFEB391AB",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables"
+          }
+        }
+      },
+      "Q141343651": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q141343651$A57A5277-62DA-4EF1-A208-67A2A52C62CD",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado"
+          }
         }
       },
       "Q3607408": {
-        "labels": {
-          "it": {
-            "language": "it",
-            "value": "Akwe"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Akwẽ"
-          },
-          "en": {
-            "language": "en",
-            "value": "Akwen"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Akwẽ"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Akwen"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "akwe"
-          }
-        },
         "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Akwén"
+            }
+          ],
+          "hr": [
+            {
+              "language": "hr",
+              "value": "Akwe"
+            }
+          ],
           "it": [
             {
               "language": "it",
@@ -1100,18 +131,6 @@
             {
               "language": "it",
               "value": "Aqüém"
-            }
-          ],
-          "hr": [
-            {
-              "language": "hr",
-              "value": "Akwe"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Akwén"
             }
           ]
         },
@@ -1137,100 +156,80 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q36962": {
+        },
         "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "língua xavante"
-          },
-          "de": {
-            "language": "de",
-            "value": "Xavante"
-          },
-          "pms": {
-            "language": "pms",
-            "value": "Lenga xavánte"
-          },
-          "qu": {
-            "language": "qu",
-            "value": "Shawanti simi"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "xavánte"
-          },
           "en": {
             "language": "en",
-            "value": "Xavante"
-          },
-          "es": {
-            "language": "es",
-            "value": "Idioma xavante"
+            "value": "Akwen"
           },
           "hr": {
             "language": "hr",
-            "value": "Xavánte jezik"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Шаванте"
+            "value": "Akwẽ"
           },
           "it": {
             "language": "it",
-            "value": "xavánte"
+            "value": "Akwe"
           },
           "nl": {
             "language": "nl",
-            "value": "Xavante"
+            "value": "Akwen"
           },
-          "ja": {
-            "language": "ja",
-            "value": "シャバンテ語"
-          },
-          "et": {
-            "language": "et",
-            "value": "šavante keel"
-          },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "夏凡特語"
-          },
-          "zh-hans": {
-            "language": "zh-hans",
-            "value": "夏凡特语"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Xavante"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "夏凡特语"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Llengua xavante"
+          "sh": {
+            "language": "sh",
+            "value": "Akwẽ"
           },
           "vec": {
             "language": "vec",
-            "value": "xavánte"
-          },
-          "ha": {
-            "language": "ha",
-            "value": "Harshen Xavante"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Xavante dili"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "língua xavante"
+            "value": "akwe"
           }
-        },
+        }
+      },
+      "Q36962": {
         "aliases": {
+          "ca": [
+            {
+              "language": "ca",
+              "value": "a'uwê, a'uwen, akwén"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Xavánte language"
+            },
+            {
+              "language": "en",
+              "value": "Xavante language"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Xavante"
+            },
+            {
+              "language": "fr",
+              "value": "Chavante"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "lingua xavánte"
+            },
+            {
+              "language": "it",
+              "value": "xavante"
+            },
+            {
+              "language": "it",
+              "value": "lingua xavante"
+            },
+            {
+              "language": "it",
+              "value": "chavante"
+            }
+          ],
           "pt": [
             {
               "language": "pt",
@@ -1273,50 +272,6 @@
             {
               "language": "qu",
               "value": "Xavante simi"
-            }
-          ],
-          "fr": [
-            {
-              "language": "fr",
-              "value": "Xavante"
-            },
-            {
-              "language": "fr",
-              "value": "Chavante"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Xavánte language"
-            },
-            {
-              "language": "en",
-              "value": "Xavante language"
-            }
-          ],
-          "it": [
-            {
-              "language": "it",
-              "value": "lingua xavánte"
-            },
-            {
-              "language": "it",
-              "value": "xavante"
-            },
-            {
-              "language": "it",
-              "value": "lingua xavante"
-            },
-            {
-              "language": "it",
-              "value": "chavante"
-            }
-          ],
-          "ca": [
-            {
-              "language": "ca",
-              "value": "a'uwê, a'uwen, akwén"
             }
           ]
         },
@@ -1443,102 +398,465 @@
               ]
             }
           ]
-        }
-      },
-      "Q141343651": {
+        },
         "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "Llengua xavante"
+          },
+          "de": {
+            "language": "de",
+            "value": "Xavante"
+          },
           "en": {
             "language": "en",
-            "value": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado"
+            "value": "Xavante"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma xavante"
+          },
+          "et": {
+            "language": "et",
+            "value": "šavante keel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "xavánte"
+          },
+          "ha": {
+            "language": "ha",
+            "value": "Harshen Xavante"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Xavánte jezik"
+          },
+          "it": {
+            "language": "it",
+            "value": "xavánte"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "シャバンテ語"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Xavante"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga xavánte"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "língua xavante"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "língua xavante"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Shawanti simi"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Шаванте"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Xavante"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Xavante dili"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "xavánte"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "夏凡特语"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "夏凡特语"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "夏凡特語"
           }
+        }
+      },
+      "Q978982": {
+        "aliases": {
+          "ca": [
+            {
+              "language": "ca",
+              "value": "akwe"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Xavante people"
+            },
+            {
+              "language": "en",
+              "value": "Shavante"
+            },
+            {
+              "language": "en",
+              "value": "Chavante"
+            },
+            {
+              "language": "en",
+              "value": "Akuen"
+            },
+            {
+              "language": "en",
+              "value": "A'uwe"
+            },
+            {
+              "language": "en",
+              "value": "Akwe"
+            },
+            {
+              "language": "en",
+              "value": "Awen"
+            },
+            {
+              "language": "en",
+              "value": "Akwen"
+            }
+          ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "シャヴァンテ族"
+            }
+          ],
+          "pt-br": [
+            {
+              "language": "pt-br",
+              "value": "Akwe"
+            },
+            {
+              "language": "pt-br",
+              "value": "A´uwe"
+            }
+          ]
         },
-        "aliases": {},
         "claims": {
-          "P31": [
+          "P131": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "property": "P131",
+                "hash": "a09d2228a58b9d4f0ff94eadf7c959b6f8c15e0e",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
+                    "numeric-id": 42824,
+                    "id": "Q42824"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q141343651$A57A5277-62DA-4EF1-A208-67A2A52C62CD",
+              "id": "Q978982$23f93283-47f4-c708-7996-3d9e87dae6bc",
               "rank": "normal"
             }
-          ]
-        }
-      },
-      "Q124612543": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
+          ],
+          "P17": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "property": "P17",
+                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
+                    "numeric-id": 155,
+                    "id": "Q155"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q124612543$E30E9579-CA18-47DA-B0DB-924275A39016",
+              "id": "Q978982$bcd78f51-4c0b-2eba-e4b7-dac066687d86",
               "rank": "normal"
             }
-          ]
-        }
-      },
-      "Q137459916": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables"
-          }
-        },
-        "aliases": {},
-        "claims": {
+          ],
+          "P1705": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P1705",
+                "hash": "afb03dff89251073c25b46c6104e0fd6beb5bb85",
+                "datavalue": {
+                  "value": {
+                    "text": "Xavante",
+                    "language": "mis"
+                  },
+                  "type": "monolingualtext"
+                },
+                "datatype": "monolingualtext"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P407": [
+                  {
+                    "snaktype": "value",
+                    "property": "P407",
+                    "hash": "ad837805777e5a3f0af184ce588c8f800645f419",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 1483594,
+                        "id": "Q1483594"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P407"
+              ],
+              "id": "Q978982$28A64824-F11C-478F-B1A0-DF2F4052D655",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ba459005ad9174c72e84da66f79181044eb3e03",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "85fda3d0b2f37160323dd0e0c6ab8551c0781425",
+                        "datavalue": {
+                          "value": "https://pib.socioambiental.org/pt/Quadro_Geral_dos_Povos",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "55dc85701a466fb941a0592ab70405b675fccada",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-01-23T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "c08788659a6a05433ae671d9b6ffc09c47ba8684",
+                "datavalue": {
+                  "value": "Luta indigena.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q978982$359e40ab-4354-c8bc-0d08-30acf07fae58",
+              "rank": "normal"
+            }
+          ],
           "P31": [
             {
               "mainsnak": {
                 "snaktype": "value",
                 "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "hash": "2e5c00d017851096eb4b049c89cdc83871a03ec3",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
+                    "numeric-id": 103817,
+                    "id": "Q103817"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q137459916$4171A811-FD32-4429-8884-95FAFEB391AB",
-              "rank": "normal"
+              "id": "Q978982$D26C0A80-BD3E-469B-8844-0F8A2DC74B10",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                },
+                {
+                  "hash": "5ba459005ad9174c72e84da66f79181044eb3e03",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "85fda3d0b2f37160323dd0e0c6ab8551c0781425",
+                        "datavalue": {
+                          "value": "https://pib.socioambiental.org/pt/Quadro_Geral_dos_Povos",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "55dc85701a466fb941a0592ab70405b675fccada",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-01-23T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P813"
+                  ]
+                }
+              ]
             }
           ]
+        },
+        "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "Xavantes"
+          },
+          "de": {
+            "language": "de",
+            "value": "Xavante"
+          },
+          "en": {
+            "language": "en",
+            "value": "Xavante"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Ŝavantoj"
+          },
+          "es": {
+            "language": "es",
+            "value": "Xavantes"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Xavántes"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Xavánte"
+          },
+          "it": {
+            "language": "it",
+            "value": "Xavante"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "シャバンテ族"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Шаванте"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Šavante"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Xavante"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Xavantes"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Xavante"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Shawanti"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Xavante"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Xavanteler"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "xavante"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "沙凡特人"
+          }
         }
       }
     },
@@ -5244,29 +4562,72 @@
         "query": "沙凡特人 standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "A'uwe flag",
+      "A'uwe banner",
+      "A'uwe coat of arms",
+      "A'uwe standard",
+      "Xavante flag",
+      "Xavante banner",
+      "Xavante coat of arms",
+      "Xavante standard",
+      "Xavante people flag",
+      "Xavante people banner",
+      "Xavante people coat of arms",
+      "Xavante people standard",
+      "Shavante flag",
+      "Shavante banner",
+      "Shavante coat of arms",
+      "Shavante standard",
+      "Chavante flag",
+      "Chavante banner",
+      "Chavante coat of arms",
+      "Chavante standard",
+      "Akuen flag",
+      "Akuen banner",
+      "Akuen coat of arms",
+      "Akuen standard",
+      "Akwe flag",
+      "Akwe banner",
+      "Akwe coat of arms",
+      "Akwe standard",
+      "Awen flag",
+      "Awen banner",
+      "Awen coat of arms",
+      "Awen standard",
+      "Akwen flag",
+      "Akwen banner",
+      "Akwen coat of arms",
+      "Akwen standard",
+      "Xavantes flag",
+      "Xavantes banner",
+      "Xavantes coat of arms",
+      "Xavantes standard",
+      "Xavántes flag",
+      "Xavántes banner",
+      "Xavántes coat of arms",
+      "Xavántes standard",
+      "沙凡特人 flag",
+      "沙凡特人 banner",
+      "沙凡特人 coat of arms",
+      "沙凡特人 standard",
+      "シャバンテ族 flag",
+      "シャバンテ族 banner",
+      "シャバンテ族 coat of arms",
+      "シャバンテ族 standard",
+      "シャヴァンテ族 flag",
+      "シャヴァンテ族 banner",
+      "シャヴァンテ族 coat of arms",
+      "シャヴァンテ族 standard",
+      "Xavanteler flag",
+      "Xavanteler banner",
+      "Xavanteler coat of arms",
+      "Xavanteler standard",
+      "Akwén flag",
+      "Akwén banner",
+      "Akwén coat of arms",
+      "Akwén standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Xavante",
@@ -5739,72 +5100,6 @@
       "en|A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
       "en|A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables"
     ],
-    "commons_queries_done": [
-      "A'uwe flag",
-      "A'uwe banner",
-      "A'uwe coat of arms",
-      "A'uwe standard",
-      "Xavante flag",
-      "Xavante banner",
-      "Xavante coat of arms",
-      "Xavante standard",
-      "Xavante people flag",
-      "Xavante people banner",
-      "Xavante people coat of arms",
-      "Xavante people standard",
-      "Shavante flag",
-      "Shavante banner",
-      "Shavante coat of arms",
-      "Shavante standard",
-      "Chavante flag",
-      "Chavante banner",
-      "Chavante coat of arms",
-      "Chavante standard",
-      "Akuen flag",
-      "Akuen banner",
-      "Akuen coat of arms",
-      "Akuen standard",
-      "Akwe flag",
-      "Akwe banner",
-      "Akwe coat of arms",
-      "Akwe standard",
-      "Awen flag",
-      "Awen banner",
-      "Awen coat of arms",
-      "Awen standard",
-      "Akwen flag",
-      "Akwen banner",
-      "Akwen coat of arms",
-      "Akwen standard",
-      "Xavantes flag",
-      "Xavantes banner",
-      "Xavantes coat of arms",
-      "Xavantes standard",
-      "Xavántes flag",
-      "Xavántes banner",
-      "Xavántes coat of arms",
-      "Xavántes standard",
-      "沙凡特人 flag",
-      "沙凡特人 banner",
-      "沙凡特人 coat of arms",
-      "沙凡特人 standard",
-      "シャバンテ族 flag",
-      "シャバンテ族 banner",
-      "シャバンテ族 coat of arms",
-      "シャバンテ族 standard",
-      "シャヴァンテ族 flag",
-      "シャヴァンテ族 banner",
-      "シャヴァンテ族 coat of arms",
-      "シャヴァンテ族 standard",
-      "Xavanteler flag",
-      "Xavanteler banner",
-      "Xavanteler coat of arms",
-      "Xavanteler standard",
-      "Akwén flag",
-      "Akwén banner",
-      "Akwén coat of arms",
-      "Akwén standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -5902,7 +5197,712 @@
         "query": "Akwén",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q10394278": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Xavantes",
+          "fr": "Xavantes",
+          "pt": "Xavantes"
+        }
+      },
+      "Q104065794": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwe Nyabera"
+        }
+      },
+      "Q105907395": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwele Suma Glory",
+          "it": "Akwele Suma Glory"
+        }
+      },
+      "Q10721852": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Xavante",
+          "en": "Xavante",
+          "fr": "Xavante",
+          "it": "Xavante",
+          "nl": "Xavante",
+          "pt": "Xavante"
+        }
+      },
+      "Q108531208": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "nl": "Xavante Ritual Hunting: Anthropogenic Fire, Reciprocity, and Collective Landscape Management in the Brazilian Cerrado"
+        }
+      },
+      "Q108622478": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Chavantes",
+          "it": "Chavantes"
+        }
+      },
+      "Q111530194": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "AKWEN",
+          "it": "AKWEN",
+          "nl": "AKWEN"
+        }
+      },
+      "Q11282812": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Akua"
+        }
+      },
+      "Q115607428": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akueni L Davelaar"
+        }
+      },
+      "Q118385042": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Aquemarropa"
+        }
+      },
+      "Q123518596": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Arqua"
+        }
+      },
+      "Q124612543": {
+        "descriptions": {
+          "ar": "journal article from 'Medical Anthropology' published in 2021",
+          "de": "journal article from 'Medical Anthropology' published in 2021",
+          "en": "journal article from 'Medical Anthropology' published in 2021",
+          "es": "journal article from 'Medical Anthropology' published in 2021",
+          "fa": "journal article from 'Medical Anthropology' published in 2021",
+          "fr": "journal article from 'Medical Anthropology' published in 2021",
+          "hi": "journal article from 'Medical Anthropology' published in 2021",
+          "it": "journal article from 'Medical Anthropology' published in 2021",
+          "ja": "journal article from 'Medical Anthropology' published in 2021",
+          "ko": "journal article from 'Medical Anthropology' published in 2021",
+          "nl": "journal article from 'Medical Anthropology' published in 2021",
+          "pl": "journal article from 'Medical Anthropology' published in 2021",
+          "pt": "journal article from 'Medical Anthropology' published in 2021",
+          "ru": "journal article from 'Medical Anthropology' published in 2021",
+          "tr": "journal article from 'Medical Anthropology' published in 2021",
+          "zh": "journal article from 'Medical Anthropology' published in 2021"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "de": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "en": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "es": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "fa": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "fr": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "hi": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "it": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "ja": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "ko": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "nl": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "pl": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "pt": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "ru": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "tr": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil",
+          "zh": "A’uwẽ (Xavante) Social Constructions of Well-Being in Central Brazil"
+        }
+      },
+      "Q130638225": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Chavanté",
+          "fr": "Chavanté",
+          "it": "Chavanté"
+        }
+      },
+      "Q131144468": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Awen"
+        }
+      },
+      "Q131487364": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwen Njue",
+          "it": "Akwen Njue",
+          "nl": "Akwen Njue"
+        }
+      },
+      "Q135064760": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Awen"
+        }
+      },
+      "Q13527812": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Achaemenid dynasty"
+        }
+      },
+      "Q135374206": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Chavante Jamoia Marsh"
+        }
+      },
+      "Q137374192": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "awen"
+        }
+      },
+      "Q137459916": {
+        "descriptions": {
+          "ar": "مقالة بحثية نشرت في سبتمبر 2022",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scholarly article published in Anthropology of Consciousness (2022)",
+          "es": "artículo científico publicado en 2022",
+          "fa": "scholarly article published in Anthropology of Consciousness (2022)",
+          "fr": "article scientifique",
+          "hi": "scholarly article published in Anthropology of Consciousness (2022)",
+          "it": "articolo scientifico",
+          "ja": "2022年の論文",
+          "ko": "2022년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "2022年学术文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "de": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "en": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "es": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "fa": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "fr": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "hi": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "it": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "ja": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "ko": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "nl": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "pl": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "pt": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "ru": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "tr": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables",
+          "zh": "A’uwẽ (Xavante) Sacred Food Plants: Maize and Wild Root Vegetables"
+        }
+      },
+      "Q137783534": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Akua"
+        }
+      },
+      "Q141343651": {
+        "descriptions": {
+          "ar": "مقالة بحثية نشرت في 4 يونيو 2020",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scholarly article published in Ethnobiology Letters, vol. 11, no. 1 (2020) (DOI: 10.14237/EBL.11.1.2020.1688)",
+          "es": "artículo científico publicado en 2020",
+          "fa": "scholarly article published in Ethnobiology Letters, vol. 11, no. 1 (2020) (DOI: 10.14237/EBL.11.1.2020.1688)",
+          "fr": "article scientifique",
+          "hi": "scholarly article published in Ethnobiology Letters, vol. 11, no. 1 (2020) (DOI: 10.14237/EBL.11.1.2020.1688)",
+          "it": "articolo scientifico",
+          "ja": "2020年の論文",
+          "ko": "2020년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "2020年学术文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "de": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "en": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "es": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "fa": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "fr": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "hi": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "it": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "ja": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "ko": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "nl": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "pl": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "pt": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "ru": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "tr": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado",
+          "zh": "A’uwẽ (Xavante) Hunting Calls: A Vocal Repertoire for Ethnozoological Communication and Coordination in the Brazilian Cerrado"
+        }
+      },
+      "Q142094929": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Xavantes Aruanã Thermal Power Plant",
+          "en": "Xavantes Aruanã Thermal Power Plant",
+          "es": "Xavantes Aruanã Thermal Power Plant",
+          "fr": "Xavantes Aruanã Thermal Power Plant",
+          "pt": "Xavantes Aruanã Thermal Power Plant"
+        }
+      },
+      "Q142327093": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Aquemini"
+        }
+      },
+      "Q15324": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "body of water",
+          "it": "body of water",
+          "nl": "body of water"
+        }
+      },
+      "Q15711516": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Awena"
+        }
+      },
+      "Q15917907": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Zheng Xiao"
+        }
+      },
+      "Q176203": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Xerente people"
+        }
+      },
+      "Q1795758": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Chavantes",
+          "es": "Chavantes",
+          "fr": "Chavantes",
+          "it": "Chavantes",
+          "nl": "Chavantes",
+          "pt": "Chavantes"
+        }
+      },
+      "Q18010843": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Akuwẽ"
+        }
+      },
+      "Q18011062": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "EMB 326 Xavante",
+          "en": "EMB 326 Xavante",
+          "fr": "EMB 326 Xavante",
+          "it": "EMB 326 Xavante",
+          "nl": "EMB 326 Xavante",
+          "pt": "EMB 326 Xavante"
+        }
+      },
+      "Q18994933": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Шаванте"
+        }
+      },
+      "Q20914860": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "nl": "Akwena Ridge"
+        }
+      },
+      "Q22064365": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Chavantes",
+          "fr": "Chavantes",
+          "it": "Chavantes"
+        }
+      },
+      "Q22377327": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwesasne 15"
+        }
+      },
+      "Q2737164": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Awen"
+        }
+      },
+      "Q27789912": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Xavante",
+          "nl": "Xavante",
+          "pt": "Xavante"
+        }
+      },
+      "Q30126735": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Akua"
+        }
+      },
+      "Q312032": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Achaemenes"
+        }
+      },
+      "Q3357881": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Oti",
+          "en": "Oti",
+          "fr": "Oti",
+          "it": "Oti",
+          "nl": "Oti",
+          "pt": "Oti"
+        }
+      },
+      "Q3607408": {
+        "descriptions": {
+          "ar": "Brazilian ethnic group",
+          "de": "Brazilian ethnic group",
+          "en": "Brazilian ethnic group",
+          "es": "Brazilian ethnic group",
+          "fa": "Brazilian ethnic group",
+          "fr": "Brazilian ethnic group",
+          "hi": "Brazilian ethnic group",
+          "it": "gruppo etnico brasiliano",
+          "ja": "Brazilian ethnic group",
+          "ko": "Brazilian ethnic group",
+          "nl": "etnische groep",
+          "pl": "Brazilian ethnic group",
+          "pt": "Brazilian ethnic group",
+          "ru": "Brazilian ethnic group",
+          "tr": "Brazilian ethnic group",
+          "zh": "Brazilian ethnic group"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Akwen",
+          "de": "Akwen",
+          "en": "Akwen",
+          "es": "Akwen",
+          "fa": "Akwen",
+          "fr": "Akwen",
+          "hi": "Akwen",
+          "it": "Akwen",
+          "ja": "Akwen",
+          "ko": "Akwen",
+          "nl": "Akwen",
+          "pl": "Akwen",
+          "pt": "Akwen",
+          "ru": "Akwen",
+          "tr": "Akwen",
+          "zh": "Akwen"
+        }
+      },
+      "Q36962": {
+        "descriptions": {
+          "ar": "language of the Xavante people in Brazil",
+          "de": "Sprache",
+          "en": "language of the Xavante people in Brazil",
+          "es": "lengua hablada en alrededor de 170 municipios en el área este del Mato Grosso, en Brasil",
+          "fa": "language of the Xavante people in Brazil",
+          "fr": "langue",
+          "hi": "language of the Xavante people in Brazil",
+          "it": "lingua parlata dagli Xavante",
+          "ja": "language of the Xavante people in Brazil",
+          "ko": "language of the Xavante people in Brazil",
+          "nl": "taal",
+          "pl": "language of the Xavante people in Brazil",
+          "pt": "language of the Xavante people in Brazil",
+          "ru": "language of the Xavante people in Brazil",
+          "tr": "language of the Xavante people in Brazil",
+          "zh": "language of the Xavante people in Brazil"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Xavante",
+          "de": "Xavante",
+          "en": "Xavante",
+          "es": "Xavante",
+          "fa": "Xavante",
+          "fr": "Xavante",
+          "hi": "Xavante",
+          "it": "Xavante",
+          "ja": "Xavante",
+          "ko": "Xavante",
+          "nl": "Xavante",
+          "pl": "Xavante",
+          "pt": "Xavante",
+          "ru": "Xavante",
+          "tr": "Xavante",
+          "zh": "Xavante"
+        }
+      },
+      "Q389688": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Achaemenid Empire"
+        }
+      },
+      "Q395": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "mathematics"
+        }
+      },
+      "Q423662": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Akua"
+        }
+      },
+      "Q424379": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwesasne",
+          "it": "Akwesasne"
+        }
+      },
+      "Q424384": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Akwesasne Warriors"
+        }
+      },
+      "Q474": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "aqueduct"
+        }
+      },
+      "Q56305785": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Akwenko",
+          "nl": "Akwenko"
+        }
+      },
+      "Q583648": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Aquem"
+        }
+      },
+      "Q60848701": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwen",
+          "it": "Akwen",
+          "nl": "Akwen"
+        }
+      },
+      "Q6105887": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Chavantes Hydroelectric Power Plant",
+          "fr": "Chavantes Hydroelectric Power Plant",
+          "it": "Chavantes Hydroelectric Power Plant"
+        }
+      },
+      "Q61562742": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "akuA"
+        }
+      },
+      "Q623242": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Aquemini"
+        }
+      },
+      "Q67376934": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Awen"
+        }
+      },
+      "Q72213745": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwesi"
+        }
+      },
+      "Q74333": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Ekoi people",
+          "it": "Ekoi people"
+        }
+      },
+      "Q8043173": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Xavante River",
+          "en": "Xavante River",
+          "fr": "Xavante River",
+          "it": "Xavante River",
+          "pt": "Xavante River"
+        }
+      },
+      "Q8043174": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Xavante River",
+          "en": "Xavante River",
+          "fr": "Xavante River"
+        }
+      },
+      "Q86518021": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Naomi Amofah-Serwaa"
+        }
+      },
+      "Q9143817": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Akwen Eldorado",
+          "it": "Akwen Eldorado"
+        }
+      },
+      "Q978982": {
+        "descriptions": {
+          "ar": "indiginous people in Mato Grosso, Brazil",
+          "de": "Indigenes Volk in Brasilien",
+          "en": "indiginous people in Mato Grosso, Brazil",
+          "es": "etnia amerindia que habita en Mato Grosso, una región de Brasil",
+          "fa": "indiginous people in Mato Grosso, Brazil",
+          "fr": "indiginous people in Mato Grosso, Brazil",
+          "hi": "indiginous people in Mato Grosso, Brazil",
+          "it": "indiginous people in Mato Grosso, Brazil",
+          "ja": "indiginous people in Mato Grosso, Brazil",
+          "ko": "indiginous people in Mato Grosso, Brazil",
+          "nl": "etnische groep",
+          "pl": "indiginous people in Mato Grosso, Brazil",
+          "pt": "Povo indígena do brasil",
+          "ru": "indiginous people in Mato Grosso, Brazil",
+          "tr": "indiginous people in Mato Grosso, Brazil",
+          "zh": "indiginous people in Mato Grosso, Brazil"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Xavante",
+          "de": "Xavante",
+          "en": "Xavante",
+          "es": "Xavante",
+          "fa": "Xavante",
+          "fr": "Xavante",
+          "hi": "Xavante",
+          "it": "Xavante",
+          "ja": "Xavante",
+          "ko": "Xavante",
+          "nl": "Xavante",
+          "pl": "Xavante",
+          "pt": "Xavante",
+          "ru": "Xavante",
+          "tr": "Xavante",
+          "zh": "Xavante"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

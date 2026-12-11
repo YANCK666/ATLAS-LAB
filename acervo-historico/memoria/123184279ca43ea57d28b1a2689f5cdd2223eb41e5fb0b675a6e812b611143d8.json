@@ -1,197 +1,43 @@
 {
   "discovery": {
-    "hits": {
-      "Q3339380": {
-        "labels": {
-          "en": "Nhanda",
-          "pt": "Nhanda",
-          "es": "Nhanda",
-          "fr": "Nhanda",
-          "de": "Nhanda",
-          "ru": "Nhanda",
-          "ar": "Nhanda",
-          "zh": "Nhanda",
-          "ja": "Nhanda",
-          "ko": "Nhanda",
-          "it": "Nhanda",
-          "fa": "Nhanda",
-          "tr": "Nhanda",
-          "nl": "Nhanda",
-          "pl": "Nhanda",
-          "hi": "Nhanda"
-        },
-        "descriptions": {
-          "en": "language of Western Australia",
-          "pt": "language of Western Australia",
-          "es": "lengua",
-          "fr": "langue pama-nyungan",
-          "de": "Sprache",
-          "ru": "language of Western Australia",
-          "ar": "language of Western Australia",
-          "zh": "language of Western Australia",
-          "ja": "language of Western Australia",
-          "ko": "language of Western Australia",
-          "it": "lingua",
-          "fa": "language of Western Australia",
-          "tr": "Avustralya'da konuşulan Pama-Nyunga dili",
-          "nl": "taal",
-          "pl": "language of Western Australia",
-          "hi": "language of Western Australia"
-        },
-        "exact": true
-      },
-      "Q29392917": {
-        "labels": {
-          "en": "Nhanta and Its Position within Pama-Nyungan",
-          "pt": "Nhanta and Its Position within Pama-Nyungan",
-          "es": "Nhanta and Its Position within Pama-Nyungan",
-          "fr": "Nhanta and Its Position within Pama-Nyungan",
-          "de": "Nhanta and Its Position within Pama-Nyungan",
-          "ru": "Nhanta and Its Position within Pama-Nyungan",
-          "ar": "Nhanta and Its Position within Pama-Nyungan",
-          "zh": "Nhanta and Its Position within Pama-Nyungan",
-          "ja": "Nhanta and Its Position within Pama-Nyungan",
-          "ko": "Nhanta and Its Position within Pama-Nyungan",
-          "it": "Nhanta and Its Position within Pama-Nyungan",
-          "fa": "Nhanta and Its Position within Pama-Nyungan",
-          "tr": "Nhanta and Its Position within Pama-Nyungan",
-          "nl": "Nhanta and Its Position within Pama-Nyungan",
-          "pl": "Nhanta and Its Position within Pama-Nyungan",
-          "hi": "Nhanta and Its Position within Pama-Nyungan"
-        },
-        "descriptions": {
-          "en": "scientific article (publication date: December 1999)",
-          "pt": "artigo científico",
-          "es": "artículo científico publicado en 1999",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة علمية (نشرت في ديسمبر 1999)",
-          "zh": "1999年论文",
-          "ja": "1999年の論文",
-          "ko": "1999년 논문",
-          "it": "articolo scientifico",
-          "fa": "scientific article (publication date: December 1999)",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scientific article (publication date: December 1999)"
-        },
-        "exact": false
-      },
-      "Q65443934": {
-        "labels": {
-          "en": "Nhandara",
-          "fr": "Nhandara",
-          "tr": "Nhandara"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25697906": {
-        "labels": {
-          "en": "Nhandare",
-          "fr": "Nhandare",
-          "tr": "Nhandare"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q29436170": {
-        "labels": {
-          "en": "Nhandare",
-          "fr": "Nhandare",
-          "tr": "Nhandare"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19491": {
-        "labels": {
-          "tr": "Nha Trang"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q641900": {
-        "labels": {
-          "tr": "National Hockey Association"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q962519": {
-        "labels": {
-          "tr": "8895 Nha"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q6973351": {
-        "labels": {
-          "tr": "National Highway Authority"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q17077742": {
-        "labels": {
-          "tr": "Natural Heritage Area"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q83186459": {
-        "labels": {
-          "tr": "National Health Authority"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q96395261": {
-        "labels": {
-          "tr": "Neuchâtel Hockey Academy"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q3339380": {
+      "Q29392917": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q29392917$AE7DC00E-4D88-40DC-B16D-9EC07F6D7707",
+              "rank": "normal"
+            }
+          ]
+        },
         "labels": {
-          "fr": {
-            "language": "fr",
-            "value": "nhanta"
+          "ast": {
+            "language": "ast",
+            "value": "Nhanta and Its Position within Pama-Nyungan"
           },
           "en": {
             "language": "en",
-            "value": "Nhanda"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Nhanda"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Nhanda"
-          },
-          "sw": {
-            "language": "sw",
-            "value": "Kinhanda"
-          },
-          "et": {
-            "language": "et",
-            "value": "nhanda keel"
-          },
-          "es": {
-            "language": "es",
-            "value": "idioma nhanda"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Nhanda"
+            "value": "Nhanta and Its Position within Pama-Nyungan"
           }
-        },
+        }
+      },
+      "Q3339380": {
         "aliases": {
           "en": [
             {
@@ -335,42 +181,40 @@
               ]
             }
           ]
-        }
-      },
-      "Q29392917": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Nhanta and Its Position within Pama-Nyungan"
+            "value": "Nhanda"
           },
-          "ast": {
-            "language": "ast",
-            "value": "Nhanta and Its Position within Pama-Nyungan"
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Nhanda"
+          },
+          "es": {
+            "language": "es",
+            "value": "idioma nhanda"
+          },
+          "et": {
+            "language": "et",
+            "value": "nhanda keel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "nhanta"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Nhanda"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kinhanda"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Nhanda"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q29392917$AE7DC00E-4D88-40DC-B16D-9EC07F6D7707",
-              "rank": "normal"
-            }
-          ]
         }
       }
     },
@@ -1596,29 +1440,36 @@
         "query": "nha standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Nhanta flag",
+      "Nhanta banner",
+      "Nhanta coat of arms",
+      "Nhanta standard",
+      "Nhanda flag",
+      "Nhanda banner",
+      "Nhanda coat of arms",
+      "Nhanda standard",
+      "Nhanda language flag",
+      "Nhanda language banner",
+      "Nhanda language coat of arms",
+      "Nhanda language standard",
+      "idioma nhanda flag",
+      "idioma nhanda banner",
+      "idioma nhanda coat of arms",
+      "idioma nhanda standard",
+      "nhanta flag",
+      "nhanta banner",
+      "nhanta coat of arms",
+      "nhanta standard",
+      "nhanda flag",
+      "nhanda banner",
+      "nhanda coat of arms",
+      "nhanda standard",
+      "nha flag",
+      "nha banner",
+      "nha coat of arms",
+      "nha standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Nhanda",
@@ -1687,36 +1538,6 @@
       "tr|nha",
       "en|Nhanta and Its Position within Pama-Nyungan"
     ],
-    "commons_queries_done": [
-      "Nhanta flag",
-      "Nhanta banner",
-      "Nhanta coat of arms",
-      "Nhanta standard",
-      "Nhanda flag",
-      "Nhanda banner",
-      "Nhanda coat of arms",
-      "Nhanda standard",
-      "Nhanda language flag",
-      "Nhanda language banner",
-      "Nhanda language coat of arms",
-      "Nhanda language standard",
-      "idioma nhanda flag",
-      "idioma nhanda banner",
-      "idioma nhanda coat of arms",
-      "idioma nhanda standard",
-      "nhanta flag",
-      "nhanta banner",
-      "nhanta coat of arms",
-      "nhanta standard",
-      "nhanda flag",
-      "nhanda banner",
-      "nhanda coat of arms",
-      "nhanda standard",
-      "nha flag",
-      "nha banner",
-      "nha coat of arms",
-      "nha standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -1760,7 +1581,186 @@
         "query": "nha",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q17077742": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Natural Heritage Area"
+        }
+      },
+      "Q19491": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Nha Trang"
+        }
+      },
+      "Q25697906": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Nhandare",
+          "fr": "Nhandare",
+          "tr": "Nhandare"
+        }
+      },
+      "Q29392917": {
+        "descriptions": {
+          "ar": "مقالة علمية (نشرت في ديسمبر 1999)",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scientific article (publication date: December 1999)",
+          "es": "artículo científico publicado en 1999",
+          "fa": "scientific article (publication date: December 1999)",
+          "fr": "article scientifique",
+          "hi": "scientific article (publication date: December 1999)",
+          "it": "articolo scientifico",
+          "ja": "1999年の論文",
+          "ko": "1999년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "1999年论文"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Nhanta and Its Position within Pama-Nyungan",
+          "de": "Nhanta and Its Position within Pama-Nyungan",
+          "en": "Nhanta and Its Position within Pama-Nyungan",
+          "es": "Nhanta and Its Position within Pama-Nyungan",
+          "fa": "Nhanta and Its Position within Pama-Nyungan",
+          "fr": "Nhanta and Its Position within Pama-Nyungan",
+          "hi": "Nhanta and Its Position within Pama-Nyungan",
+          "it": "Nhanta and Its Position within Pama-Nyungan",
+          "ja": "Nhanta and Its Position within Pama-Nyungan",
+          "ko": "Nhanta and Its Position within Pama-Nyungan",
+          "nl": "Nhanta and Its Position within Pama-Nyungan",
+          "pl": "Nhanta and Its Position within Pama-Nyungan",
+          "pt": "Nhanta and Its Position within Pama-Nyungan",
+          "ru": "Nhanta and Its Position within Pama-Nyungan",
+          "tr": "Nhanta and Its Position within Pama-Nyungan",
+          "zh": "Nhanta and Its Position within Pama-Nyungan"
+        }
+      },
+      "Q29436170": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Nhandare",
+          "fr": "Nhandare",
+          "tr": "Nhandare"
+        }
+      },
+      "Q3339380": {
+        "descriptions": {
+          "ar": "language of Western Australia",
+          "de": "Sprache",
+          "en": "language of Western Australia",
+          "es": "lengua",
+          "fa": "language of Western Australia",
+          "fr": "langue pama-nyungan",
+          "hi": "language of Western Australia",
+          "it": "lingua",
+          "ja": "language of Western Australia",
+          "ko": "language of Western Australia",
+          "nl": "taal",
+          "pl": "language of Western Australia",
+          "pt": "language of Western Australia",
+          "ru": "language of Western Australia",
+          "tr": "Avustralya'da konuşulan Pama-Nyunga dili",
+          "zh": "language of Western Australia"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Nhanda",
+          "de": "Nhanda",
+          "en": "Nhanda",
+          "es": "Nhanda",
+          "fa": "Nhanda",
+          "fr": "Nhanda",
+          "hi": "Nhanda",
+          "it": "Nhanda",
+          "ja": "Nhanda",
+          "ko": "Nhanda",
+          "nl": "Nhanda",
+          "pl": "Nhanda",
+          "pt": "Nhanda",
+          "ru": "Nhanda",
+          "tr": "Nhanda",
+          "zh": "Nhanda"
+        }
+      },
+      "Q641900": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "National Hockey Association"
+        }
+      },
+      "Q65443934": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Nhandara",
+          "fr": "Nhandara",
+          "tr": "Nhandara"
+        }
+      },
+      "Q6973351": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "National Highway Authority"
+        }
+      },
+      "Q83186459": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "National Health Authority"
+        }
+      },
+      "Q962519": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "8895 Nha"
+        }
+      },
+      "Q96395261": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Neuchâtel Hockey Academy"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

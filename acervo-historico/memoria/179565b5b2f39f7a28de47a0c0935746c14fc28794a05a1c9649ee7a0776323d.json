@@ -1,586 +1,120 @@
 {
   "discovery": {
-    "hits": {
-      "Q273874": {
-        "labels": {
-          "en": "Buyid dynasty",
-          "pt": "Buyid dynasty",
-          "es": "Buyid dynasty",
-          "fr": "Buyid dynasty",
-          "de": "Buyid dynasty",
-          "ru": "Buyid dynasty",
-          "ar": "Buyid dynasty",
-          "zh": "Buyid dynasty",
-          "ja": "Buyid dynasty",
-          "ko": "Buyid dynasty",
-          "it": "Buyid dynasty",
-          "fa": "Buyid dynasty",
-          "tr": "Büveyhiler",
-          "nl": "Boejiden",
-          "pl": "Bujidzi",
-          "hi": "बुयिद राजवंश"
-        },
-        "descriptions": {
-          "en": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "pt": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "es": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "fr": "dynastie et État historique",
-          "de": "persisch-irakische Herrscherdynastie",
-          "ru": "иранская династия, правившая в Ираке и Иране в X—XI веках",
-          "ar": "سلالة من الديلم هيمنت على الخلافة العبَّاسيَّة ودام حكمهم ما بين سنتيّ 934 و 1062م",
-          "zh": "945年至1055年間，統治伊朗西部及伊拉克的一個王朝",
-          "ja": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "ko": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "it": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "fa": "دودمانی دیلمی حاکم بر ایران مرکزی و غربی (۹۳۴–۱۰۶۹)",
-          "tr": "İran'da eski bir hanedan",
-          "nl": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "pl": "Iranian dynasty ruling of central and western Iran (934–1062)",
-          "hi": "Iranian dynasty ruling of central and western Iran (934–1062)"
-        },
-        "exact": true
-      },
-      "Q83891": {
-        "labels": {
-          "es": "Sasanian Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q389688": {
-        "labels": {
-          "es": "Achaemenid Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18234383": {
-        "labels": {
-          "es": "Safavid Iran"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1986139": {
-        "labels": {
-          "es": "Parthian Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q83311": {
-        "labels": {
-          "es": "Persian Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q63158027": {
-        "labels": {
-          "es": "Qajar Iran"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q484195": {
-        "labels": {
-          "es": "Timurid Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3708094": {
-        "labels": {
-          "es": "Seljuk Empire"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3746183": {
-        "labels": {
-          "es": "Persis"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37445339": {
-        "labels": {
-          "es": "Persia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q9168": {
-        "labels": {
-          "es": "Persian"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19979294": {
-        "labels": {
-          "es": "Persia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q473194": {
-        "labels": {
-          "es": "ox"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q95491118": {
-        "labels": {
-          "es": "Buyisa"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q62566420": {
-        "labels": {
-          "es": "Buyisile G Makhubo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18379475": {
-        "labels": {
-          "es": "Buyisiwe Sondezi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q117986680": {
-        "labels": {
-          "es": "Buyisiwe Nzimande"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q117610605": {
-        "labels": {
-          "es": "Buyiswa Fazzie"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q119457896": {
-        "labels": {
-          "es": "Buyisile G. Makhubo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3728696": {
-        "labels": {
-          "ru": "Buydy"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4098451": {
-        "labels": {
-          "ru": "Buyda"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3826525": {
-        "labels": {
-          "ru": "Buydash Khan"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4098454": {
-        "labels": {
-          "ru": "Buydinsky selsoviet"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10743712": {
-        "labels": {
-          "ru": "Bui doi Cho Lon"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q136544052": {
-        "labels": {
-          "ru": "Bujvidaŭščyna"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q136514458": {
-        "labels": {
-          "ru": "Buydak-abad"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q98406757": {
-        "labels": {
-          "it": "Buyid architecture"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q273874": {
-        "labels": {
-          "zh-hans": {
-            "language": "zh-hans",
-            "value": "白益王朝"
-          },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "白益王朝"
-          },
-          "zh-hk": {
-            "language": "zh-hk",
-            "value": "白益王朝"
-          },
-          "zh-cn": {
-            "language": "zh-cn",
-            "value": "白益王朝"
-          },
-          "zh-sg": {
-            "language": "zh-sg",
-            "value": "白益王朝"
-          },
-          "zh-tw": {
-            "language": "zh-tw",
-            "value": "布維西王朝"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Bujidzi"
-          },
-          "be": {
-            "language": "be",
-            "value": "Дзяржава Буідаў"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Bouyides"
-          },
-          "he": {
-            "language": "he",
-            "value": "השושלת הבויהית"
-          },
-          "es": {
-            "language": "es",
-            "value": "dinastía búyida"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "Buvajhidák"
-          },
-          "it": {
-            "language": "it",
-            "value": "Buwayhidi"
-          },
-          "de": {
-            "language": "de",
-            "value": "Buyiden"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "ブワイフ朝"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Bujidska Monarhija"
-          },
-          "pnb": {
-            "language": "pnb",
-            "value": "بنی بویہ"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Buyider"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "الدولة البويهية"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Dinastia Buyida"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Буиды"
-          },
-          "en": {
-            "language": "en",
-            "value": "Buyid dynasty"
-          },
-          "diq": {
-            "language": "diq",
-            "value": "Buweyhi"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Büveyhiler"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "buwàyhides"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Buijidit"
-          },
-          "fa": {
-            "language": "fa",
-            "value": "آل بویه"
-          },
-          "glk": {
-            "language": "glk",
-            "value": "آل بويه"
-          },
-          "mzn": {
-            "language": "mzn",
-            "value": "بویه‌ی آل"
-          },
-          "ur": {
-            "language": "ur",
-            "value": "بنی بویہ"
-          },
-          "az": {
-            "language": "az",
-            "value": "Buveyhilər sülaləsi"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Bujidsko Carstvo"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "Bujidų dinastija"
-          },
-          "kk-arab": {
-            "language": "kk-arab",
-            "value": "بۋىيلەر اۋلەتى"
-          },
-          "kk-cn": {
-            "language": "kk-cn",
-            "value": "بۋىيلەر اۋلەتى"
-          },
-          "kk-tr": {
-            "language": "kk-tr",
-            "value": "Bwïler äwleti"
-          },
-          "kk-kz": {
-            "language": "kk-kz",
-            "value": "Буилер әулеті"
-          },
-          "kk-cyrl": {
-            "language": "kk-cyrl",
-            "value": "Буилер әулеті"
-          },
-          "kk-latn": {
-            "language": "kk-latn",
-            "value": "Bwïler äwleti"
-          },
-          "kk": {
-            "language": "kk",
-            "value": "Буилер әулеті"
-          },
-          "el": {
-            "language": "el",
-            "value": "Μπουγίδες"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "白益王朝"
-          },
-          "ckb": {
-            "language": "ckb",
-            "value": "دەوڵەتی بوەیھی"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "Buwayhid"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Boejiden"
-          },
-          "uz": {
-            "language": "uz",
-            "value": "Buvayhiylar"
-          },
-          "ku": {
-            "language": "ku",
-            "value": "Dewleta Buweyhiyan"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Буїди"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Bujidoj"
-          },
-          "id": {
-            "language": "id",
-            "value": "Dinasti Buwayhiyah"
-          },
-          "da": {
-            "language": "da",
-            "value": "Buwayhid"
-          },
-          "tt": {
-            "language": "tt",
-            "value": "Бөвәйһиләр"
-          },
-          "tg": {
-            "language": "tg",
-            "value": "Давлати Бувайҳиён"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Dinastía búyida"
-          },
-          "azb": {
-            "language": "azb",
-            "value": "آل بویه سولا‌له‌سی"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Бујиди"
-          },
-          "ms": {
-            "language": "ms",
-            "value": "Dinasti Buwaihi"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "Բուիների դինաստիա"
-          },
-          "wuu": {
-            "language": "wuu",
-            "value": "白益王朝"
-          },
-          "sk": {
-            "language": "sk",
-            "value": "Bújovci"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Буиди"
-          },
-          "skr": {
-            "language": "skr",
-            "value": "بنی بویہ"
-          },
-          "cs": {
-            "language": "cs",
-            "value": "Bújovská říše"
-          },
-          "crh": {
-            "language": "crh",
-            "value": "Buveyhiyler devleti"
-          },
-          "crh-latn": {
-            "language": "crh-latn",
-            "value": "Buveyhiyler devleti"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "Buwayhidi"
-          },
-          "kw": {
-            "language": "kw",
-            "value": "ternieth Buyid"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "الدوله البويهيه"
-          },
-          "ko": {
-            "language": "ko",
-            "value": "부와이흐 왕조"
-          },
-          "mg": {
-            "language": "mg",
-            "value": "Boiida"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Bujidska dinastija"
-          },
-          "ha": {
-            "language": "ha",
-            "value": "Daular Buyid"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "बुयिद राजवंश"
-          },
-          "bn": {
-            "language": "bn",
-            "value": "বুয়ী সাম্রাজ্য"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Dinastía Buyida"
-          }
-        },
         "aliases": {
-          "zh": [
+          "ar": [
             {
-              "language": "zh",
-              "value": "布韦希王朝"
+              "language": "ar",
+              "value": "البويهيون"
             },
             {
-              "language": "zh",
-              "value": "布耶王朝"
+              "language": "ar",
+              "value": "بني بويه"
+            },
+            {
+              "language": "ar",
+              "value": "البويهيين"
+            },
+            {
+              "language": "ar",
+              "value": "بنو بويه"
+            },
+            {
+              "language": "ar",
+              "value": "آل بوية"
+            },
+            {
+              "language": "ar",
+              "value": "دولة بني بويه"
             }
           ],
-          "pl": [
+          "az": [
             {
-              "language": "pl",
-              "value": "Bujjidzi"
+              "language": "az",
+              "value": "Buveyhilər sülaləsi"
             },
             {
-              "language": "pl",
-              "value": "Buwajhidzi"
+              "language": "az",
+              "value": "Büveyhilər sülaləsi"
+            },
+            {
+              "language": "az",
+              "value": "Buveyhilər"
             }
           ],
-          "fr": [
+          "ca": [
             {
-              "language": "fr",
-              "value": "Buwayhides"
+              "language": "ca",
+              "value": "búyides"
             },
             {
-              "language": "fr",
-              "value": "Buyides"
+              "language": "ca",
+              "value": "búyida"
             },
             {
-              "language": "fr",
-              "value": "Bûyide"
-            },
-            {
-              "language": "fr",
-              "value": "Bouyide"
+              "language": "ca",
+              "value": "buwàyhida"
             }
           ],
-          "he": [
+          "cs": [
             {
-              "language": "he",
-              "value": "בוויהים"
+              "language": "cs",
+              "value": "Bújovci"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "Būjiden"
             },
             {
-              "language": "he",
-              "value": "בויהים"
+              "language": "de",
+              "value": "Buwayhiden"
+            },
+            {
+              "language": "de",
+              "value": "Bujiden"
+            }
+          ],
+          "el": [
+            {
+              "language": "el",
+              "value": "Βουγίδες"
+            },
+            {
+              "language": "el",
+              "value": "Βουγιαχίδες"
+            },
+            {
+              "language": "el",
+              "value": "Βουβαϊχίδες"
+            },
+            {
+              "language": "el",
+              "value": "Μπουίδες"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Buyids"
+            },
+            {
+              "language": "en",
+              "value": "Al-e Buya"
+            },
+            {
+              "language": "en",
+              "value": "Al-i Buya"
+            },
+            {
+              "language": "en",
+              "value": "Buyid Empire"
+            },
+            {
+              "language": "en",
+              "value": "Buyyids"
             }
           ],
           "es": [
@@ -641,6 +175,76 @@
               "value": "buyis"
             }
           ],
+          "fa": [
+            {
+              "language": "fa",
+              "value": "بوییان"
+            },
+            {
+              "language": "fa",
+              "value": "آل‌بویه"
+            },
+            {
+              "language": "fa",
+              "value": "امپراتوری آل بویه"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Buwayhides"
+            },
+            {
+              "language": "fr",
+              "value": "Buyides"
+            },
+            {
+              "language": "fr",
+              "value": "Bûyide"
+            },
+            {
+              "language": "fr",
+              "value": "Bouyide"
+            }
+          ],
+          "he": [
+            {
+              "language": "he",
+              "value": "בוויהים"
+            },
+            {
+              "language": "he",
+              "value": "בויהים"
+            }
+          ],
+          "hi": [
+            {
+              "language": "hi",
+              "value": "बायिड राजवंश"
+            },
+            {
+              "language": "hi",
+              "value": "बुय्यद राजवंश"
+            }
+          ],
+          "hr": [
+            {
+              "language": "hr",
+              "value": "Bujidi"
+            }
+          ],
+          "hy": [
+            {
+              "language": "hy",
+              "value": "Բուիների պետություն"
+            }
+          ],
+          "id": [
+            {
+              "language": "id",
+              "value": "Dinasti buwayhiyah"
+            }
+          ],
           "it": [
             {
               "language": "it",
@@ -655,86 +259,66 @@
               "value": "Buwaidi"
             }
           ],
-          "de": [
-            {
-              "language": "de",
-              "value": "Būjiden"
-            },
-            {
-              "language": "de",
-              "value": "Buwayhiden"
-            },
-            {
-              "language": "de",
-              "value": "Bujiden"
-            }
-          ],
           "ja": [
             {
               "language": "ja",
               "value": "ブーヤ朝"
             }
           ],
-          "sh": [
+          "kk": [
             {
-              "language": "sh",
-              "value": "Bujidsko Carstvo"
+              "language": "kk",
+              "value": "Буидтер әулеті"
             },
             {
-              "language": "sh",
-              "value": "bujidska dinastija"
-            },
-            {
-              "language": "sh",
-              "value": "Bujidi"
+              "language": "kk",
+              "value": "Буайһилер әулеті"
             }
           ],
-          "sv": [
+          "ku": [
             {
-              "language": "sv",
-              "value": "Buyid"
-            },
-            {
-              "language": "sv",
-              "value": "Buwayhider"
-            },
-            {
-              "language": "sv",
-              "value": "Buwayhid"
-            },
-            {
-              "language": "sv",
-              "value": "Buwayhiderna"
-            },
-            {
-              "language": "sv",
-              "value": "Buyiderna"
+              "language": "ku",
+              "value": "Dewleta Biweyhiyan"
             }
           ],
-          "ar": [
+          "lt": [
             {
-              "language": "ar",
-              "value": "البويهيون"
+              "language": "lt",
+              "value": "Bujidai"
+            }
+          ],
+          "mk": [
+            {
+              "language": "mk",
+              "value": "Буиди"
             },
             {
-              "language": "ar",
-              "value": "بني بويه"
+              "language": "mk",
+              "value": "бујидски"
+            }
+          ],
+          "mzn": [
+            {
+              "language": "mzn",
+              "value": "بویه ی آل"
             },
             {
-              "language": "ar",
-              "value": "البويهيين"
+              "language": "mzn",
+              "value": "آل بویه"
             },
             {
-              "language": "ar",
-              "value": "بنو بويه"
+              "language": "mzn",
+              "value": "بوئیون"
+            }
+          ],
+          "pl": [
+            {
+              "language": "pl",
+              "value": "Bujjidzi"
             },
             {
-              "language": "ar",
-              "value": "آل بوية"
-            },
-            {
-              "language": "ar",
-              "value": "دولة بني بويه"
+              "language": "pl",
+              "value": "Buwajhidzi"
             }
           ],
           "pt": [
@@ -785,176 +369,18 @@
               "value": "Ал-и Буйа"
             }
           ],
-          "tr": [
+          "sh": [
             {
-              "language": "tr",
-              "value": "Büveyhî"
+              "language": "sh",
+              "value": "Bujidsko Carstvo"
             },
             {
-              "language": "tr",
-              "value": "Büveyhiler"
-            }
-          ],
-          "ca": [
-            {
-              "language": "ca",
-              "value": "búyides"
+              "language": "sh",
+              "value": "bujidska dinastija"
             },
             {
-              "language": "ca",
-              "value": "búyida"
-            },
-            {
-              "language": "ca",
-              "value": "buwàyhida"
-            }
-          ],
-          "fa": [
-            {
-              "language": "fa",
-              "value": "بوییان"
-            },
-            {
-              "language": "fa",
-              "value": "آل‌بویه"
-            },
-            {
-              "language": "fa",
-              "value": "امپراتوری آل بویه"
-            }
-          ],
-          "mzn": [
-            {
-              "language": "mzn",
-              "value": "بویه ی آل"
-            },
-            {
-              "language": "mzn",
-              "value": "آل بویه"
-            },
-            {
-              "language": "mzn",
-              "value": "بوئیون"
-            }
-          ],
-          "ur": [
-            {
-              "language": "ur",
-              "value": "ال بویہہ"
-            },
-            {
-              "language": "ur",
-              "value": "دیالمہ"
-            },
-            {
-              "language": "ur",
-              "value": "آل بویہ"
-            }
-          ],
-          "hr": [
-            {
-              "language": "hr",
+              "language": "sh",
               "value": "Bujidi"
-            }
-          ],
-          "lt": [
-            {
-              "language": "lt",
-              "value": "Bujidai"
-            }
-          ],
-          "kk": [
-            {
-              "language": "kk",
-              "value": "Буидтер әулеті"
-            },
-            {
-              "language": "kk",
-              "value": "Буайһилер әулеті"
-            }
-          ],
-          "el": [
-            {
-              "language": "el",
-              "value": "Βουγίδες"
-            },
-            {
-              "language": "el",
-              "value": "Βουγιαχίδες"
-            },
-            {
-              "language": "el",
-              "value": "Βουβαϊχίδες"
-            },
-            {
-              "language": "el",
-              "value": "Μπουίδες"
-            }
-          ],
-          "id": [
-            {
-              "language": "id",
-              "value": "Dinasti buwayhiyah"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Buyids"
-            },
-            {
-              "language": "en",
-              "value": "Al-e Buya"
-            },
-            {
-              "language": "en",
-              "value": "Al-i Buya"
-            },
-            {
-              "language": "en",
-              "value": "Buyid Empire"
-            },
-            {
-              "language": "en",
-              "value": "Buyyids"
-            }
-          ],
-          "tg": [
-            {
-              "language": "tg",
-              "value": "Бувайҳиён"
-            },
-            {
-              "language": "tg",
-              "value": "Оли Бӯйя"
-            }
-          ],
-          "mk": [
-            {
-              "language": "mk",
-              "value": "Буиди"
-            },
-            {
-              "language": "mk",
-              "value": "бујидски"
-            }
-          ],
-          "hy": [
-            {
-              "language": "hy",
-              "value": "Բուիների պետություն"
-            }
-          ],
-          "ku": [
-            {
-              "language": "ku",
-              "value": "Dewleta Biweyhiyan"
-            }
-          ],
-          "cs": [
-            {
-              "language": "cs",
-              "value": "Bújovci"
             }
           ],
           "sk": [
@@ -977,46 +403,111 @@
               "value": "Bujidski emirati"
             }
           ],
-          "hi": [
+          "sv": [
             {
-              "language": "hi",
-              "value": "बायिड राजवंश"
+              "language": "sv",
+              "value": "Buyid"
             },
             {
-              "language": "hi",
-              "value": "बुय्यद राजवंश"
+              "language": "sv",
+              "value": "Buwayhider"
+            },
+            {
+              "language": "sv",
+              "value": "Buwayhid"
+            },
+            {
+              "language": "sv",
+              "value": "Buwayhiderna"
+            },
+            {
+              "language": "sv",
+              "value": "Buyiderna"
             }
           ],
-          "az": [
+          "tg": [
             {
-              "language": "az",
-              "value": "Buveyhilər sülaləsi"
+              "language": "tg",
+              "value": "Бувайҳиён"
             },
             {
-              "language": "az",
-              "value": "Büveyhilər sülaləsi"
+              "language": "tg",
+              "value": "Оли Бӯйя"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "Büveyhî"
             },
             {
-              "language": "az",
-              "value": "Buveyhilər"
+              "language": "tr",
+              "value": "Büveyhiler"
+            }
+          ],
+          "ur": [
+            {
+              "language": "ur",
+              "value": "ال بویہہ"
+            },
+            {
+              "language": "ur",
+              "value": "دیالمہ"
+            },
+            {
+              "language": "ur",
+              "value": "آل بویہ"
+            }
+          ],
+          "zh": [
+            {
+              "language": "zh",
+              "value": "布韦希王朝"
+            },
+            {
+              "language": "zh",
+              "value": "布耶王朝"
             }
           ]
         },
         "claims": {
-          "P41": [
+          "P17": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P41",
-                "hash": "4de55b656d0d4f4ab2e5e9ec494030695789ccd8",
+                "property": "P17",
+                "hash": "f04a6c4dcfe72579de0b7e32985a08f0ad868b7d",
                 "datavalue": {
-                  "value": "Buyid Dynasty Banner.png",
-                  "type": "string"
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 794,
+                    "id": "Q794"
+                  },
+                  "type": "wikibase-entityid"
                 },
-                "datatype": "commonsMedia"
+                "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q273874$f54931c4-4a0f-5371-694a-ef7e3a6027cb",
+              "id": "Q273874$ee409131-48cd-068e-a3c7-5666c759bd74",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "8f3fa18321ad37dc612da635717040a8a8c05871",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 796,
+                    "id": "Q796"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q273874$b966217e-4dbd-306f-eaed-2157126f89e4",
               "rank": "normal"
             }
           ],
@@ -1146,43 +637,177 @@
               ]
             }
           ],
-          "P17": [
+          "P31": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "f04a6c4dcfe72579de0b7e32985a08f0ad868b7d",
+                "property": "P31",
+                "hash": "e438b0957be454eddb27411af01c8b8998e93a16",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 794,
-                    "id": "Q794"
+                    "numeric-id": 164950,
+                    "id": "Q164950"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q273874$ee409131-48cd-068e-a3c7-5666c759bd74",
+              "id": "q273874$902ec09f-483a-6694-2e2f-e121c78d1283",
               "rank": "normal"
             },
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "8f3fa18321ad37dc612da635717040a8a8c05871",
+                "property": "P31",
+                "hash": "8ef72935bbd0850be07948cbc1801c5af7c1e7a7",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 796,
-                    "id": "Q796"
+                    "numeric-id": 3024240,
+                    "id": "Q3024240"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q273874$b966217e-4dbd-306f-eaed-2157126f89e4",
+              "id": "Q273874$77a8b826-4db5-c55d-9d7b-6ba46baa4525",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "835949c65c74f310e08f60bcb16a885634566df4",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 417175,
+                    "id": "Q417175"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q273874$ea4c239e-4244-2679-0816-a212dafa2952",
+              "rank": "normal"
+            }
+          ],
+          "P37": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P37",
+                "hash": "2b3a2a883213a303122605bfc55df44f596ec044",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 32063,
+                    "id": "Q32063"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q273874$732A1DED-8425-4721-9A28-F12EE3EC66B7",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "e8f693f423fa4ce3c03d020bd4db7d25a92c67ad",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 8449,
+                            "id": "Q8449"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P4656": [
+                      {
+                        "snaktype": "value",
+                        "property": "P4656",
+                        "hash": "b6bf622180fb2345c5728acb12ac450c7edf85d8",
+                        "datavalue": {
+                          "value": "https://es.wikipedia.org/w/index.php?title=Dinastía_búyida&oldid=122137172",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143",
+                    "P4656"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P37",
+                "hash": "528f64c0362dab79c5ba6eca0dc4766964be2882",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13955,
+                    "id": "Q13955"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q273874$45390155-4cd4-0c91-a36a-de2d347f5b13",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P37",
+                "hash": "f9b7adc1dc72a80433ba715d92db549cb08890c6",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13356,
+                    "id": "Q13356"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q273874$cd9b2e57-42eb-efc9-e4c4-bfdf5d92d6cf",
+              "rank": "normal"
+            }
+          ],
+          "P41": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P41",
+                "hash": "4de55b656d0d4f4ab2e5e9ec494030695789ccd8",
+                "datavalue": {
+                  "value": "Buyid Dynasty Banner.png",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q273874$f54931c4-4a0f-5371-694a-ef7e3a6027cb",
               "rank": "normal"
             }
           ],
@@ -1285,191 +910,314 @@
                 }
               ]
             }
-          ],
-          "P37": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P37",
-                "hash": "2b3a2a883213a303122605bfc55df44f596ec044",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 32063,
-                    "id": "Q32063"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q273874$732A1DED-8425-4721-9A28-F12EE3EC66B7",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "e8f693f423fa4ce3c03d020bd4db7d25a92c67ad",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e17507043402fe54ae6c4d65cc51f46cec987de9",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 8449,
-                            "id": "Q8449"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P4656": [
-                      {
-                        "snaktype": "value",
-                        "property": "P4656",
-                        "hash": "b6bf622180fb2345c5728acb12ac450c7edf85d8",
-                        "datavalue": {
-                          "value": "https://es.wikipedia.org/w/index.php?title=Dinastía_búyida&oldid=122137172",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143",
-                    "P4656"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P37",
-                "hash": "528f64c0362dab79c5ba6eca0dc4766964be2882",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13955,
-                    "id": "Q13955"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q273874$45390155-4cd4-0c91-a36a-de2d347f5b13",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P37",
-                "hash": "f9b7adc1dc72a80433ba715d92db549cb08890c6",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13356,
-                    "id": "Q13356"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q273874$cd9b2e57-42eb-efc9-e4c4-bfdf5d92d6cf",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "e438b0957be454eddb27411af01c8b8998e93a16",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 164950,
-                    "id": "Q164950"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "q273874$902ec09f-483a-6694-2e2f-e121c78d1283",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "8ef72935bbd0850be07948cbc1801c5af7c1e7a7",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 3024240,
-                    "id": "Q3024240"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q273874$77a8b826-4db5-c55d-9d7b-6ba46baa4525",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "835949c65c74f310e08f60bcb16a885634566df4",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 417175,
-                    "id": "Q417175"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q273874$ea4c239e-4244-2679-0816-a212dafa2952",
-              "rank": "normal"
-            }
           ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "الدولة البويهية"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "الدوله البويهيه"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Dinastía búyida"
+          },
+          "az": {
+            "language": "az",
+            "value": "Buveyhilər sülaləsi"
+          },
+          "azb": {
+            "language": "azb",
+            "value": "آل بویه سولا‌له‌سی"
+          },
+          "be": {
+            "language": "be",
+            "value": "Дзяржава Буідаў"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Буиди"
+          },
+          "bn": {
+            "language": "bn",
+            "value": "বুয়ী সাম্রাজ্য"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "buwàyhides"
+          },
+          "ckb": {
+            "language": "ckb",
+            "value": "دەوڵەتی بوەیھی"
+          },
+          "crh": {
+            "language": "crh",
+            "value": "Buveyhiyler devleti"
+          },
+          "crh-latn": {
+            "language": "crh-latn",
+            "value": "Buveyhiyler devleti"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Bújovská říše"
+          },
+          "da": {
+            "language": "da",
+            "value": "Buwayhid"
+          },
+          "de": {
+            "language": "de",
+            "value": "Buyiden"
+          },
+          "diq": {
+            "language": "diq",
+            "value": "Buweyhi"
+          },
+          "el": {
+            "language": "el",
+            "value": "Μπουγίδες"
+          },
+          "en": {
+            "language": "en",
+            "value": "Buyid dynasty"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Bujidoj"
+          },
+          "es": {
+            "language": "es",
+            "value": "dinastía búyida"
+          },
+          "fa": {
+            "language": "fa",
+            "value": "آل بویه"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Buijidit"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Bouyides"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Dinastía Buyida"
+          },
+          "glk": {
+            "language": "glk",
+            "value": "آل بويه"
+          },
+          "ha": {
+            "language": "ha",
+            "value": "Daular Buyid"
+          },
+          "he": {
+            "language": "he",
+            "value": "השושלת הבויהית"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "बुयिद राजवंश"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Bujidsko Carstvo"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "Buvajhidák"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "Բուիների դինաստիա"
+          },
+          "id": {
+            "language": "id",
+            "value": "Dinasti Buwayhiyah"
+          },
+          "it": {
+            "language": "it",
+            "value": "Buwayhidi"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "ブワイフ朝"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Буилер әулеті"
+          },
+          "kk-arab": {
+            "language": "kk-arab",
+            "value": "بۋىيلەر اۋلەتى"
+          },
+          "kk-cn": {
+            "language": "kk-cn",
+            "value": "بۋىيلەر اۋلەتى"
+          },
+          "kk-cyrl": {
+            "language": "kk-cyrl",
+            "value": "Буилер әулеті"
+          },
+          "kk-kz": {
+            "language": "kk-kz",
+            "value": "Буилер әулеті"
+          },
+          "kk-latn": {
+            "language": "kk-latn",
+            "value": "Bwïler äwleti"
+          },
+          "kk-tr": {
+            "language": "kk-tr",
+            "value": "Bwïler äwleti"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "부와이흐 왕조"
+          },
+          "ku": {
+            "language": "ku",
+            "value": "Dewleta Buweyhiyan"
+          },
+          "kw": {
+            "language": "kw",
+            "value": "ternieth Buyid"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Bujidų dinastija"
+          },
+          "mg": {
+            "language": "mg",
+            "value": "Boiida"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Бујиди"
+          },
+          "ms": {
+            "language": "ms",
+            "value": "Dinasti Buwaihi"
+          },
+          "mzn": {
+            "language": "mzn",
+            "value": "بویه‌ی آل"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Buwayhid"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Boejiden"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Bujidzi"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "بنی بویہ"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Dinastia Buyida"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Буиды"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Bujidska Monarhija"
+          },
+          "sk": {
+            "language": "sk",
+            "value": "Bújovci"
+          },
+          "skr": {
+            "language": "skr",
+            "value": "بنی بویہ"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Bujidska dinastija"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Buyider"
+          },
+          "tg": {
+            "language": "tg",
+            "value": "Давлати Бувайҳиён"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Büveyhiler"
+          },
+          "tt": {
+            "language": "tt",
+            "value": "Бөвәйһиләр"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Буїди"
+          },
+          "ur": {
+            "language": "ur",
+            "value": "بنی بویہ"
+          },
+          "uz": {
+            "language": "uz",
+            "value": "Buvayhiylar"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "Buwayhidi"
+          },
+          "wuu": {
+            "language": "wuu",
+            "value": "白益王朝"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "白益王朝"
+          },
+          "zh-cn": {
+            "language": "zh-cn",
+            "value": "白益王朝"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "白益王朝"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "白益王朝"
+          },
+          "zh-hk": {
+            "language": "zh-hk",
+            "value": "白益王朝"
+          },
+          "zh-sg": {
+            "language": "zh-sg",
+            "value": "白益王朝"
+          },
+          "zh-tw": {
+            "language": "zh-tw",
+            "value": "布維西王朝"
+          }
         }
       }
     },
     "commons": [],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_queries_done": [],
     "equivalences": [
       {
         "text": "Buyid dynasty",
@@ -2045,7 +1793,6 @@
       "it|Buwayhide",
       "fa|آل بویه"
     ],
-    "commons_queries_done": [],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -2143,7 +1890,260 @@
         "query": "Imperio persa",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q10743712": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Bui doi Cho Lon"
+        }
+      },
+      "Q117610605": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Buyiswa Fazzie"
+        }
+      },
+      "Q117986680": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Buyisiwe Nzimande"
+        }
+      },
+      "Q119457896": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Buyisile G. Makhubo"
+        }
+      },
+      "Q136514458": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Buydak-abad"
+        }
+      },
+      "Q136544052": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Bujvidaŭščyna"
+        }
+      },
+      "Q18234383": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Safavid Iran"
+        }
+      },
+      "Q18379475": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Buyisiwe Sondezi"
+        }
+      },
+      "Q1986139": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Parthian Empire"
+        }
+      },
+      "Q19979294": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Persia"
+        }
+      },
+      "Q273874": {
+        "descriptions": {
+          "ar": "سلالة من الديلم هيمنت على الخلافة العبَّاسيَّة ودام حكمهم ما بين سنتيّ 934 و 1062م",
+          "de": "persisch-irakische Herrscherdynastie",
+          "en": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "es": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "fa": "دودمانی دیلمی حاکم بر ایران مرکزی و غربی (۹۳۴–۱۰۶۹)",
+          "fr": "dynastie et État historique",
+          "hi": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "it": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "ja": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "ko": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "nl": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "pl": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "pt": "Iranian dynasty ruling of central and western Iran (934–1062)",
+          "ru": "иранская династия, правившая в Ираке и Иране в X—XI веках",
+          "tr": "İran'da eski bir hanedan",
+          "zh": "945年至1055年間，統治伊朗西部及伊拉克的一個王朝"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Buyid dynasty",
+          "de": "Buyid dynasty",
+          "en": "Buyid dynasty",
+          "es": "Buyid dynasty",
+          "fa": "Buyid dynasty",
+          "fr": "Buyid dynasty",
+          "hi": "बुयिद राजवंश",
+          "it": "Buyid dynasty",
+          "ja": "Buyid dynasty",
+          "ko": "Buyid dynasty",
+          "nl": "Boejiden",
+          "pl": "Bujidzi",
+          "pt": "Buyid dynasty",
+          "ru": "Buyid dynasty",
+          "tr": "Büveyhiler",
+          "zh": "Buyid dynasty"
+        }
+      },
+      "Q3708094": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Seljuk Empire"
+        }
+      },
+      "Q3728696": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Buydy"
+        }
+      },
+      "Q37445339": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Persia"
+        }
+      },
+      "Q3746183": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Persis"
+        }
+      },
+      "Q3826525": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Buydash Khan"
+        }
+      },
+      "Q389688": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Achaemenid Empire"
+        }
+      },
+      "Q4098451": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Buyda"
+        }
+      },
+      "Q4098454": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Buydinsky selsoviet"
+        }
+      },
+      "Q473194": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "ox"
+        }
+      },
+      "Q484195": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Timurid Empire"
+        }
+      },
+      "Q62566420": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Buyisile G Makhubo"
+        }
+      },
+      "Q63158027": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Qajar Iran"
+        }
+      },
+      "Q83311": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Persian Empire"
+        }
+      },
+      "Q83891": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Sasanian Empire"
+        }
+      },
+      "Q9168": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Persian"
+        }
+      },
+      "Q95491118": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Buyisa"
+        }
+      },
+      "Q98406757": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Buyid architecture"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

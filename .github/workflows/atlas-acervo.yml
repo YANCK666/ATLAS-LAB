@@ -22,8 +22,10 @@ jobs:
         with:
           python-version: '3.11'
       - run: python acervo-historico/importar.py
-      - run: pip install argostranslate
-      - run: |
+      - continue-on-error: true
+        run: pip install argostranslate
+      - continue-on-error: true
+        run: |
           python -m py_compile acervo-historico/*.py
           python - <<'PY'
           from argostranslate import package
@@ -36,10 +38,18 @@ jobs:
         env:
           ATLAS_BUDGET_SECONDS: '900'
       - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-acervo-${{ github.run_id }}
+          path: |
+            acervo-historico/*.json
+            acervo-historico/memoria/
+      - if: always()
         run: |
           for f in acervo-historico/importados.json acervo-historico/adquiridos.json acervo-historico/simbolos-index.json; do
             if test -f "$f"; then python -m json.tool "$f" > /dev/null && git add "$f"; fi
           done
+          if test -d acervo-historico/memoria; then git add acervo-historico/memoria; fi
           git config user.name "atlas-catalog[bot]"
           git config user.email "atlas-catalog[bot]@users.noreply.github.com"
           git diff --cached --quiet && exit 0

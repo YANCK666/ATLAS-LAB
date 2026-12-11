@@ -21,17 +21,10 @@ def qualifier(c,p):
     q=c.get('qualifiers',{}).get(p,[])
     return q[0].get('datavalue',{}).get('value',{}).get('time') if q else None
 state=json.loads(out.read_text()) if out.exists() else {'records':[],'entities':{},'snapshots':{}}
-names=set()
-for e in get(base+'index.json')['years']:
-    if e['year'] < -5000: continue
-    k=e['filename']
-    if k not in state['snapshots']:
-        try:
-            data=get(base+'geojson/'+urllib.parse.quote(k))
-            state['snapshots'][k]=sorted({f['properties'].get('SUBJECTO') or f['properties'].get('NAME') for f in data['features'] if f.get('properties') and (f['properties'].get('SUBJECTO') or f['properties'].get('NAME'))})
-        except Exception as exc: print(k,exc)
-        out.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
-    names.update(state['snapshots'].get(k,[]))
+inventory=json.loads((root/'territorios-mapa.json').read_text())
+names={r['name'] for r in inventory['records']}
+for r in inventory['records']:
+    state['entities'].setdefault(r['name'],{'status':'investigation_pending','checked':0,'candidates':[]})
 def norm(s): return ' '.join(s.casefold().split())
 def save():
     tmp=out.with_suffix('.tmp')
@@ -160,4 +153,4 @@ for name in pending:
         save()
     except Exception as exc: error(name,'investigation',exc)
 save()
-print('Coverage:',len(state['entities']),'/',len(names),'records:',len(state['records']))
+print('Coverage:',sum(bool(state['entities'][n].get('checked')) for n in names),'/',len(names),'records:',len(state['records']))

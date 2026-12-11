@@ -6016,7 +6016,7 @@ sunMoveCheckbox.addEventListener("change", () => {
 let atlasFlagTable=null;
   async function atlasJSON(url){const r=await fetch(url,{signal:AbortSignal.timeout(9000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
   function atlasDateKey(d){return d.getUTCFullYear()*10000+(d.getUTCMonth()+1)*100+d.getUTCDate();}
-  function atlasDateNumber(v){const m=String(v||'').match(/^([+-]?\d+)-(\d\d)-(\d\d)/);return m?Number(m[1])*10000+Number(m[2])*100+Number(m[3]):null;}
+  function atlasDateNumber(v){if(typeof v==='number'&&Number.isFinite(v))return v;const m=String(v||'').match(/^([+-]?\d+)-(\d\d)-(\d\d)/);return m?Number(m[1])*10000+Number(m[2])*100+Number(m[3]):null;}
   function atlasFlagRows(){if(!atlasFlagTable)atlasFlagTable=atlasJSON('./acervo-historico/simbolos-index.json').then(j=>{if(!Array.isArray(j.rows)||!j.rows.length)throw Error('Acervo vazio');return j.rows;}).catch(()=>atlasJSON('https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&origin=*&titles=Data%3AFlagsData.tab').then(j=>{const raw=j.query.pages[0].revisions[0].slots.main.content;const t=typeof raw==='string'?JSON.parse(raw):raw;return t.data;})).catch(e=>{atlasFlagTable=null;throw e;});return atlasFlagTable;}
   async function atlasEntity(name,aliases=[]){
  aliases=[...new Set([...aliases,...atlasMemoryNames(name)])];const key=atlasIdentityKey(name);for(const alias of atlasMemoryNames(name)){const id=atlasHistoricalIndex.get(atlasIdentityKey(alias))||atlasArchive.entities[alias];if(id)return id;}if(atlasHistoricalIndex.has(key))return atlasHistoricalIndex.get(key);if(atlasArchive.entities[name])return atlasArchive.entities[name];

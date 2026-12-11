@@ -6078,15 +6078,22 @@ async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  const ids=new Set([known,record.relatedId,...aliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
  const candidates=atlasLocalSymbols.filter(x=>x.names.some(n=>keys.has(atlasIdentityKey(n)))||ids.has(x.entity)).map(x=>[x.entity||known||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']);
  for(const id of ids)if(Array.isArray(atlasArchive.flags[id]))candidates.push(...atlasArchive.flags[id]);
- try{candidates.push(...(await atlasFlagRows()).filter(r=>ids.has(r[0])));}catch(e){console.warn('Atlas: falha ao carregar índice de símbolos',e);}
+
  const day=v=>{const n=atlasDateNumber(v);if(n==null)return null;const a=Math.abs(n),t=new Date(0);t.setUTCFullYear(Math.floor(a/10000)*(n<0?-1:1),Math.floor(a/100)%100-1,a%100);return t.getTime()/86400000;};
  const target=day(date);
  const distance=r=>Math.min(...[day(r[2]),day(r[3])].filter(v=>v!=null).map(v=>Math.abs(v-target)));
+ const select=()=>{
  const unique=[...new Map(candidates.filter(r=>r[1]).map(r=>[JSON.stringify(r.slice(0,4)),r])).values()];
  const exact=atlasValidFlags(unique,date).sort((a,b)=>Number(atlasDateNumber(b[2])!=null)-Number(atlasDateNumber(a[2])!=null));
  if(exact.length)return exact;
  const nearest=unique.filter(r=>Number.isFinite(distance(r))).sort((a,b)=>distance(a)-distance(b))[0];
  if(nearest)return [[...nearest.slice(0,4),'Referência fora da época consultada · '+(nearest[2]||'início desconhecido')+' a '+(nearest[3]||'fim desconhecido')+' · '+(nearest[4]||'Acervo')]];
+ return [];
+ };
+ const local=select();
+ if(local.length){void Promise.resolve().then(()=>atlasFlagRows()).catch(()=>{});return local;}
+ try{candidates.push(...(await atlasFlagRows()).filter(r=>ids.has(r[0])));}catch(e){console.warn('Atlas: falha ao carregar índice de símbolos',e);}
+ const extra=select();if(extra.length)return extra;
  try{return await atlasFlagsFor(name,date,aliases);}catch(e){console.warn('Atlas: consulta externa falhou',e);return [];}
 }
 async function atlasFlagsFor(name,date,aliases=[]){const id=await atlasEntity(name,aliases);if(!id)return [];const k=id+'|'+date;if(atlasFlagCache.has(k))return atlasFlagCache.get(k);let rows=atlasArchive.flags[id];const cached=atlasValidFlags(rows,date);if(cached.length)return cached;try{const direct=atlasValidFlags((await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData']),date);if(direct.length){atlasArchive.flags[id]=[...new Map([...(rows||[]),...(await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData'])].map(r=>[JSON.stringify(r),r])).values()];atlasSave();return direct;}}catch(e){}if(!Array.isArray(rows)||!atlasValidFlags(rows,date).length){const combined=Array.isArray(rows)?rows.slice():[];try{combined.push(...(await atlasFlagRows()).filter(r=>r[0]===id).map(r=>[...r.slice(0,4),'Commons FlagsData']));}catch(e){}try{const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims%7Clabels&languages=pt&ids='+encodeURIComponent(id));const entity=j.entities[id];if(entity.labels?.pt?.value){atlasArchive.labels=atlasArchive.labels||{};atlasArchive.labels[name]=entity.labels.pt.value;}for(const claim of entity.claims?.P41||[]){if(claim.rank==='deprecated')continue;const file=claim.mainsnak?.datavalue?.value,from=claim.qualifiers?.P580?.[0]?.datavalue?.value?.time,to=claim.qualifiers?.P582?.[0]?.datavalue?.value?.time;if(file)combined.push([id,file,from||null,to||null,'Wikidata P41']);}}catch(e){}rows=[...new Map(combined.map(r=>[JSON.stringify(r),r])).values()];if(rows.length){atlasArchive.flags[id]=rows;atlasSave();}}const matches=(rows||[]).filter(r=>r[0]===id&&(atlasDateNumber(r[2])===null||atlasDateNumber(r[2])<=date)&&(atlasDateNumber(r[3])===null||date<atlasDateNumber(r[3])));const unique=[...new Map(matches.map(r=>[r[1],r])).values()];if(unique.length)atlasFlagCache.set(k,unique);if(atlasFlagCache.size>256)atlasFlagCache.delete(atlasFlagCache.keys().next().value);return unique;}

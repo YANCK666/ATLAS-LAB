@@ -1,339 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q20832": {
-        "labels": {
-          "en": "Wailaki",
-          "pt": "Wailaki",
-          "es": "Wailaki",
-          "fr": "Wailaki",
-          "de": "Wailaki",
-          "ru": "Wailaki",
-          "ar": "Wailaki",
-          "zh": "Wailaki",
-          "ja": "Wailaki",
-          "ko": "Wailaki",
-          "it": "Wailaki",
-          "fa": "Wailaki",
-          "tr": "Wailaki",
-          "nl": "Wailaki",
-          "pl": "Wailaki",
-          "hi": "Wailaki"
-        },
-        "descriptions": {
-          "en": "extinct Athabaskan language",
-          "pt": "extinct Athabaskan language",
-          "es": "lengua atabascana extinta",
-          "fr": "extinct Athabaskan language",
-          "de": "ausgestorbene athapaskische Sprache",
-          "ru": "extinct Athabaskan language",
-          "ar": "extinct Athabaskan language",
-          "zh": "extinct Athabaskan language",
-          "ja": "extinct Athabaskan language",
-          "ko": "extinct Athabaskan language",
-          "it": "lingua nativo americana",
-          "fa": "extinct Athabaskan language",
-          "tr": "ABD'nin Kaliforniya eyaletinde artık konuşulmayan ölü Eyak-Athabaska dili",
-          "nl": "extinct Athabaskan language",
-          "pl": "extinct Athabaskan language",
-          "hi": "extinct Athabaskan language"
-        },
-        "exact": true
-      },
-      "Q4300644": {
-        "labels": {
-          "en": "Eel River Athapaskan peoples",
-          "pt": "Eel River Athapaskan peoples",
-          "es": "Eel River Athapaskan peoples",
-          "fr": "Eel River Athapaskan peoples",
-          "de": "Eel River Athapaskan peoples",
-          "ru": "Eel River Athapaskan peoples",
-          "ar": "Eel River Athapaskan peoples",
-          "zh": "Eel River Athapaskan peoples",
-          "ja": "Eel River Athapaskan peoples",
-          "ko": "Eel River Athapaskan peoples",
-          "it": "Eel River Athapaskan peoples",
-          "fa": "Eel River Athapaskan peoples",
-          "tr": "Eel River Athapaskan peoples",
-          "nl": "Eel River Athapaskan peoples",
-          "pl": "Eel River Athapaskan peoples",
-          "hi": "Eel River Athapaskan peoples"
-        },
-        "descriptions": {
-          "en": "group of closely related tribal peoples in California, United States",
-          "pt": "group of closely related tribal peoples in California, United States",
-          "es": "group of closely related tribal peoples in California, United States",
-          "fr": "group of closely related tribal peoples in California, United States",
-          "de": "group of closely related tribal peoples in California, United States",
-          "ru": "group of closely related tribal peoples in California, United States",
-          "ar": "group of closely related tribal peoples in California, United States",
-          "zh": "group of closely related tribal peoples in California, United States",
-          "ja": "group of closely related tribal peoples in California, United States",
-          "ko": "group of closely related tribal peoples in California, United States",
-          "it": "nativi Americani della California",
-          "fa": "group of closely related tribal peoples in California, United States",
-          "tr": "group of closely related tribal peoples in California, United States",
-          "nl": "etnische groep",
-          "pl": "group of closely related tribal peoples in California, United States",
-          "hi": "group of closely related tribal peoples in California, United States"
-        },
-        "exact": true
-      },
-      "Q9370034": {
-        "labels": {
-          "en": "Wailaki",
-          "pt": "Wailaki",
-          "es": "Wailaki",
-          "fr": "Wailaki",
-          "de": "Wailaki",
-          "ru": "Wailaki",
-          "ar": "Wailaki",
-          "zh": "Wailaki",
-          "ja": "Wailaki",
-          "ko": "Wailaki",
-          "it": "Wailaki",
-          "fa": "Wailaki",
-          "tr": "Wailaki",
-          "nl": "Wailaki",
-          "pl": "Wailaki",
-          "hi": "Wailaki"
-        },
-        "descriptions": {
-          "en": "Wikimedia disambiguation page",
-          "pt": "página de desambiguação de um projeto da Wikimedia",
-          "es": "página de desambiguación de Wikimedia",
-          "fr": "page d'homonymie de Wikimédia",
-          "de": "Wikimedia-Begriffsklärungsseite",
-          "ru": "страница значений в проекте Викимедиа",
-          "ar": "صفحة توضيح لويكيميديا",
-          "zh": "维基媒体消歧义页",
-          "ja": "ウィキメディアの曖昧さ回避ページ",
-          "ko": "위키미디어 동음이의어 문서",
-          "it": "pagina di disambiguazione di un progetto Wikimedia",
-          "fa": "یک صفحهٔ ابهام‌زدایی در ویکی‌مدیا",
-          "tr": "Wikimedia anlam ayrımı sayfası",
-          "nl": "Wikimedia-doorverwijspagina",
-          "pl": "strona ujednoznaczniająca w projekcie Wikimedia",
-          "hi": "बहुविकल्पी पृष्ठ"
-        },
-        "exact": true
-      },
-      "Q3048862": {
-        "labels": {
-          "en": "Eel River",
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5347057": {
-        "labels": {
-          "en": "Eel River",
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5347058": {
-        "labels": {
-          "en": "Eel River",
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3048861": {
-        "labels": {
-          "en": "Eel River Crossing"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5347056": {
-        "labels": {
-          "en": "Eel River",
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q22373824": {
-        "labels": {
-          "en": "Eel River",
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q56421538": {
-        "labels": {
-          "en": "Eel River",
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q41506645": {
-        "labels": {
-          "ru": "Вайлаки"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5347055": {
-        "labels": {
-          "pl": "Eel River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5347060": {
-        "labels": {
-          "en": "Eel River Athapaskan traditional narratives"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12638538": {
-        "labels": {
-          "tr": "Nongatl"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25681531": {
-        "labels": {
-          "tr": "Nongatl spriak"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16110731": {
-        "labels": {
-          "tr": "Sinkyone"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7524621": {
-        "labels": {
-          "tr": "Sinkyone Wilderness State Park"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25681532": {
-        "labels": {
-          "tr": "Sinkyone spriak"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q24537986": {
-        "labels": {
-          "tr": "Lassikka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q104472648": {
-        "labels": {
-          "tr": "Lassik"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1806679": {
-        "labels": {
-          "tr": "Lassik"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25681533": {
-        "labels": {
-          "tr": "Lassik spriak"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q20832": {
-        "labels": {
-          "pms": {
-            "language": "pms",
-            "value": "Lenga wailaki"
-          },
-          "en": {
-            "language": "en",
-            "value": "Wailaki"
-          },
-          "frr": {
-            "language": "frr",
-            "value": "Wailaki spriak"
-          },
-          "en-ca": {
-            "language": "en-ca",
-            "value": "Wailaki"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Wailaki"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Wailaki"
-          },
-          "es": {
-            "language": "es",
-            "value": "atabasco del río Eel"
-          },
-          "de": {
-            "language": "de",
-            "value": "Wailaki"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "wailaki"
-          },
-          "it": {
-            "language": "it",
-            "value": "wailaki"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Вайлаки"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "wailaki"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "język wailaki"
-          },
-          "et": {
-            "language": "et",
-            "value": "vailaki keel"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Wailaki"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "Wailaki"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "wailaki"
-          },
-          "kn": {
-            "language": "kn",
-            "value": "ವೈಲಾಕಿ"
-          }
-        },
         "aliases": {
           "en": [
             {
@@ -369,6 +37,12 @@
               "value": "lingua wailaki"
             }
           ],
+          "kn": [
+            {
+              "language": "kn",
+              "value": "ವೈಲಾಕಿ ಭಾಷೆ"
+            }
+          ],
           "mul": [
             {
               "language": "mul",
@@ -379,12 +53,6 @@
             {
               "language": "pl",
               "value": "Eel River"
-            }
-          ],
-          "kn": [
-            {
-              "language": "kn",
-              "value": "ವೈಲಾಕಿ ಭಾಷೆ"
             }
           ]
         },
@@ -552,52 +220,90 @@
               ]
             }
           ]
-        }
-      },
-      "Q4300644": {
+        },
         "labels": {
-          "en": {
-            "language": "en",
-            "value": "Eel River Athapaskan peoples"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Eel Nehri Atabaskları"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Wailaki"
-          },
           "ca": {
             "language": "ca",
-            "value": "atapascans del riu Eel"
+            "value": "wailaki"
+          },
+          "de": {
+            "language": "de",
+            "value": "Wailaki"
+          },
+          "en": {
+            "language": "en",
+            "value": "Wailaki"
+          },
+          "en-ca": {
+            "language": "en-ca",
+            "value": "Wailaki"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Wailaki"
+          },
+          "es": {
+            "language": "es",
+            "value": "atabasco del río Eel"
+          },
+          "et": {
+            "language": "et",
+            "value": "vailaki keel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "wailaki"
+          },
+          "frr": {
+            "language": "frr",
+            "value": "Wailaki spriak"
           },
           "it": {
             "language": "it",
-            "value": "Confederazione dei popoli Eel River"
+            "value": "wailaki"
           },
-          "bg": {
-            "language": "bg",
-            "value": "Ийл Ривър Атабаски"
+          "kn": {
+            "language": "kn",
+            "value": "ವೈಲಾಕಿ"
           },
-          "be": {
-            "language": "be",
-            "value": "Атабаскі Вугровай ракі"
+          "nb": {
+            "language": "nb",
+            "value": "Wailaki"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "język wailaki"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga wailaki"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Вайлаки"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Wailaki"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Wailaki"
           },
           "vec": {
             "language": "vec",
-            "value": "confederasion dei pòpołi Eel River"
-          },
-          "he": {
-            "language": "he",
-            "value": "העמים האתבסקים של הנהר איל"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "atapaška ljudstva reke Eel"
+            "value": "wailaki"
           }
-        },
+        }
+      },
+      "Q4300644": {
         "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Eel River Athapaskan"
+            }
+          ],
           "tr": [
             {
               "language": "tr",
@@ -614,12 +320,6 @@
             {
               "language": "tr",
               "value": "Lassik"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Eel River Athapaskan"
             }
           ]
         },
@@ -671,34 +371,76 @@
               ]
             }
           ]
-        }
-      },
-      "Q9370034": {
+        },
         "labels": {
-          "pl": {
-            "language": "pl",
+          "be": {
+            "language": "be",
+            "value": "Атабаскі Вугровай ракі"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Ийл Ривър Атабаски"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "atapascans del riu Eel"
+          },
+          "en": {
+            "language": "en",
+            "value": "Eel River Athapaskan peoples"
+          },
+          "he": {
+            "language": "he",
+            "value": "העמים האתבסקים של הנהר איל"
+          },
+          "hr": {
+            "language": "hr",
             "value": "Wailaki"
           },
           "it": {
             "language": "it",
-            "value": "Wailaki"
+            "value": "Confederazione dei popoli Eel River"
           },
-          "es": {
-            "language": "es",
-            "value": "Wailaki"
+          "sl": {
+            "language": "sl",
+            "value": "atapaška ljudstva reke Eel"
           },
-          "en": {
-            "language": "en",
-            "value": "Wailaki"
+          "tr": {
+            "language": "tr",
+            "value": "Eel Nehri Atabaskları"
           },
-          "de": {
-            "language": "de",
-            "value": "Wailaki"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Wailaki"
-          },
+          "vec": {
+            "language": "vec",
+            "value": "confederasion dei pòpołi Eel River"
+          }
+        }
+      },
+      "Q9370034": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4167410,
+                    "id": "Q4167410"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q9370034$B1069997-19F1-4E50-A601-DBF67F74D3CF",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
           "af": {
             "language": "af",
             "value": "Wailaki"
@@ -739,12 +481,20 @@
             "language": "da",
             "value": "Wailaki"
           },
+          "de": {
+            "language": "de",
+            "value": "Wailaki"
+          },
           "de-at": {
             "language": "de-at",
             "value": "Wailaki"
           },
           "de-ch": {
             "language": "de-ch",
+            "value": "Wailaki"
+          },
+          "en": {
+            "language": "en",
             "value": "Wailaki"
           },
           "en-ca": {
@@ -759,6 +509,10 @@
             "language": "eo",
             "value": "Wailaki"
           },
+          "es": {
+            "language": "es",
+            "value": "Wailaki"
+          },
           "et": {
             "language": "et",
             "value": "Wailaki"
@@ -769,6 +523,10 @@
           },
           "fi": {
             "language": "fi",
+            "value": "Wailaki"
+          },
+          "fr": {
+            "language": "fr",
             "value": "Wailaki"
           },
           "frp": {
@@ -811,12 +569,16 @@
             "language": "ie",
             "value": "Wailaki"
           },
+          "io": {
+            "language": "io",
+            "value": "Wailaki"
+          },
           "is": {
             "language": "is",
             "value": "Wailaki"
           },
-          "io": {
-            "language": "io",
+          "it": {
+            "language": "it",
             "value": "Wailaki"
           },
           "kg": {
@@ -881,6 +643,10 @@
           },
           "pcd": {
             "language": "pcd",
+            "value": "Wailaki"
+          },
+          "pl": {
+            "language": "pl",
             "value": "Wailaki"
           },
           "pms": {
@@ -963,30 +729,6 @@
             "language": "zu",
             "value": "Wailaki"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4167410,
-                    "id": "Q4167410"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q9370034$B1069997-19F1-4E50-A601-DBF67F74D3CF",
-              "rank": "normal"
-            }
-          ]
         }
       }
     },
@@ -1262,29 +1004,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Wailaki",
@@ -1542,7 +1262,287 @@
       "nl|Wailaki",
       "pl|Wailaki"
     ],
-    "commons_done": true
+    "hits": {
+      "Q104472648": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Lassik"
+        }
+      },
+      "Q12638538": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Nongatl"
+        }
+      },
+      "Q16110731": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Sinkyone"
+        }
+      },
+      "Q1806679": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Lassik"
+        }
+      },
+      "Q20832": {
+        "descriptions": {
+          "ar": "extinct Athabaskan language",
+          "de": "ausgestorbene athapaskische Sprache",
+          "en": "extinct Athabaskan language",
+          "es": "lengua atabascana extinta",
+          "fa": "extinct Athabaskan language",
+          "fr": "extinct Athabaskan language",
+          "hi": "extinct Athabaskan language",
+          "it": "lingua nativo americana",
+          "ja": "extinct Athabaskan language",
+          "ko": "extinct Athabaskan language",
+          "nl": "extinct Athabaskan language",
+          "pl": "extinct Athabaskan language",
+          "pt": "extinct Athabaskan language",
+          "ru": "extinct Athabaskan language",
+          "tr": "ABD'nin Kaliforniya eyaletinde artık konuşulmayan ölü Eyak-Athabaska dili",
+          "zh": "extinct Athabaskan language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Wailaki",
+          "de": "Wailaki",
+          "en": "Wailaki",
+          "es": "Wailaki",
+          "fa": "Wailaki",
+          "fr": "Wailaki",
+          "hi": "Wailaki",
+          "it": "Wailaki",
+          "ja": "Wailaki",
+          "ko": "Wailaki",
+          "nl": "Wailaki",
+          "pl": "Wailaki",
+          "pt": "Wailaki",
+          "ru": "Wailaki",
+          "tr": "Wailaki",
+          "zh": "Wailaki"
+        }
+      },
+      "Q22373824": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        }
+      },
+      "Q24537986": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Lassikka"
+        }
+      },
+      "Q25681531": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Nongatl spriak"
+        }
+      },
+      "Q25681532": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Sinkyone spriak"
+        }
+      },
+      "Q25681533": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Lassik spriak"
+        }
+      },
+      "Q3048861": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River Crossing"
+        }
+      },
+      "Q3048862": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        }
+      },
+      "Q41506645": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Вайлаки"
+        }
+      },
+      "Q4300644": {
+        "descriptions": {
+          "ar": "group of closely related tribal peoples in California, United States",
+          "de": "group of closely related tribal peoples in California, United States",
+          "en": "group of closely related tribal peoples in California, United States",
+          "es": "group of closely related tribal peoples in California, United States",
+          "fa": "group of closely related tribal peoples in California, United States",
+          "fr": "group of closely related tribal peoples in California, United States",
+          "hi": "group of closely related tribal peoples in California, United States",
+          "it": "nativi Americani della California",
+          "ja": "group of closely related tribal peoples in California, United States",
+          "ko": "group of closely related tribal peoples in California, United States",
+          "nl": "etnische groep",
+          "pl": "group of closely related tribal peoples in California, United States",
+          "pt": "group of closely related tribal peoples in California, United States",
+          "ru": "group of closely related tribal peoples in California, United States",
+          "tr": "group of closely related tribal peoples in California, United States",
+          "zh": "group of closely related tribal peoples in California, United States"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Eel River Athapaskan peoples",
+          "de": "Eel River Athapaskan peoples",
+          "en": "Eel River Athapaskan peoples",
+          "es": "Eel River Athapaskan peoples",
+          "fa": "Eel River Athapaskan peoples",
+          "fr": "Eel River Athapaskan peoples",
+          "hi": "Eel River Athapaskan peoples",
+          "it": "Eel River Athapaskan peoples",
+          "ja": "Eel River Athapaskan peoples",
+          "ko": "Eel River Athapaskan peoples",
+          "nl": "Eel River Athapaskan peoples",
+          "pl": "Eel River Athapaskan peoples",
+          "pt": "Eel River Athapaskan peoples",
+          "ru": "Eel River Athapaskan peoples",
+          "tr": "Eel River Athapaskan peoples",
+          "zh": "Eel River Athapaskan peoples"
+        }
+      },
+      "Q5347055": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Eel River"
+        }
+      },
+      "Q5347056": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        }
+      },
+      "Q5347057": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        }
+      },
+      "Q5347058": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        }
+      },
+      "Q5347060": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River Athapaskan traditional narratives"
+        }
+      },
+      "Q56421538": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Eel River",
+          "pl": "Eel River"
+        }
+      },
+      "Q7524621": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Sinkyone Wilderness State Park"
+        }
+      },
+      "Q9370034": {
+        "descriptions": {
+          "ar": "صفحة توضيح لويكيميديا",
+          "de": "Wikimedia-Begriffsklärungsseite",
+          "en": "Wikimedia disambiguation page",
+          "es": "página de desambiguación de Wikimedia",
+          "fa": "یک صفحهٔ ابهام‌زدایی در ویکی‌مدیا",
+          "fr": "page d'homonymie de Wikimédia",
+          "hi": "बहुविकल्पी पृष्ठ",
+          "it": "pagina di disambiguazione di un progetto Wikimedia",
+          "ja": "ウィキメディアの曖昧さ回避ページ",
+          "ko": "위키미디어 동음이의어 문서",
+          "nl": "Wikimedia-doorverwijspagina",
+          "pl": "strona ujednoznaczniająca w projekcie Wikimedia",
+          "pt": "página de desambiguação de um projeto da Wikimedia",
+          "ru": "страница значений в проекте Викимедиа",
+          "tr": "Wikimedia anlam ayrımı sayfası",
+          "zh": "维基媒体消歧义页"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Wailaki",
+          "de": "Wailaki",
+          "en": "Wailaki",
+          "es": "Wailaki",
+          "fa": "Wailaki",
+          "fr": "Wailaki",
+          "hi": "Wailaki",
+          "it": "Wailaki",
+          "ja": "Wailaki",
+          "ko": "Wailaki",
+          "nl": "Wailaki",
+          "pl": "Wailaki",
+          "pt": "Wailaki",
+          "ru": "Wailaki",
+          "tr": "Wailaki",
+          "zh": "Wailaki"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,1443 +1,38 @@
 {
   "discovery": {
-    "hits": {
-      "Q40477": {
-        "labels": {
-          "en": "Slavs",
-          "pt": "Slavs",
-          "es": "Slavs",
-          "fr": "Slavs",
-          "de": "Slavs",
-          "ru": "Slavs",
-          "ar": "Slavs",
-          "zh": "Slavs",
-          "ja": "Slavs",
-          "ko": "Slavs",
-          "it": "Slavs",
-          "fa": "Slavs",
-          "tr": "Slavs",
-          "nl": "Slavs",
-          "pl": "Slavs",
-          "hi": "Slavs"
-        },
-        "descriptions": {
-          "en": "Indo-European group living in Central Europe, Eastern Europe, Southeastern Europe, Northern Asia, and Central Asia",
-          "pt": "grupo étnico europeu",
-          "es": "grupo etnolingüístico originario de Europa",
-          "fr": "groupe ethno-linguistique",
-          "de": "ethnolinguistische Gruppe von indoeuropäischen Völkern",
-          "ru": "крупнейшая в Европе этноязыковая общность",
-          "ar": "مجموعة عرقية",
-          "zh": "族群",
-          "ja": "ヨーロッパの民族",
-          "ko": "중부 유럽, 동유럽, 남동부 유럽, 북아시아 및 중앙 아시아에 거주하는 인도-유럽 민족 언어 그룹",
-          "it": "popolazione indoeuropea",
-          "fa": "گروه قومی-زبانی اروپایی",
-          "tr": "Avrupa kökenli bazı etnik toplulukların ortak adı",
-          "nl": "de Indo-Europese volken die een taal uit de Slavische taalfamilie spreken en worden aan de hand van de onderverdeling van deze taalfamilie onderscheiden in Oost-, West- en Zuid-Slaven",
-          "pl": "grupa etnojęzykowa narodów indoeuropejskich",
-          "hi": "Indo-European group living in Central Europe, Eastern Europe, Southeastern Europe, Northern Asia, and Central Asia"
-        },
-        "exact": true
-      },
-      "Q2619343": {
-        "labels": {
-          "en": "Slavsko"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3511422": {
-        "labels": {
-          "en": "Slavsko Polje"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37500945": {
-        "labels": {
-          "en": "Slavsky"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q126427": {
-        "labels": {
-          "en": "Slavsky District"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q194708": {
-        "labels": {
-          "en": "Slavsk"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4380254": {
-        "labels": {
-          "en": "Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q940793": {
-        "labels": {
-          "en": "Slavskoye"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q211052": {
-        "labels": {
-          "pt": "East Slavs",
-          "es": "East Slavs",
-          "fr": "East Slavs",
-          "ar": "East Slavs",
-          "fa": "East Slavs",
-          "pl": "East Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q273824": {
-        "labels": {
-          "pt": "South Slavs",
-          "es": "South Slavs",
-          "ar": "South Slavs",
-          "fa": "South Slavs",
-          "pl": "South Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q840454": {
-        "labels": {
-          "pt": "West Slavs",
-          "es": "West Slavs",
-          "ar": "West Slavs",
-          "fa": "West Slavs",
-          "pl": "West Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q149234": {
-        "labels": {
-          "pt": "Polabian Slavs",
-          "es": "Polabian Slavs",
-          "ar": "Polabian Slavs",
-          "fa": "Polabian Slavs",
-          "pl": "Polabian Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1746291": {
-        "labels": {
-          "pt": "Asia Minor Slavs",
-          "es": "Asia Minor Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1639124": {
-        "labels": {
-          "pt": "Slavonic-Serbian",
-          "es": "Slavonic-Serbian"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q377414": {
-        "labels": {
-          "pt": "Slavo-Serbia",
-          "es": "Slavo-Serbia",
-          "de": "Slavo-Serbia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q33251": {
-        "labels": {
-          "pt": "Church Slavonic",
-          "ar": "Church Slavonic",
-          "fa": "Church Slavonic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q23526": {
-        "labels": {
-          "pt": "Slavic",
-          "ar": "Slavic",
-          "zh": "Slavic",
-          "ja": "Slavic",
-          "ko": "Slavic",
-          "tr": "Slavic",
-          "hi": "Slavic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q681964": {
-        "labels": {
-          "pt": "Slavonia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q146665": {
-        "labels": {
-          "pt": "South Slavic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1146457": {
-        "labels": {
-          "es": "Slavic Europe"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19604547": {
-        "labels": {
-          "fr": "Soft Play"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q17088326": {
-        "labels": {
-          "fr": "Slaves"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3168447": {
-        "labels": {
-          "fr": "Slaves"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q248810": {
-        "labels": {
-          "fr": "Dwarf Fortress"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q251355": {
-        "labels": {
-          "fr": "slave ship"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18166663": {
-        "labels": {
-          "fr": "Slaves of Socorro"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q239925": {
-        "labels": {
-          "de": "Saints Cyril and Methodius"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q182267": {
-        "labels": {
-          "de": "pan-slavism",
-          "tr": "pan-slavism"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2382637": {
-        "labels": {
-          "de": "Sławięcice"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q542963": {
-        "labels": {
-          "de": "Chronica Slavorum"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q6593111": {
-        "labels": {
-          "de": "Christianization of the Slavs",
-          "zh": "Christianization of the Slavs",
-          "ko": "Christianization of the Slavs",
-          "tr": "Christianization of the Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q320134": {
-        "labels": {
-          "de": "Slawenburg Raddusch"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q199898": {
-        "labels": {
-          "de": "Slaven"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q15947409": {
-        "labels": {
-          "de": "Slaven"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q11207684": {
-        "labels": {
-          "de": "Slaven Knezović"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q100715841": {
-        "labels": {
-          "de": "Slaven Reese"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q489107": {
-        "labels": {
-          "de": "Slaven Bilić"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1961149": {
-        "labels": {
-          "de": "NK Slaven Živinice"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q14731906": {
-        "labels": {
-          "de": "Slawe"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q100548485": {
-        "labels": {
-          "de": "Sławek"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7667154": {
-        "labels": {
-          "de": "Sławek Jaskułke"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37273592": {
-        "labels": {
-          "de": "Slawek"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q58806954": {
-        "labels": {
-          "ru": "The Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423011": {
-        "labels": {
-          "ru": "Slavyane"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q112664686": {
-        "labels": {
-          "ru": "Славяне"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q21209867": {
-        "labels": {
-          "ru": "Славяне"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q105109123": {
-        "labels": {
-          "ru": "Славяне"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1137457": {
-        "labels": {
-          "ru": "Muslims"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2991432": {
-        "labels": {
-          "ru": "Slavic speakers of Aegean Macedonia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q107586452": {
-        "labels": {
-          "ru": "Yan Petrovsky"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423017": {
-        "labels": {
-          "ru": "Slavyanin"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16698483": {
-        "labels": {
-          "ru": "Славянин"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1210322": {
-        "labels": {
-          "ru": "Slavyanka, Primorsky Krai"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q50885": {
-        "labels": {
-          "ru": "Slavyanka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2742554": {
-        "labels": {
-          "ru": "Slavyanka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423021": {
-        "labels": {
-          "ru": "Slavyanka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423025": {
-        "labels": {
-          "ru": "Slovianka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423024": {
-        "labels": {
-          "ru": "Slovianka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423018": {
-        "labels": {
-          "ru": "Slovianka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q741731": {
-        "labels": {
-          "ar": "Saqaliba",
-          "fa": "Saqaliba"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2378782": {
-        "labels": {
-          "ar": "Early Slavs",
-          "fa": "Early Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q30637073": {
-        "labels": {
-          "ar": "North Slavs",
-          "fa": "North Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3326323": {
-        "labels": {
-          "ar": "Scalabis"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q35228": {
-        "labels": {
-          "ar": "Old East Slavic",
-          "fa": "Old East Slavic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10686779": {
-        "labels": {
-          "ar": "Western South Slavic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q35499": {
-        "labels": {
-          "ar": "Old Church Slavonic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q131366181": {
-        "labels": {
-          "ar": "الصقالبة"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3491640": {
-        "labels": {
-          "ar": "Soulef"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q194393": {
-        "labels": {
-          "ar": "SK Slavia Prague",
-          "ja": "SK Slavia Prague",
-          "it": "SK Slavia Prague",
-          "tr": "SK Slavia Prague"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q193724": {
-        "labels": {
-          "ar": "Slavkov u Brna",
-          "ko": "Slavkov u Brna",
-          "tr": "Slavkov u Brna"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q192253": {
-        "labels": {
-          "zh": "ŠK Slovan Bratislava"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q313838": {
-        "labels": {
-          "zh": "Thomas the Slav",
-          "ja": "Thomas the Slav"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q632976": {
-        "labels": {
-          "zh": "Slavic invasion of the Balkans",
-          "ko": "Slavic invasion of the Balkans"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q11001": {
-        "labels": {
-          "zh": "Riva degli Schiavoni"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3658888": {
-        "labels": {
-          "zh": "Kingdom of the Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q21072462": {
-        "labels": {
-          "zh": "King of the Slavs",
-          "ko": "King of the Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q119003480": {
-        "labels": {
-          "zh": "斯拉夫民族的起源及其原居地"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q8209": {
-        "labels": {
-          "zh": "Cyrillic script"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q156864": {
-        "labels": {
-          "zh": "Slavic studies",
-          "ja": "Slavic studies",
-          "ko": "Slavic studies",
-          "it": "Slavic studies",
-          "fa": "Slavic studies"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q201571": {
-        "labels": {
-          "zh": "Slavic mythology",
-          "ko": "Slavic mythology"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q184750": {
-        "labels": {
-          "zh": "Slavoj Žižek",
-          "fa": "Slavoj Žižek",
-          "hi": "Slavoj Žižek"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q15976341": {
-        "labels": {
-          "zh": "slavist",
-          "it": "slavist"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q9353445": {
-        "labels": {
-          "zh": "斯拉夫地區"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q147367": {
-        "labels": {
-          "ja": "Hey, Slavs",
-          "ko": "Hey, Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q838267": {
-        "labels": {
-          "ja": "Slavic religion"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q157692": {
-        "labels": {
-          "ja": "list of Slavic names"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1317821": {
-        "labels": {
-          "ja": "National Anthem of the Kingdom of Yugoslavia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q459325": {
-        "labels": {
-          "ja": "Great Slav Rising"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q211907": {
-        "labels": {
-          "ja": "Slough",
-          "fa": "Slough"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2436423": {
-        "labels": {
-          "ja": "Macedonians"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3812": {
-        "labels": {
-          "ja": "Sulawesi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q643434": {
-        "labels": {
-          "ja": "PFC Slavia Sofia",
-          "tr": "PFC Slavia Sofia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4423050": {
-        "labels": {
-          "ja": "Slavic colonization of North-East Rus"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q60616795": {
-        "labels": {
-          "ja": "Apotheosis of the Slavs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q747537": {
-        "labels": {
-          "ko": "Proto-Slavic"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q194693": {
-        "labels": {
-          "ko": "Slavgorod",
-          "hi": "Slavgorod"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18015244": {
-        "labels": {
-          "ko": "Slavko Vinčič"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1165833": {
-        "labels": {
-          "it": "FC Slavia-Mozyr"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1641705": {
-        "labels": {
-          "it": "Slavičín"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q130673": {
-        "labels": {
-          "it": "NK Varteks"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7539352": {
-        "labels": {
-          "it": "Slavic Review"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q614294": {
-        "labels": {
-          "fa": "Slawharad"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4686": {
-        "labels": {
-          "fa": "Slavonski Brod",
-          "tr": "Slavonski Brod",
-          "hi": "Slavonski Brod"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q856018": {
-        "labels": {
-          "fa": "Slavuta"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q108693331": {
-        "labels": {
-          "tr": "Slav"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q113881633": {
-        "labels": {
-          "tr": "Slav"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37308458": {
-        "labels": {
-          "tr": "Islava"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1122094": {
-        "labels": {
-          "tr": "dependent clause"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q117364": {
-        "labels": {
-          "tr": "clause"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1402059": {
-        "labels": {
-          "tr": "relative clause"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q113442806": {
-        "labels": {
-          "tr": "Islavath Ramchander Naik"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16021211": {
-        "labels": {
-          "tr": "Islavskoye"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q110459901": {
-        "labels": {
-          "pl": "Słowianie"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q108983372": {
-        "labels": {
-          "pl": "Słowianie"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2495257": {
-        "labels": {
-          "pl": "Carantanians"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q193443": {
-        "labels": {
-          "hi": "Salavat"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18832": {
-        "labels": {
-          "hi": "Sławomir Mrożek"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q302656": {
-        "labels": {
-          "hi": "Salavan Province"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q40477": {
-        "labels": {
-          "szl": {
-            "language": "szl",
-            "value": "Słowjany"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "斯拉夫人"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Eslaviar herriak"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Słowianie"
-          },
-          "gd": {
-            "language": "gd",
-            "value": "Na Slàbhaich"
-          },
-          "bs": {
-            "language": "bs",
-            "value": "Slaveni"
-          },
-          "es": {
-            "language": "es",
-            "value": "pueblos eslavos"
-          },
-          "ta": {
-            "language": "ta",
-            "value": "சிலாவிக் மக்கள்"
-          },
-          "af": {
-            "language": "af",
-            "value": "Slawiërs"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "szláv népek"
-          },
-          "ms": {
-            "language": "ms",
-            "value": "Puak Slav"
-          },
-          "et": {
-            "language": "et",
-            "value": "Slaavlased"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Sllavët"
-          },
-          "el": {
-            "language": "el",
-            "value": "Σλάβοι"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Slavaigh"
-          },
-          "my": {
-            "language": "my",
-            "value": "ဆလဗလူမျိုး"
-          },
-          "pnb": {
-            "language": "pnb",
-            "value": "سلاو"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "صقالبة"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "slaver"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Slavische volkeren"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Eslavos"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "slavoj"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "славяне"
-          },
-          "sr": {
-            "language": "sr",
-            "value": "Словени"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Slavlar"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Словени"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "slaavit"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "слов’яни"
-          },
-          "be-tarask": {
-            "language": "be-tarask",
-            "value": "славяне"
-          },
-          "nn": {
-            "language": "nn",
-            "value": "Slaviske folk"
-          },
-          "az": {
-            "language": "az",
-            "value": "Slavyanlar"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Slaveni"
-          },
-          "csb": {
-            "language": "csb",
-            "value": "Słowiónie"
-          },
-          "da": {
-            "language": "da",
-            "value": "Slaverne"
-          },
-          "an": {
-            "language": "an",
-            "value": "Pueblos eslavos"
-          },
-          "kk": {
-            "language": "kk",
-            "value": "Славяндар"
-          },
-          "gsw": {
-            "language": "gsw",
-            "value": "Slawe"
-          },
-          "be": {
-            "language": "be",
-            "value": "славяне"
-          },
-          "ko": {
-            "language": "ko",
-            "value": "슬라브족"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Slaves"
-          },
-          "he": {
-            "language": "he",
-            "value": "סלאבים"
-          },
-          "av": {
-            "language": "av",
-            "value": "Славянал"
-          },
-          "lv": {
-            "language": "lv",
-            "value": "slāvi"
-          },
-          "it": {
-            "language": "it",
-            "value": "slavi"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "pobos eslavos"
-          },
-          "id": {
-            "language": "id",
-            "value": "rumpun suku bangsa Slavia"
-          },
-          "de": {
-            "language": "de",
-            "value": "Slawen"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "スラヴ人"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "người Slav"
-          },
-          "en": {
-            "language": "en",
-            "value": "Slavs"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Slaveni"
-          },
-          "hsb": {
-            "language": "hsb",
-            "value": "Słowjenjo"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "स्लाव लोग"
-          },
-          "sk": {
-            "language": "sk",
-            "value": "Slovania"
-          },
-          "mn": {
-            "language": "mn",
-            "value": "Слав"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "Սլավոններ"
-          },
-          "fy": {
-            "language": "fy",
-            "value": "Slaven"
-          },
-          "cv": {
-            "language": "cv",
-            "value": "Славянсем"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Slavi"
-          },
-          "th": {
-            "language": "th",
-            "value": "ชาวสลาฟ"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "eslaus"
-          },
-          "la": {
-            "language": "la",
-            "value": "Slavi"
-          },
-          "cy": {
-            "language": "cy",
-            "value": "Slafiaid"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Slovani"
-          },
-          "os": {
-            "language": "os",
-            "value": "славяйнæгтæ"
-          },
-          "cs": {
-            "language": "cs",
-            "value": "Slované"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Славяни"
-          },
-          "fa": {
-            "language": "fa",
-            "value": "اسلاوها"
-          },
-          "ka": {
-            "language": "ka",
-            "value": "სლავები"
-          },
-          "ur": {
-            "language": "ur",
-            "value": "سلاو"
-          },
-          "dsb": {
-            "language": "dsb",
-            "value": "Słowjany"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "slavai"
-          },
-          "sco": {
-            "language": "sco",
-            "value": "Slavs"
-          },
-          "war": {
-            "language": "war",
-            "value": "Eslabo"
-          },
-          "bar": {
-            "language": "bar",
-            "value": "Slawn"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "slavere"
-          },
-          "ku": {
-            "language": "ku",
-            "value": "slav"
-          },
-          "ml": {
-            "language": "ml",
-            "value": "സ്ലാവുകൾ"
-          },
-          "is": {
-            "language": "is",
-            "value": "Slavar"
-          },
-          "uz": {
-            "language": "uz",
-            "value": "Slavyanlar"
-          },
-          "tt": {
-            "language": "tt",
-            "value": "славяннар"
-          },
-          "yue": {
-            "language": "yue",
-            "value": "斯拉夫人"
-          },
-          "nan": {
-            "language": "nan",
-            "value": "Slav Lâng"
-          },
-          "sw": {
-            "language": "sw",
-            "value": "Waslavi"
-          },
-          "lfn": {
-            "language": "lfn",
-            "value": "Popla slavica"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Pueblos eslavos"
-          },
-          "pa": {
-            "language": "pa",
-            "value": "ਸਲਾਵ"
-          },
-          "rue": {
-            "language": "rue",
-            "value": "Славяне"
-          },
-          "sgs": {
-            "language": "sgs",
-            "value": "Slavā"
-          },
-          "tt-cyrl": {
-            "language": "tt-cyrl",
-            "value": "славяннар"
-          },
-          "nds-nl": {
-            "language": "nds-nl",
-            "value": "Slaviske völker"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "سلافيين"
-          },
-          "wuu": {
-            "language": "wuu",
-            "value": "斯拉夫人"
-          },
-          "pms": {
-            "language": "pms",
-            "value": "Slav"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Eslaus"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "slavi"
-          },
-          "mg": {
-            "language": "mg",
-            "value": "Slava (vahoaka)"
-          },
-          "min": {
-            "language": "min",
-            "value": "Bangso Slavia"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Mga Eslabo"
-          },
-          "io": {
-            "language": "io",
-            "value": "Slavi"
-          },
-          "ckb": {
-            "language": "ckb",
-            "value": "سلاڤ"
-          },
-          "cu": {
-            "language": "cu",
-            "value": "Словѣнє"
-          },
-          "li": {
-            "language": "li",
-            "value": "Slave"
-          },
-          "got": {
-            "language": "got",
-            "value": "Slavs"
-          },
-          "glk": {
-            "language": "glk",
-            "value": "اسلاوان"
-          },
-          "sd": {
-            "language": "sd",
-            "value": "سلاو"
-          },
-          "isv-cyrl": {
-            "language": "isv-cyrl",
-            "value": "Словјани"
-          }
-        },
         "aliases": {
-          "zh": [
+          "af": [
             {
-              "language": "zh",
-              "value": "斯拉夫民族"
-            },
-            {
-              "language": "zh",
-              "value": "斯拉夫"
-            },
-            {
-              "language": "zh",
-              "value": "斯拉夫地區"
+              "language": "af",
+              "value": "Slawe"
             }
           ],
-          "eu": [
+          "an": [
             {
-              "language": "eu",
-              "value": "Eslaviar herrialdeak"
+              "language": "an",
+              "value": "Pueblos eslabos"
             },
             {
-              "language": "eu",
-              "value": "Eslaviar"
+              "language": "an",
+              "value": "Eslabos"
             },
             {
-              "language": "eu",
-              "value": "Eslaviarrak"
-            }
-          ],
-          "gd": [
-            {
-              "language": "gd",
-              "value": "Slàbhach"
+              "language": "an",
+              "value": "Esclavonia"
             },
             {
-              "language": "gd",
-              "value": "Slàbhaich"
-            }
-          ],
-          "es": [
-            {
-              "language": "es",
-              "value": "Europa eslava"
-            },
-            {
-              "language": "es",
+              "language": "an",
               "value": "Pueblo eslavo"
             },
             {
-              "language": "es",
-              "value": "eslavas"
+              "language": "an",
+              "value": "Eslavos"
             },
             {
-              "language": "es",
-              "value": "eslavos"
-            }
-          ],
-          "ta": [
-            {
-              "language": "ta",
-              "value": "இசுலாவியர்"
-            }
-          ],
-          "ms": [
-            {
-              "language": "ms",
-              "value": "Slav"
-            }
-          ],
-          "sq": [
-            {
-              "language": "sq",
-              "value": "Sllave"
-            },
-            {
-              "language": "sq",
-              "value": "Sllavet"
-            },
-            {
-              "language": "sq",
-              "value": "Sllavë"
-            }
-          ],
-          "my": [
-            {
-              "language": "my",
-              "value": "ဆလဗ်လူမျိုး"
+              "language": "an",
+              "value": "Pueblo eslabo"
             }
           ],
           "ar": [
@@ -1490,42 +85,138 @@
               "value": "سلاف"
             }
           ],
-          "sv": [
+          "az": [
             {
-              "language": "sv",
-              "value": "Slaverna"
+              "language": "az",
+              "value": "Slav"
             },
             {
-              "language": "sv",
+              "language": "az",
+              "value": "Slavyan"
+            }
+          ],
+          "be-tarask": [
+            {
+              "language": "be-tarask",
+              "value": "славянін"
+            },
+            {
+              "language": "be-tarask",
+              "value": "славянка"
+            },
+            {
+              "language": "be-tarask",
+              "value": "славянкі"
+            },
+            {
+              "language": "be-tarask",
+              "value": "славянскія народы"
+            }
+          ],
+          "bg": [
+            {
+              "language": "bg",
+              "value": "Източната криза"
+            }
+          ],
+          "ca": [
+            {
+              "language": "ca",
+              "value": "Tribus eslaves"
+            },
+            {
+              "language": "ca",
+              "value": "Ètnies eslaves"
+            },
+            {
+              "language": "ca",
+              "value": "Pobles eslaus"
+            },
+            {
+              "language": "ca",
+              "value": "Sakaliba"
+            },
+            {
+              "language": "ca",
+              "value": "Poble eslau"
+            },
+            {
+              "language": "ca",
+              "value": "Saqàliba"
+            }
+          ],
+          "cs": [
+            {
+              "language": "cs",
+              "value": "Slovani"
+            },
+            {
+              "language": "cs",
+              "value": "Slovanské barvy"
+            },
+            {
+              "language": "cs",
+              "value": "Slovan"
+            },
+            {
+              "language": "cs",
+              "value": "Slovanka"
+            }
+          ],
+          "cy": [
+            {
+              "language": "cy",
+              "value": "Pobl Slafonig"
+            },
+            {
+              "language": "cy",
+              "value": "Y Slafiaid"
+            },
+            {
+              "language": "cy",
+              "value": "Pobol Slafig"
+            },
+            {
+              "language": "cy",
+              "value": "Pobloedd Slafonig"
+            }
+          ],
+          "da": [
+            {
+              "language": "da",
+              "value": "Slavere"
+            },
+            {
+              "language": "da",
+              "value": "Slav"
+            },
+            {
+              "language": "da",
               "value": "Slavisk"
-            },
-            {
-              "language": "sv",
-              "value": "Slaviska folk"
             }
           ],
-          "nl": [
+          "de": [
             {
-              "language": "nl",
-              "value": "Slavisch Europa"
+              "language": "de",
+              "value": "Slaven"
             },
             {
-              "language": "nl",
-              "value": "Slavische volken"
+              "language": "de",
+              "value": "Slawische Völker"
+            },
+            {
+              "language": "de",
+              "value": "Slawisches Volk"
+            },
+            {
+              "language": "de",
+              "value": "Slawe"
             }
           ],
-          "pt": [
+          "en": [
             {
-              "language": "pt",
-              "value": "Eslávicos"
-            },
-            {
-              "language": "pt",
-              "value": "Eslavo"
-            },
-            {
-              "language": "pt",
-              "value": "Povos eslavos"
+              "language": "en",
+              "value": "Slavic peoples"
             }
           ],
           "eo": [
@@ -1546,74 +237,66 @@
               "value": "slavaj popoloj"
             }
           ],
-          "ru": [
+          "es": [
             {
-              "language": "ru",
-              "value": "славянские народы"
+              "language": "es",
+              "value": "Europa eslava"
             },
             {
-              "language": "ru",
-              "value": "славянин"
+              "language": "es",
+              "value": "Pueblo eslavo"
             },
             {
-              "language": "ru",
-              "value": "словяне"
+              "language": "es",
+              "value": "eslavas"
             },
             {
-              "language": "ru",
-              "value": "славянка"
-            },
-            {
-              "language": "ru",
-              "value": "славянки"
+              "language": "es",
+              "value": "eslavos"
             }
           ],
-          "sr": [
+          "eu": [
             {
-              "language": "sr",
-              "value": "Podela slovena"
+              "language": "eu",
+              "value": "Eslaviar herrialdeak"
             },
             {
-              "language": "sr",
-              "value": "Етногенеза Словена"
+              "language": "eu",
+              "value": "Eslaviar"
             },
             {
-              "language": "sr",
-              "value": "Словен"
-            },
-            {
-              "language": "sr",
-              "value": "Словенски народи"
-            },
-            {
-              "language": "sr",
-              "value": "Стари Словени"
-            },
-            {
-              "language": "sr",
-              "value": "Славени"
+              "language": "eu",
+              "value": "Eslaviarrak"
             }
           ],
-          "tr": [
+          "fa": [
             {
-              "language": "tr",
-              "value": "İslavlar"
+              "language": "fa",
+              "value": "سقلاب"
             },
             {
-              "language": "tr",
-              "value": "Slav"
+              "language": "fa",
+              "value": "مردمان اسلاو"
             },
             {
-              "language": "tr",
-              "value": "İslav"
+              "language": "fa",
+              "value": "مردم اسلاو"
             },
             {
-              "language": "tr",
-              "value": "Slav toplumları"
+              "language": "fa",
+              "value": "اسلاو ها"
             },
             {
-              "language": "tr",
-              "value": "Slav halkları"
+              "language": "fa",
+              "value": "صقالبه"
+            },
+            {
+              "language": "fa",
+              "value": "قوم اسلاو"
+            },
+            {
+              "language": "fa",
+              "value": "اسلاو"
             }
           ],
           "fi": [
@@ -1622,122 +305,40 @@
               "value": "slaavilaiset"
             }
           ],
-          "uk": [
-            {
-              "language": "uk",
-              "value": "слов'янські племена"
-            },
-            {
-              "language": "uk",
-              "value": "словяни"
-            },
-            {
-              "language": "uk",
-              "value": "слов'янин"
-            }
-          ],
-          "nn": [
-            {
-              "language": "nn",
-              "value": "Slavarar"
-            },
-            {
-              "language": "nn",
-              "value": "Slavarane"
-            }
-          ],
-          "az": [
-            {
-              "language": "az",
-              "value": "Slav"
-            },
-            {
-              "language": "az",
-              "value": "Slavyan"
-            }
-          ],
-          "hr": [
-            {
-              "language": "hr",
-              "value": "Slaven"
-            },
-            {
-              "language": "hr",
-              "value": "Sakalibi"
-            },
-            {
-              "language": "hr",
-              "value": "Slavenski narodi"
-            }
-          ],
-          "da": [
-            {
-              "language": "da",
-              "value": "Slavere"
-            },
-            {
-              "language": "da",
-              "value": "Slav"
-            },
-            {
-              "language": "da",
-              "value": "Slavisk"
-            }
-          ],
-          "an": [
-            {
-              "language": "an",
-              "value": "Pueblos eslabos"
-            },
-            {
-              "language": "an",
-              "value": "Eslabos"
-            },
-            {
-              "language": "an",
-              "value": "Esclavonia"
-            },
-            {
-              "language": "an",
-              "value": "Pueblo eslavo"
-            },
-            {
-              "language": "an",
-              "value": "Eslavos"
-            },
-            {
-              "language": "an",
-              "value": "Pueblo eslabo"
-            }
-          ],
-          "kk": [
-            {
-              "language": "kk",
-              "value": "Славян халықтары"
-            }
-          ],
-          "ko": [
-            {
-              "language": "ko",
-              "value": "슬라브인"
-            },
-            {
-              "language": "ko",
-              "value": "슬라브 민족"
-            },
-            {
-              "language": "ko",
-              "value": "슬라브 족"
-            },
-            {
-              "language": "ko",
-              "value": "슬라브"
-            }
-          ],
           "fr": [
             {
               "language": "fr",
               "value": "peuple slave"
+            }
+          ],
+          "fy": [
+            {
+              "language": "fy",
+              "value": "Slavyske folken"
+            }
+          ],
+          "gd": [
+            {
+              "language": "gd",
+              "value": "Slàbhach"
+            },
+            {
+              "language": "gd",
+              "value": "Slàbhaich"
+            }
+          ],
+          "gl": [
+            {
+              "language": "gl",
+              "value": "tribos eslavas"
+            },
+            {
+              "language": "gl",
+              "value": "pobo eslavo"
+            },
+            {
+              "language": "gl",
+              "value": "eslavos"
             }
           ],
           "he": [
@@ -1766,6 +367,72 @@
               "value": "סלאווים"
             }
           ],
+          "hi": [
+            {
+              "language": "hi",
+              "value": "स्लाव लोगों"
+            },
+            {
+              "language": "hi",
+              "value": "स्लावी लोग"
+            },
+            {
+              "language": "hi",
+              "value": "स्लाव"
+            }
+          ],
+          "hr": [
+            {
+              "language": "hr",
+              "value": "Slaven"
+            },
+            {
+              "language": "hr",
+              "value": "Sakalibi"
+            },
+            {
+              "language": "hr",
+              "value": "Slavenski narodi"
+            }
+          ],
+          "hsb": [
+            {
+              "language": "hsb",
+              "value": "słowjanske ludy"
+            },
+            {
+              "language": "hsb",
+              "value": "Słowjan"
+            }
+          ],
+          "hu": [
+            {
+              "language": "hu",
+              "value": "szlávok"
+            }
+          ],
+          "hy": [
+            {
+              "language": "hy",
+              "value": "Սլավոն"
+            },
+            {
+              "language": "hy",
+              "value": "Սլաբունացիներ"
+            },
+            {
+              "language": "hy",
+              "value": "Սլաբոնացի"
+            },
+            {
+              "language": "hy",
+              "value": "Սլաբունացի"
+            },
+            {
+              "language": "hy",
+              "value": "Սլաբոնացիներ"
+            }
+          ],
           "it": [
             {
               "language": "it",
@@ -1786,38 +453,6 @@
             {
               "language": "it",
               "value": "Antichi Slavi"
-            }
-          ],
-          "gl": [
-            {
-              "language": "gl",
-              "value": "tribos eslavas"
-            },
-            {
-              "language": "gl",
-              "value": "pobo eslavo"
-            },
-            {
-              "language": "gl",
-              "value": "eslavos"
-            }
-          ],
-          "de": [
-            {
-              "language": "de",
-              "value": "Slaven"
-            },
-            {
-              "language": "de",
-              "value": "Slawische Völker"
-            },
-            {
-              "language": "de",
-              "value": "Slawisches Volk"
-            },
-            {
-              "language": "de",
-              "value": "Slawe"
             }
           ],
           "ja": [
@@ -1854,42 +489,38 @@
               "value": "スラブ化"
             }
           ],
-          "vi": [
+          "kk": [
             {
-              "language": "vi",
-              "value": "Slav"
-            },
-            {
-              "language": "vi",
-              "value": "người Tư Lạp Phu"
-            },
-            {
-              "language": "vi",
-              "value": "người Slavơ"
-            },
-            {
-              "language": "vi",
-              "value": "người Sla-vơ"
+              "language": "kk",
+              "value": "Славян халықтары"
             }
           ],
-          "sh": [
+          "ko": [
             {
-              "language": "sh",
-              "value": "Sloveni"
+              "language": "ko",
+              "value": "슬라브인"
+            },
+            {
+              "language": "ko",
+              "value": "슬라브 민족"
+            },
+            {
+              "language": "ko",
+              "value": "슬라브 족"
+            },
+            {
+              "language": "ko",
+              "value": "슬라브"
             }
           ],
-          "hi": [
+          "la": [
             {
-              "language": "hi",
-              "value": "स्लाव लोगों"
+              "language": "la",
+              "value": "Sclavi"
             },
             {
-              "language": "hi",
-              "value": "स्लावी लोग"
-            },
-            {
-              "language": "hi",
-              "value": "स्लाव"
+              "language": "la",
+              "value": "Sclaveni"
             }
           ],
           "mn": [
@@ -1898,32 +529,70 @@
               "value": "Славууд"
             }
           ],
-          "hy": [
+          "ms": [
             {
-              "language": "hy",
-              "value": "Սլավոն"
-            },
-            {
-              "language": "hy",
-              "value": "Սլաբունացիներ"
-            },
-            {
-              "language": "hy",
-              "value": "Սլաբոնացի"
-            },
-            {
-              "language": "hy",
-              "value": "Սլաբունացի"
-            },
-            {
-              "language": "hy",
-              "value": "Սլաբոնացիներ"
+              "language": "ms",
+              "value": "Slav"
             }
           ],
-          "fy": [
+          "my": [
             {
-              "language": "fy",
-              "value": "Slavyske folken"
+              "language": "my",
+              "value": "ဆလဗ်လူမျိုး"
+            }
+          ],
+          "nb": [
+            {
+              "language": "nb",
+              "value": "slaviske folkeslag"
+            },
+            {
+              "language": "nb",
+              "value": "slaverne"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Slavisch Europa"
+            },
+            {
+              "language": "nl",
+              "value": "Slavische volken"
+            }
+          ],
+          "nn": [
+            {
+              "language": "nn",
+              "value": "Slavarar"
+            },
+            {
+              "language": "nn",
+              "value": "Slavarane"
+            }
+          ],
+          "os": [
+            {
+              "language": "os",
+              "value": "славянтæ"
+            },
+            {
+              "language": "os",
+              "value": "славяйнаг адæмтæ"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Eslávicos"
+            },
+            {
+              "language": "pt",
+              "value": "Eslavo"
+            },
+            {
+              "language": "pt",
+              "value": "Povos eslavos"
             }
           ],
           "ro": [
@@ -1938,6 +607,108 @@
             {
               "language": "ro",
               "value": "Popor slav"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "славянские народы"
+            },
+            {
+              "language": "ru",
+              "value": "славянин"
+            },
+            {
+              "language": "ru",
+              "value": "словяне"
+            },
+            {
+              "language": "ru",
+              "value": "славянка"
+            },
+            {
+              "language": "ru",
+              "value": "славянки"
+            }
+          ],
+          "sh": [
+            {
+              "language": "sh",
+              "value": "Sloveni"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Južni Slovani"
+            },
+            {
+              "language": "sl",
+              "value": "Vzhodni Slovani"
+            },
+            {
+              "language": "sl",
+              "value": "Slovanska ljudstva"
+            }
+          ],
+          "sq": [
+            {
+              "language": "sq",
+              "value": "Sllave"
+            },
+            {
+              "language": "sq",
+              "value": "Sllavet"
+            },
+            {
+              "language": "sq",
+              "value": "Sllavë"
+            }
+          ],
+          "sr": [
+            {
+              "language": "sr",
+              "value": "Podela slovena"
+            },
+            {
+              "language": "sr",
+              "value": "Етногенеза Словена"
+            },
+            {
+              "language": "sr",
+              "value": "Словен"
+            },
+            {
+              "language": "sr",
+              "value": "Словенски народи"
+            },
+            {
+              "language": "sr",
+              "value": "Стари Словени"
+            },
+            {
+              "language": "sr",
+              "value": "Славени"
+            }
+          ],
+          "sv": [
+            {
+              "language": "sv",
+              "value": "Slaverna"
+            },
+            {
+              "language": "sv",
+              "value": "Slavisk"
+            },
+            {
+              "language": "sv",
+              "value": "Slaviska folk"
+            }
+          ],
+          "ta": [
+            {
+              "language": "ta",
+              "value": "இசுலாவியர்"
             }
           ],
           "th": [
@@ -1974,136 +745,40 @@
               "value": "สลาฟ"
             }
           ],
-          "ca": [
+          "tr": [
             {
-              "language": "ca",
-              "value": "Tribus eslaves"
+              "language": "tr",
+              "value": "İslavlar"
             },
             {
-              "language": "ca",
-              "value": "Ètnies eslaves"
+              "language": "tr",
+              "value": "Slav"
             },
             {
-              "language": "ca",
-              "value": "Pobles eslaus"
+              "language": "tr",
+              "value": "İslav"
             },
             {
-              "language": "ca",
-              "value": "Sakaliba"
+              "language": "tr",
+              "value": "Slav toplumları"
             },
             {
-              "language": "ca",
-              "value": "Poble eslau"
-            },
-            {
-              "language": "ca",
-              "value": "Saqàliba"
+              "language": "tr",
+              "value": "Slav halkları"
             }
           ],
-          "la": [
+          "uk": [
             {
-              "language": "la",
-              "value": "Sclavi"
+              "language": "uk",
+              "value": "слов'янські племена"
             },
             {
-              "language": "la",
-              "value": "Sclaveni"
-            }
-          ],
-          "cy": [
-            {
-              "language": "cy",
-              "value": "Pobl Slafonig"
+              "language": "uk",
+              "value": "словяни"
             },
             {
-              "language": "cy",
-              "value": "Y Slafiaid"
-            },
-            {
-              "language": "cy",
-              "value": "Pobol Slafig"
-            },
-            {
-              "language": "cy",
-              "value": "Pobloedd Slafonig"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Južni Slovani"
-            },
-            {
-              "language": "sl",
-              "value": "Vzhodni Slovani"
-            },
-            {
-              "language": "sl",
-              "value": "Slovanska ljudstva"
-            }
-          ],
-          "os": [
-            {
-              "language": "os",
-              "value": "славянтæ"
-            },
-            {
-              "language": "os",
-              "value": "славяйнаг адæмтæ"
-            }
-          ],
-          "cs": [
-            {
-              "language": "cs",
-              "value": "Slovani"
-            },
-            {
-              "language": "cs",
-              "value": "Slovanské barvy"
-            },
-            {
-              "language": "cs",
-              "value": "Slovan"
-            },
-            {
-              "language": "cs",
-              "value": "Slovanka"
-            }
-          ],
-          "bg": [
-            {
-              "language": "bg",
-              "value": "Източната криза"
-            }
-          ],
-          "fa": [
-            {
-              "language": "fa",
-              "value": "سقلاب"
-            },
-            {
-              "language": "fa",
-              "value": "مردمان اسلاو"
-            },
-            {
-              "language": "fa",
-              "value": "مردم اسلاو"
-            },
-            {
-              "language": "fa",
-              "value": "اسلاو ها"
-            },
-            {
-              "language": "fa",
-              "value": "صقالبه"
-            },
-            {
-              "language": "fa",
-              "value": "قوم اسلاو"
-            },
-            {
-              "language": "fa",
-              "value": "اسلاو"
+              "language": "uk",
+              "value": "слов'янин"
             }
           ],
           "ur": [
@@ -2112,60 +787,36 @@
               "value": "اسلاو"
             }
           ],
-          "nb": [
+          "vi": [
             {
-              "language": "nb",
-              "value": "slaviske folkeslag"
+              "language": "vi",
+              "value": "Slav"
             },
             {
-              "language": "nb",
-              "value": "slaverne"
-            }
-          ],
-          "af": [
-            {
-              "language": "af",
-              "value": "Slawe"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Slavic peoples"
-            }
-          ],
-          "hsb": [
-            {
-              "language": "hsb",
-              "value": "słowjanske ludy"
+              "language": "vi",
+              "value": "người Tư Lạp Phu"
             },
             {
-              "language": "hsb",
-              "value": "Słowjan"
+              "language": "vi",
+              "value": "người Slavơ"
+            },
+            {
+              "language": "vi",
+              "value": "người Sla-vơ"
             }
           ],
-          "hu": [
+          "zh": [
             {
-              "language": "hu",
-              "value": "szlávok"
-            }
-          ],
-          "be-tarask": [
-            {
-              "language": "be-tarask",
-              "value": "славянін"
+              "language": "zh",
+              "value": "斯拉夫民族"
             },
             {
-              "language": "be-tarask",
-              "value": "славянка"
+              "language": "zh",
+              "value": "斯拉夫"
             },
             {
-              "language": "be-tarask",
-              "value": "славянкі"
-            },
-            {
-              "language": "be-tarask",
-              "value": "славянскія народы"
+              "language": "zh",
+              "value": "斯拉夫地區"
             }
           ]
         },
@@ -2282,6 +933,436 @@
               "rank": "normal"
             }
           ]
+        },
+        "labels": {
+          "af": {
+            "language": "af",
+            "value": "Slawiërs"
+          },
+          "an": {
+            "language": "an",
+            "value": "Pueblos eslavos"
+          },
+          "ar": {
+            "language": "ar",
+            "value": "صقالبة"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "سلافيين"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Pueblos eslavos"
+          },
+          "av": {
+            "language": "av",
+            "value": "Славянал"
+          },
+          "az": {
+            "language": "az",
+            "value": "Slavyanlar"
+          },
+          "bar": {
+            "language": "bar",
+            "value": "Slawn"
+          },
+          "be": {
+            "language": "be",
+            "value": "славяне"
+          },
+          "be-tarask": {
+            "language": "be-tarask",
+            "value": "славяне"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Славяни"
+          },
+          "bs": {
+            "language": "bs",
+            "value": "Slaveni"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "eslaus"
+          },
+          "ckb": {
+            "language": "ckb",
+            "value": "سلاڤ"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Slované"
+          },
+          "csb": {
+            "language": "csb",
+            "value": "Słowiónie"
+          },
+          "cu": {
+            "language": "cu",
+            "value": "Словѣнє"
+          },
+          "cv": {
+            "language": "cv",
+            "value": "Славянсем"
+          },
+          "cy": {
+            "language": "cy",
+            "value": "Slafiaid"
+          },
+          "da": {
+            "language": "da",
+            "value": "Slaverne"
+          },
+          "de": {
+            "language": "de",
+            "value": "Slawen"
+          },
+          "dsb": {
+            "language": "dsb",
+            "value": "Słowjany"
+          },
+          "el": {
+            "language": "el",
+            "value": "Σλάβοι"
+          },
+          "en": {
+            "language": "en",
+            "value": "Slavs"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "slavoj"
+          },
+          "es": {
+            "language": "es",
+            "value": "pueblos eslavos"
+          },
+          "et": {
+            "language": "et",
+            "value": "Slaavlased"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Eslaviar herriak"
+          },
+          "fa": {
+            "language": "fa",
+            "value": "اسلاوها"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "slaavit"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Slaves"
+          },
+          "fy": {
+            "language": "fy",
+            "value": "Slaven"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Slavaigh"
+          },
+          "gd": {
+            "language": "gd",
+            "value": "Na Slàbhaich"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "pobos eslavos"
+          },
+          "glk": {
+            "language": "glk",
+            "value": "اسلاوان"
+          },
+          "got": {
+            "language": "got",
+            "value": "Slavs"
+          },
+          "gsw": {
+            "language": "gsw",
+            "value": "Slawe"
+          },
+          "he": {
+            "language": "he",
+            "value": "סלאבים"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "स्लाव लोग"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Slaveni"
+          },
+          "hsb": {
+            "language": "hsb",
+            "value": "Słowjenjo"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "szláv népek"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "Սլավոններ"
+          },
+          "id": {
+            "language": "id",
+            "value": "rumpun suku bangsa Slavia"
+          },
+          "io": {
+            "language": "io",
+            "value": "Slavi"
+          },
+          "is": {
+            "language": "is",
+            "value": "Slavar"
+          },
+          "isv-cyrl": {
+            "language": "isv-cyrl",
+            "value": "Словјани"
+          },
+          "it": {
+            "language": "it",
+            "value": "slavi"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "スラヴ人"
+          },
+          "ka": {
+            "language": "ka",
+            "value": "სლავები"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Славяндар"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "슬라브족"
+          },
+          "ku": {
+            "language": "ku",
+            "value": "slav"
+          },
+          "la": {
+            "language": "la",
+            "value": "Slavi"
+          },
+          "lfn": {
+            "language": "lfn",
+            "value": "Popla slavica"
+          },
+          "li": {
+            "language": "li",
+            "value": "Slave"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "slavai"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "slāvi"
+          },
+          "mg": {
+            "language": "mg",
+            "value": "Slava (vahoaka)"
+          },
+          "min": {
+            "language": "min",
+            "value": "Bangso Slavia"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Словени"
+          },
+          "ml": {
+            "language": "ml",
+            "value": "സ്ലാവുകൾ"
+          },
+          "mn": {
+            "language": "mn",
+            "value": "Слав"
+          },
+          "ms": {
+            "language": "ms",
+            "value": "Puak Slav"
+          },
+          "my": {
+            "language": "my",
+            "value": "ဆလဗလူမျိုး"
+          },
+          "nan": {
+            "language": "nan",
+            "value": "Slav Lâng"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "slavere"
+          },
+          "nds-nl": {
+            "language": "nds-nl",
+            "value": "Slaviske völker"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Slavische volkeren"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Slaviske folk"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Eslaus"
+          },
+          "os": {
+            "language": "os",
+            "value": "славяйнæгтæ"
+          },
+          "pa": {
+            "language": "pa",
+            "value": "ਸਲਾਵ"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Słowianie"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Slav"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "سلاو"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Eslavos"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Slavi"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "славяне"
+          },
+          "rue": {
+            "language": "rue",
+            "value": "Славяне"
+          },
+          "sco": {
+            "language": "sco",
+            "value": "Slavs"
+          },
+          "sd": {
+            "language": "sd",
+            "value": "سلاو"
+          },
+          "sgs": {
+            "language": "sgs",
+            "value": "Slavā"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Slaveni"
+          },
+          "sk": {
+            "language": "sk",
+            "value": "Slovania"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Slovani"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Sllavët"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Словени"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "slaver"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Waslavi"
+          },
+          "szl": {
+            "language": "szl",
+            "value": "Słowjany"
+          },
+          "ta": {
+            "language": "ta",
+            "value": "சிலாவிக் மக்கள்"
+          },
+          "th": {
+            "language": "th",
+            "value": "ชาวสลาฟ"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Mga Eslabo"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Slavlar"
+          },
+          "tt": {
+            "language": "tt",
+            "value": "славяннар"
+          },
+          "tt-cyrl": {
+            "language": "tt-cyrl",
+            "value": "славяннар"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "слов’яни"
+          },
+          "ur": {
+            "language": "ur",
+            "value": "سلاو"
+          },
+          "uz": {
+            "language": "uz",
+            "value": "Slavyanlar"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "slavi"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "người Slav"
+          },
+          "war": {
+            "language": "war",
+            "value": "Eslabo"
+          },
+          "wuu": {
+            "language": "wuu",
+            "value": "斯拉夫人"
+          },
+          "yue": {
+            "language": "yue",
+            "value": "斯拉夫人"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "斯拉夫人"
+          }
         }
       }
     },
@@ -2557,29 +1638,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Slavs",
@@ -3248,7 +2307,948 @@
       "hi|स्लावी लोग",
       "hi|स्लाव"
     ],
-    "commons_done": true
+    "hits": {
+      "Q100548485": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Sławek"
+        }
+      },
+      "Q100715841": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slaven Reese"
+        }
+      },
+      "Q105109123": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Славяне"
+        }
+      },
+      "Q10686779": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Western South Slavic"
+        }
+      },
+      "Q107586452": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Yan Petrovsky"
+        }
+      },
+      "Q108693331": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Slav"
+        }
+      },
+      "Q108983372": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Słowianie"
+        }
+      },
+      "Q11001": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Riva degli Schiavoni"
+        }
+      },
+      "Q110459901": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Słowianie"
+        }
+      },
+      "Q11207684": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slaven Knezović"
+        }
+      },
+      "Q1122094": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "dependent clause"
+        }
+      },
+      "Q112664686": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Славяне"
+        }
+      },
+      "Q113442806": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Islavath Ramchander Naik"
+        }
+      },
+      "Q1137457": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Muslims"
+        }
+      },
+      "Q113881633": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Slav"
+        }
+      },
+      "Q1146457": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Slavic Europe"
+        }
+      },
+      "Q1165833": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "FC Slavia-Mozyr"
+        }
+      },
+      "Q117364": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "clause"
+        }
+      },
+      "Q119003480": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "斯拉夫民族的起源及其原居地"
+        }
+      },
+      "Q1210322": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavyanka, Primorsky Krai"
+        }
+      },
+      "Q126427": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavsky District"
+        }
+      },
+      "Q130673": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "NK Varteks"
+        }
+      },
+      "Q131366181": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "الصقالبة"
+        }
+      },
+      "Q1317821": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "National Anthem of the Kingdom of Yugoslavia"
+        }
+      },
+      "Q1402059": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "relative clause"
+        }
+      },
+      "Q146665": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "South Slavic"
+        }
+      },
+      "Q14731906": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slawe"
+        }
+      },
+      "Q147367": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Hey, Slavs",
+          "ko": "Hey, Slavs"
+        }
+      },
+      "Q149234": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Polabian Slavs",
+          "es": "Polabian Slavs",
+          "fa": "Polabian Slavs",
+          "pl": "Polabian Slavs",
+          "pt": "Polabian Slavs"
+        }
+      },
+      "Q156864": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Slavic studies",
+          "it": "Slavic studies",
+          "ja": "Slavic studies",
+          "ko": "Slavic studies",
+          "zh": "Slavic studies"
+        }
+      },
+      "Q157692": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "list of Slavic names"
+        }
+      },
+      "Q15947409": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slaven"
+        }
+      },
+      "Q15976341": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "slavist",
+          "zh": "slavist"
+        }
+      },
+      "Q16021211": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Islavskoye"
+        }
+      },
+      "Q1639124": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Slavonic-Serbian",
+          "pt": "Slavonic-Serbian"
+        }
+      },
+      "Q1641705": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Slavičín"
+        }
+      },
+      "Q16698483": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Славянин"
+        }
+      },
+      "Q17088326": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Slaves"
+        }
+      },
+      "Q1746291": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Asia Minor Slavs",
+          "pt": "Asia Minor Slavs"
+        }
+      },
+      "Q18015244": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ko": "Slavko Vinčič"
+        }
+      },
+      "Q18166663": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Slaves of Socorro"
+        }
+      },
+      "Q182267": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "pan-slavism",
+          "tr": "pan-slavism"
+        }
+      },
+      "Q184750": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Slavoj Žižek",
+          "hi": "Slavoj Žižek",
+          "zh": "Slavoj Žižek"
+        }
+      },
+      "Q18832": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Sławomir Mrożek"
+        }
+      },
+      "Q192253": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "ŠK Slovan Bratislava"
+        }
+      },
+      "Q193443": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Salavat"
+        }
+      },
+      "Q193724": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Slavkov u Brna",
+          "ko": "Slavkov u Brna",
+          "tr": "Slavkov u Brna"
+        }
+      },
+      "Q194393": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "SK Slavia Prague",
+          "it": "SK Slavia Prague",
+          "ja": "SK Slavia Prague",
+          "tr": "SK Slavia Prague"
+        }
+      },
+      "Q194693": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Slavgorod",
+          "ko": "Slavgorod"
+        }
+      },
+      "Q194708": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavsk"
+        }
+      },
+      "Q19604547": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Soft Play"
+        }
+      },
+      "Q1961149": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "NK Slaven Živinice"
+        }
+      },
+      "Q199898": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slaven"
+        }
+      },
+      "Q201571": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ko": "Slavic mythology",
+          "zh": "Slavic mythology"
+        }
+      },
+      "Q21072462": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ko": "King of the Slavs",
+          "zh": "King of the Slavs"
+        }
+      },
+      "Q211052": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "East Slavs",
+          "es": "East Slavs",
+          "fa": "East Slavs",
+          "fr": "East Slavs",
+          "pl": "East Slavs",
+          "pt": "East Slavs"
+        }
+      },
+      "Q211907": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Slough",
+          "ja": "Slough"
+        }
+      },
+      "Q21209867": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Славяне"
+        }
+      },
+      "Q23526": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Slavic",
+          "hi": "Slavic",
+          "ja": "Slavic",
+          "ko": "Slavic",
+          "pt": "Slavic",
+          "tr": "Slavic",
+          "zh": "Slavic"
+        }
+      },
+      "Q2378782": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Early Slavs",
+          "fa": "Early Slavs"
+        }
+      },
+      "Q2382637": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Sławięcice"
+        }
+      },
+      "Q239925": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Saints Cyril and Methodius"
+        }
+      },
+      "Q2436423": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Macedonians"
+        }
+      },
+      "Q248810": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Dwarf Fortress"
+        }
+      },
+      "Q2495257": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pl": "Carantanians"
+        }
+      },
+      "Q251355": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "slave ship"
+        }
+      },
+      "Q2619343": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavsko"
+        }
+      },
+      "Q273824": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "South Slavs",
+          "es": "South Slavs",
+          "fa": "South Slavs",
+          "pl": "South Slavs",
+          "pt": "South Slavs"
+        }
+      },
+      "Q2742554": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavyanka"
+        }
+      },
+      "Q2991432": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavic speakers of Aegean Macedonia"
+        }
+      },
+      "Q302656": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Salavan Province"
+        }
+      },
+      "Q30637073": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "North Slavs",
+          "fa": "North Slavs"
+        }
+      },
+      "Q313838": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Thomas the Slav",
+          "zh": "Thomas the Slav"
+        }
+      },
+      "Q3168447": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Slaves"
+        }
+      },
+      "Q320134": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slawenburg Raddusch"
+        }
+      },
+      "Q33251": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Church Slavonic",
+          "fa": "Church Slavonic",
+          "pt": "Church Slavonic"
+        }
+      },
+      "Q3326323": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Scalabis"
+        }
+      },
+      "Q3491640": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Soulef"
+        }
+      },
+      "Q3511422": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavsko Polje"
+        }
+      },
+      "Q35228": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Old East Slavic",
+          "fa": "Old East Slavic"
+        }
+      },
+      "Q35499": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Old Church Slavonic"
+        }
+      },
+      "Q3658888": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Kingdom of the Slavs"
+        }
+      },
+      "Q37273592": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slawek"
+        }
+      },
+      "Q37308458": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Islava"
+        }
+      },
+      "Q37500945": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavsky"
+        }
+      },
+      "Q377414": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slavo-Serbia",
+          "es": "Slavo-Serbia",
+          "pt": "Slavo-Serbia"
+        }
+      },
+      "Q3812": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Sulawesi"
+        }
+      },
+      "Q40477": {
+        "descriptions": {
+          "ar": "مجموعة عرقية",
+          "de": "ethnolinguistische Gruppe von indoeuropäischen Völkern",
+          "en": "Indo-European group living in Central Europe, Eastern Europe, Southeastern Europe, Northern Asia, and Central Asia",
+          "es": "grupo etnolingüístico originario de Europa",
+          "fa": "گروه قومی-زبانی اروپایی",
+          "fr": "groupe ethno-linguistique",
+          "hi": "Indo-European group living in Central Europe, Eastern Europe, Southeastern Europe, Northern Asia, and Central Asia",
+          "it": "popolazione indoeuropea",
+          "ja": "ヨーロッパの民族",
+          "ko": "중부 유럽, 동유럽, 남동부 유럽, 북아시아 및 중앙 아시아에 거주하는 인도-유럽 민족 언어 그룹",
+          "nl": "de Indo-Europese volken die een taal uit de Slavische taalfamilie spreken en worden aan de hand van de onderverdeling van deze taalfamilie onderscheiden in Oost-, West- en Zuid-Slaven",
+          "pl": "grupa etnojęzykowa narodów indoeuropejskich",
+          "pt": "grupo étnico europeu",
+          "ru": "крупнейшая в Европе этноязыковая общность",
+          "tr": "Avrupa kökenli bazı etnik toplulukların ortak adı",
+          "zh": "族群"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Slavs",
+          "de": "Slavs",
+          "en": "Slavs",
+          "es": "Slavs",
+          "fa": "Slavs",
+          "fr": "Slavs",
+          "hi": "Slavs",
+          "it": "Slavs",
+          "ja": "Slavs",
+          "ko": "Slavs",
+          "nl": "Slavs",
+          "pl": "Slavs",
+          "pt": "Slavs",
+          "ru": "Slavs",
+          "tr": "Slavs",
+          "zh": "Slavs"
+        }
+      },
+      "Q4380254": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavs"
+        }
+      },
+      "Q4423011": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavyane"
+        }
+      },
+      "Q4423017": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavyanin"
+        }
+      },
+      "Q4423018": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slovianka"
+        }
+      },
+      "Q4423021": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavyanka"
+        }
+      },
+      "Q4423024": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slovianka"
+        }
+      },
+      "Q4423025": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slovianka"
+        }
+      },
+      "Q4423050": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Slavic colonization of North-East Rus"
+        }
+      },
+      "Q459325": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Great Slav Rising"
+        }
+      },
+      "Q4686": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Slavonski Brod",
+          "hi": "Slavonski Brod",
+          "tr": "Slavonski Brod"
+        }
+      },
+      "Q489107": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Slaven Bilić"
+        }
+      },
+      "Q50885": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Slavyanka"
+        }
+      },
+      "Q542963": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Chronica Slavorum"
+        }
+      },
+      "Q58806954": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "The Slavs"
+        }
+      },
+      "Q60616795": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Apotheosis of the Slavs"
+        }
+      },
+      "Q614294": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Slawharad"
+        }
+      },
+      "Q632976": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ko": "Slavic invasion of the Balkans",
+          "zh": "Slavic invasion of the Balkans"
+        }
+      },
+      "Q643434": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "PFC Slavia Sofia",
+          "tr": "PFC Slavia Sofia"
+        }
+      },
+      "Q6593111": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Christianization of the Slavs",
+          "ko": "Christianization of the Slavs",
+          "tr": "Christianization of the Slavs",
+          "zh": "Christianization of the Slavs"
+        }
+      },
+      "Q681964": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Slavonia"
+        }
+      },
+      "Q741731": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Saqaliba",
+          "fa": "Saqaliba"
+        }
+      },
+      "Q747537": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ko": "Proto-Slavic"
+        }
+      },
+      "Q7539352": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Slavic Review"
+        }
+      },
+      "Q7667154": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Sławek Jaskułke"
+        }
+      },
+      "Q8209": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Cyrillic script"
+        }
+      },
+      "Q838267": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Slavic religion"
+        }
+      },
+      "Q840454": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "West Slavs",
+          "es": "West Slavs",
+          "fa": "West Slavs",
+          "pl": "West Slavs",
+          "pt": "West Slavs"
+        }
+      },
+      "Q856018": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fa": "Slavuta"
+        }
+      },
+      "Q9353445": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "斯拉夫地區"
+        }
+      },
+      "Q940793": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Slavskoye"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

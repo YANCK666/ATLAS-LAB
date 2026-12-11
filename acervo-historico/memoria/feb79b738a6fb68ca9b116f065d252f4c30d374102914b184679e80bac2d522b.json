@@ -1,178 +1,39 @@
 {
   "discovery": {
-    "hits": {
-      "Q3396025": {
-        "labels": {
-          "en": "Southeastern Pomo",
-          "pt": "Southeastern Pomo",
-          "es": "Southeastern Pomo",
-          "fr": "Southeastern Pomo",
-          "de": "Southeastern Pomo",
-          "ru": "Southeastern Pomo",
-          "ar": "Southeastern Pomo",
-          "zh": "Southeastern Pomo",
-          "ja": "Southeastern Pomo",
-          "ko": "Southeastern Pomo",
-          "it": "Southeastern Pomo",
-          "fa": "Southeastern Pomo",
-          "tr": "Southeastern Pomo",
-          "nl": "Southeastern Pomo",
-          "pl": "Southeastern Pomo",
-          "hi": "Southeastern Pomo"
-        },
-        "descriptions": {
-          "en": "language",
-          "pt": "language",
-          "es": "idioma",
-          "fr": "langue pomo",
-          "de": "Sprache",
-          "ru": "language",
-          "ar": "language",
-          "zh": "language",
-          "ja": "language",
-          "ko": "language",
-          "it": "lingua",
-          "fa": "language",
-          "tr": "language",
-          "nl": "taal",
-          "pl": "language",
-          "hi": "language"
-        },
-        "exact": true
-      },
-      "Q140607931": {
-        "labels": {
-          "en": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "pt": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "es": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "fr": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "de": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "ru": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "ar": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "zh": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "ja": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "ko": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "it": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "fa": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "tr": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "nl": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "pl": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
-          "hi": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern"
-        },
-        "descriptions": {
-          "en": "scholarly article published in Journal of Anthropological Research, vol. 45, no. 2 (1989) (DOI: 10.1086/JAR.45.2.3630338)",
-          "pt": "artigo científico",
-          "es": "artículo científico publicado en 1989",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة بحثية نشرت في يوليو 1989",
-          "zh": "1989年学术文章",
-          "ja": "1989年の論文",
-          "ko": "1989년 논문",
-          "it": "articolo scientifico",
-          "fa": "scholarly article published in Journal of Anthropological Research, vol. 45, no. 2 (1989) (DOI: 10.1086/JAR.45.2.3630338)",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scholarly article published in Journal of Anthropological Research, vol. 45, no. 2 (1989) (DOI: 10.1086/JAR.45.2.3630338)"
-        },
-        "exact": false
-      },
-      "Q1643563": {
-        "labels": {
-          "tr": "prescription drug"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q146139": {
-        "labels": {
-          "tr": "polyoxymethylene"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q23501": {
-        "labels": {
-          "tr": "tomato"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q43332": {
-        "labels": {
-          "tr": "Pompeii"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q36471": {
-        "labels": {
-          "tr": "Pompei"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37499161": {
-        "labels": {
-          "tr": "Pom"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19604": {
-        "labels": {
-          "tr": "Portsmouth F.C."
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q3396025": {
+      "Q140607931": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q140607931$7E95FDE9-BE66-4C7F-B23B-B909EC2513E6",
+              "rank": "normal"
+            }
+          ]
+        },
         "labels": {
-          "fr": {
-            "language": "fr",
-            "value": "pomo du Sud-Est"
-          },
           "en": {
             "language": "en",
-            "value": "Southeastern Pomo"
-          },
-          "pms": {
-            "language": "pms",
-            "value": "Lenga pomo sud oriental"
-          },
-          "br": {
-            "language": "br",
-            "value": "yezhoù pomoek ar gevred"
-          },
-          "es": {
-            "language": "es",
-            "value": "Southeastern Pomo"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Юго-восточный помо"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "pomo del sud-est"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Southeastern Pomo"
-          },
-          "et": {
-            "language": "et",
-            "value": "kagupomo keel"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Timog-silangang Pomo"
+            "value": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern"
           }
-        },
+        }
+      },
+      "Q3396025": {
         "aliases": {
           "en": [
             {
@@ -352,38 +213,48 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q140607931": {
+        },
         "labels": {
+          "br": {
+            "language": "br",
+            "value": "yezhoù pomoek ar gevred"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "pomo del sud-est"
+          },
           "en": {
             "language": "en",
-            "value": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern"
+            "value": "Southeastern Pomo"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Southeastern Pomo"
+          },
+          "es": {
+            "language": "es",
+            "value": "Southeastern Pomo"
+          },
+          "et": {
+            "language": "et",
+            "value": "kagupomo keel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "pomo du Sud-Est"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga pomo sud oriental"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Юго-восточный помо"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Timog-silangang Pomo"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q140607931$7E95FDE9-BE66-4C7F-B23B-B909EC2513E6",
-              "rank": "normal"
-            }
-          ]
         }
       }
     },
@@ -659,29 +530,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Southeastern Pomo",
@@ -750,7 +599,158 @@
       "tr|pom",
       "en|Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern"
     ],
-    "commons_done": true
+    "hits": {
+      "Q140607931": {
+        "descriptions": {
+          "ar": "مقالة بحثية نشرت في يوليو 1989",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scholarly article published in Journal of Anthropological Research, vol. 45, no. 2 (1989) (DOI: 10.1086/JAR.45.2.3630338)",
+          "es": "artículo científico publicado en 1989",
+          "fa": "scholarly article published in Journal of Anthropological Research, vol. 45, no. 2 (1989) (DOI: 10.1086/JAR.45.2.3630338)",
+          "fr": "article scientifique",
+          "hi": "scholarly article published in Journal of Anthropological Research, vol. 45, no. 2 (1989) (DOI: 10.1086/JAR.45.2.3630338)",
+          "it": "articolo scientifico",
+          "ja": "1989年の論文",
+          "ko": "1989년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "1989年学术文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "de": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "en": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "es": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "fa": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "fr": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "hi": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "it": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "ja": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "ko": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "nl": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "pl": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "pt": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "ru": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "tr": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern",
+          "zh": "Southeastern Pomo Ceremonials: The Kuksu Cult and Its Successors. Abraham M. Halpern"
+        }
+      },
+      "Q146139": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "polyoxymethylene"
+        }
+      },
+      "Q1643563": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "prescription drug"
+        }
+      },
+      "Q19604": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Portsmouth F.C."
+        }
+      },
+      "Q23501": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "tomato"
+        }
+      },
+      "Q3396025": {
+        "descriptions": {
+          "ar": "language",
+          "de": "Sprache",
+          "en": "language",
+          "es": "idioma",
+          "fa": "language",
+          "fr": "langue pomo",
+          "hi": "language",
+          "it": "lingua",
+          "ja": "language",
+          "ko": "language",
+          "nl": "taal",
+          "pl": "language",
+          "pt": "language",
+          "ru": "language",
+          "tr": "language",
+          "zh": "language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Southeastern Pomo",
+          "de": "Southeastern Pomo",
+          "en": "Southeastern Pomo",
+          "es": "Southeastern Pomo",
+          "fa": "Southeastern Pomo",
+          "fr": "Southeastern Pomo",
+          "hi": "Southeastern Pomo",
+          "it": "Southeastern Pomo",
+          "ja": "Southeastern Pomo",
+          "ko": "Southeastern Pomo",
+          "nl": "Southeastern Pomo",
+          "pl": "Southeastern Pomo",
+          "pt": "Southeastern Pomo",
+          "ru": "Southeastern Pomo",
+          "tr": "Southeastern Pomo",
+          "zh": "Southeastern Pomo"
+        }
+      },
+      "Q36471": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Pompei"
+        }
+      },
+      "Q37499161": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Pom"
+        }
+      },
+      "Q43332": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Pompeii"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

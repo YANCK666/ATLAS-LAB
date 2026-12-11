@@ -1,278 +1,65 @@
 {
   "discovery": {
-    "hits": {
-      "Q1659701": {
-        "labels": {
-          "en": "Movima",
-          "pt": "Movima",
-          "es": "Movima",
-          "fr": "Movima",
-          "de": "Movima",
-          "ru": "Movima",
-          "ar": "Movima",
-          "zh": "Movima",
-          "ja": "Movima",
-          "ko": "Movima",
-          "it": "Movima",
-          "fa": "Movima",
-          "tr": "Movima",
-          "nl": "Movima",
-          "pl": "Movima",
-          "hi": "Movima"
-        },
-        "descriptions": {
-          "en": "indigenous language in Bolivia",
-          "pt": "indigenous language in Bolivia",
-          "es": "lengua indígena de Bolivia",
-          "fr": "langue isolée parlée en Bolivie",
-          "de": "indigene Sprache in Bolivien",
-          "ru": "indigenous language in Bolivia",
-          "ar": "indigenous language in Bolivia",
-          "zh": "indigenous language in Bolivia",
-          "ja": "indigenous language in Bolivia",
-          "ko": "indigenous language in Bolivia",
-          "it": "lingua",
-          "fa": "indigenous language in Bolivia",
-          "tr": "indigenous language in Bolivia",
-          "nl": "taal",
-          "pl": "indigenous language in Bolivia",
-          "hi": "indigenous language in Bolivia"
-        },
-        "exact": true
-      },
-      "Q3326938": {
-        "labels": {
-          "en": "Movima people",
-          "pt": "Movima people",
-          "es": "Movima people",
-          "fr": "Movima people",
-          "de": "Movima people",
-          "ru": "Movima people",
-          "ar": "Movima people",
-          "zh": "Movima people",
-          "ja": "Movima people",
-          "ko": "Movima people",
-          "it": "Movima people",
-          "fa": "Movima people",
-          "tr": "Movima people",
-          "nl": "Movima people",
-          "pl": "Movima people",
-          "hi": "Movima people"
-        },
-        "descriptions": {
-          "en": "Bolivian ethnic group",
-          "pt": "Bolivian ethnic group",
-          "es": "grupo étnico de Bolivia",
-          "fr": "Bolivian ethnic group",
-          "de": "Bolivian ethnic group",
-          "ru": "Bolivian ethnic group",
-          "ar": "Bolivian ethnic group",
-          "zh": "Bolivian ethnic group",
-          "ja": "Bolivian ethnic group",
-          "ko": "Bolivian ethnic group",
-          "it": "Bolivian ethnic group",
-          "fa": "Bolivian ethnic group",
-          "tr": "Bolivian ethnic group",
-          "nl": "Bolivian ethnic group",
-          "pl": "Bolivian ethnic group",
-          "hi": "Bolivian ethnic group"
-        },
-        "exact": true
-      },
-      "Q109433076": {
-        "labels": {
-          "en": "Movimax",
-          "pt": "Movimax",
-          "es": "Movimax",
-          "fr": "Movimax",
-          "de": "Movimax",
-          "ru": "Movimax",
-          "ar": "Movimax",
-          "zh": "Movimax",
-          "ja": "Movimax",
-          "ko": "Movimax",
-          "it": "Movimax",
-          "fa": "Movimax",
-          "tr": "Movimax",
-          "nl": "Movimax",
-          "pl": "Movimax",
-          "hi": "Movimax"
-        },
-        "descriptions": {
-          "en": "",
-          "pt": "",
-          "es": "",
-          "fr": "",
-          "de": "",
-          "ru": "",
-          "ar": "",
-          "zh": "",
-          "ja": "",
-          "ko": "",
-          "it": "",
-          "fa": "",
-          "tr": "",
-          "nl": "",
-          "pl": "",
-          "hi": ""
-        },
-        "exact": false
-      },
-      "Q50143644": {
-        "labels": {
-          "tr": "Péter Márki-Zay"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q6918734": {
-        "labels": {
-          "tr": "Motueka Aerodrome"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q17073977": {
-        "labels": {
-          "tr": "Mizo Zirlai Pawl"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1882111": {
-        "labels": {
-          "tr": "MZP"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q123341495": {
-        "labels": {
-          "tr": "MZPAVDLEYVNCFH-NSDJPLDUSA-N"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q130557201": {
-        "labels": {
-          "tr": "MZP Group Worldwide"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q54907231": {
-        "labels": {
-          "tr": "MZ-PC-2"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q1659701": {
-        "labels": {
-          "pms": {
-            "language": "pms",
-            "value": "Lenga movima"
-          },
-          "qu": {
-            "language": "qu",
-            "value": "Mowima simi"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Мовима"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "movima"
-          },
-          "es": {
-            "language": "es",
-            "value": "idioma movima"
-          },
-          "en": {
-            "language": "en",
-            "value": "Movima"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Мовимајски јазик"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "movima"
-          },
-          "br": {
-            "language": "br",
-            "value": "movimeg"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "モヴィマ語"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Movima"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Gjuha Movima"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Idioma movima"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Movima"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Movima"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Língua movima"
-          },
-          "tt": {
-            "language": "tt",
-            "value": "мовима теле"
-          },
-          "en-us": {
-            "language": "en-us",
-            "value": "Movima"
-          },
-          "de": {
-            "language": "de",
-            "value": "Movima"
-          },
-          "gn": {
-            "language": "gn",
-            "value": "Movimañe’ẽ"
-          },
-          "ckb": {
-            "language": "ckb",
-            "value": "زمانی مۆڤیما"
-          }
+      "Q109433076": {
+        "aliases": {},
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "5f062030d01c9793ff079b414e7a6dc647ce03ca",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 252,
+                    "id": "Q252"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q109433076$8424097a-4712-b017-cc44-c46471b9fd09",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "1341b25e4c01775df86873f82d32ecc73dc2d60e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 20679540,
+                    "id": "Q20679540"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q109433076$9610a50a-4773-45ed-9daf-5948b1407538",
+              "rank": "normal"
+            }
+          ]
         },
+        "labels": {
+          "id": {
+            "language": "id",
+            "value": "Movimax"
+          },
+          "mul": {
+            "language": "mul",
+            "value": "Movimax"
+          }
+        }
+      },
+      "Q1659701": {
         "aliases": {
-          "qu": [
-            {
-              "language": "qu",
-              "value": "Muwima simi"
-            },
-            {
-              "language": "qu",
-              "value": "Movima simi"
-            }
-          ],
-          "es": [
-            {
-              "language": "es",
-              "value": "Idioma mobima"
-            }
-          ],
           "en": [
             {
               "language": "en",
@@ -281,6 +68,12 @@
             {
               "language": "en",
               "value": "Mowi:maj"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Idioma mobima"
             }
           ],
           "ja": [
@@ -293,6 +86,16 @@
             {
               "language": "mul",
               "value": "mzp"
+            }
+          ],
+          "qu": [
+            {
+              "language": "qu",
+              "value": "Muwima simi"
+            },
+            {
+              "language": "qu",
+              "value": "Movima simi"
             }
           ],
           "tr": [
@@ -425,47 +228,95 @@
               ]
             }
           ]
-        }
-      },
-      "Q3326938": {
+        },
         "labels": {
-          "hr": {
-            "language": "hr",
-            "value": "Movima"
+          "ast": {
+            "language": "ast",
+            "value": "Idioma movima"
           },
-          "fr": {
-            "language": "fr",
-            "value": "Movima"
-          },
-          "qu": {
-            "language": "qu",
-            "value": "Mowima"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Movima"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Movimas"
-          },
-          "es": {
-            "language": "es",
-            "value": "Movimas"
-          },
-          "en": {
-            "language": "en",
-            "value": "Movima people"
+          "br": {
+            "language": "br",
+            "value": "movimeg"
           },
           "ca": {
             "language": "ca",
-            "value": "Movimes"
+            "value": "Movima"
           },
-          "tr": {
-            "language": "tr",
-            "value": "Movimalar"
+          "ckb": {
+            "language": "ckb",
+            "value": "زمانی مۆڤیما"
+          },
+          "de": {
+            "language": "de",
+            "value": "Movima"
+          },
+          "en": {
+            "language": "en",
+            "value": "Movima"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Movima"
+          },
+          "en-us": {
+            "language": "en-us",
+            "value": "Movima"
+          },
+          "es": {
+            "language": "es",
+            "value": "idioma movima"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "movima"
+          },
+          "gn": {
+            "language": "gn",
+            "value": "Movimañe’ẽ"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "モヴィマ語"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Мовимајски јазик"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "movima"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga movima"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Língua movima"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Mowima simi"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Мовима"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Gjuha Movima"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Movima"
+          },
+          "tt": {
+            "language": "tt",
+            "value": "мовима теле"
           }
-        },
+        }
+      },
+      "Q3326938": {
         "aliases": {
           "qu": [
             {
@@ -521,63 +372,44 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q109433076": {
-        "labels": {
-          "id": {
-            "language": "id",
-            "value": "Movimax"
-          },
-          "mul": {
-            "language": "mul",
-            "value": "Movimax"
-          }
         },
-        "aliases": {},
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "5f062030d01c9793ff079b414e7a6dc647ce03ca",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 252,
-                    "id": "Q252"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q109433076$8424097a-4712-b017-cc44-c46471b9fd09",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "1341b25e4c01775df86873f82d32ecc73dc2d60e",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 20679540,
-                    "id": "Q20679540"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q109433076$9610a50a-4773-45ed-9daf-5948b1407538",
-              "rank": "normal"
-            }
-          ]
+        "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "Movimes"
+          },
+          "en": {
+            "language": "en",
+            "value": "Movima people"
+          },
+          "es": {
+            "language": "es",
+            "value": "Movimas"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Movima"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Movima"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Movimas"
+          },
+          "qu": {
+            "language": "qu",
+            "value": "Mowima"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Movima"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Movimalar"
+          }
         }
       }
     },
@@ -853,29 +685,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Movima",
@@ -1016,7 +826,197 @@
       "fr|Movima",
       "tr|Movimalar"
     ],
-    "commons_done": true
+    "hits": {
+      "Q109433076": {
+        "descriptions": {
+          "ar": "",
+          "de": "",
+          "en": "",
+          "es": "",
+          "fa": "",
+          "fr": "",
+          "hi": "",
+          "it": "",
+          "ja": "",
+          "ko": "",
+          "nl": "",
+          "pl": "",
+          "pt": "",
+          "ru": "",
+          "tr": "",
+          "zh": ""
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Movimax",
+          "de": "Movimax",
+          "en": "Movimax",
+          "es": "Movimax",
+          "fa": "Movimax",
+          "fr": "Movimax",
+          "hi": "Movimax",
+          "it": "Movimax",
+          "ja": "Movimax",
+          "ko": "Movimax",
+          "nl": "Movimax",
+          "pl": "Movimax",
+          "pt": "Movimax",
+          "ru": "Movimax",
+          "tr": "Movimax",
+          "zh": "Movimax"
+        }
+      },
+      "Q123341495": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "MZPAVDLEYVNCFH-NSDJPLDUSA-N"
+        }
+      },
+      "Q130557201": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "MZP Group Worldwide"
+        }
+      },
+      "Q1659701": {
+        "descriptions": {
+          "ar": "indigenous language in Bolivia",
+          "de": "indigene Sprache in Bolivien",
+          "en": "indigenous language in Bolivia",
+          "es": "lengua indígena de Bolivia",
+          "fa": "indigenous language in Bolivia",
+          "fr": "langue isolée parlée en Bolivie",
+          "hi": "indigenous language in Bolivia",
+          "it": "lingua",
+          "ja": "indigenous language in Bolivia",
+          "ko": "indigenous language in Bolivia",
+          "nl": "taal",
+          "pl": "indigenous language in Bolivia",
+          "pt": "indigenous language in Bolivia",
+          "ru": "indigenous language in Bolivia",
+          "tr": "indigenous language in Bolivia",
+          "zh": "indigenous language in Bolivia"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Movima",
+          "de": "Movima",
+          "en": "Movima",
+          "es": "Movima",
+          "fa": "Movima",
+          "fr": "Movima",
+          "hi": "Movima",
+          "it": "Movima",
+          "ja": "Movima",
+          "ko": "Movima",
+          "nl": "Movima",
+          "pl": "Movima",
+          "pt": "Movima",
+          "ru": "Movima",
+          "tr": "Movima",
+          "zh": "Movima"
+        }
+      },
+      "Q17073977": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Mizo Zirlai Pawl"
+        }
+      },
+      "Q1882111": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "MZP"
+        }
+      },
+      "Q3326938": {
+        "descriptions": {
+          "ar": "Bolivian ethnic group",
+          "de": "Bolivian ethnic group",
+          "en": "Bolivian ethnic group",
+          "es": "grupo étnico de Bolivia",
+          "fa": "Bolivian ethnic group",
+          "fr": "Bolivian ethnic group",
+          "hi": "Bolivian ethnic group",
+          "it": "Bolivian ethnic group",
+          "ja": "Bolivian ethnic group",
+          "ko": "Bolivian ethnic group",
+          "nl": "Bolivian ethnic group",
+          "pl": "Bolivian ethnic group",
+          "pt": "Bolivian ethnic group",
+          "ru": "Bolivian ethnic group",
+          "tr": "Bolivian ethnic group",
+          "zh": "Bolivian ethnic group"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Movima people",
+          "de": "Movima people",
+          "en": "Movima people",
+          "es": "Movima people",
+          "fa": "Movima people",
+          "fr": "Movima people",
+          "hi": "Movima people",
+          "it": "Movima people",
+          "ja": "Movima people",
+          "ko": "Movima people",
+          "nl": "Movima people",
+          "pl": "Movima people",
+          "pt": "Movima people",
+          "ru": "Movima people",
+          "tr": "Movima people",
+          "zh": "Movima people"
+        }
+      },
+      "Q50143644": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Péter Márki-Zay"
+        }
+      },
+      "Q54907231": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "MZ-PC-2"
+        }
+      },
+      "Q6918734": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Motueka Aerodrome"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,144 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q1167192": {
-        "labels": {
-          "en": "Hesquiaht First Nation",
-          "pt": "Hesquiaht First Nation",
-          "es": "Hesquiaht First Nation",
-          "fr": "Hesquiaht First Nation",
-          "de": "Hesquiaht First Nation",
-          "ru": "Hesquiaht First Nation",
-          "ar": "Hesquiaht First Nation",
-          "zh": "Hesquiaht First Nation",
-          "ja": "Hesquiaht First Nation",
-          "ko": "Hesquiaht First Nation",
-          "it": "Hesquiaht First Nation",
-          "fa": "Hesquiaht First Nation",
-          "tr": "Hesquiaht First Nation",
-          "nl": "Hesquiaht First Nation",
-          "pl": "Hesquiaht First Nation",
-          "hi": "Hesquiaht First Nation"
-        },
-        "descriptions": {
-          "en": "First Nation in British Columbia, Canada",
-          "pt": "First Nation in British Columbia, Canada",
-          "es": "First Nation in British Columbia, Canada",
-          "fr": "First Nation in British Columbia, Canada",
-          "de": "First Nation in British Columbia, Canada",
-          "ru": "First Nation in British Columbia, Canada",
-          "ar": "First Nation in British Columbia, Canada",
-          "zh": "First Nation in British Columbia, Canada",
-          "ja": "First Nation in British Columbia, Canada",
-          "ko": "First Nation in British Columbia, Canada",
-          "it": "First Nation in British Columbia, Canada",
-          "fa": "First Nation in British Columbia, Canada",
-          "tr": "First Nation in British Columbia, Canada",
-          "nl": "etnische groep",
-          "pl": "First Nation in British Columbia, Canada",
-          "hi": "First Nation in British Columbia, Canada"
-        },
-        "exact": true
-      },
-      "Q16210821": {
-        "labels": {
-          "en": "Hesquiaht",
-          "pt": "Hesquiaht",
-          "es": "Hesquiaht",
-          "fr": "Hesquiaht",
-          "de": "Hesquiaht",
-          "ru": "Hesquiaht",
-          "ar": "Hesquiaht",
-          "zh": "Hesquiaht",
-          "ja": "Hesquiaht",
-          "ko": "Hesquiaht",
-          "it": "Hesquiaht",
-          "fa": "Hesquiaht",
-          "tr": "Hesquiaht",
-          "nl": "Hesquiaht",
-          "pl": "Hesquiaht",
-          "hi": "Hesquiaht"
-        },
-        "descriptions": {
-          "en": "Nuu-chah-nulth group on Vancouver Island",
-          "pt": "Nuu-chah-nulth group on Vancouver Island",
-          "es": "Nuu-chah-nulth group on Vancouver Island",
-          "fr": "Nuu-chah-nulth group on Vancouver Island",
-          "de": "Nuu-chah-nulth group on Vancouver Island",
-          "ru": "Nuu-chah-nulth group on Vancouver Island",
-          "ar": "Nuu-chah-nulth group on Vancouver Island",
-          "zh": "Nuu-chah-nulth group on Vancouver Island",
-          "ja": "Nuu-chah-nulth group on Vancouver Island",
-          "ko": "Nuu-chah-nulth group on Vancouver Island",
-          "it": "Nuu-chah-nulth group on Vancouver Island",
-          "fa": "Nuu-chah-nulth group on Vancouver Island",
-          "tr": "Nuu-chah-nulth group on Vancouver Island",
-          "nl": "Nuu-chah-nulth group on Vancouver Island",
-          "pl": "Nuu-chah-nulth group on Vancouver Island",
-          "hi": "Nuu-chah-nulth group on Vancouver Island"
-        },
-        "exact": true
-      },
-      "Q118571836": {
-        "labels": {
-          "en": "Hesquiaht—a people,a place and a language",
-          "pt": "Hesquiaht—a people,a place and a language",
-          "es": "Hesquiaht—a people,a place and a language",
-          "fr": "Hesquiaht—a people,a place and a language",
-          "de": "Hesquiaht—a people,a place and a language",
-          "ru": "Hesquiaht—a people,a place and a language",
-          "ar": "Hesquiaht—a people,a place and a language",
-          "zh": "Hesquiaht—a people,a place and a language",
-          "ja": "Hesquiaht—a people,a place and a language",
-          "ko": "Hesquiaht—a people,a place and a language",
-          "it": "Hesquiaht—a people,a place and a language",
-          "fa": "Hesquiaht—a people,a place and a language",
-          "tr": "Hesquiaht—a people,a place and a language",
-          "nl": "Hesquiaht—a people,a place and a language",
-          "pl": "Hesquiaht—a people,a place and a language",
-          "hi": "Hesquiaht—a people,a place and a language"
-        },
-        "descriptions": {
-          "en": "scientific article published in 2007",
-          "pt": "scientific article published in 2007",
-          "es": "artículo científico publicado en 2007",
-          "fr": "article scientifique publié en 2007",
-          "de": "scientific article published in 2007",
-          "ru": "scientific article published in 2007",
-          "ar": "scientific article published in 2007",
-          "zh": "2007年学术文章",
-          "ja": "2007年の論文",
-          "ko": "2007년 논문",
-          "it": "scientific article published in 2007",
-          "fa": "scientific article published in 2007",
-          "tr": "scientific article published in 2007",
-          "nl": "scientific article published in 2007",
-          "pl": "scientific article published in 2007",
-          "hi": "scientific article published in 2007"
-        },
-        "exact": false
-      }
-    },
     "claims": {
       "Q1167192": {
-        "labels": {
-          "de": {
-            "language": "de",
-            "value": "Hesquiaht"
-          },
-          "en": {
-            "language": "en",
-            "value": "Hesquiaht First Nation"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Hesquiaht"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Hesquiaht"
-          }
-        },
         "aliases": {
           "en": [
             {
@@ -148,20 +11,24 @@
           ]
         },
         "claims": {
-          "P242": [
+          "P131": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P242",
-                "hash": "828435c4f5e035a34a7ebc15978200012f9fc9d7",
+                "property": "P131",
+                "hash": "bf2bd27c68c57ec553d3c3fa566765051cfcf1d6",
                 "datavalue": {
-                  "value": "Hesquiaht.png",
-                  "type": "string"
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1973,
+                    "id": "Q1973"
+                  },
+                  "type": "wikibase-entityid"
                 },
-                "datatype": "commonsMedia"
+                "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q1167192$16136C32-18ED-4197-95B1-A78F3D0A284C",
+              "id": "Q1167192$47fd31a1-4de5-64b7-a781-6846ec7951ca",
               "rank": "normal"
             }
           ],
@@ -186,24 +53,20 @@
               "rank": "normal"
             }
           ],
-          "P131": [
+          "P242": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P131",
-                "hash": "bf2bd27c68c57ec553d3c3fa566765051cfcf1d6",
+                "property": "P242",
+                "hash": "828435c4f5e035a34a7ebc15978200012f9fc9d7",
                 "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1973,
-                    "id": "Q1973"
-                  },
-                  "type": "wikibase-entityid"
+                  "value": "Hesquiaht.png",
+                  "type": "string"
                 },
-                "datatype": "wikibase-item"
+                "datatype": "commonsMedia"
               },
               "type": "statement",
-              "id": "Q1167192$47fd31a1-4de5-64b7-a781-6846ec7951ca",
+              "id": "Q1167192$16136C32-18ED-4197-95B1-A78F3D0A284C",
               "rank": "normal"
             }
           ],
@@ -251,15 +114,63 @@
               "rank": "normal"
             }
           ]
+        },
+        "labels": {
+          "de": {
+            "language": "de",
+            "value": "Hesquiaht"
+          },
+          "en": {
+            "language": "en",
+            "value": "Hesquiaht First Nation"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Hesquiaht"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Hesquiaht"
+          }
         }
       },
-      "Q16210821": {
+      "Q118571836": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q118571836$B1C9FD1C-B395-40AB-A9CF-2FB74B3CF7A9",
+              "rank": "normal"
+            }
+          ]
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Hesquiaht"
+            "value": "Hesquiaht—a people,a place and a language"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "赫什奎亚特——民族、地域和语言的统一体"
           }
-        },
+        }
+      },
+      "Q16210821": {
         "aliases": {},
         "claims": {
           "P17": [
@@ -304,42 +215,12 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q118571836": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Hesquiaht—a people,a place and a language"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "赫什奎亚特——民族、地域和语言的统一体"
+            "value": "Hesquiaht"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q118571836$B1C9FD1C-B395-40AB-A9CF-2FB74B3CF7A9",
-              "rank": "normal"
-            }
-          ]
         }
       }
     },
@@ -615,29 +496,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Hesquiaht First Nation",
@@ -690,7 +549,148 @@
       "en|Hesquiaht—a people,a place and a language",
       "zh|赫什奎亚特——民族、地域和语言的统一体"
     ],
-    "commons_done": true
+    "hits": {
+      "Q1167192": {
+        "descriptions": {
+          "ar": "First Nation in British Columbia, Canada",
+          "de": "First Nation in British Columbia, Canada",
+          "en": "First Nation in British Columbia, Canada",
+          "es": "First Nation in British Columbia, Canada",
+          "fa": "First Nation in British Columbia, Canada",
+          "fr": "First Nation in British Columbia, Canada",
+          "hi": "First Nation in British Columbia, Canada",
+          "it": "First Nation in British Columbia, Canada",
+          "ja": "First Nation in British Columbia, Canada",
+          "ko": "First Nation in British Columbia, Canada",
+          "nl": "etnische groep",
+          "pl": "First Nation in British Columbia, Canada",
+          "pt": "First Nation in British Columbia, Canada",
+          "ru": "First Nation in British Columbia, Canada",
+          "tr": "First Nation in British Columbia, Canada",
+          "zh": "First Nation in British Columbia, Canada"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Hesquiaht First Nation",
+          "de": "Hesquiaht First Nation",
+          "en": "Hesquiaht First Nation",
+          "es": "Hesquiaht First Nation",
+          "fa": "Hesquiaht First Nation",
+          "fr": "Hesquiaht First Nation",
+          "hi": "Hesquiaht First Nation",
+          "it": "Hesquiaht First Nation",
+          "ja": "Hesquiaht First Nation",
+          "ko": "Hesquiaht First Nation",
+          "nl": "Hesquiaht First Nation",
+          "pl": "Hesquiaht First Nation",
+          "pt": "Hesquiaht First Nation",
+          "ru": "Hesquiaht First Nation",
+          "tr": "Hesquiaht First Nation",
+          "zh": "Hesquiaht First Nation"
+        }
+      },
+      "Q118571836": {
+        "descriptions": {
+          "ar": "scientific article published in 2007",
+          "de": "scientific article published in 2007",
+          "en": "scientific article published in 2007",
+          "es": "artículo científico publicado en 2007",
+          "fa": "scientific article published in 2007",
+          "fr": "article scientifique publié en 2007",
+          "hi": "scientific article published in 2007",
+          "it": "scientific article published in 2007",
+          "ja": "2007年の論文",
+          "ko": "2007년 논문",
+          "nl": "scientific article published in 2007",
+          "pl": "scientific article published in 2007",
+          "pt": "scientific article published in 2007",
+          "ru": "scientific article published in 2007",
+          "tr": "scientific article published in 2007",
+          "zh": "2007年学术文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Hesquiaht—a people,a place and a language",
+          "de": "Hesquiaht—a people,a place and a language",
+          "en": "Hesquiaht—a people,a place and a language",
+          "es": "Hesquiaht—a people,a place and a language",
+          "fa": "Hesquiaht—a people,a place and a language",
+          "fr": "Hesquiaht—a people,a place and a language",
+          "hi": "Hesquiaht—a people,a place and a language",
+          "it": "Hesquiaht—a people,a place and a language",
+          "ja": "Hesquiaht—a people,a place and a language",
+          "ko": "Hesquiaht—a people,a place and a language",
+          "nl": "Hesquiaht—a people,a place and a language",
+          "pl": "Hesquiaht—a people,a place and a language",
+          "pt": "Hesquiaht—a people,a place and a language",
+          "ru": "Hesquiaht—a people,a place and a language",
+          "tr": "Hesquiaht—a people,a place and a language",
+          "zh": "Hesquiaht—a people,a place and a language"
+        }
+      },
+      "Q16210821": {
+        "descriptions": {
+          "ar": "Nuu-chah-nulth group on Vancouver Island",
+          "de": "Nuu-chah-nulth group on Vancouver Island",
+          "en": "Nuu-chah-nulth group on Vancouver Island",
+          "es": "Nuu-chah-nulth group on Vancouver Island",
+          "fa": "Nuu-chah-nulth group on Vancouver Island",
+          "fr": "Nuu-chah-nulth group on Vancouver Island",
+          "hi": "Nuu-chah-nulth group on Vancouver Island",
+          "it": "Nuu-chah-nulth group on Vancouver Island",
+          "ja": "Nuu-chah-nulth group on Vancouver Island",
+          "ko": "Nuu-chah-nulth group on Vancouver Island",
+          "nl": "Nuu-chah-nulth group on Vancouver Island",
+          "pl": "Nuu-chah-nulth group on Vancouver Island",
+          "pt": "Nuu-chah-nulth group on Vancouver Island",
+          "ru": "Nuu-chah-nulth group on Vancouver Island",
+          "tr": "Nuu-chah-nulth group on Vancouver Island",
+          "zh": "Nuu-chah-nulth group on Vancouver Island"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Hesquiaht",
+          "de": "Hesquiaht",
+          "en": "Hesquiaht",
+          "es": "Hesquiaht",
+          "fa": "Hesquiaht",
+          "fr": "Hesquiaht",
+          "hi": "Hesquiaht",
+          "it": "Hesquiaht",
+          "ja": "Hesquiaht",
+          "ko": "Hesquiaht",
+          "nl": "Hesquiaht",
+          "pl": "Hesquiaht",
+          "pt": "Hesquiaht",
+          "ru": "Hesquiaht",
+          "tr": "Hesquiaht",
+          "zh": "Hesquiaht"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,985 +1,20 @@
 {
   "discovery": {
-    "hits": {
-      "Q3414490": {
-        "labels": {
-          "en": "Quileute",
-          "pt": "Quileute",
-          "es": "Quileute",
-          "fr": "Quileute",
-          "de": "Quileute",
-          "ru": "Quileute",
-          "ar": "Quileute",
-          "zh": "Quileute",
-          "ja": "Quileute",
-          "ko": "Quileute",
-          "it": "Quileute",
-          "fa": "Quileute",
-          "tr": "Quileute",
-          "nl": "Quileute",
-          "pl": "Quileute",
-          "hi": "Quileute"
-        },
-        "descriptions": {
-          "en": "language",
-          "pt": "language",
-          "es": "idioma",
-          "fr": "langue chimakuane",
-          "de": "Sprache",
-          "ru": "language",
-          "ar": "لغة",
-          "zh": "language",
-          "ja": "language",
-          "ko": "language",
-          "it": "lingua",
-          "fa": "language",
-          "tr": "language",
-          "nl": "taal",
-          "pl": "language",
-          "hi": "language"
-        },
-        "exact": true
-      },
-      "Q56535": {
-        "labels": {
-          "en": "Quileute people",
-          "pt": "Quileute people",
-          "es": "Quileute people",
-          "fr": "Quileute people",
-          "de": "Quileute people",
-          "ru": "Quileute people",
-          "ar": "Quileute people",
-          "zh": "Quileute people",
-          "ja": "Quileute people",
-          "ko": "Quileute people",
-          "it": "Quileute people",
-          "fa": "Quileute people",
-          "tr": "Quileute people",
-          "nl": "Quileute people",
-          "pl": "Quileute people",
-          "hi": "Quileute people"
-        },
-        "descriptions": {
-          "en": "Native American people in Washington state",
-          "pt": "Native American people in Washington state",
-          "es": "Native American people in Washington state",
-          "fr": "peuple autochtone du Nord-Ouest des États-Unis",
-          "de": "indianischer Stamm",
-          "ru": "Native American people in Washington state",
-          "ar": "Native American people in Washington state",
-          "zh": "Native American people in Washington state",
-          "ja": "Native American people in Washington state",
-          "ko": "Native American people in Washington state",
-          "it": "quileute",
-          "fa": "Native American people in Washington state",
-          "tr": "Native American people in Washington state",
-          "nl": "volk",
-          "pl": "Native American people in Washington state",
-          "hi": "Native American people in Washington state"
-        },
-        "exact": true
-      },
-      "Q2123147": {
-        "labels": {
-          "en": "Quillayute River",
-          "pt": "Quillayute River",
-          "es": "Quillayute River",
-          "fr": "Quillayute River",
-          "de": "Quillayute River",
-          "ru": "Quillayute River",
-          "ar": "Quillayute River",
-          "zh": "Quillayute River",
-          "ja": "Quillayute River",
-          "ko": "Quillayute River",
-          "it": "Quillayute River",
-          "fa": "Quillayute River",
-          "tr": "Quillayute River",
-          "nl": "Quillayute River",
-          "pl": "Quillayute River",
-          "hi": "Quillayute River"
-        },
-        "descriptions": {
-          "en": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "pt": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "es": "río de Estados Unidos",
-          "fr": "cours d'eau du comté de Clallam, Washington, États-Unis",
-          "de": "Fluss in den Vereinigten Staaten",
-          "ru": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "ar": "نهر في الولايات المتحدة الأمريكية",
-          "zh": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "ja": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "ko": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "it": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "fa": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "tr": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "nl": "rivier",
-          "pl": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
-          "hi": "क्लैलम काउंटी, वाशिंगटन राज्य, संयुक्त राज्य अमेरिका में प्रशांत महासागर की सहायक नदी"
-        },
-        "exact": false
-      },
-      "Q14713876": {
-        "labels": {
-          "en": "Quileute Indian Reservation",
-          "pt": "Quileute Indian Reservation",
-          "es": "Quileute Indian Reservation",
-          "fr": "Quileute Indian Reservation",
-          "de": "Quileute Indian Reservation",
-          "ru": "Quileute Indian Reservation",
-          "ar": "Quileute Indian Reservation",
-          "zh": "Quileute Indian Reservation",
-          "ja": "Quileute Indian Reservation",
-          "ko": "Quileute Indian Reservation",
-          "it": "Quileute Indian Reservation",
-          "fa": "Quileute Indian Reservation",
-          "tr": "Quileute Indian Reservation",
-          "nl": "Quileute Indian Reservation",
-          "pl": "Quileute Indian Reservation",
-          "hi": "Quileute Indian Reservation"
-        },
-        "descriptions": {
-          "en": "reservation in Washington State, USA",
-          "pt": "reservation in Washington State, USA",
-          "es": "reservation in Washington State, USA",
-          "fr": "reservation in Washington State, USA",
-          "de": "reservation in Washington State, USA",
-          "ru": "reservation in Washington State, USA",
-          "ar": "reservation in Washington State, USA",
-          "zh": "reservation in Washington State, USA",
-          "ja": "reservation in Washington State, USA",
-          "ko": "reservation in Washington State, USA",
-          "it": "reservation in Washington State, USA",
-          "fa": "reservation in Washington State, USA",
-          "tr": "reservation in Washington State, USA",
-          "nl": "reservation in Washington State, USA",
-          "pl": "reservation in Washington State, USA",
-          "hi": "reservation in Washington State, USA"
-        },
-        "exact": false
-      },
-      "Q7271971": {
-        "labels": {
-          "en": "Quileute Tribal School",
-          "pt": "Quileute Tribal School",
-          "es": "Quileute Tribal School",
-          "fr": "Quileute Tribal School",
-          "de": "Quileute Tribal School",
-          "ru": "Quileute Tribal School",
-          "ar": "Quileute Tribal School",
-          "zh": "Quileute Tribal School",
-          "ja": "Quileute Tribal School",
-          "ko": "Quileute Tribal School",
-          "it": "Quileute Tribal School",
-          "fa": "Quileute Tribal School",
-          "tr": "Quileute Tribal School",
-          "nl": "Quileute Tribal School",
-          "pl": "Quileute Tribal School",
-          "hi": "Quileute Tribal School"
-        },
-        "descriptions": {
-          "en": "school in Washington, United States",
-          "pt": "school in Washington, United States",
-          "es": "school in Washington, United States",
-          "fr": "école primaire aux États-Unis",
-          "de": "school in Washington, United States",
-          "ru": "school in Washington, United States",
-          "ar": "ثانوية عامة في واشنطن، الولايات المتحدة",
-          "zh": "school in Washington, United States",
-          "ja": "school in Washington, United States",
-          "ko": "미국의 초등학교",
-          "it": "school in Washington, United States",
-          "fa": "school in Washington, United States",
-          "tr": "school in Washington, United States",
-          "nl": "high school in Washington, Verenigde Staten van Amerika",
-          "pl": "school in Washington, United States",
-          "hi": "वाशिंगटन, संयुक्त राज्य अमेरिका में एक विद्यालय"
-        },
-        "exact": false
-      },
-      "Q106518226": {
-        "labels": {
-          "en": "Quileute Tribe of the Quileute Reservation",
-          "pt": "Quileute Tribe of the Quileute Reservation",
-          "es": "Quileute Tribe of the Quileute Reservation",
-          "fr": "Quileute Tribe of the Quileute Reservation",
-          "de": "Quileute Tribe of the Quileute Reservation",
-          "ru": "Quileute Tribe of the Quileute Reservation",
-          "ar": "Quileute Tribe of the Quileute Reservation",
-          "zh": "Quileute Tribe of the Quileute Reservation",
-          "ja": "Quileute Tribe of the Quileute Reservation",
-          "ko": "Quileute Tribe of the Quileute Reservation",
-          "it": "Quileute Tribe of the Quileute Reservation",
-          "fa": "Quileute Tribe of the Quileute Reservation",
-          "tr": "Quileute Tribe of the Quileute Reservation",
-          "nl": "Quileute Tribe of the Quileute Reservation",
-          "pl": "Quileute Tribe of the Quileute Reservation",
-          "hi": "Quileute Tribe of the Quileute Reservation"
-        },
-        "descriptions": {
-          "en": "federally-recognized tribe in the United States",
-          "pt": "federally-recognized tribe in the United States",
-          "es": "federally-recognized tribe in the United States",
-          "fr": "federally-recognized tribe in the United States",
-          "de": "federally-recognized tribe in the United States",
-          "ru": "federally-recognized tribe in the United States",
-          "ar": "federally-recognized tribe in the United States",
-          "zh": "federally-recognized tribe in the United States",
-          "ja": "federally-recognized tribe in the United States",
-          "ko": "federally-recognized tribe in the United States",
-          "it": "federally-recognized tribe in the United States",
-          "fa": "federally-recognized tribe in the United States",
-          "tr": "federally-recognized tribe in the United States",
-          "nl": "federally-recognized tribe in the United States",
-          "pl": "federally-recognized tribe in the United States",
-          "hi": "federally-recognized tribe in the United States"
-        },
-        "exact": false
-      },
-      "Q43081325": {
-        "labels": {
-          "en": "Quileute Canyon",
-          "pt": "Quileute Canyon",
-          "es": "Quileute Canyon",
-          "fr": "Quileute Canyon",
-          "de": "Quileute Canyon",
-          "ru": "Quileute Canyon",
-          "ar": "Quileute Canyon",
-          "zh": "Quileute Canyon",
-          "ja": "Quileute Canyon",
-          "ko": "Quileute Canyon",
-          "it": "Quileute Canyon",
-          "fa": "Quileute Canyon",
-          "tr": "Quileute Canyon",
-          "nl": "Quileute Canyon",
-          "pl": "Quileute Canyon",
-          "hi": "Quileute Canyon"
-        },
-        "descriptions": {
-          "en": "is a submarine canyon, off Washington State, USA",
-          "pt": "is a submarine canyon, off Washington State, USA",
-          "es": "is a submarine canyon, off Washington State, USA",
-          "fr": "is a submarine canyon, off Washington State, USA",
-          "de": "is a submarine canyon, off Washington State, USA",
-          "ru": "is a submarine canyon, off Washington State, USA",
-          "ar": "is a submarine canyon, off Washington State, USA",
-          "zh": "is a submarine canyon, off Washington State, USA",
-          "ja": "is a submarine canyon, off Washington State, USA",
-          "ko": "is a submarine canyon, off Washington State, USA",
-          "it": "is a submarine canyon, off Washington State, USA",
-          "fa": "is a submarine canyon, off Washington State, USA",
-          "tr": "is a submarine canyon, off Washington State, USA",
-          "nl": "is a submarine canyon, off Washington State, USA",
-          "pl": "is a submarine canyon, off Washington State, USA",
-          "hi": "is a submarine canyon, off Washington State, USA"
-        },
-        "exact": false
-      },
-      "Q135645422": {
-        "labels": {
-          "en": "Quileute Oceanside Resort",
-          "pt": "Quileute Oceanside Resort",
-          "es": "Quileute Oceanside Resort",
-          "fr": "Quileute Oceanside Resort",
-          "de": "Quileute Oceanside Resort",
-          "ru": "Quileute Oceanside Resort",
-          "ar": "Quileute Oceanside Resort",
-          "zh": "Quileute Oceanside Resort",
-          "ja": "Quileute Oceanside Resort",
-          "ko": "Quileute Oceanside Resort",
-          "it": "Quileute Oceanside Resort",
-          "fa": "Quileute Oceanside Resort",
-          "tr": "Quileute Oceanside Resort",
-          "nl": "Quileute Oceanside Resort",
-          "pl": "Quileute Oceanside Resort",
-          "hi": "Quileute Oceanside Resort"
-        },
-        "descriptions": {
-          "en": "resort in La Push, Washington, United States",
-          "pt": "resort in La Push, Washington, United States",
-          "es": "resort in La Push, Washington, United States",
-          "fr": "resort in La Push, Washington, United States",
-          "de": "resort in La Push, Washington, United States",
-          "ru": "resort in La Push, Washington, United States",
-          "ar": "resort in La Push, Washington, United States",
-          "zh": "resort in La Push, Washington, United States",
-          "ja": "resort in La Push, Washington, United States",
-          "ko": "resort in La Push, Washington, United States",
-          "it": "resort in La Push, Washington, United States",
-          "fa": "resort in La Push, Washington, United States",
-          "tr": "resort in La Push, Washington, United States",
-          "nl": "resort in La Push, Washington, United States",
-          "pl": "resort in La Push, Washington, United States",
-          "hi": "resort in La Push, Washington, United States"
-        },
-        "exact": false
-      },
-      "Q124441524": {
-        "labels": {
-          "en": "Quileute: An Introduction to the Indians of La Push",
-          "pt": "Quileute: An Introduction to the Indians of La Push",
-          "es": "Quileute: An Introduction to the Indians of La Push",
-          "fr": "Quileute: An Introduction to the Indians of La Push",
-          "de": "Quileute: An Introduction to the Indians of La Push",
-          "ru": "Quileute: An Introduction to the Indians of La Push",
-          "ar": "Quileute: An Introduction to the Indians of La Push",
-          "zh": "Quileute: An Introduction to the Indians of La Push",
-          "ja": "Quileute: An Introduction to the Indians of La Push",
-          "ko": "Quileute: An Introduction to the Indians of La Push",
-          "it": "Quileute: An Introduction to the Indians of La Push",
-          "fa": "Quileute: An Introduction to the Indians of La Push",
-          "tr": "Quileute: An Introduction to the Indians of La Push",
-          "nl": "Quileute: An Introduction to the Indians of La Push",
-          "pl": "Quileute: An Introduction to the Indians of La Push",
-          "hi": "Quileute: An Introduction to the Indians of La Push"
-        },
-        "descriptions": {
-          "en": "journal article from 'Ethnohistory' published in 1979",
-          "pt": "journal article from 'Ethnohistory' published in 1979",
-          "es": "journal article from 'Ethnohistory' published in 1979",
-          "fr": "journal article from 'Ethnohistory' published in 1979",
-          "de": "journal article from 'Ethnohistory' published in 1979",
-          "ru": "journal article from 'Ethnohistory' published in 1979",
-          "ar": "journal article from 'Ethnohistory' published in 1979",
-          "zh": "journal article from 'Ethnohistory' published in 1979",
-          "ja": "journal article from 'Ethnohistory' published in 1979",
-          "ko": "journal article from 'Ethnohistory' published in 1979",
-          "it": "journal article from 'Ethnohistory' published in 1979",
-          "fa": "journal article from 'Ethnohistory' published in 1979",
-          "tr": "journal article from 'Ethnohistory' published in 1979",
-          "nl": "journal article from 'Ethnohistory' published in 1979",
-          "pl": "journal article from 'Ethnohistory' published in 1979",
-          "hi": "journal article from 'Ethnohistory' published in 1979"
-        },
-        "exact": false
-      },
-      "Q29544903": {
-        "labels": {
-          "en": "Quileute Tales",
-          "es": "Quileute Tales",
-          "fr": "Quileute Tales",
-          "de": "Quileute Tales"
-        },
-        "descriptions": {
-          "en": "scientific article (publication date: April 1919)",
-          "es": "artículo científico publicado en 1919",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel"
-        },
-        "exact": false
-      },
-      "Q2009228": {
-        "labels": {
-          "pt": "Quileute",
-          "ru": "Quileute",
-          "ar": "Quileute",
-          "zh": "Quileute",
-          "ja": "Quileute",
-          "ko": "Quileute",
-          "it": "Quileute",
-          "fa": "Quileute",
-          "tr": "Quileute",
-          "nl": "Quileute",
-          "pl": "Quileute",
-          "hi": "Quileute"
-        },
-        "descriptions": {
-          "pt": "página de desambiguação de um projeto da Wikimedia",
-          "ru": "страница значений",
-          "ar": "صفحة توضيح لويكيميديا",
-          "zh": "维基媒体消歧义页",
-          "ja": "ウィキメディアの曖昧さ回避ページ",
-          "ko": "위키백과 동음이의어 문서",
-          "it": "pagina di disambiguazione di un progetto Wikimedia",
-          "fa": "یک صفحهٔ ابهام‌زدایی ویکی‌مدیا",
-          "tr": "Vikimedya anlam ayrımı sayfası",
-          "nl": "Wikimedia-doorverwijspagina",
-          "pl": "strona ujednoznaczniająca Wikipedii",
-          "hi": "बहुविकल्पी पृष्ठ"
-        },
-        "exact": true
-      },
-      "Q6451704": {
-        "labels": {
-          "ar": "Kylotonn"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1641276": {
-        "labels": {
-          "ar": "Quilotoa"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2900": {
-        "labels": {
-          "tr": "Quito"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q342": {
-        "labels": {
-          "tr": "Quimper"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37475862": {
-        "labels": {
-          "tr": "Qui"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q49143": {
-        "labels": {
-          "tr": "Quincy"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q80245": {
-        "labels": {
-          "tr": "Quintana Roo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q516623": {
-        "labels": {
-          "tr": "Quickborn"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q193645": {
-        "labels": {
-          "tr": "Quincy Jones"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q15270586": {
-        "labels": {
-          "en": "Quillayute Needles National Wildlife Refuge",
-          "de": "Quillayute Needles National Wildlife Refuge",
-          "it": "Quillayute Needles National Wildlife Refuge",
-          "fr": "Quillayute Needles National Wildlife Refuge",
-          "nl": "Quillayute Needles National Wildlife Refuge"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18706026": {
-        "labels": {
-          "en": "Quillayute Valley School District",
-          "de": "Quillayute Valley School District",
-          "it": "Quillayute Valley School District",
-          "fr": "Quillayute Valley School District",
-          "nl": "Quillayute Valley School District"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q7271992": {
-        "labels": {
-          "en": "Quillayute Airport",
-          "de": "Quillayute Airport",
-          "it": "Quillayute Airport",
-          "fr": "Quillayute Airport",
-          "nl": "Quillayute Airport"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q49605078": {
-        "labels": {
-          "en": "Quillayute Prairie",
-          "de": "Quillayute Prairie",
-          "it": "Quillayute Prairie",
-          "fr": "Quillayute Prairie",
-          "nl": "Quillayute Prairie"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q49442346": {
-        "labels": {
-          "en": "Quillayute Quarry",
-          "de": "Quillayute Quarry",
-          "fr": "Quillayute Quarry"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1923678": {
-        "labels": {
-          "it": "Quillayute",
-          "nl": "Quillayute"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q3414490": {
-        "labels": {
-          "fr": {
-            "language": "fr",
-            "value": "quileute"
-          },
-          "en": {
-            "language": "en",
-            "value": "Quileute"
-          },
-          "pms": {
-            "language": "pms",
-            "value": "Lenga quileute"
-          },
-          "es": {
-            "language": "es",
-            "value": "Quileute"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "килеут"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Quileute"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Quileute"
-          },
-          "tl": {
-            "language": "tl",
-            "value": "Wikang Quileute"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "quileute"
-          },
-          "de": {
-            "language": "de",
-            "value": "Quileute"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "lingua quileute"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "كيلوت"
-          },
-          "ary": {
-            "language": "ary",
-            "value": "كيلوت"
-          },
-          "it": {
-            "language": "it",
-            "value": "Quileute"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Quileute"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Quileute"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "quileute"
-          },
-          "pnb": {
-            "language": "pnb",
-            "value": "کولیوٹ"
-          },
-          "pa": {
-            "language": "pa",
-            "value": "ਕਵਿਲਿਉਟ"
-          }
-        },
+      "Q106518226": {
         "aliases": {
           "en": [
             {
               "language": "en",
-              "value": "Quileute language"
-            }
-          ],
-          "tr": [
-            {
-              "language": "tr",
-              "value": "qui"
-            }
-          ]
-        },
-        "claims": {
-          "P1705": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P1705",
-                "hash": "98c5795082f9522266d0a34c72ff52aa2cebf5c4",
-                "datavalue": {
-                  "value": {
-                    "text": "Kʷòʔlíyotʼ",
-                    "language": "mis"
-                  },
-                  "type": "monolingualtext"
-                },
-                "datatype": "monolingualtext"
-              },
-              "type": "statement",
-              "id": "Q3414490$456aab82-4140-e730-24e5-ca6f129c26f0",
-              "rank": "normal"
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3414490$D9F1E09E-B6F0-4877-B80F-18516FCE6FE6",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "53c7143f2934cc1e089435f3082e2adaa249c59c",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "eacaade3002ec31f7fb81d3592943238429bae4c",
-                        "datavalue": {
-                          "value": "https://scriptsource.org/country/US",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ],
-                    "P1476": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1476",
-                        "hash": "fe490676dfca4d1715f252cfa72ba6bcae8a5f60",
-                        "datavalue": {
-                          "value": {
-                            "text": "ScriptSource - United States",
-                            "language": "en"
-                          },
-                          "type": "monolingualtext"
-                        },
-                        "datatype": "monolingualtext"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2023-08-21T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854",
-                    "P1476",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "c440785a2008a11dd4d479cc54a091c8dc5f89d5",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 45762,
-                    "id": "Q45762"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3414490$D7976DD1-8779-4675-A8A8-EC077CD11423",
-              "rank": "normal"
+              "value": "Quileute Nation"
             },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1288568,
-                    "id": "Q1288568"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3414490$C99FC0F6-C55C-45BB-AB00-A92C9E12598B",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "8b1967e914792cc4c73e36fb9f46e3a97b707f5f",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "49c4df36624bd20f552bd7482a1a45fdaa268934",
-                        "datavalue": {
-                          "value": "https://iso639-3.sil.org/code/qui",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 38058796,
-                    "id": "Q38058796"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q3414490$20A19401-E9E4-4FAA-804C-A66A6BCC5ED9",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q56535": {
-        "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "Quileute"
-          },
-          "de": {
-            "language": "de",
-            "value": "Quileute"
-          },
-          "br": {
-            "language": "br",
-            "value": "Kileuteg"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "Քվիլյետ մարդիկ"
-          },
-          "en": {
-            "language": "en",
-            "value": "Quileute people"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Quileute"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "quileutet"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Quileute"
-          },
-          "it": {
-            "language": "it",
-            "value": "Quileute"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Quileute"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Quileute"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "pobo quileute"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "奎利乌特人"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "キルート族"
-          },
-          "es": {
-            "language": "es",
-            "value": "Quileute"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Kvileuti"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Quileute people"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "Kviljutok"
-          }
-        },
-        "aliases": {
-          "pt": [
-            {
-              "language": "pt",
-              "value": "Tribos quileutes"
-            },
-            {
-              "language": "pt",
-              "value": "Quileutes"
-            }
-          ],
-          "de": [
-            {
-              "language": "de",
-              "value": "Quillayute"
-            }
-          ],
-          "it": [
-            {
-              "language": "it",
-              "value": "Riserva indiana dei quileute"
-            },
-            {
-              "language": "it",
-              "value": "Quillayute"
-            }
-          ],
-          "en": [
             {
               "language": "en",
-              "value": "Quillayute"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Kvileutinje"
-            },
-            {
-              "language": "sl",
-              "value": "Kvileut"
-            },
-            {
-              "language": "sl",
-              "value": "Kvileutinja"
-            },
-            {
-              "language": "sl",
-              "value": "kvileutski"
-            },
-            {
-              "language": "sl",
-              "value": "ljudstvo Quileute"
-            }
-          ],
-          "hu": [
-            {
-              "language": "hu",
-              "value": "Kviljut nép"
-            },
-            {
-              "language": "hu",
-              "value": "Kviljut"
+              "value": "Quileute Tribe of the Quileute Reservation, Washington"
             }
           ]
         },
         "claims": {
-          "P242": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P242",
-                "hash": "d9f65fb355ada80136dafd15c3ace4a9fe53471d",
-                "datavalue": {
-                  "value": "Quileute.png",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q56535$5758E61B-7C15-409D-B5CD-9086BC8637A1",
-              "rank": "normal"
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q56535$FDCA3E66-8BE3-4A56-921F-C836AE29DC31",
-              "rank": "normal"
-            }
-          ],
           "P131": [
             {
               "mainsnak": {
@@ -997,22 +32,64 @@
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "q56535$812EFB4D-519A-48C5-8FF3-E80B1F090B8E",
+              "id": "Q106518226$c6a4c3e5-4972-395b-8f67-e57c1f057287",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q106518226$df7302ae-4bba-4db2-9d61-c987ca1506f0",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "350d34c344f32f9acd8934619f6e909b74ed43e1",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 7840353,
+                    "id": "Q7840353"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q106518226$d90fdeee-4e03-08bf-95db-f78c0c335b04",
               "rank": "normal",
               "references": [
                 {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "hash": "ac2a2be14549c6ca093162e6df7b206be6322491",
                   "snaks": {
-                    "P143": [
+                    "P248": [
                       {
                         "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "property": "P248",
+                        "hash": "1143bcab761ae022f070e504362a75fbecae3257",
                         "datavalue": {
                           "value": {
                             "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
+                            "numeric-id": 127419548,
+                            "id": "Q127419548"
                           },
                           "type": "wikibase-entityid"
                         },
@@ -1021,10 +98,209 @@
                     ]
                   },
                   "snaks-order": [
-                    "P143"
+                    "P248"
                   ]
                 }
               ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "ceed70235bc85dde91627ce65e229dac933aba1f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 5982983,
+                    "id": "Q5982983"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q106518226$b03fa54d-40fb-b9e5-4a2b-a7c58a58a773",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "172c7c1f8dade4296586b555376d88c4b295239c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 6266,
+                    "id": "Q6266"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q106518226$83bfbfe7-459f-7da5-220b-a89c984a32c9",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Quileute Tribe of the Quileute Reservation"
+          }
+        }
+      },
+      "Q124441524": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124441524$EC18B027-B662-432D-8540-D43F6138C617",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Quileute: An Introduction to the Indians of La Push"
+          }
+        }
+      },
+      "Q135645422": {
+        "aliases": {},
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "b19dfbde811d6c14c109894a44648791f8372818",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 554902,
+                    "id": "Q554902"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q135645422$d77c5e06-4fea-e983-8547-50b212687b35",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q135645422$7FC8C014-CD8F-46A4-8733-043EB17E6942",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "60df6a5d7a487ed56889adaef6aabf0c6f077360",
+                  "snaks": {
+                    "P5383": [
+                      {
+                        "snaktype": "value",
+                        "property": "P5383",
+                        "hash": "f557f9ded81aecbf8e368b9f830a2b913ca289a2",
+                        "datavalue": {
+                          "value": "69291",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ],
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "c619cc6e0e5fe3733a8c4a47939343e5970e0e9d",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 265049,
+                            "id": "Q265049"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "0770dad6f59d710b22c0340d29878c303702aabb",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2026-05-29T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P5383",
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "e42453a0898efa07dcc5a00b50a2897ec20423d2",
+                "datavalue": {
+                  "value": "Quileute Oceanside Resort Cabin.JPG",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q135645422$d5856f67-455b-eead-8aa7-639ef44d401a",
+              "rank": "normal"
             }
           ],
           "P31": [
@@ -1032,39 +308,259 @@
               "mainsnak": {
                 "snaktype": "value",
                 "property": "P31",
-                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "hash": "d29bedd42f85ac5a23d1d5d2a75d576f7bdc8e0a",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 41710,
-                    "id": "Q41710"
+                    "numeric-id": 875157,
+                    "id": "Q875157"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q56535$5b33802f-4d9d-e871-6983-63dd98724d30",
+              "id": "Q135645422$8cdc472f-4f1e-857e-f7b5-d7c27ae1b699",
               "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Quileute Oceanside Resort"
+          }
+        }
+      },
+      "Q14713876": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Quileute Reservation"
             },
+            {
+              "language": "en",
+              "value": "Quillayute Indian Reservation"
+            }
+          ]
+        },
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "81095b52377dff56a0e2143a8879e37d2f41d11f",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 156306,
+                    "id": "Q156306"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q14713876$b9a185c8-4755-cf6a-9ae4-730ce457ac85",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "245bd7879d851d9f8bef7a1127f4d0afe6f2b363",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "aef483621a96b07e31a23323d782d6fdfb1dc159",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 1520117,
+                            "id": "Q1520117"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P1667": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1667",
+                        "hash": "03b0c39a873375c337bbbe0e29b0b6e6b6b7079f",
+                        "datavalue": {
+                          "value": "2603868",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P1667"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q14713876$1EA87BEA-E1A9-4488-AA77-7C8B9DC2E2BF",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "245bd7879d851d9f8bef7a1127f4d0afe6f2b363",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "aef483621a96b07e31a23323d782d6fdfb1dc159",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 1520117,
+                            "id": "Q1520117"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P1667": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1667",
+                        "hash": "03b0c39a873375c337bbbe0e29b0b6e6b6b7079f",
+                        "datavalue": {
+                          "value": "2603868",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P1667"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "d4b38a1e50ad7b843d747d9f388ae5d3d887ed5f",
+                "datavalue": {
+                  "value": "Quileute Reservation.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P2096": [
+                  {
+                    "snaktype": "value",
+                    "property": "P2096",
+                    "hash": "868ac7895ab6f7510e581b36a4588c9af8fcaf9e",
+                    "datavalue": {
+                      "value": {
+                        "text": "Jelzőtábla",
+                        "language": "hu"
+                      },
+                      "type": "monolingualtext"
+                    },
+                    "datatype": "monolingualtext"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P2096"
+              ],
+              "id": "Q14713876$042ec1f3-4262-3454-ed8e-d8498270f2e2",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
             {
               "mainsnak": {
                 "snaktype": "value",
                 "property": "P31",
-                "hash": "5b93e1fb0b1e7484fa9f9543410bf64d36e9c91b",
+                "hash": "6d660758b7a3ffb268248d037b42b4f55b841a4a",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 49297,
-                    "id": "Q49297"
+                    "numeric-id": 5398059,
+                    "id": "Q5398059"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q56535$88fb5e54-4da6-cc6d-c50b-8ea239a6ef7c",
-              "rank": "normal"
+              "id": "Q14713876$FF849F53-3BFD-4A31-9661-8D022F61351C",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "245bd7879d851d9f8bef7a1127f4d0afe6f2b363",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "aef483621a96b07e31a23323d782d6fdfb1dc159",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 1520117,
+                            "id": "Q1520117"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P1667": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1667",
+                        "hash": "03b0c39a873375c337bbbe0e29b0b6e6b6b7079f",
+                        "datavalue": {
+                          "value": "2603868",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P1667"
+                  ]
+                }
+              ]
             }
           ],
           "P625": [
@@ -1072,13 +568,13 @@
               "mainsnak": {
                 "snaktype": "value",
                 "property": "P625",
-                "hash": "9857287a112f46305eb854d5e804a3786f680848",
+                "hash": "a8ff70b81555fc8b95b3be57db34331403d45ad4",
                 "datavalue": {
                   "value": {
                     "latitude": 47.9064,
                     "longitude": -124.625,
                     "altitude": null,
-                    "precision": null,
+                    "precision": 0.0001,
                     "globe": "http://www.wikidata.org/entity/Q2"
                   },
                   "type": "globecoordinate"
@@ -1086,7 +582,7 @@
                 "datatype": "globe-coordinate"
               },
               "type": "statement",
-              "id": "q56535$4C434F84-0B74-4B72-BDC7-95E544BF3913",
+              "id": "q14713876$3C118E74-8E39-4175-97B3-7D621C780948",
               "rank": "normal",
               "references": [
                 {
@@ -1116,19 +612,31 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "reserva índia Quileute"
+          },
+          "en": {
+            "language": "en",
+            "value": "Quileute Indian Reservation"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Réserve indienne Quileute"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "Quileute rezervátum"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Куилеут (индейская резервация)"
+          }
         }
       },
       "Q2009228": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Quileute"
-          }
-        },
         "aliases": {},
         "claims": {
           "P31": [
@@ -1178,82 +686,20 @@
               ]
             }
           ]
-        }
-      },
-      "Q2123147": {
+        },
         "labels": {
-          "de": {
-            "language": "de",
-            "value": "Quillayute River"
-          },
           "en": {
             "language": "en",
-            "value": "Quillayute River"
+            "value": "Quileute"
           },
           "nl": {
             "language": "nl",
-            "value": "Quillayute"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Quillayute"
-          },
-          "he": {
-            "language": "he",
-            "value": "קוויליוט"
-          },
-          "cy": {
-            "language": "cy",
-            "value": "Afon Quillayute"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Abhainn Quillayute"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "نهر كويلايوت"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Quillayute"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "Quillayute"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Ríu Quillayute"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "キルート川"
-          },
-          "es": {
-            "language": "es",
-            "value": "Río Quillayute"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Quillayute River"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "क्विलायूट नदी"
+            "value": "Quileute"
           }
-        },
+        }
+      },
+      "Q2123147": {
         "aliases": {
-          "nl": [
-            {
-              "language": "nl",
-              "value": "Quillayute River"
-            },
-            {
-              "language": "nl",
-              "value": "Quillayute (rivier)"
-            }
-          ],
           "en": [
             {
               "language": "en",
@@ -1267,99 +713,19 @@
               "language": "en",
               "value": "Quileute River"
             }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Quillayute River"
+            },
+            {
+              "language": "nl",
+              "value": "Quillayute (rivier)"
+            }
           ]
         },
         "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "c5e9d305863354ac48cbbce60b96589cbdeaefcf",
-                "datavalue": {
-                  "value": "La Push River mouth.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q2123147$CFEC3659-96E1-45CA-B8F0-E51A122E227B",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "9a24f7c0208b05d6be97077d855671d1dfdbc0dd",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 48183,
-                            "id": "Q48183"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2123147$75F1AD86-3D38-434A-AFF7-4D1D3C1B3B19",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "f5e68751b2cbb37961ae8ac4da528cb85bb667b2",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "c3ed7e4ccdd333ff9aec7f951cdf2ee06987b3ba",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 136736,
-                            "id": "Q136736"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248"
-                  ]
-                }
-              ]
-            }
-          ],
           "P131": [
             {
               "mainsnak": {
@@ -1513,6 +879,96 @@
                   },
                   "snaks-order": [
                     "P248"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2123147$75F1AD86-3D38-434A-AFF7-4D1D3C1B3B19",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "f5e68751b2cbb37961ae8ac4da528cb85bb667b2",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "c3ed7e4ccdd333ff9aec7f951cdf2ee06987b3ba",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 136736,
+                            "id": "Q136736"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "c5e9d305863354ac48cbbce60b96589cbdeaefcf",
+                "datavalue": {
+                  "value": "La Push River mouth.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q2123147$CFEC3659-96E1-45CA-B8F0-E51A122E227B",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "9a24f7c0208b05d6be97077d855671d1dfdbc0dd",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "d38375ffe6fe142663ff55cd783aa4df4301d83d",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 48183,
+                            "id": "Q48183"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
                   ]
                 }
               ]
@@ -1703,81 +1159,122 @@
               ]
             }
           ]
-        }
-      },
-      "Q14713876": {
+        },
         "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute Indian Reservation"
+          "arz": {
+            "language": "arz",
+            "value": "نهر كويلايوت"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Ríu Quillayute"
           },
           "ca": {
             "language": "ca",
-            "value": "reserva índia Quileute"
+            "value": "Quillayute"
           },
-          "hu": {
-            "language": "hu",
-            "value": "Quileute rezervátum"
+          "ceb": {
+            "language": "ceb",
+            "value": "Quillayute River"
           },
-          "ru": {
-            "language": "ru",
-            "value": "Куилеут (индейская резервация)"
+          "cy": {
+            "language": "cy",
+            "value": "Afon Quillayute"
+          },
+          "de": {
+            "language": "de",
+            "value": "Quillayute River"
+          },
+          "en": {
+            "language": "en",
+            "value": "Quillayute River"
+          },
+          "es": {
+            "language": "es",
+            "value": "Río Quillayute"
           },
           "fr": {
             "language": "fr",
-            "value": "Réserve indienne Quileute"
+            "value": "Quillayute"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Abhainn Quillayute"
+          },
+          "he": {
+            "language": "he",
+            "value": "קוויליוט"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "क्विलायूट नदी"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "キルート川"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Quillayute"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "Quillayute"
           }
+        }
+      },
+      "Q29544903": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q29544903$B3F25D24-0C58-456E-A661-87646777E917",
+              "rank": "normal"
+            }
+          ]
         },
+        "labels": {
+          "ast": {
+            "language": "ast",
+            "value": "Quileute Tales"
+          },
+          "en": {
+            "language": "en",
+            "value": "Quileute Tales"
+          }
+        }
+      },
+      "Q3414490": {
         "aliases": {
           "en": [
             {
               "language": "en",
-              "value": "Quileute Reservation"
-            },
+              "value": "Quileute language"
+            }
+          ],
+          "tr": [
             {
-              "language": "en",
-              "value": "Quillayute Indian Reservation"
+              "language": "tr",
+              "value": "qui"
             }
           ]
         },
         "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "d4b38a1e50ad7b843d747d9f388ae5d3d887ed5f",
-                "datavalue": {
-                  "value": "Quileute Reservation.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P2096": [
-                  {
-                    "snaktype": "value",
-                    "property": "P2096",
-                    "hash": "868ac7895ab6f7510e581b36a4588c9af8fcaf9e",
-                    "datavalue": {
-                      "value": {
-                        "text": "Jelzőtábla",
-                        "language": "hu"
-                      },
-                      "type": "monolingualtext"
-                    },
-                    "datatype": "monolingualtext"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P2096"
-              ],
-              "id": "Q14713876$042ec1f3-4262-3454-ed8e-d8498270f2e2",
-              "rank": "normal"
-            }
-          ],
           "P17": [
             {
               "mainsnak": {
@@ -1795,107 +1292,86 @@
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "q14713876$1EA87BEA-E1A9-4488-AA77-7C8B9DC2E2BF",
+              "id": "Q3414490$D9F1E09E-B6F0-4877-B80F-18516FCE6FE6",
               "rank": "normal",
               "references": [
                 {
-                  "hash": "245bd7879d851d9f8bef7a1127f4d0afe6f2b363",
+                  "hash": "53c7143f2934cc1e089435f3082e2adaa249c59c",
                   "snaks": {
-                    "P248": [
+                    "P854": [
                       {
                         "snaktype": "value",
-                        "property": "P248",
-                        "hash": "aef483621a96b07e31a23323d782d6fdfb1dc159",
+                        "property": "P854",
+                        "hash": "eacaade3002ec31f7fb81d3592943238429bae4c",
                         "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 1520117,
-                            "id": "Q1520117"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P1667": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1667",
-                        "hash": "03b0c39a873375c337bbbe0e29b0b6e6b6b7079f",
-                        "datavalue": {
-                          "value": "2603868",
+                          "value": "https://scriptsource.org/country/US",
                           "type": "string"
                         },
-                        "datatype": "external-id"
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "fe490676dfca4d1715f252cfa72ba6bcae8a5f60",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - United States",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
                       }
                     ]
                   },
                   "snaks-order": [
-                    "P248",
-                    "P1667"
+                    "P854",
+                    "P1476",
+                    "P813"
                   ]
                 }
               ]
             }
           ],
-          "P131": [
+          "P1705": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P131",
-                "hash": "81095b52377dff56a0e2143a8879e37d2f41d11f",
+                "property": "P1705",
+                "hash": "98c5795082f9522266d0a34c72ff52aa2cebf5c4",
                 "datavalue": {
                   "value": {
-                    "entity-type": "item",
-                    "numeric-id": 156306,
-                    "id": "Q156306"
+                    "text": "Kʷòʔlíyotʼ",
+                    "language": "mis"
                   },
-                  "type": "wikibase-entityid"
+                  "type": "monolingualtext"
                 },
-                "datatype": "wikibase-item"
+                "datatype": "monolingualtext"
               },
               "type": "statement",
-              "id": "Q14713876$b9a185c8-4755-cf6a-9ae4-730ce457ac85",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "245bd7879d851d9f8bef7a1127f4d0afe6f2b363",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "aef483621a96b07e31a23323d782d6fdfb1dc159",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 1520117,
-                            "id": "Q1520117"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P1667": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1667",
-                        "hash": "03b0c39a873375c337bbbe0e29b0b6e6b6b7079f",
-                        "datavalue": {
-                          "value": "2603868",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P1667"
-                  ]
-                }
-              ]
+              "id": "Q3414490$456aab82-4140-e730-24e5-ca6f129c26f0",
+              "rank": "normal"
             }
           ],
           "P31": [
@@ -1903,196 +1379,50 @@
               "mainsnak": {
                 "snaktype": "value",
                 "property": "P31",
-                "hash": "6d660758b7a3ffb268248d037b42b4f55b841a4a",
+                "hash": "c440785a2008a11dd4d479cc54a091c8dc5f89d5",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 5398059,
-                    "id": "Q5398059"
+                    "numeric-id": 45762,
+                    "id": "Q45762"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q14713876$FF849F53-3BFD-4A31-9661-8D022F61351C",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "245bd7879d851d9f8bef7a1127f4d0afe6f2b363",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "aef483621a96b07e31a23323d782d6fdfb1dc159",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 1520117,
-                            "id": "Q1520117"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P1667": [
-                      {
-                        "snaktype": "value",
-                        "property": "P1667",
-                        "hash": "03b0c39a873375c337bbbe0e29b0b6e6b6b7079f",
-                        "datavalue": {
-                          "value": "2603868",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P1667"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P625": [
+              "id": "Q3414490$D7976DD1-8779-4675-A8A8-EC077CD11423",
+              "rank": "normal"
+            },
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P625",
-                "hash": "a8ff70b81555fc8b95b3be57db34331403d45ad4",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
                 "datavalue": {
                   "value": {
-                    "latitude": 47.9064,
-                    "longitude": -124.625,
-                    "altitude": null,
-                    "precision": 0.0001,
-                    "globe": "http://www.wikidata.org/entity/Q2"
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
                   },
-                  "type": "globecoordinate"
+                  "type": "wikibase-entityid"
                 },
-                "datatype": "globe-coordinate"
+                "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "q14713876$3C118E74-8E39-4175-97B3-7D621C780948",
+              "id": "Q3414490$C99FC0F6-C55C-45BB-AB00-A92C9E12598B",
               "rank": "normal",
               "references": [
                 {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q7271971": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute Tribal School"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Quileute Tribal School"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "क्विलीउट ट्राइबल विद्यालय"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "226e713a5103683324f47e1150fa36e6a8e72533",
-                "datavalue": {
-                  "value": "Quileute Tribal School, La Push, WA Old Coast Guard Building.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P1534": [
-                  {
-                    "snaktype": "value",
-                    "property": "P1534",
-                    "hash": "a2770641fc88c64790095ccee2c59ab8dda8afe8",
-                    "datavalue": {
-                      "value": {
-                        "entity-type": "item",
-                        "numeric-id": 2918584,
-                        "id": "Q2918584"
-                      },
-                      "type": "wikibase-entityid"
-                    },
-                    "datatype": "wikibase-item"
-                  }
-                ],
-                "P582": [
-                  {
-                    "snaktype": "value",
-                    "property": "P582",
-                    "hash": "a215f4d0a61d415e46c186842a6caee0aec2db75",
-                    "datavalue": {
-                      "value": {
-                        "time": "+2022-00-00T00:00:00Z",
-                        "timezone": 0,
-                        "before": 0,
-                        "after": 0,
-                        "precision": 9,
-                        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                      },
-                      "type": "time"
-                    },
-                    "datatype": "time"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P1534",
-                "P582"
-              ],
-              "id": "Q7271971$82ca31a6-4e19-f7e4-d3a1-dd4e2f62793f",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "2d58afb3eec669fe64840e16b77e78918c7c7226",
+                  "hash": "8b1967e914792cc4c73e36fb9f46e3a97b707f5f",
                   "snaks": {
                     "P854": [
                       {
                         "snaktype": "value",
                         "property": "P854",
-                        "hash": "f15e0369a0f3185e71a390806e3ba1e8435d53f0",
+                        "hash": "49c4df36624bd20f552bd7482a1a45fdaa268934",
                         "datavalue": {
-                          "value": "https://ictnews.org/news/quileute-tribe-opens-k-12-school-on-higher-ground/",
+                          "value": "https://iso639-3.sil.org/code/qui",
                           "type": "string"
                         },
                         "datatype": "url"
@@ -2104,26 +1434,261 @@
                   ]
                 }
               ]
-            }
-          ],
-          "P17": [
+            },
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "property": "P31",
+                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
+                    "numeric-id": 38058796,
+                    "id": "Q38058796"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "q7271971$EE116C34-BA99-45BD-B550-93A80213FDCF",
+              "id": "Q3414490$20A19401-E9E4-4FAA-804C-A66A6BCC5ED9",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "كيلوت"
+          },
+          "ary": {
+            "language": "ary",
+            "value": "كيلوت"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "quileute"
+          },
+          "de": {
+            "language": "de",
+            "value": "Quileute"
+          },
+          "en": {
+            "language": "en",
+            "value": "Quileute"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Quileute"
+          },
+          "es": {
+            "language": "es",
+            "value": "Quileute"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "quileute"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "lingua quileute"
+          },
+          "it": {
+            "language": "it",
+            "value": "Quileute"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Quileute"
+          },
+          "pa": {
+            "language": "pa",
+            "value": "ਕਵਿਲਿਉਟ"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga quileute"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "کولیوٹ"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Quileute"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "килеут"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Quileute"
+          },
+          "tl": {
+            "language": "tl",
+            "value": "Wikang Quileute"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "quileute"
+          }
+        }
+      },
+      "Q43081325": {
+        "aliases": {},
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "novalue",
+                "property": "P17",
+                "hash": "9bd0d5bb5273ae454d4fbf369b5913462e400339",
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q43081325$bdfc5cc3-46d0-a653-dc0f-9fb19cfdbb44",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "04b8e3d49f60ba4abe14c40cda0fb8ed3128b9ce",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 963729,
+                    "id": "Q963729"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q43081325$F3D0F596-BCD5-4733-BEB7-82201F63ED87",
+              "rank": "normal"
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "764cf42de807fa73c7347d4a3afe7714f6a63914",
+                "datavalue": {
+                  "value": {
+                    "latitude": 47.71666666666667,
+                    "longitude": -125.25,
+                    "altitude": null,
+                    "precision": 0.0002777777777777778,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q43081325$a09c472e-38d8-4139-a457-55ea679106a0",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Quileute Canyon"
+          }
+        }
+      },
+      "Q56535": {
+        "aliases": {
+          "de": [
+            {
+              "language": "de",
+              "value": "Quillayute"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Quillayute"
+            }
+          ],
+          "hu": [
+            {
+              "language": "hu",
+              "value": "Kviljut nép"
+            },
+            {
+              "language": "hu",
+              "value": "Kviljut"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "Riserva indiana dei quileute"
+            },
+            {
+              "language": "it",
+              "value": "Quillayute"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Tribos quileutes"
+            },
+            {
+              "language": "pt",
+              "value": "Quileutes"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Kvileutinje"
+            },
+            {
+              "language": "sl",
+              "value": "Kvileut"
+            },
+            {
+              "language": "sl",
+              "value": "Kvileutinja"
+            },
+            {
+              "language": "sl",
+              "value": "kvileutski"
+            },
+            {
+              "language": "sl",
+              "value": "ljudstvo Quileute"
+            }
+          ]
+        },
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "83f3bbb16ba7130a31b511dde58f224922e56bfe",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1223,
+                    "id": "Q1223"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q56535$812EFB4D-519A-48C5-8FF3-E80B1F090B8E",
               "rank": "normal",
               "references": [
                 {
@@ -2153,6 +1718,212 @@
               ]
             }
           ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q56535$FDCA3E66-8BE3-4A56-921F-C836AE29DC31",
+              "rank": "normal"
+            }
+          ],
+          "P242": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P242",
+                "hash": "d9f65fb355ada80136dafd15c3ace4a9fe53471d",
+                "datavalue": {
+                  "value": "Quileute.png",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q56535$5758E61B-7C15-409D-B5CD-9086BC8637A1",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q56535$5b33802f-4d9d-e871-6983-63dd98724d30",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "5b93e1fb0b1e7484fa9f9543410bf64d36e9c91b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 49297,
+                    "id": "Q49297"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q56535$88fb5e54-4da6-cc6d-c50b-8ea239a6ef7c",
+              "rank": "normal"
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "9857287a112f46305eb854d5e804a3786f680848",
+                "datavalue": {
+                  "value": {
+                    "latitude": 47.9064,
+                    "longitude": -124.625,
+                    "altitude": null,
+                    "precision": null,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "q56535$4C434F84-0B74-4B72-BDC7-95E544BF3913",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "br": {
+            "language": "br",
+            "value": "Kileuteg"
+          },
+          "de": {
+            "language": "de",
+            "value": "Quileute"
+          },
+          "en": {
+            "language": "en",
+            "value": "Quileute people"
+          },
+          "es": {
+            "language": "es",
+            "value": "Quileute"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "quileutet"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Quileute"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "pobo quileute"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Quileute"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "Kviljutok"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "Քվիլյետ մարդիկ"
+          },
+          "it": {
+            "language": "it",
+            "value": "Quileute"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "キルート族"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Quileute"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Quileute"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Quileute"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Kvileuti"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Quileute people"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "奎利乌特人"
+          }
+        }
+      },
+      "Q7271971": {
+        "aliases": {},
+        "claims": {
           "P131": [
             {
               "mainsnak": {
@@ -2236,6 +2007,236 @@
               "type": "statement",
               "id": "Q7271971$ea2b3506-4504-1c13-c582-723621a46d97",
               "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q7271971$EE116C34-BA99-45BD-B550-93A80213FDCF",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "226e713a5103683324f47e1150fa36e6a8e72533",
+                "datavalue": {
+                  "value": "Quileute Tribal School, La Push, WA Old Coast Guard Building.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P1534": [
+                  {
+                    "snaktype": "value",
+                    "property": "P1534",
+                    "hash": "a2770641fc88c64790095ccee2c59ab8dda8afe8",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 2918584,
+                        "id": "Q2918584"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ],
+                "P582": [
+                  {
+                    "snaktype": "value",
+                    "property": "P582",
+                    "hash": "a215f4d0a61d415e46c186842a6caee0aec2db75",
+                    "datavalue": {
+                      "value": {
+                        "time": "+2022-00-00T00:00:00Z",
+                        "timezone": 0,
+                        "before": 0,
+                        "after": 0,
+                        "precision": 9,
+                        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                      },
+                      "type": "time"
+                    },
+                    "datatype": "time"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P1534",
+                "P582"
+              ],
+              "id": "Q7271971$82ca31a6-4e19-f7e4-d3a1-dd4e2f62793f",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "2d58afb3eec669fe64840e16b77e78918c7c7226",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "f15e0369a0f3185e71a390806e3ba1e8435d53f0",
+                        "datavalue": {
+                          "value": "https://ictnews.org/news/quileute-tribe-opens-k-12-school-on-higher-ground/",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "757a61a40cb8a8569e4fac6ec89d9780484bf60a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 9826,
+                    "id": "Q9826"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7271971$EF35526F-2962-43F1-91A1-BBC69D88CE79",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "8136ba0cff231e2f981bb20424357db57d48b5e3",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 149566,
+                    "id": "Q149566"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7271971$14bf081f-4c12-8e06-36e3-79a442ec76a8",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "414a96be59a946ca000fd052e8b0a7231e4c5c35",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "aeac0718ec04a6cbf00d48fd2107802df43425d6",
+                        "datavalue": {
+                          "value": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&Zip=98350&Miles=5&ID=590012700127",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "684b469fdea13961eeba326e878ea88176f3911c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 9842,
+                    "id": "Q9842"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7271971$bb1ecacb-4f0f-77ef-280b-9c1f13727978",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "414a96be59a946ca000fd052e8b0a7231e4c5c35",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "aeac0718ec04a6cbf00d48fd2107802df43425d6",
+                        "datavalue": {
+                          "value": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&Zip=98350&Miles=5&ID=590012700127",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
             }
           ],
           "P571": [
@@ -2385,109 +2386,6 @@
                     "P123",
                     "P1065",
                     "P2960"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "757a61a40cb8a8569e4fac6ec89d9780484bf60a",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 9826,
-                    "id": "Q9826"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7271971$EF35526F-2962-43F1-91A1-BBC69D88CE79",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "8136ba0cff231e2f981bb20424357db57d48b5e3",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 149566,
-                    "id": "Q149566"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7271971$14bf081f-4c12-8e06-36e3-79a442ec76a8",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "414a96be59a946ca000fd052e8b0a7231e4c5c35",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "aeac0718ec04a6cbf00d48fd2107802df43425d6",
-                        "datavalue": {
-                          "value": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&Zip=98350&Miles=5&ID=590012700127",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "684b469fdea13961eeba326e878ea88176f3911c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 9842,
-                    "id": "Q9842"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7271971$bb1ecacb-4f0f-77ef-280b-9c1f13727978",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "414a96be59a946ca000fd052e8b0a7231e4c5c35",
-                  "snaks": {
-                    "P854": [
-                      {
-                        "snaktype": "value",
-                        "property": "P854",
-                        "hash": "aeac0718ec04a6cbf00d48fd2107802df43425d6",
-                        "datavalue": {
-                          "value": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&Zip=98350&Miles=5&ID=590012700127",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P854"
                   ]
                 }
               ]
@@ -2730,441 +2628,20 @@
               ]
             }
           ]
-        }
-      },
-      "Q106518226": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Quileute Tribe of the Quileute Reservation"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Quileute Nation"
-            },
-            {
-              "language": "en",
-              "value": "Quileute Tribe of the Quileute Reservation, Washington"
-            }
-          ]
-        },
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q106518226$df7302ae-4bba-4db2-9d61-c987ca1506f0",
-              "rank": "normal"
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "83f3bbb16ba7130a31b511dde58f224922e56bfe",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1223,
-                    "id": "Q1223"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q106518226$c6a4c3e5-4972-395b-8f67-e57c1f057287",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "350d34c344f32f9acd8934619f6e909b74ed43e1",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 7840353,
-                    "id": "Q7840353"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q106518226$d90fdeee-4e03-08bf-95db-f78c0c335b04",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "ac2a2be14549c6ca093162e6df7b206be6322491",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "1143bcab761ae022f070e504362a75fbecae3257",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 127419548,
-                            "id": "Q127419548"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "ceed70235bc85dde91627ce65e229dac933aba1f",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 5982983,
-                    "id": "Q5982983"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q106518226$b03fa54d-40fb-b9e5-4a2b-a7c58a58a773",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "172c7c1f8dade4296586b555376d88c4b295239c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 6266,
-                    "id": "Q6266"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q106518226$83bfbfe7-459f-7da5-220b-a89c984a32c9",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q43081325": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute Canyon"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "novalue",
-                "property": "P17",
-                "hash": "9bd0d5bb5273ae454d4fbf369b5913462e400339",
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q43081325$bdfc5cc3-46d0-a653-dc0f-9fb19cfdbb44",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "04b8e3d49f60ba4abe14c40cda0fb8ed3128b9ce",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 963729,
-                    "id": "Q963729"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q43081325$F3D0F596-BCD5-4733-BEB7-82201F63ED87",
-              "rank": "normal"
-            }
-          ],
-          "P625": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P625",
-                "hash": "764cf42de807fa73c7347d4a3afe7714f6a63914",
-                "datavalue": {
-                  "value": {
-                    "latitude": 47.71666666666667,
-                    "longitude": -125.25,
-                    "altitude": null,
-                    "precision": 0.0002777777777777778,
-                    "globe": "http://www.wikidata.org/entity/Q2"
-                  },
-                  "type": "globecoordinate"
-                },
-                "datatype": "globe-coordinate"
-              },
-              "type": "statement",
-              "id": "Q43081325$a09c472e-38d8-4139-a457-55ea679106a0",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q135645422": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute Oceanside Resort"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "e42453a0898efa07dcc5a00b50a2897ec20423d2",
-                "datavalue": {
-                  "value": "Quileute Oceanside Resort Cabin.JPG",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q135645422$d5856f67-455b-eead-8aa7-639ef44d401a",
-              "rank": "normal"
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q135645422$7FC8C014-CD8F-46A4-8733-043EB17E6942",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "60df6a5d7a487ed56889adaef6aabf0c6f077360",
-                  "snaks": {
-                    "P5383": [
-                      {
-                        "snaktype": "value",
-                        "property": "P5383",
-                        "hash": "f557f9ded81aecbf8e368b9f830a2b913ca289a2",
-                        "datavalue": {
-                          "value": "69291",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ],
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "c619cc6e0e5fe3733a8c4a47939343e5970e0e9d",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 265049,
-                            "id": "Q265049"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "0770dad6f59d710b22c0340d29878c303702aabb",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2026-05-29T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P5383",
-                    "P248",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "b19dfbde811d6c14c109894a44648791f8372818",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 554902,
-                    "id": "Q554902"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q135645422$d77c5e06-4fea-e983-8547-50b212687b35",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "d29bedd42f85ac5a23d1d5d2a75d576f7bdc8e0a",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 875157,
-                    "id": "Q875157"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q135645422$8cdc472f-4f1e-857e-f7b5-d7c27ae1b699",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q124441524": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute: An Introduction to the Indians of La Push"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q124441524$EC18B027-B662-432D-8540-D43F6138C617",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q29544903": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Quileute Tales"
+            "value": "Quileute Tribal School"
           },
-          "ast": {
-            "language": "ast",
-            "value": "Quileute Tales"
+          "fr": {
+            "language": "fr",
+            "value": "Quileute Tribal School"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "क्विलीउट ट्राइबल विद्यालय"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q29544903$B3F25D24-0C58-456E-A661-87646777E917",
-              "rank": "normal"
-            }
-          ]
         }
       }
     },
@@ -3440,29 +2917,7 @@
         "timestamp": "2026-08-12T07:19:56Z"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
-    ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
+    "commons_done": true,
     "equivalences": [
       {
         "text": "Quileute",
@@ -3900,7 +3355,552 @@
       "en|Quileute: An Introduction to the Indians of La Push",
       "en|Quileute Tales"
     ],
-    "commons_done": true
+    "hits": {
+      "Q106518226": {
+        "descriptions": {
+          "ar": "federally-recognized tribe in the United States",
+          "de": "federally-recognized tribe in the United States",
+          "en": "federally-recognized tribe in the United States",
+          "es": "federally-recognized tribe in the United States",
+          "fa": "federally-recognized tribe in the United States",
+          "fr": "federally-recognized tribe in the United States",
+          "hi": "federally-recognized tribe in the United States",
+          "it": "federally-recognized tribe in the United States",
+          "ja": "federally-recognized tribe in the United States",
+          "ko": "federally-recognized tribe in the United States",
+          "nl": "federally-recognized tribe in the United States",
+          "pl": "federally-recognized tribe in the United States",
+          "pt": "federally-recognized tribe in the United States",
+          "ru": "federally-recognized tribe in the United States",
+          "tr": "federally-recognized tribe in the United States",
+          "zh": "federally-recognized tribe in the United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quileute Tribe of the Quileute Reservation",
+          "de": "Quileute Tribe of the Quileute Reservation",
+          "en": "Quileute Tribe of the Quileute Reservation",
+          "es": "Quileute Tribe of the Quileute Reservation",
+          "fa": "Quileute Tribe of the Quileute Reservation",
+          "fr": "Quileute Tribe of the Quileute Reservation",
+          "hi": "Quileute Tribe of the Quileute Reservation",
+          "it": "Quileute Tribe of the Quileute Reservation",
+          "ja": "Quileute Tribe of the Quileute Reservation",
+          "ko": "Quileute Tribe of the Quileute Reservation",
+          "nl": "Quileute Tribe of the Quileute Reservation",
+          "pl": "Quileute Tribe of the Quileute Reservation",
+          "pt": "Quileute Tribe of the Quileute Reservation",
+          "ru": "Quileute Tribe of the Quileute Reservation",
+          "tr": "Quileute Tribe of the Quileute Reservation",
+          "zh": "Quileute Tribe of the Quileute Reservation"
+        }
+      },
+      "Q124441524": {
+        "descriptions": {
+          "ar": "journal article from 'Ethnohistory' published in 1979",
+          "de": "journal article from 'Ethnohistory' published in 1979",
+          "en": "journal article from 'Ethnohistory' published in 1979",
+          "es": "journal article from 'Ethnohistory' published in 1979",
+          "fa": "journal article from 'Ethnohistory' published in 1979",
+          "fr": "journal article from 'Ethnohistory' published in 1979",
+          "hi": "journal article from 'Ethnohistory' published in 1979",
+          "it": "journal article from 'Ethnohistory' published in 1979",
+          "ja": "journal article from 'Ethnohistory' published in 1979",
+          "ko": "journal article from 'Ethnohistory' published in 1979",
+          "nl": "journal article from 'Ethnohistory' published in 1979",
+          "pl": "journal article from 'Ethnohistory' published in 1979",
+          "pt": "journal article from 'Ethnohistory' published in 1979",
+          "ru": "journal article from 'Ethnohistory' published in 1979",
+          "tr": "journal article from 'Ethnohistory' published in 1979",
+          "zh": "journal article from 'Ethnohistory' published in 1979"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quileute: An Introduction to the Indians of La Push",
+          "de": "Quileute: An Introduction to the Indians of La Push",
+          "en": "Quileute: An Introduction to the Indians of La Push",
+          "es": "Quileute: An Introduction to the Indians of La Push",
+          "fa": "Quileute: An Introduction to the Indians of La Push",
+          "fr": "Quileute: An Introduction to the Indians of La Push",
+          "hi": "Quileute: An Introduction to the Indians of La Push",
+          "it": "Quileute: An Introduction to the Indians of La Push",
+          "ja": "Quileute: An Introduction to the Indians of La Push",
+          "ko": "Quileute: An Introduction to the Indians of La Push",
+          "nl": "Quileute: An Introduction to the Indians of La Push",
+          "pl": "Quileute: An Introduction to the Indians of La Push",
+          "pt": "Quileute: An Introduction to the Indians of La Push",
+          "ru": "Quileute: An Introduction to the Indians of La Push",
+          "tr": "Quileute: An Introduction to the Indians of La Push",
+          "zh": "Quileute: An Introduction to the Indians of La Push"
+        }
+      },
+      "Q135645422": {
+        "descriptions": {
+          "ar": "resort in La Push, Washington, United States",
+          "de": "resort in La Push, Washington, United States",
+          "en": "resort in La Push, Washington, United States",
+          "es": "resort in La Push, Washington, United States",
+          "fa": "resort in La Push, Washington, United States",
+          "fr": "resort in La Push, Washington, United States",
+          "hi": "resort in La Push, Washington, United States",
+          "it": "resort in La Push, Washington, United States",
+          "ja": "resort in La Push, Washington, United States",
+          "ko": "resort in La Push, Washington, United States",
+          "nl": "resort in La Push, Washington, United States",
+          "pl": "resort in La Push, Washington, United States",
+          "pt": "resort in La Push, Washington, United States",
+          "ru": "resort in La Push, Washington, United States",
+          "tr": "resort in La Push, Washington, United States",
+          "zh": "resort in La Push, Washington, United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quileute Oceanside Resort",
+          "de": "Quileute Oceanside Resort",
+          "en": "Quileute Oceanside Resort",
+          "es": "Quileute Oceanside Resort",
+          "fa": "Quileute Oceanside Resort",
+          "fr": "Quileute Oceanside Resort",
+          "hi": "Quileute Oceanside Resort",
+          "it": "Quileute Oceanside Resort",
+          "ja": "Quileute Oceanside Resort",
+          "ko": "Quileute Oceanside Resort",
+          "nl": "Quileute Oceanside Resort",
+          "pl": "Quileute Oceanside Resort",
+          "pt": "Quileute Oceanside Resort",
+          "ru": "Quileute Oceanside Resort",
+          "tr": "Quileute Oceanside Resort",
+          "zh": "Quileute Oceanside Resort"
+        }
+      },
+      "Q14713876": {
+        "descriptions": {
+          "ar": "reservation in Washington State, USA",
+          "de": "reservation in Washington State, USA",
+          "en": "reservation in Washington State, USA",
+          "es": "reservation in Washington State, USA",
+          "fa": "reservation in Washington State, USA",
+          "fr": "reservation in Washington State, USA",
+          "hi": "reservation in Washington State, USA",
+          "it": "reservation in Washington State, USA",
+          "ja": "reservation in Washington State, USA",
+          "ko": "reservation in Washington State, USA",
+          "nl": "reservation in Washington State, USA",
+          "pl": "reservation in Washington State, USA",
+          "pt": "reservation in Washington State, USA",
+          "ru": "reservation in Washington State, USA",
+          "tr": "reservation in Washington State, USA",
+          "zh": "reservation in Washington State, USA"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quileute Indian Reservation",
+          "de": "Quileute Indian Reservation",
+          "en": "Quileute Indian Reservation",
+          "es": "Quileute Indian Reservation",
+          "fa": "Quileute Indian Reservation",
+          "fr": "Quileute Indian Reservation",
+          "hi": "Quileute Indian Reservation",
+          "it": "Quileute Indian Reservation",
+          "ja": "Quileute Indian Reservation",
+          "ko": "Quileute Indian Reservation",
+          "nl": "Quileute Indian Reservation",
+          "pl": "Quileute Indian Reservation",
+          "pt": "Quileute Indian Reservation",
+          "ru": "Quileute Indian Reservation",
+          "tr": "Quileute Indian Reservation",
+          "zh": "Quileute Indian Reservation"
+        }
+      },
+      "Q15270586": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Quillayute Needles National Wildlife Refuge",
+          "en": "Quillayute Needles National Wildlife Refuge",
+          "fr": "Quillayute Needles National Wildlife Refuge",
+          "it": "Quillayute Needles National Wildlife Refuge",
+          "nl": "Quillayute Needles National Wildlife Refuge"
+        }
+      },
+      "Q1641276": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Quilotoa"
+        }
+      },
+      "Q18706026": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Quillayute Valley School District",
+          "en": "Quillayute Valley School District",
+          "fr": "Quillayute Valley School District",
+          "it": "Quillayute Valley School District",
+          "nl": "Quillayute Valley School District"
+        }
+      },
+      "Q1923678": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Quillayute",
+          "nl": "Quillayute"
+        }
+      },
+      "Q193645": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Quincy Jones"
+        }
+      },
+      "Q2009228": {
+        "descriptions": {
+          "ar": "صفحة توضيح لويكيميديا",
+          "fa": "یک صفحهٔ ابهام‌زدایی ویکی‌مدیا",
+          "hi": "बहुविकल्पी पृष्ठ",
+          "it": "pagina di disambiguazione di un progetto Wikimedia",
+          "ja": "ウィキメディアの曖昧さ回避ページ",
+          "ko": "위키백과 동음이의어 문서",
+          "nl": "Wikimedia-doorverwijspagina",
+          "pl": "strona ujednoznaczniająca Wikipedii",
+          "pt": "página de desambiguação de um projeto da Wikimedia",
+          "ru": "страница значений",
+          "tr": "Vikimedya anlam ayrımı sayfası",
+          "zh": "维基媒体消歧义页"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Quileute",
+          "fa": "Quileute",
+          "hi": "Quileute",
+          "it": "Quileute",
+          "ja": "Quileute",
+          "ko": "Quileute",
+          "nl": "Quileute",
+          "pl": "Quileute",
+          "pt": "Quileute",
+          "ru": "Quileute",
+          "tr": "Quileute",
+          "zh": "Quileute"
+        }
+      },
+      "Q2123147": {
+        "descriptions": {
+          "ar": "نهر في الولايات المتحدة الأمريكية",
+          "de": "Fluss in den Vereinigten Staaten",
+          "en": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "es": "río de Estados Unidos",
+          "fa": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "fr": "cours d'eau du comté de Clallam, Washington, États-Unis",
+          "hi": "क्लैलम काउंटी, वाशिंगटन राज्य, संयुक्त राज्य अमेरिका में प्रशांत महासागर की सहायक नदी",
+          "it": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "ja": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "ko": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "nl": "rivier",
+          "pl": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "pt": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "ru": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "tr": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America",
+          "zh": "tributary to the Pacific Ocean in Clallam County, Washington state, United States of America"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quillayute River",
+          "de": "Quillayute River",
+          "en": "Quillayute River",
+          "es": "Quillayute River",
+          "fa": "Quillayute River",
+          "fr": "Quillayute River",
+          "hi": "Quillayute River",
+          "it": "Quillayute River",
+          "ja": "Quillayute River",
+          "ko": "Quillayute River",
+          "nl": "Quillayute River",
+          "pl": "Quillayute River",
+          "pt": "Quillayute River",
+          "ru": "Quillayute River",
+          "tr": "Quillayute River",
+          "zh": "Quillayute River"
+        }
+      },
+      "Q2900": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Quito"
+        }
+      },
+      "Q29544903": {
+        "descriptions": {
+          "de": "wissenschaftlicher Artikel",
+          "en": "scientific article (publication date: April 1919)",
+          "es": "artículo científico publicado en 1919",
+          "fr": "article scientifique"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Quileute Tales",
+          "en": "Quileute Tales",
+          "es": "Quileute Tales",
+          "fr": "Quileute Tales"
+        }
+      },
+      "Q3414490": {
+        "descriptions": {
+          "ar": "لغة",
+          "de": "Sprache",
+          "en": "language",
+          "es": "idioma",
+          "fa": "language",
+          "fr": "langue chimakuane",
+          "hi": "language",
+          "it": "lingua",
+          "ja": "language",
+          "ko": "language",
+          "nl": "taal",
+          "pl": "language",
+          "pt": "language",
+          "ru": "language",
+          "tr": "language",
+          "zh": "language"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Quileute",
+          "de": "Quileute",
+          "en": "Quileute",
+          "es": "Quileute",
+          "fa": "Quileute",
+          "fr": "Quileute",
+          "hi": "Quileute",
+          "it": "Quileute",
+          "ja": "Quileute",
+          "ko": "Quileute",
+          "nl": "Quileute",
+          "pl": "Quileute",
+          "pt": "Quileute",
+          "ru": "Quileute",
+          "tr": "Quileute",
+          "zh": "Quileute"
+        }
+      },
+      "Q342": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Quimper"
+        }
+      },
+      "Q37475862": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Qui"
+        }
+      },
+      "Q43081325": {
+        "descriptions": {
+          "ar": "is a submarine canyon, off Washington State, USA",
+          "de": "is a submarine canyon, off Washington State, USA",
+          "en": "is a submarine canyon, off Washington State, USA",
+          "es": "is a submarine canyon, off Washington State, USA",
+          "fa": "is a submarine canyon, off Washington State, USA",
+          "fr": "is a submarine canyon, off Washington State, USA",
+          "hi": "is a submarine canyon, off Washington State, USA",
+          "it": "is a submarine canyon, off Washington State, USA",
+          "ja": "is a submarine canyon, off Washington State, USA",
+          "ko": "is a submarine canyon, off Washington State, USA",
+          "nl": "is a submarine canyon, off Washington State, USA",
+          "pl": "is a submarine canyon, off Washington State, USA",
+          "pt": "is a submarine canyon, off Washington State, USA",
+          "ru": "is a submarine canyon, off Washington State, USA",
+          "tr": "is a submarine canyon, off Washington State, USA",
+          "zh": "is a submarine canyon, off Washington State, USA"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quileute Canyon",
+          "de": "Quileute Canyon",
+          "en": "Quileute Canyon",
+          "es": "Quileute Canyon",
+          "fa": "Quileute Canyon",
+          "fr": "Quileute Canyon",
+          "hi": "Quileute Canyon",
+          "it": "Quileute Canyon",
+          "ja": "Quileute Canyon",
+          "ko": "Quileute Canyon",
+          "nl": "Quileute Canyon",
+          "pl": "Quileute Canyon",
+          "pt": "Quileute Canyon",
+          "ru": "Quileute Canyon",
+          "tr": "Quileute Canyon",
+          "zh": "Quileute Canyon"
+        }
+      },
+      "Q49143": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Quincy"
+        }
+      },
+      "Q49442346": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Quillayute Quarry",
+          "en": "Quillayute Quarry",
+          "fr": "Quillayute Quarry"
+        }
+      },
+      "Q49605078": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Quillayute Prairie",
+          "en": "Quillayute Prairie",
+          "fr": "Quillayute Prairie",
+          "it": "Quillayute Prairie",
+          "nl": "Quillayute Prairie"
+        }
+      },
+      "Q516623": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Quickborn"
+        }
+      },
+      "Q56535": {
+        "descriptions": {
+          "ar": "Native American people in Washington state",
+          "de": "indianischer Stamm",
+          "en": "Native American people in Washington state",
+          "es": "Native American people in Washington state",
+          "fa": "Native American people in Washington state",
+          "fr": "peuple autochtone du Nord-Ouest des États-Unis",
+          "hi": "Native American people in Washington state",
+          "it": "quileute",
+          "ja": "Native American people in Washington state",
+          "ko": "Native American people in Washington state",
+          "nl": "volk",
+          "pl": "Native American people in Washington state",
+          "pt": "Native American people in Washington state",
+          "ru": "Native American people in Washington state",
+          "tr": "Native American people in Washington state",
+          "zh": "Native American people in Washington state"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Quileute people",
+          "de": "Quileute people",
+          "en": "Quileute people",
+          "es": "Quileute people",
+          "fa": "Quileute people",
+          "fr": "Quileute people",
+          "hi": "Quileute people",
+          "it": "Quileute people",
+          "ja": "Quileute people",
+          "ko": "Quileute people",
+          "nl": "Quileute people",
+          "pl": "Quileute people",
+          "pt": "Quileute people",
+          "ru": "Quileute people",
+          "tr": "Quileute people",
+          "zh": "Quileute people"
+        }
+      },
+      "Q6451704": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Kylotonn"
+        }
+      },
+      "Q7271971": {
+        "descriptions": {
+          "ar": "ثانوية عامة في واشنطن، الولايات المتحدة",
+          "de": "school in Washington, United States",
+          "en": "school in Washington, United States",
+          "es": "school in Washington, United States",
+          "fa": "school in Washington, United States",
+          "fr": "école primaire aux États-Unis",
+          "hi": "वाशिंगटन, संयुक्त राज्य अमेरिका में एक विद्यालय",
+          "it": "school in Washington, United States",
+          "ja": "school in Washington, United States",
+          "ko": "미국의 초등학교",
+          "nl": "high school in Washington, Verenigde Staten van Amerika",
+          "pl": "school in Washington, United States",
+          "pt": "school in Washington, United States",
+          "ru": "school in Washington, United States",
+          "tr": "school in Washington, United States",
+          "zh": "school in Washington, United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Quileute Tribal School",
+          "de": "Quileute Tribal School",
+          "en": "Quileute Tribal School",
+          "es": "Quileute Tribal School",
+          "fa": "Quileute Tribal School",
+          "fr": "Quileute Tribal School",
+          "hi": "Quileute Tribal School",
+          "it": "Quileute Tribal School",
+          "ja": "Quileute Tribal School",
+          "ko": "Quileute Tribal School",
+          "nl": "Quileute Tribal School",
+          "pl": "Quileute Tribal School",
+          "pt": "Quileute Tribal School",
+          "ru": "Quileute Tribal School",
+          "tr": "Quileute Tribal School",
+          "zh": "Quileute Tribal School"
+        }
+      },
+      "Q7271992": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Quillayute Airport",
+          "en": "Quillayute Airport",
+          "fr": "Quillayute Airport",
+          "it": "Quillayute Airport",
+          "nl": "Quillayute Airport"
+        }
+      },
+      "Q80245": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Quintana Roo"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

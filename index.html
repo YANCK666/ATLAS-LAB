@@ -6069,10 +6069,10 @@ function atlasDiscoveryRecords(discoveries){
   const matches=entities.filter(([id,e])=>known?id===known:[...Object.values(e.labels||{}),...Object.values(e.aliases||{}).flat()].some(v=>v?.value&&keys.has(norm(v.value))));
   if(matches.length!==1)continue;
   const [id,e]=matches[0];
-  for(const q of e.claims.P41||[]){
+  for(const [prop,kind] of [['P41','Bandeira'],['P94','Brasão'],['P154','Emblema']])for(const q of e.claims[prop]||[]){
    const file=q.mainsnak?.datavalue?.value;
    if(q.rank==='deprecated'||typeof file!=='string'||!file.trim())continue;
-   out.push({names:[name,...atlasMemoryNames(name)],entity:id,file,from:atlasDateNumber(q.qualifiers?.P580?.[0]?.datavalue?.value?.time),to:atlasDateNumber(q.qualifiers?.P582?.[0]?.datavalue?.value?.time),source:'Wikidata P41 · discoveries · '+id});
+   out.push({names:[name,...atlasMemoryNames(name)],entity:id,file,from:atlasDateNumber(q.qualifiers?.P580?.[0]?.datavalue?.value?.time),to:atlasDateNumber(q.qualifiers?.P582?.[0]?.datavalue?.value?.time),source:kind+' · Wikidata '+prop+' · discoveries · '+id});
   }
  }
  return out;
@@ -6089,7 +6089,7 @@ function atlasLoadCatalog(){
     for(const [name,asset] of Object.entries(c)){
       if(!/^[a-f0-9]{64}\.svg$/i.test(asset.file||''))continue;
       atlasResolvedFlagURLs.set(name,'./acervo-historico/graficos/historicos/'+encodeURIComponent(asset.file));
-      for(const x of asset.exact_candidates||[]){if(x.identity_exact!==true||!['flag','standard'].includes(x.kind)||!Array.isArray(x.names)||!x.names.length)continue;records.push({...x,file:name,source:(asset.source||x.source||'Acervo histórico')+' · '+(x.status||'status não informado')+(x.date_precision==='approximate'?' · período aproximado':'')});}
+      for(const x of asset.exact_candidates||[]){if(x.identity_exact!==true||!['flag','standard','coat_of_arms','coat of arms','emblem','seal','symbol','banner','arms'].includes(x.kind)||!Array.isArray(x.names)||!x.names.length)continue;records.push({...x,file:name,source:(asset.source||x.source||'Acervo histórico')+' · '+(x.status||'status não informado')+(x.date_precision==='approximate'?' · período aproximado':'')});}
     }
     c={records};
    }
@@ -6107,6 +6107,7 @@ function atlasLoadCatalog(){
 }
 
 function atlasRankHistoricalSymbols(entries,date){
+ entries=entries.map(e=>{const r=e.row.slice();const m=String(r[1]||'').match(/\((\d{3,4})\s*[–—-]\s*(\d{3,4})\)/);if(m&&Number(m[1])<=Number(m[2])){let changed=false;if(atlasDateNumber(r[2])==null){r[2]=Number(m[1])*10000+101;changed=true;}if(atlasDateNumber(r[3])==null){r[3]=(Number(m[2])+1)*10000+101;changed=true;}if(changed)r[4]=(r[4]||'Acervo')+' · período aproximado extraído do nome do arquivo';}return {...e,row:r};});
  const rank=e=>{const r=e.row,from=atlasDateNumber(r[2]),to=atlasDateNumber(r[3]);const valid=from!=null&&from<=date&&(to==null||date<to);const uncertain=from==null&&(to==null||date<to);return (e.exact?0:3)+(valid?0:uncertain?1:2);};
  const distance=e=>{const r=e.row;return Math.min(...[atlasDateNumber(r[2]),atlasDateNumber(r[3])].filter(v=>v!=null).map(v=>Math.abs(v-date)),Infinity);};
  const sorted=entries.filter(e=>e.row[1]).sort((a,b)=>rank(a)-rank(b)||distance(a)-distance(b));
@@ -6127,6 +6128,7 @@ async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  const jobs=[...atlasCatalogStates.values()].map(p=>Promise.resolve(p));
  jobs.push((async()=>{const id=known||await atlasEntity(name,identityAliases);if(id)exactIds.add(id);for(const row of await atlasFlagRows())if(exactIds.has(row[0])||geoIds.has(row[0]))entries.push({exact:exactIds.has(row[0]),row});})());
  jobs.push((async()=>{const id=known||await atlasEntity(name,identityAliases);if(!id)return;exactIds.add(id);const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims&ids='+encodeURIComponent(id));for(const [prop,kind] of [['P41','Bandeira'],['P94','Brasão'],['P154','Emblema']])for(const q of j.entities?.[id]?.claims?.[prop]||[]){const file=q.mainsnak?.datavalue?.value;if(q.rank!=='deprecated'&&typeof file==='string')entries.push({exact:true,row:[id,file,q.qualifiers?.P580?.[0]?.datavalue?.value?.time||null,q.qualifiers?.P582?.[0]?.datavalue?.value?.time||null,kind+' · Wikidata '+prop]});}})());
+ jobs.push((async()=>{const terms=[...new Set([name,...aliases])].filter(Boolean).slice(0,3);const id=known||await atlasEntity(name,identityAliases);if(id)exactIds.add(id);for(const term of terms){const query=term+' (standard OR banner OR emblem OR "coat of arms" OR flag OR seal)';try{const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:query,srlimit:'12',format:'json',origin:'*'}));for(const hit of j.query?.search||[]){const file=String(hit.title||'').replace(/^File:/,'');if(!file||!atlasIdentityKey(file).includes(atlasIdentityKey(term))||!/\b(standard|banner|emblem|arms|flag|seal)\b/i.test(file))continue;entries.push({exact:false,row:[id||'local',file,null,null,'Commons · candidato nominal da entidade; identidade e autenticidade não verificadas']});}}catch(e){}}})());
  await Promise.allSettled(jobs);
  collect();
  return atlasRankHistoricalSymbols(entries,date);

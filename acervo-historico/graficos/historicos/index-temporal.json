@@ -3693,9 +3693,23 @@
     "source": "https://commons.wikimedia.org/wiki/File:Achaemenid_Falcon.svg",
     "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Standard_of_Cyrus_the_Great_(White).svg\" class=\"mw-redirect\" title=\"File:Standard of Cyrus the Great (White).svg\">Standard_of_Cyrus_the_Great_(White).svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:Sodacan\" title=\"User:Sodacan\">Sodacan</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Sodacan\" title=\"User:Sodacan\">Sodacan</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Sodacan\" title=\"User talk:Sodacan\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
     "license_url": null,
-    "temporal_status": "unmatched",
+    "temporal_status": "dated_candidate",
     "historical_records": [],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Achaemenid Empire"
+        ],
+        "entity": null,
+        "kind": "standard",
+        "from": -5499899,
+        "to": -3298769,
+        "source": "https://commons.wikimedia.org/wiki/File:Achaemenid_Falcon.svg",
+        "identity_exact": true,
+        "status": "reconstruction",
+        "date_precision": "approximate"
+      }
+    ]
   },
   "Achaemenid-satrapies.svg": {
     "file": "bccef40bad59b42c496a697a30b2d9ae69b501342e391557badd626fc0d64f04.svg",
@@ -4173,9 +4187,24 @@
     "source": "https://commons.wikimedia.org/wiki/File:Carthage_standard.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:RedTony\" title=\"User:RedTony\">RedTony</a>",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "temporal_status": "unmatched",
+    "temporal_status": "dated_candidate",
     "historical_records": [],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Carthaginian Empire",
+          "Carthage"
+        ],
+        "entity": null,
+        "kind": "standard",
+        "from": -4999899,
+        "to": -1458769,
+        "source": "https://commons.wikimedia.org/wiki/File:Carthage_standard.svg",
+        "identity_exact": true,
+        "status": "reconstruction",
+        "date_precision": "approximate"
+      }
+    ]
   },
   "Carthaginian Empire flag (local).svg": {
     "file": "567b300d95be15c29ee18a80f842bdd539a40e55afdd4d3ccf0534192330106d.svg",
@@ -4303,9 +4332,23 @@
     "source": "https://commons.wikimedia.org/wiki/File:Derafsh_Kaviani_flag_of_the_late_Sassanid_Empire.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Oneasy\" title=\"User:Oneasy\">Oneasy</a>",
     "license_url": null,
-    "temporal_status": "unmatched",
+    "temporal_status": "dated_candidate",
     "historical_records": [],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Sasanian Empire"
+        ],
+        "entity": null,
+        "kind": "standard",
+        "from": 5000101,
+        "to": 6511231,
+        "source": "https://commons.wikimedia.org/wiki/File:Derafsh_Kaviani_flag_of_the_late_Sassanid_Empire.svg",
+        "identity_exact": true,
+        "status": "reconstruction",
+        "date_precision": "approximate"
+      }
+    ]
   },
   "Derafsh kaviani 2.svg": {
     "file": "5c524765c48bfd1dbe237a367525332efa993bfa1cdd1dfba248864b033405a2.svg",
@@ -5719,9 +5762,23 @@
     "source": "https://commons.wikimedia.org/wiki/File:Sun_of_Vergina.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:MacedonianBoy\" title=\"User:MacedonianBoy\">MacedonianBoy</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "temporal_status": "unmatched",
+    "temporal_status": "dated_candidate",
     "historical_records": [],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Macedon and Hellenic League"
+        ],
+        "entity": null,
+        "kind": "standard",
+        "from": -3359899,
+        "to": -1678769,
+        "source": "https://commons.wikimedia.org/wiki/File:Sun_of_Vergina.svg",
+        "identity_exact": true,
+        "status": "reconstruction",
+        "date_precision": "approximate"
+      }
+    ]
   },
   "Symbole - Tanit.svg": {
     "file": "a982d71371e3836ec8855a52bfd56141334cea89a86377368e3bbb3ab548be2f.svg",

@@ -1,0 +1,69 @@
+name: Baixar imagens historicas
+on:
+  push:
+    paths:
+      - '.github/workflows/baixar-imagens-historicas.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar originais reutilizaveis
+        run: |
+          python - <<'PY'
+          import json,pathlib,urllib.request,urllib.parse,time,hashlib,xml.etree.ElementTree as ET
+          root=pathlib.Path('acervo-historico')
+          dest=root/'graficos'/'historicos'
+          dest.mkdir(exist_ok=True)
+          idx=dest/'index.json'
+          assets=json.loads(idx.read_text()) if idx.exists() else {}
+          state=json.loads((root/'adquiridos.json').read_text())
+          names=set()
+          for r in state.get('records',[]):
+              f=r.get('file')
+              if isinstance(f,str) and (r.get('to') or (r.get('from') or 99999999)<19000000): names.add(f)
+          for d in state.get('discoveries',{}).values():
+              for c in d.get('commons',[]):
+                  f=c.get('title','')
+                  if f.startswith('File:') and any(w in f.lower() for w in ('historical','empire','kingdom','dynasty','sultanate','republic of','duchy','principality')): names.add(f[5:])
+          def get(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'AtlasHistoricalArchive/1.0 (https://github.com/YANCK666/ATLAS-LAB)'})
+              with urllib.request.urlopen(req,timeout=30) as r: return r.read(12000001)
+          errors=[]
+          start=time.monotonic()
+          for f in sorted(names):
+              if time.monotonic()-start>2100: break
+              if f in assets: continue
+              try:
+                  q=urllib.parse.urlencode({'action':'query','titles':'File:'+f,'prop':'imageinfo','iiprop':'url|extmetadata|mime','format':'json','redirects':1})
+                  pages=json.loads(get('https://commons.wikimedia.org/w/api.php?'+q))['query']['pages']
+                  info=next(iter(pages.values()))['imageinfo'][0]
+                  meta=info.get('extmetadata',{})
+                  lic=meta.get('LicenseShortName',{}).get('value','')
+                  if not (lic in ('Public domain','CC0','PDM') or lic.startswith(('CC BY ','CC BY-SA '))): continue
+                  ext={'image/svg+xml':'.svg','image/png':'.png','image/jpeg':'.jpg'}.get(info.get('mime'))
+                  if not ext: continue
+                  data=get(info['url'])
+                  if len(data)>12000000: continue
+                  if ext=='.svg': assert ET.fromstring(data).tag.endswith('svg')
+                  elif ext=='.png': assert data.startswith(bytes.fromhex('89504e470d0a1a0a'))
+                  else: assert data.startswith(bytes.fromhex('ffd8ff'))
+                  name=hashlib.sha256(data).hexdigest()+ext
+                  (dest/name).write_bytes(data)
+                  assets[f]={'file':name,'license':lic,'source':info.get('descriptionurl'),'author':meta.get('Artist',{}).get('value'),'license_url':meta.get('LicenseUrl',{}).get('value')}
+                  idx.write_text(json.dumps(assets,ensure_ascii=False,indent=2))
+              except Exception as e: errors.append({'file':f,'error':str(e)})
+              time.sleep(1)
+          (dest/'resultado.json').write_text(json.dumps({'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors},ensure_ascii=False,indent=2))
+          print('Candidatos:',len(names),'Arquivos unicos:',len({v['file'] for v in assets.values()}))
+          PY
+          git config user.name atlas-acervo
+          git config user.email atlas-acervo@users.noreply.github.com
+          git add acervo-historico/graficos/historicos
+          git diff --cached --quiet || git commit -m "Adquirir originais graficos historicos"
+          git pull --rebase
+          git push

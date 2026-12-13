@@ -1,0 +1,48 @@
+name: Associar datas aos graficos historicos
+on:
+  push:
+    paths:
+      - '.github/workflows/datar-graficos-historicos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  datar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import json,pathlib,unicodedata,collections
+          root=pathlib.Path('acervo-historico')
+          dest=root/'graficos'/'historicos'
+          assets=json.loads((dest/'index.json').read_text())
+          state=json.loads((root/'adquiridos.json').read_text())
+          def norm(s):
+              return unicodedata.normalize('NFC',s.removeprefix('File:').replace('_',' ').strip()).casefold()
+          records=collections.defaultdict(list)
+          for r in state['records']:
+              if isinstance(r.get('file'),str) and r.get('kind') in ('flag','coat_of_arms','coat','arms','emblem','standard','coat of arms'):
+                  records[norm(r['file'])].append(r)
+          out={}
+          counts=collections.Counter()
+          for name,a in assets.items():
+              matches=records[norm(name)]
+              dated=[{k:r.get(k) for k in ('names','entity','kind','from','to','source','identity_exact','status')} for r in matches if r.get('from') is not None or r.get('to') is not None]
+              exact=[r for r in dated if r['identity_exact'] is True and (r['from'] is None or r['to'] is None or r['from']<=r['to'])]
+              status='dated_candidate' if exact else 'review_identity' if dated else 'missing_date' if matches else 'unmatched'
+              out[name]={**a,'temporal_status':status,'historical_records':dated,'exact_candidates':exact}
+              counts[status]+=1
+          assert len(out)==len(assets)
+          assert sum(counts.values())==len(assets)
+          assert all((dest/a['file']).is_file() for a in assets.values())
+          (dest/'index-temporal.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          (dest/'resultado-temporal.json').write_text(json.dumps(dict(counts),indent=2))
+          print(dict(counts))
+          PY
+          git config user.name atlas-acervo
+          git config user.email atlas-acervo@users.noreply.github.com
+          git add acervo-historico/graficos/historicos/index-temporal.json acervo-historico/graficos/historicos/resultado-temporal.json
+          git diff --cached --quiet || git commit -m "Associar datas documentadas aos arquivos historicos"
+          git pull --rebase
+          git push

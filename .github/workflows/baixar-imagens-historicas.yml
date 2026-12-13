@@ -34,18 +34,15 @@ jobs:
           def get(url):
               req=urllib.request.Request(url,headers={'User-Agent':'AtlasHistoricalArchive/1.0 (https://github.com/YANCK666/ATLAS-LAB)'})
               with urllib.request.urlopen(req,timeout=30) as r: return r.read(12000001)
-          # Busca independente do acervo anterior, por simbolos e civilizacoes.
-          queries=['Roman labarum','Roman vexillum','Roman military standard','Sasanian standard','Derafsh Kaviani','Achaemenid standard','Persian imperial emblem','ancient Egyptian standard','Assyrian standard','Babylonian emblem','Macedonian Vergina sun','Carthaginian symbol','Han dynasty banner','Gupta dynasty emblem','Kushan emblem','Maurya emblem','Aksumite symbol','Parthian standard','ancient Armenian emblem','Gothic military standard']
-          discovery={}
-          for term in queries:
-              try:
-                  q=urllib.parse.urlencode({'action':'query','list':'search','srnamespace':6,'srsearch':term+' filetype:svg','srlimit':30,'format':'json'})
-                  hits=json.loads(get('https://commons.wikimedia.org/w/api.php?'+q))['query']['search']
-                  discovery[term]=[h['title'][5:] for h in hits if h['title'].startswith('File:') and h['title'].lower().endswith('.svg')]
-                  names.update(f for f in discovery[term] if norm(f) in dated)
-              except Exception as e: discovery[term]={'error':str(e)}
+          # Use only the territory inventory already used by the map.
+          inventory=json.loads((root/'territorios-mapa.json').read_text())
+          territory_names={r['name'] for r in inventory['records']}
+          dated={f:[r for r in rs if territory_names.intersection(r.get('names',[]))] for f,rs in dated.items()}
+          dated={f:rs for f,rs in dated.items() if rs}
+          names={r['file'] for rs in dated.values() for r in rs}
+          discovery={name:sorted({r['file'] for rs in dated.values() for r in rs if name in r.get('names',[])}) for name in sorted(territory_names)}
           (dest/'descobertas-antiguidade.json').write_text(json.dumps(discovery,ensure_ascii=False,indent=2))
-          priority={f for v in discovery.values() if isinstance(v,list) for f in v}
+          priority=set(names)
           errors=[]
           start=time.monotonic()
           for f in sorted(names,key=lambda f:(f not in priority,f)):

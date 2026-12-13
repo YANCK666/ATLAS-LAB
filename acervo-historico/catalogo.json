@@ -8022,6 +8022,61 @@
       "category": "bandeira",
       "source": "Commons FlagsData · acervo importado",
       "status": "importado; imagem externa; associação por identificador"
+    },
+    {
+      "names": [
+        "France",
+        "França",
+        "French Republic"
+      ],
+      "from": 17940215,
+      "to": 18140406,
+      "file": "atlas-local:france-revolution",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\"><rect x=\"0\" width=\"100\" height=\"200\" fill=\"#002395\"/><rect x=\"100\" width=\"100\" height=\"200\" fill=\"#fff\"/><rect x=\"200\" width=\"100\" height=\"200\" fill=\"#ed2939\"/></svg>",
+      "source": "https://www.elysee.fr/en/french-presidency/the-french-flag",
+      "status": "reconstrução vetorial própria; datas e tonalidades a verificar",
+      "category": "bandeira"
+    },
+    {
+      "names": [
+        "German Empire",
+        "Império Alemão",
+        "Deutsches Reich"
+      ],
+      "from": 18710101,
+      "to": 19181109,
+      "file": "atlas-local:german-empire",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\"><rect y=\"0\" height=\"66.66666666666667\" width=\"300\" fill=\"#000\"/><rect y=\"66.66666666666667\" height=\"66.66666666666667\" width=\"300\" fill=\"#fff\"/><rect y=\"133.33333333333334\" height=\"66.66666666666667\" width=\"300\" fill=\"#d00\"/></svg>",
+      "source": "https://www.britannica.com/topic/flag-of-Germany",
+      "status": "reconstrução vetorial própria; datas e tonalidades a verificar",
+      "category": "bandeira"
+    },
+    {
+      "names": [
+        "Dutch Republic",
+        "República Holandesa",
+        "United Provinces"
+      ],
+      "from": null,
+      "to": 17950101,
+      "file": "atlas-local:dutch-republic",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\"><rect y=\"0\" height=\"66.66666666666667\" width=\"300\" fill=\"#ae1c28\"/><rect y=\"66.66666666666667\" height=\"66.66666666666667\" width=\"300\" fill=\"#fff\"/><rect y=\"133.33333333333334\" height=\"66.66666666666667\" width=\"300\" fill=\"#21468b\"/></svg>",
+      "source": "https://www.britannica.com/topic/flag-of-the-Netherlands",
+      "status": "reconstrução vetorial própria; datas e tonalidades a verificar",
+      "category": "bandeira"
+    },
+    {
+      "names": [
+        "Weimar Republic",
+        "República de Weimar"
+      ],
+      "from": 19190811,
+      "to": 19330130,
+      "file": "atlas-local:weimar",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\"><rect y=\"0\" height=\"66.66666666666667\" width=\"300\" fill=\"#000\"/><rect y=\"66.66666666666667\" height=\"66.66666666666667\" width=\"300\" fill=\"#dd0000\"/><rect y=\"133.33333333333334\" height=\"66.66666666666667\" width=\"300\" fill=\"#ffce00\"/></svg>",
+      "source": "https://www.britannica.com/topic/flag-of-Germany",
+      "status": "reconstrução vetorial própria; datas e tonalidades a verificar",
+      "category": "bandeira"
     }
   ],
   "sources": [

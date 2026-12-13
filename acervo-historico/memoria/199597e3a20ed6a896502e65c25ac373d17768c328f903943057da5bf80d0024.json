@@ -1,0 +1,156 @@
+{
+  "discovery": {
+    "hits": {},
+    "claims": {},
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Handbook of American Indians north of Mexico; ed (IA handbookamindians01hodgrich).pdf",
+        "pageid": 95364460,
+        "size": 1071,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-29T11:31:01Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Handbook of American Indians north of Mexico, Part 2 (IA handbookofameric02unse).pdf",
+        "pageid": 93724129,
+        "size": 771,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-29T23:03:25Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bulletin (IA bulletin3021910smit).pdf",
+        "pageid": 97635541,
+        "size": 1126,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-09T09:59:52Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bulletin (IA bulletin302unse).pdf",
+        "pageid": 96325911,
+        "size": 1213,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-09T10:01:52Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [],
+    "expanded_done": [],
+    "commons_queries_done": [
+      "Nacotchtank (Anacostan) flag",
+      "Nacotchtank (Anacostan) banner",
+      "Nacotchtank (Anacostan) coat of arms",
+      "Nacotchtank (Anacostan) standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nacotchtank (Anacostan)",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nacotchtank (Anacostan)",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Handbook of American Indians north of Mexico; ed (IA handbookamindians01hodgrich).pdf",
+        "pageid": 95364460,
+        "size": 1071,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-29T11:31:01Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Handbook of American Indians north of Mexico, Part 2 (IA handbookofameric02unse).pdf",
+        "pageid": 93724129,
+        "size": 771,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-29T23:03:25Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bulletin (IA bulletin3021910smit).pdf",
+        "pageid": 97635541,
+        "size": 1126,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-09T09:59:52Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bulletin (IA bulletin302unse).pdf",
+        "pageid": 96325911,
+        "size": 1213,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-09T10:01:52Z",
+        "query": "Nacotchtank (Anacostan) standard"
+      }
+    }
+  ],
+  "name": "Nacotchtank (Anacostan)"
+}

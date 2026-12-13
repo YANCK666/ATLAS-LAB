@@ -1,1518 +1,198 @@
 {
   "discovery": {
-    "hits": {
-      "Q173282": {
-        "labels": {
-          "en": "Khazars",
-          "pt": "Khazars",
-          "es": "Khazars",
-          "fr": "Khazars",
-          "de": "Khazars",
-          "ru": "Khazars",
-          "ar": "Khazars",
-          "zh": "Khazars",
-          "ja": "Khazars",
-          "ko": "Khazars",
-          "it": "Khazars",
-          "fa": "Khazars",
-          "tr": "Khazars",
-          "nl": "Khazars",
-          "pl": "Khazars",
-          "hi": "Khazars"
-        },
-        "descriptions": {
-          "en": "historical semi-nomadic Turkic ethnic group",
-          "pt": "povo histórico turcomano seminômade",
-          "es": "antiguo pueblo túrquico",
-          "fr": "ancien peuple semi-nomade d’Asie centrale",
-          "de": "semi-nomadisches Turkvolk in Osteuropa und Zentralasien",
-          "ru": "исторический тюркоязычный народ, основное население Хазарского каганата",
-          "ar": "شعب تركي قديم",
-          "zh": "歐亞交界處的民族",
-          "ja": "カスピ海の北、カフカス、黒海沿岸に存在した遊牧民族(7世紀-10世紀)",
-          "ko": "historical semi-nomadic Turkic ethnic group",
-          "it": "popolo asiatico",
-          "fa": "کشورگانی از اقوام ترک‌تبار نیمه کوچ‌نشین",
-          "tr": "İdil kıyıları ve Kırım yarımadası arasında imparatorluk kuran bir Türk halkıdır.",
-          "nl": "historical semi-nomadic Turkic ethnic group",
-          "pl": "lud koczowniczy pochodzenia tureckiego",
-          "hi": "historical semi-nomadic Turkic ethnic group"
-        },
-        "exact": true
-      },
-      "Q4414898": {
-        "labels": {
-          "en": "Khazarsky selsoviet",
-          "pt": "Khazarsky selsoviet",
-          "es": "Khazarsky selsoviet",
-          "fr": "Khazarsky selsoviet",
-          "de": "Khazarsky selsoviet",
-          "ru": "Khazarsky selsoviet",
-          "ar": "Khazarsky selsoviet",
-          "zh": "Khazarsky selsoviet",
-          "ja": "Khazarsky selsoviet",
-          "ko": "Khazarsky selsoviet",
-          "it": "Khazarsky selsoviet",
-          "fa": "Khazarsky selsoviet",
-          "tr": "Khazarsky selsoviet",
-          "nl": "Khazarsky selsoviet",
-          "pl": "Khazarsky selsoviet",
-          "hi": "Khazarsky selsoviet"
-        },
-        "descriptions": {
-          "en": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "pt": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "es": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "fr": "peuplement rural municipal russe",
-          "de": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "ru": "сельское поселение в Дербентском районе Дагестана России",
-          "ar": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "zh": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "ja": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "ko": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "it": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "fa": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "tr": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "nl": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "pl": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
-          "hi": "human settlement in Derbentsky District, Republic of Dagestan, Russia"
-        },
-        "exact": false
-      },
-      "Q4494645": {
-        "labels": {
-          "en": "Khazars in fiction",
-          "pt": "Khazars in fiction",
-          "es": "Khazars in fiction",
-          "fr": "Khazars in fiction",
-          "de": "Khazars in fiction",
-          "ru": "Khazars in fiction",
-          "ar": "Khazars in fiction",
-          "zh": "Khazars in fiction",
-          "ja": "Khazars in fiction",
-          "ko": "Khazars in fiction",
-          "it": "Khazars in fiction",
-          "fa": "Khazars in fiction",
-          "tr": "Khazars in fiction",
-          "nl": "Khazars in fiction",
-          "pl": "Khazars in fiction",
-          "hi": "Khazars in fiction"
-        },
-        "descriptions": {
-          "en": "",
-          "pt": "",
-          "es": "",
-          "fr": "",
-          "de": "",
-          "ru": "",
-          "ar": "",
-          "zh": "",
-          "ja": "",
-          "ko": "",
-          "it": "",
-          "fa": "",
-          "tr": "",
-          "nl": "",
-          "pl": "",
-          "hi": ""
-        },
-        "exact": false
-      },
-      "Q141349342": {
-        "labels": {
-          "en": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "pt": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "es": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "fr": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "de": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "ru": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "ar": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "zh": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "ja": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "ko": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "it": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "fa": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "tr": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "nl": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "pl": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
-          "hi": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity"
-        },
-        "descriptions": {
-          "en": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "pt": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "es": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "fr": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "de": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "ru": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "ar": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "zh": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "ja": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "ko": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "it": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "fa": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "tr": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "nl": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "pl": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
-          "hi": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)"
-        },
-        "exact": false
-      },
-      "Q128813498": {
-        "labels": {
-          "en": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "pt": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "es": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "fr": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "de": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "ru": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "ar": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "zh": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "ja": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "ko": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "it": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "fa": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "tr": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "nl": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "pl": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
-          "hi": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars"
-        },
-        "descriptions": {
-          "en": "scholarly article",
-          "pt": "artigo científico",
-          "es": "artículo científico publicado en 2018",
-          "fr": "article scientifique",
-          "de": "wissenschaftlicher Artikel",
-          "ru": "научная статья",
-          "ar": "مقالة بحثية نشرت في 2 أكتوبر 2018",
-          "zh": "2018年学术文章",
-          "ja": "2018年の論文",
-          "ko": "2018년 논문",
-          "it": "articolo scientifico",
-          "fa": "scholarly article",
-          "tr": "bilimsel makale",
-          "nl": "wetenschappelijk artikel",
-          "pl": "artykuł naukowy",
-          "hi": "scholarly article"
-        },
-        "exact": false
-      },
-      "Q2090473": {
-        "labels": {
-          "en": "Khazar Khaganate",
-          "pt": "Khazar Khaganate",
-          "fr": "Khazar Khaganate",
-          "zh": "Khazar Khaganate",
-          "ko": "Khazar Khaganate",
-          "it": "Khazar Khaganate"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1105860": {
-        "labels": {
-          "en": "Steppean Rovas",
-          "pt": "Steppean Rovas",
-          "it": "Steppean Rovas"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1146562": {
-        "labels": {
-          "en": "Gazaria",
-          "pt": "Gazaria",
-          "it": "Gazaria"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q135967589": {
-        "labels": {
-          "en": "Khazarian Mafia",
-          "pt": "Khazarian Mafia",
-          "it": "Khazarian Mafia"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37221692": {
-        "labels": {
-          "pt": "Cazares"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1052066": {
-        "labels": {
-          "pt": "Cazares"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q36544075": {
-        "labels": {
-          "pt": "Efrén Cázares"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q104018986": {
-        "labels": {
-          "pt": "Cazares, Lorenzo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q55586161": {
-        "labels": {
-          "pt": "Cázares"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q30414842": {
-        "labels": {
-          "pt": "Cazarian",
-          "it": "Cazarian"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1067986": {
-        "labels": {
-          "pt": "Khazar language",
-          "es": "Khazar language",
-          "fr": "Khazar language",
-          "it": "Khazar language",
-          "hi": "Khazar language",
-          "en": "Khazar language",
-          "de": "Khazar language"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q841437": {
-        "labels": {
-          "pt": "Wild Hunt"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q695939": {
-        "labels": {
-          "pt": "Khazar Lankaran FC",
-          "es": "Khazar Lankaran FC",
-          "fr": "Khazar Lankaran FC",
-          "ru": "Khazar Lankaran FC",
-          "en": "Khazar Lankaran FC"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q526313": {
-        "labels": {
-          "pt": "Khazar",
-          "es": "Khazar",
-          "fr": "Khazar",
-          "en": "Khazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q114437010": {
-        "labels": {
-          "pt": "Khazar",
-          "es": "Khazar",
-          "en": "Khazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4494640": {
-        "labels": {
-          "pt": "Khazar",
-          "es": "Khazar",
-          "ru": "Khazar",
-          "hi": "Khazar",
-          "en": "Khazar",
-          "de": "Khazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q703324": {
-        "labels": {
-          "pt": "Khazar Islands"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q55365795": {
-        "labels": {
-          "es": "Kazarosian"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q20469796": {
-        "labels": {
-          "es": "Kazaroŭščyna"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3849504": {
-        "labels": {
-          "es": "Kazaroza"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2698378": {
-        "labels": {
-          "es": "Gawril Katsarov"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q13123286": {
-        "labels": {
-          "es": "Kazaroho"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4208001": {
-        "labels": {
-          "es": "Kazarov Mosque"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q111671413": {
-        "labels": {
-          "es": "Kazarov Pavel Gennadievich"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q102358586": {
-        "labels": {
-          "es": "Khazaros Khazaryan"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5484": {
-        "labels": {
-          "es": "Caspian Sea",
-          "fr": "Caspian Sea",
-          "en": "Caspian Sea"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q31896817": {
-        "labels": {
-          "fr": "Khazarien"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q723471": {
-        "labels": {
-          "fr": "Shamakhi FK"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1064573": {
-        "labels": {
-          "fr": "Khazar University",
-          "hi": "Khazar University"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q13142737": {
-        "labels": {
-          "de": "Chasarien"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q44754058": {
-        "labels": {
-          "de": "Kasárenská"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q45252676": {
-        "labels": {
-          "de": "Kasárenská"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q45627754": {
-        "labels": {
-          "de": "Kasárenská"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q43475556": {
-        "labels": {
-          "de": "Kasárenská"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q83534452": {
-        "labels": {
-          "de": "Kasárenské námestie"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q46129883": {
-        "labels": {
-          "de": "Kasárenská"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q45319683": {
-        "labels": {
-          "de": "Kasárenská"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3655371": {
-        "labels": {
-          "ru": "list of Khazar rulers",
-          "ja": "list of Khazar rulers"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q115857248": {
-        "labels": {
-          "ru": "Хазары"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q19916031": {
-        "labels": {
-          "ru": "Хазары"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4151984": {
-        "labels": {
-          "ru": "Хазары гулямы на службе у халифов"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16713096": {
-        "labels": {
-          "ru": "Хазары"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1024667": {
-        "labels": {
-          "ru": "Hazaribagh"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2996356": {
-        "labels": {
-          "ru": "Hazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2380189": {
-        "labels": {
-          "ru": "Lake Hazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3660718": {
-        "labels": {
-          "ru": "Anji Arena"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2500160": {
-        "labels": {
-          "ru": "FK Khazar Sumgayit"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5840247": {
-        "labels": {
-          "ru": "Tarreh-e Khezr"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q35424041": {
-        "labels": {
-          "ru": "Khazarka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q29488": {
-        "labels": {
-          "ar": "Cercis siliquastrum"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q581780": {
-        "labels": {
-          "ar": "Banu Khazraj"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5848950": {
-        "labels": {
-          "ar": "Khezr Qeshlaq"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5793912": {
-        "labels": {
-          "ar": "Khezrdin"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q20390443": {
-        "labels": {
-          "ar": "خزران",
-          "fa": "خزران"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5790963": {
-        "labels": {
-          "ar": "Khazarabad-e Atemadi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q114436271": {
-        "labels": {
-          "ar": "Loopers"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q124744455": {
-        "labels": {
-          "ar": "Bashir ibn Sa'ad"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16162366": {
-        "labels": {
-          "ar": "Ali ibn al-Hasan Al-Khazraji"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12210451": {
-        "labels": {
-          "ar": "الخزرج أبو الحارث"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q20410323": {
-        "labels": {
-          "ar": "الخزرجي"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12186981": {
-        "labels": {
-          "ar": "الخزرجي النمازي"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q22690387": {
-        "labels": {
-          "ar": "الخزرجي، نزار عبد الكريم فيصل"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2315123": {
-        "labels": {
-          "zh": "Kuzari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2623445": {
-        "labels": {
-          "zh": "Tzitzak"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q219760": {
-        "labels": {
-          "ja": "bazaar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12586": {
-        "labels": {
-          "ja": "Besalú"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1920516": {
-        "labels": {
-          "ja": "Pazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q43338": {
-        "labels": {
-          "ja": "basalt"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q186576": {
-        "labels": {
-          "ja": "Pazardzhik"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q168668": {
-        "labels": {
-          "ja": "Dobrich"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2012227": {
-        "labels": {
-          "ja": "Pazardzhik Province"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q281111": {
-        "labels": {
-          "ja": "ghazal"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37494473": {
-        "labels": {
-          "ja": "Casal"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37314675": {
-        "labels": {
-          "ja": "Kazar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1419703": {
-        "labels": {
-          "ja": "Kasaragod district"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16865413": {
-        "labels": {
-          "ja": "Casale"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q42139": {
-        "labels": {
-          "ja": "Casalmaggiore"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q42294": {
-        "labels": {
-          "ja": "Casalpusterlengo"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1345939": {
-        "labels": {
-          "it": "Cazarilh-Laspènes"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q920558": {
-        "labels": {
-          "it": "Cazaril-Tambourès"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1094152": {
-        "labels": {
-          "it": "Cazarilh"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37302892": {
-        "labels": {
-          "it": "Cazarin"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q21411504": {
-        "labels": {
-          "it": "Cazári"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q65099701": {
-        "labels": {
-          "it": "Chazarin"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5088681": {
-        "labels": {
-          "it": "Chazaria"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q122712262": {
-        "labels": {
-          "it": "Chazaria incarnata diehli"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5088680": {
-        "labels": {
-          "it": "Chazaria incarnata"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37540296": {
-        "labels": {
-          "it": "Casari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1445334": {
-        "labels": {
-          "it": "Casariche"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18478827": {
-        "labels": {
-          "it": "Casari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q42363": {
-        "labels": {
-          "it": "Casarile"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18506078": {
-        "labels": {
-          "it": "Casari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12109762": {
-        "labels": {
-          "it": "Cășăria"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37445027": {
-        "labels": {
-          "it": "Casarin"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q20746418": {
-        "labels": {
-          "it": "Khazari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q71405717": {
-        "labels": {
-          "it": "Khazari Branch Post Office"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q65234402": {
-        "labels": {
-          "it": "Kazari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q22697483": {
-        "labels": {
-          "it": "Kazari"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q37215668": {
-        "labels": {
-          "it": "Kazarian"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q123694876": {
-        "labels": {
-          "it": "Kazarinova"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q130303030": {
-        "labels": {
-          "it": "Kazarinaitė"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1636630": {
-        "labels": {
-          "it": "Kasari River"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q109017926": {
-        "labels": {
-          "tr": "Caspians"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q27652109": {
-        "labels": {
-          "tr": "Hazarların Hücumu"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q519822": {
-        "labels": {
-          "hi": "Khazret Sultan"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5663668": {
-        "labels": {
-          "hi": "Khazar Guran-e Olya"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q12421894": {
-        "labels": {
-          "hi": "Khajrana Ganesh Temple"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q63354935": {
-        "labels": {
-          "hi": "Khajraha railway station"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q36946248": {
-        "labels": {
-          "de": "Chasar"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q18091809": {
-        "labels": {
-          "de": "Chasarocuma"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q21011360": {
-        "labels": {
-          "de": "Novokulinskoye gorodishche Khazar-kala"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4203571": {
-        "labels": {
-          "de": "Khazar Isayev"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
-      "Q173282": {
+      "Q128813498": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q128813498$E8DD19FC-DCE9-4924-A5A2-732506FC80D5",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "76dbb601d91e9f1443c9d6f52d818bd289d8f5cc",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "6ae541e85a9f6a17fa69b4a2397b684f76fdf9ac",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 126285607,
+                            "id": "Q126285607"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         "labels": {
-          "zh-hans": {
-            "language": "zh-hans",
-            "value": "可萨人"
-          },
-          "zh-hant": {
-            "language": "zh-hant",
-            "value": "可薩人"
-          },
-          "zh-hk": {
-            "language": "zh-hk",
-            "value": "可薩人"
-          },
-          "zh-cn": {
-            "language": "zh-cn",
-            "value": "可萨人"
-          },
-          "zh-sg": {
-            "language": "zh-sg",
-            "value": "可萨人"
-          },
-          "zh-tw": {
-            "language": "zh-tw",
-            "value": "可薩人"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Khazars"
-          },
-          "ko": {
-            "language": "ko",
-            "value": "하자르족"
-          },
-          "he": {
-            "language": "he",
-            "value": "כוזרים"
-          },
-          "be": {
-            "language": "be",
-            "value": "хазары"
-          },
-          "es": {
-            "language": "es",
-            "value": "jázaros"
-          },
-          "lbe": {
-            "language": "lbe",
-            "value": "Хазар"
-          },
-          "lv": {
-            "language": "lv",
-            "value": "hazāri"
-          },
-          "it": {
-            "language": "it",
-            "value": "Cazari"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Xázaro"
-          },
-          "id": {
-            "language": "id",
-            "value": "orang Khazar"
-          },
-          "de": {
-            "language": "de",
-            "value": "Chasaren"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "ハザール"
-          },
-          "el": {
-            "language": "el",
-            "value": "Χάζαροι"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Hazari"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Khazarer"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "خزر"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "ख़ज़र लोग"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Cazares"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Ĥazaroj"
-          },
-          "is": {
-            "language": "is",
-            "value": "Kasarar"
-          },
-          "sk": {
-            "language": "sk",
-            "value": "Chazari"
-          },
           "en": {
             "language": "en",
-            "value": "Khazars"
-          },
-          "sr-el": {
-            "language": "sr-el",
-            "value": "Hazari"
-          },
-          "sr-ec": {
-            "language": "sr-ec",
-            "value": "Хазари"
-          },
-          "krc": {
-            "language": "krc",
-            "value": "Хазар къагъанлыкъ"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Khazari"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Хазари"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "khàzars"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "kasaarit"
-          },
-          "be-tarask": {
-            "language": "be-tarask",
-            "value": "хазары"
-          },
-          "la": {
-            "language": "la",
-            "value": "Cosri"
-          },
-          "cy": {
-            "language": "cy",
-            "value": "Khazariaid"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Hazari"
-          },
-          "rue": {
-            "language": "rue",
-            "value": "Хазарьска ріша"
-          },
-          "cs": {
-            "language": "cs",
-            "value": "Chazaři"
-          },
-          "os": {
-            "language": "os",
-            "value": "Хазары каганад"
-          },
-          "fa": {
-            "language": "fa",
-            "value": "خزرها"
-          },
-          "ka": {
-            "language": "ka",
-            "value": "ხაზარები"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Hazari"
-          },
-          "da": {
-            "language": "da",
-            "value": "Khazarer"
-          },
-          "an": {
-            "language": "an",
-            "value": "Gazaros"
-          },
-          "de-ch": {
-            "language": "de-ch",
-            "value": "Chasaren"
-          },
-          "en-ca": {
-            "language": "en-ca",
-            "value": "Khazars"
-          },
-          "en-gb": {
-            "language": "en-gb",
-            "value": "Khazars"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Cazares"
-          },
-          "sr": {
-            "language": "sr",
-            "value": "Хазари"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "可萨人"
-          },
-          "az": {
-            "language": "az",
-            "value": "Xəzərlər"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Хазари"
-          },
-          "cv": {
-            "language": "cv",
-            "value": "Хасарсем"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "kazárok"
-          },
-          "lt": {
-            "language": "lt",
-            "value": "chazarai"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "chazaren"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Chazarowie"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "хазары"
-          },
-          "tt": {
-            "language": "tt",
-            "value": "Xäzärlär"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "хозари"
-          },
-          "yi": {
-            "language": "yi",
-            "value": "כוזרים"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "Khazarere"
-          },
-          "sco": {
-            "language": "sco",
-            "value": "Khazars"
-          },
-          "gsw": {
-            "language": "gsw",
-            "value": "D Chasare"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Hazarlar"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Khazariar"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "Խազարներ"
-          },
-          "nn": {
-            "language": "nn",
-            "value": "Khazarar"
-          },
-          "et": {
-            "language": "et",
-            "value": "Kasaarid"
-          },
-          "azb": {
-            "language": "azb",
-            "value": "خزرلر"
-          },
-          "uz": {
-            "language": "uz",
-            "value": "Xazarlar"
-          },
-          "kk": {
-            "language": "kk",
-            "value": "Хазарлар"
-          },
-          "vi": {
-            "language": "vi",
-            "value": "Khazar"
-          },
-          "mzn": {
-            "language": "mzn",
-            "value": "خزرون"
-          },
-          "pnb": {
-            "language": "pnb",
-            "value": "خزر سلطنت"
-          },
-          "af": {
-            "language": "af",
-            "value": "Chasare"
-          },
-          "ba": {
-            "language": "ba",
-            "value": "Хазарҙар"
-          },
-          "am": {
-            "language": "am",
-            "value": "የኻዛር መንግሥት"
-          },
-          "pa": {
-            "language": "pa",
-            "value": "ਖ਼ਜ਼ਰ"
-          },
-          "lez": {
-            "language": "lez",
-            "value": "Хазарар"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Jázaros"
-          },
-          "ur": {
-            "language": "ur",
-            "value": "خذر"
-          },
-          "lfn": {
-            "language": "lfn",
-            "value": "Hazares"
-          },
-          "ky": {
-            "language": "ky",
-            "value": "Хазарлар"
-          },
-          "xmf": {
-            "language": "xmf",
-            "value": "ხაზარეფი"
-          },
-          "sah": {
-            "language": "sah",
-            "value": "Хазардар"
-          },
-          "wuu": {
-            "language": "wuu",
-            "value": "可萨人"
-          },
-          "ce": {
-            "language": "ce",
-            "value": "ГӀазарой"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Cazars"
-          },
-          "yue": {
-            "language": "yue",
-            "value": "可薩汗國"
-          },
-          "sw": {
-            "language": "sw",
-            "value": "Wakhazari"
-          },
-          "ckb": {
-            "language": "ckb",
-            "value": "خەزەرەکان"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "خزر"
-          },
-          "min": {
-            "language": "min",
-            "value": "Bangso Khazar"
-          },
-          "io": {
-            "language": "io",
-            "value": "Hazari"
-          },
-          "ku": {
-            "language": "ku",
-            "value": "Împeratoriya Xezer"
-          },
-          "mg": {
-            "language": "mg",
-            "value": "Kazara (vahoaka)"
-          },
-          "ms": {
-            "language": "ms",
-            "value": "Khazar"
-          },
-          "av": {
-            "language": "av",
-            "value": "Хазарал"
-          },
-          "kn": {
-            "language": "kn",
-            "value": "ಖಾಜ಼ಾರ್"
-          },
-          "te": {
-            "language": "te",
-            "value": "ఖాజర్ సామ్రాజ్యం"
+            "value": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars"
           }
+        }
+      },
+      "Q141349342": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q141349342$4C27CC93-6D39-4CF2-9527-94AAB2F5766B",
+              "rank": "normal"
+            }
+          ]
         },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity"
+          }
+        }
+      },
+      "Q173282": {
         "aliases": {
-          "zh": [
+          "an": [
             {
-              "language": "zh",
-              "value": "卡扎人"
+              "language": "an",
+              "value": "Hazaros"
             },
             {
-              "language": "zh",
-              "value": "哈扎尔人"
+              "language": "an",
+              "value": "Khazaro"
             },
             {
-              "language": "zh",
-              "value": "哈扎尔汗国"
-            },
-            {
-              "language": "zh",
-              "value": "可萨汗国"
-            },
-            {
-              "language": "zh",
-              "value": "可萨利亚"
-            },
-            {
-              "language": "zh",
-              "value": "卡扎汗国"
+              "language": "an",
+              "value": "Khazaros"
             }
           ],
-          "fr": [
+          "ar": [
             {
-              "language": "fr",
-              "value": "Royaume khazar"
+              "language": "ar",
+              "value": "الخزر"
             },
             {
-              "language": "fr",
-              "value": "Khazarie"
+              "language": "ar",
+              "value": "بلاد الخزر"
+            }
+          ],
+          "ca": [
+            {
+              "language": "ca",
+              "value": "Khazars"
             },
             {
-              "language": "fr",
+              "language": "ca",
+              "value": "Khanat dels khàzars"
+            },
+            {
+              "language": "ca",
+              "value": "Imperi Khàzar"
+            }
+          ],
+          "cs": [
+            {
+              "language": "cs",
+              "value": "Chazar"
+            },
+            {
+              "language": "cs",
+              "value": "Chazarové"
+            }
+          ],
+          "da": [
+            {
+              "language": "da",
               "value": "Khazar"
             }
           ],
-          "ko": [
+          "de": [
             {
-              "language": "ko",
-              "value": "하자리아"
+              "language": "de",
+              "value": "Chasarien"
             },
             {
-              "language": "ko",
-              "value": "하자르 한국"
+              "language": "de",
+              "value": "Chasarenreich"
+            },
+            {
+              "language": "de",
+              "value": "Chazaren"
+            },
+            {
+              "language": "de",
+              "value": "Kasaren"
+            },
+            {
+              "language": "de",
+              "value": "Khasaren"
+            },
+            {
+              "language": "de",
+              "value": "Khazaren"
             }
           ],
-          "he": [
+          "el": [
             {
-              "language": "he",
-              "value": "הכוזרים"
+              "language": "el",
+              "value": "Χαζάροι"
             },
             {
-              "language": "he",
-              "value": "הממלכה הכוזרית"
-            },
+              "language": "el",
+              "value": "Χαγανάτο των Χαζάρων"
+            }
+          ],
+          "en": [
             {
-              "language": "he",
-              "value": "כוזר"
-            },
+              "language": "en",
+              "value": "Khazaria"
+            }
+          ],
+          "eo": [
             {
-              "language": "he",
-              "value": "כזריה"
-            },
-            {
-              "language": "he",
-              "value": "מדינת הכוזרים"
-            },
-            {
-              "language": "he",
-              "value": "ממלכת הכוזרים"
+              "language": "eo",
+              "value": "Kazaroj"
             }
           ],
           "es": [
@@ -1585,38 +265,24 @@
               "value": "Imperio jazaro"
             }
           ],
-          "it": [
+          "fa": [
             {
-              "language": "it",
-              "value": "Chazari"
+              "language": "fa",
+              "value": "خزران"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Royaume khazar"
             },
             {
-              "language": "it",
-              "value": "Lingua cazara"
+              "language": "fr",
+              "value": "Khazarie"
             },
             {
-              "language": "it",
-              "value": "Càsari"
-            },
-            {
-              "language": "it",
-              "value": "Khazari"
-            },
-            {
-              "language": "it",
-              "value": "Khazary"
-            },
-            {
-              "language": "it",
-              "value": "Kazari"
-            },
-            {
-              "language": "it",
-              "value": "Cazari ebrei"
-            },
-            {
-              "language": "it",
-              "value": "Chazary"
+              "language": "fr",
+              "value": "Khazar"
             }
           ],
           "gl": [
@@ -1653,30 +319,84 @@
               "value": "Khazar"
             }
           ],
-          "de": [
+          "he": [
             {
-              "language": "de",
-              "value": "Chasarien"
+              "language": "he",
+              "value": "הכוזרים"
             },
             {
-              "language": "de",
-              "value": "Chasarenreich"
+              "language": "he",
+              "value": "הממלכה הכוזרית"
             },
             {
-              "language": "de",
-              "value": "Chazaren"
+              "language": "he",
+              "value": "כוזר"
             },
             {
-              "language": "de",
-              "value": "Kasaren"
+              "language": "he",
+              "value": "כזריה"
             },
             {
-              "language": "de",
-              "value": "Khasaren"
+              "language": "he",
+              "value": "מדינת הכוזרים"
             },
             {
-              "language": "de",
-              "value": "Khazaren"
+              "language": "he",
+              "value": "ממלכת הכוזרים"
+            }
+          ],
+          "hi": [
+            {
+              "language": "hi",
+              "value": "ख़ज़र लोगों"
+            },
+            {
+              "language": "hi",
+              "value": "खज़र"
+            },
+            {
+              "language": "hi",
+              "value": "ख़ज़र​ लोगों"
+            }
+          ],
+          "hr": [
+            {
+              "language": "hr",
+              "value": "Kazari"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "Chazari"
+            },
+            {
+              "language": "it",
+              "value": "Lingua cazara"
+            },
+            {
+              "language": "it",
+              "value": "Càsari"
+            },
+            {
+              "language": "it",
+              "value": "Khazari"
+            },
+            {
+              "language": "it",
+              "value": "Khazary"
+            },
+            {
+              "language": "it",
+              "value": "Kazari"
+            },
+            {
+              "language": "it",
+              "value": "Cazari ebrei"
+            },
+            {
+              "language": "it",
+              "value": "Chazary"
             }
           ],
           "ja": [
@@ -1717,14 +437,92 @@
               "value": "ハザール族"
             }
           ],
-          "el": [
+          "ko": [
             {
-              "language": "el",
-              "value": "Χαζάροι"
+              "language": "ko",
+              "value": "하자리아"
             },
             {
-              "language": "el",
-              "value": "Χαγανάτο των Χαζάρων"
+              "language": "ko",
+              "value": "하자르 한국"
+            }
+          ],
+          "krc": [
+            {
+              "language": "krc",
+              "value": "Хазар каганат"
+            },
+            {
+              "language": "krc",
+              "value": "Хазар къагъанат"
+            },
+            {
+              "language": "krc",
+              "value": "Хазария"
+            }
+          ],
+          "os": [
+            {
+              "language": "os",
+              "value": "Хазайраг каганад"
+            },
+            {
+              "language": "os",
+              "value": "Хазари"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Cazária"
+            },
+            {
+              "language": "pt",
+              "value": "Império khazar"
+            },
+            {
+              "language": "pt",
+              "value": "Khazares"
+            },
+            {
+              "language": "pt",
+              "value": "Caganato Cazar"
+            },
+            {
+              "language": "pt",
+              "value": "Khazar"
+            },
+            {
+              "language": "pt",
+              "value": "Khazaria"
+            }
+          ],
+          "ro": [
+            {
+              "language": "ro",
+              "value": "Chazari"
+            },
+            {
+              "language": "ro",
+              "value": "Hazari"
+            },
+            {
+              "language": "ro",
+              "value": "Cazari"
+            },
+            {
+              "language": "ro",
+              "value": "Kazari"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "хазар"
+            },
+            {
+              "language": "ru",
+              "value": "хазарка"
             }
           ],
           "sh": [
@@ -1735,6 +533,60 @@
             {
               "language": "sh",
               "value": "Hazarski kaganat"
+            }
+          ],
+          "sk": [
+            {
+              "language": "sk",
+              "value": "Chazarská ríša"
+            },
+            {
+              "language": "sk",
+              "value": "Kazari"
+            },
+            {
+              "language": "sk",
+              "value": "Kavari"
+            },
+            {
+              "language": "sk",
+              "value": "Kozári"
+            },
+            {
+              "language": "sk",
+              "value": "Kovari"
+            },
+            {
+              "language": "sk",
+              "value": "Kozari"
+            },
+            {
+              "language": "sk",
+              "value": "Chazarovia"
+            },
+            {
+              "language": "sk",
+              "value": "Kabari"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Hazarija"
+            },
+            {
+              "language": "sl",
+              "value": "Hazarke"
+            },
+            {
+              "language": "sl",
+              "value": "hazarski"
+            }
+          ],
+          "sr": [
+            {
+              "language": "sr",
+              "value": "Хазарија"
             }
           ],
           "sv": [
@@ -1783,228 +635,36 @@
               "value": "Kazarer"
             }
           ],
-          "ar": [
+          "tt": [
             {
-              "language": "ar",
-              "value": "الخزر"
-            },
-            {
-              "language": "ar",
-              "value": "بلاد الخزر"
+              "language": "tt",
+              "value": "хәзәрләр"
             }
           ],
-          "hi": [
+          "zh": [
             {
-              "language": "hi",
-              "value": "ख़ज़र लोगों"
+              "language": "zh",
+              "value": "卡扎人"
             },
             {
-              "language": "hi",
-              "value": "खज़र"
+              "language": "zh",
+              "value": "哈扎尔人"
             },
             {
-              "language": "hi",
-              "value": "ख़ज़र​ लोगों"
-            }
-          ],
-          "pt": [
-            {
-              "language": "pt",
-              "value": "Cazária"
+              "language": "zh",
+              "value": "哈扎尔汗国"
             },
             {
-              "language": "pt",
-              "value": "Império khazar"
+              "language": "zh",
+              "value": "可萨汗国"
             },
             {
-              "language": "pt",
-              "value": "Khazares"
+              "language": "zh",
+              "value": "可萨利亚"
             },
             {
-              "language": "pt",
-              "value": "Caganato Cazar"
-            },
-            {
-              "language": "pt",
-              "value": "Khazar"
-            },
-            {
-              "language": "pt",
-              "value": "Khazaria"
-            }
-          ],
-          "eo": [
-            {
-              "language": "eo",
-              "value": "Kazaroj"
-            }
-          ],
-          "sk": [
-            {
-              "language": "sk",
-              "value": "Chazarská ríša"
-            },
-            {
-              "language": "sk",
-              "value": "Kazari"
-            },
-            {
-              "language": "sk",
-              "value": "Kavari"
-            },
-            {
-              "language": "sk",
-              "value": "Kozári"
-            },
-            {
-              "language": "sk",
-              "value": "Kovari"
-            },
-            {
-              "language": "sk",
-              "value": "Kozari"
-            },
-            {
-              "language": "sk",
-              "value": "Chazarovia"
-            },
-            {
-              "language": "sk",
-              "value": "Kabari"
-            }
-          ],
-          "sr": [
-            {
-              "language": "sr",
-              "value": "Хазарија"
-            }
-          ],
-          "krc": [
-            {
-              "language": "krc",
-              "value": "Хазар каганат"
-            },
-            {
-              "language": "krc",
-              "value": "Хазар къагъанат"
-            },
-            {
-              "language": "krc",
-              "value": "Хазария"
-            }
-          ],
-          "ro": [
-            {
-              "language": "ro",
-              "value": "Chazari"
-            },
-            {
-              "language": "ro",
-              "value": "Hazari"
-            },
-            {
-              "language": "ro",
-              "value": "Cazari"
-            },
-            {
-              "language": "ro",
-              "value": "Kazari"
-            }
-          ],
-          "ca": [
-            {
-              "language": "ca",
-              "value": "Khazars"
-            },
-            {
-              "language": "ca",
-              "value": "Khanat dels khàzars"
-            },
-            {
-              "language": "ca",
-              "value": "Imperi Khàzar"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Hazarija"
-            },
-            {
-              "language": "sl",
-              "value": "Hazarke"
-            },
-            {
-              "language": "sl",
-              "value": "hazarski"
-            }
-          ],
-          "cs": [
-            {
-              "language": "cs",
-              "value": "Chazar"
-            },
-            {
-              "language": "cs",
-              "value": "Chazarové"
-            }
-          ],
-          "os": [
-            {
-              "language": "os",
-              "value": "Хазайраг каганад"
-            },
-            {
-              "language": "os",
-              "value": "Хазари"
-            }
-          ],
-          "fa": [
-            {
-              "language": "fa",
-              "value": "خزران"
-            }
-          ],
-          "hr": [
-            {
-              "language": "hr",
-              "value": "Kazari"
-            }
-          ],
-          "da": [
-            {
-              "language": "da",
-              "value": "Khazar"
-            }
-          ],
-          "an": [
-            {
-              "language": "an",
-              "value": "Hazaros"
-            },
-            {
-              "language": "an",
-              "value": "Khazaro"
-            },
-            {
-              "language": "an",
-              "value": "Khazaros"
-            }
-          ],
-          "ru": [
-            {
-              "language": "ru",
-              "value": "хазар"
-            },
-            {
-              "language": "ru",
-              "value": "хазарка"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Khazaria"
+              "language": "zh",
+              "value": "卡扎汗国"
             }
           ],
           "zh-hant": [
@@ -2058,15 +718,30 @@
               "language": "zh-tw",
               "value": "可薩利亞"
             }
-          ],
-          "tt": [
-            {
-              "language": "tt",
-              "value": "хәзәрләр"
-            }
           ]
         },
         "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "60786d0e3be1f9a0df2a1e0ea08d9023484b9d03",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 2090473,
+                    "id": "Q2090473"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q173282$2f77ce3e-4c36-c7a7-881c-a7fa7665d169",
+              "rank": "normal"
+            }
+          ],
           "P242": [
             {
               "mainsnak": {
@@ -2110,24 +785,24 @@
               ]
             }
           ],
-          "P17": [
+          "P31": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "60786d0e3be1f9a0df2a1e0ea08d9023484b9d03",
+                "property": "P31",
+                "hash": "4ad39983657a9f74fdd51b7edf4bf6c44252188d",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 2090473,
-                    "id": "Q2090473"
+                    "numeric-id": 4204501,
+                    "id": "Q4204501"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q173282$2f77ce3e-4c36-c7a7-881c-a7fa7665d169",
+              "id": "Q173282$1983EAB7-8B1C-4266-999C-F035F0D88D07",
               "rank": "normal"
             }
           ],
@@ -2251,56 +926,429 @@
                 }
               ]
             }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "4ad39983657a9f74fdd51b7edf4bf6c44252188d",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4204501,
-                    "id": "Q4204501"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q173282$1983EAB7-8B1C-4266-999C-F035F0D88D07",
-              "rank": "normal"
-            }
           ]
-        }
-      },
-      "Q4414898": {
+        },
         "labels": {
-          "ru": {
-            "language": "ru",
-            "value": "Хазарский сельсовет"
+          "af": {
+            "language": "af",
+            "value": "Chasare"
           },
-          "lez": {
-            "language": "lez",
-            "value": "Хазар хуьруьнсовет"
+          "am": {
+            "language": "am",
+            "value": "የኻዛር መንግሥት"
+          },
+          "an": {
+            "language": "an",
+            "value": "Gazaros"
+          },
+          "ar": {
+            "language": "ar",
+            "value": "خزر"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "خزر"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Jázaros"
+          },
+          "av": {
+            "language": "av",
+            "value": "Хазарал"
+          },
+          "az": {
+            "language": "az",
+            "value": "Xəzərlər"
+          },
+          "azb": {
+            "language": "azb",
+            "value": "خزرلر"
+          },
+          "ba": {
+            "language": "ba",
+            "value": "Хазарҙар"
+          },
+          "be": {
+            "language": "be",
+            "value": "хазары"
+          },
+          "be-tarask": {
+            "language": "be-tarask",
+            "value": "хазары"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Хазари"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "khàzars"
+          },
+          "ce": {
+            "language": "ce",
+            "value": "ГӀазарой"
+          },
+          "ckb": {
+            "language": "ckb",
+            "value": "خەزەرەکان"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Chazaři"
+          },
+          "cv": {
+            "language": "cv",
+            "value": "Хасарсем"
+          },
+          "cy": {
+            "language": "cy",
+            "value": "Khazariaid"
+          },
+          "da": {
+            "language": "da",
+            "value": "Khazarer"
           },
           "de": {
             "language": "de",
-            "value": "Chasarski selsowjet"
+            "value": "Chasaren"
+          },
+          "de-ch": {
+            "language": "de-ch",
+            "value": "Chasaren"
+          },
+          "el": {
+            "language": "el",
+            "value": "Χάζαροι"
           },
           "en": {
             "language": "en",
-            "value": "Khazarsky selsoviet"
+            "value": "Khazars"
+          },
+          "en-ca": {
+            "language": "en-ca",
+            "value": "Khazars"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Khazars"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Ĥazaroj"
+          },
+          "es": {
+            "language": "es",
+            "value": "jázaros"
+          },
+          "et": {
+            "language": "et",
+            "value": "Kasaarid"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Khazariar"
+          },
+          "fa": {
+            "language": "fa",
+            "value": "خزرها"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "kasaarit"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Khazars"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Xázaro"
+          },
+          "gsw": {
+            "language": "gsw",
+            "value": "D Chasare"
+          },
+          "he": {
+            "language": "he",
+            "value": "כוזרים"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "ख़ज़र लोग"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Hazari"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "kazárok"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "Խազարներ"
+          },
+          "id": {
+            "language": "id",
+            "value": "orang Khazar"
+          },
+          "io": {
+            "language": "io",
+            "value": "Hazari"
+          },
+          "is": {
+            "language": "is",
+            "value": "Kasarar"
+          },
+          "it": {
+            "language": "it",
+            "value": "Cazari"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "ハザール"
+          },
+          "ka": {
+            "language": "ka",
+            "value": "ხაზარები"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Хазарлар"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ಖಾಜ಼ಾರ್"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "하자르족"
+          },
+          "krc": {
+            "language": "krc",
+            "value": "Хазар къагъанлыкъ"
+          },
+          "ku": {
+            "language": "ku",
+            "value": "Împeratoriya Xezer"
+          },
+          "ky": {
+            "language": "ky",
+            "value": "Хазарлар"
+          },
+          "la": {
+            "language": "la",
+            "value": "Cosri"
+          },
+          "lbe": {
+            "language": "lbe",
+            "value": "Хазар"
+          },
+          "lez": {
+            "language": "lez",
+            "value": "Хазарар"
+          },
+          "lfn": {
+            "language": "lfn",
+            "value": "Hazares"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "chazarai"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "hazāri"
+          },
+          "mg": {
+            "language": "mg",
+            "value": "Kazara (vahoaka)"
+          },
+          "min": {
+            "language": "min",
+            "value": "Bangso Khazar"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Хазари"
+          },
+          "ms": {
+            "language": "ms",
+            "value": "Khazar"
+          },
+          "mzn": {
+            "language": "mzn",
+            "value": "خزرون"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Khazarere"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "chazaren"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Khazarar"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Cazars"
+          },
+          "os": {
+            "language": "os",
+            "value": "Хазары каганад"
+          },
+          "pa": {
+            "language": "pa",
+            "value": "ਖ਼ਜ਼ਰ"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Chazarowie"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "خزر سلطنت"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Cazares"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Cazares"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Khazari"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "хазары"
+          },
+          "rue": {
+            "language": "rue",
+            "value": "Хазарьска ріша"
+          },
+          "sah": {
+            "language": "sah",
+            "value": "Хазардар"
+          },
+          "sco": {
+            "language": "sco",
+            "value": "Khazars"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Hazari"
+          },
+          "sk": {
+            "language": "sk",
+            "value": "Chazari"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Hazari"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Хазари"
+          },
+          "sr-ec": {
+            "language": "sr-ec",
+            "value": "Хазари"
+          },
+          "sr-el": {
+            "language": "sr-el",
+            "value": "Hazari"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Khazarer"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Wakhazari"
+          },
+          "te": {
+            "language": "te",
+            "value": "ఖాజర్ సామ్రాజ్యం"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Hazarlar"
+          },
+          "tt": {
+            "language": "tt",
+            "value": "Xäzärlär"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "хозари"
+          },
+          "ur": {
+            "language": "ur",
+            "value": "خذر"
+          },
+          "uz": {
+            "language": "uz",
+            "value": "Xazarlar"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Khazar"
+          },
+          "wuu": {
+            "language": "wuu",
+            "value": "可萨人"
+          },
+          "xmf": {
+            "language": "xmf",
+            "value": "ხაზარეფი"
+          },
+          "yi": {
+            "language": "yi",
+            "value": "כוזרים"
+          },
+          "yue": {
+            "language": "yue",
+            "value": "可薩汗國"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "可萨人"
+          },
+          "zh-cn": {
+            "language": "zh-cn",
+            "value": "可萨人"
+          },
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "可萨人"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "可薩人"
+          },
+          "zh-hk": {
+            "language": "zh-hk",
+            "value": "可薩人"
+          },
+          "zh-sg": {
+            "language": "zh-sg",
+            "value": "可萨人"
+          },
+          "zh-tw": {
+            "language": "zh-tw",
+            "value": "可薩人"
           }
-        },
+        }
+      },
+      "Q4414898": {
         "aliases": {
-          "ru": [
-            {
-              "language": "ru",
-              "value": "Хазарское сельское поселение"
-            }
-          ],
           "de": [
             {
               "language": "de",
@@ -2332,27 +1380,33 @@
               "language": "en",
               "value": "Khazar"
             }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Хазарское сельское поселение"
+            }
           ]
         },
         "claims": {
-          "P17": [
+          "P131": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "4f09cb257b93cfd07b9283d0e0855f03e240f152",
+                "property": "P131",
+                "hash": "a02ce8c238d32d7a545273d220bf675787f2de48",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 159,
-                    "id": "Q159"
+                    "numeric-id": 2282190,
+                    "id": "Q2282190"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "q4414898$950F225F-7839-49D0-B880-F3C27FE60B42",
+              "id": "q4414898$49453612-A011-40E0-BF45-C14D26EDDD49",
               "rank": "normal",
               "references": [
                 {
@@ -2382,24 +1436,24 @@
               ]
             }
           ],
-          "P131": [
+          "P17": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P131",
-                "hash": "a02ce8c238d32d7a545273d220bf675787f2de48",
+                "property": "P17",
+                "hash": "4f09cb257b93cfd07b9283d0e0855f03e240f152",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 2282190,
-                    "id": "Q2282190"
+                    "numeric-id": 159,
+                    "id": "Q159"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "q4414898$49453612-A011-40E0-BF45-C14D26EDDD49",
+              "id": "q4414898$950F225F-7839-49D0-B880-F3C27FE60B42",
               "rank": "normal",
               "references": [
                 {
@@ -2476,110 +1530,38 @@
               ]
             }
           ]
-        }
-      },
-      "Q4494645": {
+        },
         "labels": {
-          "ru": {
-            "language": "ru",
-            "value": "Хазары в художественной литературе"
+          "de": {
+            "language": "de",
+            "value": "Chasarski selsowjet"
           },
           "en": {
             "language": "en",
-            "value": "Khazars in fiction"
+            "value": "Khazarsky selsoviet"
+          },
+          "lez": {
+            "language": "lez",
+            "value": "Хазар хуьруьнсовет"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Хазарский сельсовет"
           }
-        },
-        "aliases": {},
-        "claims": {}
-      },
-      "Q141349342": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q141349342$4C27CC93-6D39-4CF2-9527-94AAB2F5766B",
-              "rank": "normal"
-            }
-          ]
         }
       },
-      "Q128813498": {
+      "Q4494645": {
+        "aliases": {},
+        "claims": {},
         "labels": {
           "en": {
             "language": "en",
-            "value": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars"
+            "value": "Khazars in fiction"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Хазары в художественной литературе"
           }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 13442814,
-                    "id": "Q13442814"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q128813498$E8DD19FC-DCE9-4924-A5A2-732506FC80D5",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "76dbb601d91e9f1443c9d6f52d818bd289d8f5cc",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "6ae541e85a9f6a17fa69b4a2397b684f76fdf9ac",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 126285607,
-                            "id": "Q126285607"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248"
-                  ]
-                }
-              ]
-            }
-          ]
         }
       }
     },
@@ -4665,29 +3647,72 @@
         "query": "Kazaro standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Khazars flag",
+      "Khazars banner",
+      "Khazars coat of arms",
+      "Khazars standard",
+      "Khazaria flag",
+      "Khazaria banner",
+      "Khazaria coat of arms",
+      "Khazaria standard",
+      "Cazares flag",
+      "Cazares banner",
+      "Cazares coat of arms",
+      "Cazares standard",
+      "Cazária flag",
+      "Cazária banner",
+      "Cazária coat of arms",
+      "Cazária standard",
+      "Império khazar flag",
+      "Império khazar banner",
+      "Império khazar coat of arms",
+      "Império khazar standard",
+      "Khazares flag",
+      "Khazares banner",
+      "Khazares coat of arms",
+      "Khazares standard",
+      "Caganato Cazar flag",
+      "Caganato Cazar banner",
+      "Caganato Cazar coat of arms",
+      "Caganato Cazar standard",
+      "Khazar flag",
+      "Khazar banner",
+      "Khazar coat of arms",
+      "Khazar standard",
+      "jázaros flag",
+      "jázaros banner",
+      "jázaros coat of arms",
+      "jázaros standard",
+      "Jazaro flag",
+      "Jazaro banner",
+      "Jazaro coat of arms",
+      "Jazaro standard",
+      "Kazaro flag",
+      "Kazaro banner",
+      "Kazaro coat of arms",
+      "Kazaro standard",
+      "Imperio jázaro flag",
+      "Imperio jázaro banner",
+      "Imperio jázaro coat of arms",
+      "Imperio jázaro standard",
+      "Jázaro flag",
+      "Jázaro banner",
+      "Jázaro coat of arms",
+      "Jázaro standard",
+      "Kházaros flag",
+      "Kházaros banner",
+      "Kházaros coat of arms",
+      "Kházaros standard",
+      "Jazaros flag",
+      "Jazaros banner",
+      "Jazaros coat of arms",
+      "Jazaros standard",
+      "Pueblo jázaro flag",
+      "Pueblo jázaro banner",
+      "Pueblo jázaro coat of arms",
+      "Pueblo jázaro standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Khazars",
@@ -5468,72 +4493,6 @@
       "en|Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
       "en|Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars"
     ],
-    "commons_queries_done": [
-      "Khazars flag",
-      "Khazars banner",
-      "Khazars coat of arms",
-      "Khazars standard",
-      "Khazaria flag",
-      "Khazaria banner",
-      "Khazaria coat of arms",
-      "Khazaria standard",
-      "Cazares flag",
-      "Cazares banner",
-      "Cazares coat of arms",
-      "Cazares standard",
-      "Cazária flag",
-      "Cazária banner",
-      "Cazária coat of arms",
-      "Cazária standard",
-      "Império khazar flag",
-      "Império khazar banner",
-      "Império khazar coat of arms",
-      "Império khazar standard",
-      "Khazares flag",
-      "Khazares banner",
-      "Khazares coat of arms",
-      "Khazares standard",
-      "Caganato Cazar flag",
-      "Caganato Cazar banner",
-      "Caganato Cazar coat of arms",
-      "Caganato Cazar standard",
-      "Khazar flag",
-      "Khazar banner",
-      "Khazar coat of arms",
-      "Khazar standard",
-      "jázaros flag",
-      "jázaros banner",
-      "jázaros coat of arms",
-      "jázaros standard",
-      "Jazaro flag",
-      "Jazaro banner",
-      "Jazaro coat of arms",
-      "Jazaro standard",
-      "Kazaro flag",
-      "Kazaro banner",
-      "Kazaro coat of arms",
-      "Kazaro standard",
-      "Imperio jázaro flag",
-      "Imperio jázaro banner",
-      "Imperio jázaro coat of arms",
-      "Imperio jázaro standard",
-      "Jázaro flag",
-      "Jázaro banner",
-      "Jázaro coat of arms",
-      "Jázaro standard",
-      "Kházaros flag",
-      "Kházaros banner",
-      "Kházaros coat of arms",
-      "Kházaros standard",
-      "Jazaros flag",
-      "Jazaros banner",
-      "Jazaros coat of arms",
-      "Jazaros standard",
-      "Pueblo jázaro flag",
-      "Pueblo jázaro banner",
-      "Pueblo jázaro coat of arms",
-      "Pueblo jázaro standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -5631,7 +4590,1048 @@
         "query": "Pueblo jázaro",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q102358586": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Khazaros Khazaryan"
+        }
+      },
+      "Q1024667": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Hazaribagh"
+        }
+      },
+      "Q104018986": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Cazares, Lorenzo"
+        }
+      },
+      "Q1052066": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Cazares"
+        }
+      },
+      "Q1064573": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Khazar University",
+          "hi": "Khazar University"
+        }
+      },
+      "Q1067986": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Khazar language",
+          "en": "Khazar language",
+          "es": "Khazar language",
+          "fr": "Khazar language",
+          "hi": "Khazar language",
+          "it": "Khazar language",
+          "pt": "Khazar language"
+        }
+      },
+      "Q109017926": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Caspians"
+        }
+      },
+      "Q1094152": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cazarilh"
+        }
+      },
+      "Q1105860": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Steppean Rovas",
+          "it": "Steppean Rovas",
+          "pt": "Steppean Rovas"
+        }
+      },
+      "Q111671413": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kazarov Pavel Gennadievich"
+        }
+      },
+      "Q114436271": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Loopers"
+        }
+      },
+      "Q114437010": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Khazar",
+          "es": "Khazar",
+          "pt": "Khazar"
+        }
+      },
+      "Q1146562": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Gazaria",
+          "it": "Gazaria",
+          "pt": "Gazaria"
+        }
+      },
+      "Q115857248": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Хазары"
+        }
+      },
+      "Q12109762": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cășăria"
+        }
+      },
+      "Q12186981": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "الخزرجي النمازي"
+        }
+      },
+      "Q12210451": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "الخزرج أبو الحارث"
+        }
+      },
+      "Q122712262": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Chazaria incarnata diehli"
+        }
+      },
+      "Q123694876": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Kazarinova"
+        }
+      },
+      "Q12421894": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Khajrana Ganesh Temple"
+        }
+      },
+      "Q124744455": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Bashir ibn Sa'ad"
+        }
+      },
+      "Q12586": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Besalú"
+        }
+      },
+      "Q128813498": {
+        "descriptions": {
+          "ar": "مقالة بحثية نشرت في 2 أكتوبر 2018",
+          "de": "wissenschaftlicher Artikel",
+          "en": "scholarly article",
+          "es": "artículo científico publicado en 2018",
+          "fa": "scholarly article",
+          "fr": "article scientifique",
+          "hi": "scholarly article",
+          "it": "articolo scientifico",
+          "ja": "2018年の論文",
+          "ko": "2018년 논문",
+          "nl": "wetenschappelijk artikel",
+          "pl": "artykuł naukowy",
+          "pt": "artigo científico",
+          "ru": "научная статья",
+          "tr": "bilimsel makale",
+          "zh": "2018年学术文章"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "de": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "en": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "es": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "fa": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "fr": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "hi": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "it": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "ja": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "ko": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "nl": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "pl": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "pt": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "ru": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "tr": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars",
+          "zh": "Khazars, Kipchaks, Burtas: On the Ethnic Ancestors of the Nizhnii Novgorod Mishar Tatars"
+        }
+      },
+      "Q130303030": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Kazarinaitė"
+        }
+      },
+      "Q13123286": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kazaroho"
+        }
+      },
+      "Q13142737": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Chasarien"
+        }
+      },
+      "Q1345939": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cazarilh-Laspènes"
+        }
+      },
+      "Q135967589": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Khazarian Mafia",
+          "it": "Khazarian Mafia",
+          "pt": "Khazarian Mafia"
+        }
+      },
+      "Q141349342": {
+        "descriptions": {
+          "ar": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "de": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "en": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "es": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "fa": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "fr": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "hi": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "it": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "ja": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "ko": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "nl": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "pl": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "pt": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "ru": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "tr": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)",
+          "zh": "scholarly article published in Current Swedish Archaeology, vol. 4, no. 1 (2021) (DOI: 10.37718/CSA.1996.14)"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "de": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "en": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "es": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "fa": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "fr": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "hi": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "it": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "ja": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "ko": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "nl": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "pl": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "pt": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "ru": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "tr": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity",
+          "zh": "Khazars or \"Saltovo-Majaki Culture\"? Prejudices about Archaeology and Ethnicity"
+        }
+      },
+      "Q1419703": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Kasaragod district"
+        }
+      },
+      "Q1445334": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Casariche"
+        }
+      },
+      "Q16162366": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Ali ibn al-Hasan Al-Khazraji"
+        }
+      },
+      "Q1636630": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Kasari River"
+        }
+      },
+      "Q16713096": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Хазары"
+        }
+      },
+      "Q16865413": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Casale"
+        }
+      },
+      "Q168668": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Dobrich"
+        }
+      },
+      "Q173282": {
+        "descriptions": {
+          "ar": "شعب تركي قديم",
+          "de": "semi-nomadisches Turkvolk in Osteuropa und Zentralasien",
+          "en": "historical semi-nomadic Turkic ethnic group",
+          "es": "antiguo pueblo túrquico",
+          "fa": "کشورگانی از اقوام ترک‌تبار نیمه کوچ‌نشین",
+          "fr": "ancien peuple semi-nomade d’Asie centrale",
+          "hi": "historical semi-nomadic Turkic ethnic group",
+          "it": "popolo asiatico",
+          "ja": "カスピ海の北、カフカス、黒海沿岸に存在した遊牧民族(7世紀-10世紀)",
+          "ko": "historical semi-nomadic Turkic ethnic group",
+          "nl": "historical semi-nomadic Turkic ethnic group",
+          "pl": "lud koczowniczy pochodzenia tureckiego",
+          "pt": "povo histórico turcomano seminômade",
+          "ru": "исторический тюркоязычный народ, основное население Хазарского каганата",
+          "tr": "İdil kıyıları ve Kırım yarımadası arasında imparatorluk kuran bir Türk halkıdır.",
+          "zh": "歐亞交界處的民族"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Khazars",
+          "de": "Khazars",
+          "en": "Khazars",
+          "es": "Khazars",
+          "fa": "Khazars",
+          "fr": "Khazars",
+          "hi": "Khazars",
+          "it": "Khazars",
+          "ja": "Khazars",
+          "ko": "Khazars",
+          "nl": "Khazars",
+          "pl": "Khazars",
+          "pt": "Khazars",
+          "ru": "Khazars",
+          "tr": "Khazars",
+          "zh": "Khazars"
+        }
+      },
+      "Q18091809": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Chasarocuma"
+        }
+      },
+      "Q18478827": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Casari"
+        }
+      },
+      "Q18506078": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Casari"
+        }
+      },
+      "Q186576": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Pazardzhik"
+        }
+      },
+      "Q1920516": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Pazar"
+        }
+      },
+      "Q19916031": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Хазары"
+        }
+      },
+      "Q2012227": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Pazardzhik Province"
+        }
+      },
+      "Q20390443": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "خزران",
+          "fa": "خزران"
+        }
+      },
+      "Q20410323": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "الخزرجي"
+        }
+      },
+      "Q20469796": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kazaroŭščyna"
+        }
+      },
+      "Q20746418": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Khazari"
+        }
+      },
+      "Q2090473": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Khazar Khaganate",
+          "fr": "Khazar Khaganate",
+          "it": "Khazar Khaganate",
+          "ko": "Khazar Khaganate",
+          "pt": "Khazar Khaganate",
+          "zh": "Khazar Khaganate"
+        }
+      },
+      "Q21011360": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Novokulinskoye gorodishche Khazar-kala"
+        }
+      },
+      "Q21411504": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cazári"
+        }
+      },
+      "Q219760": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "bazaar"
+        }
+      },
+      "Q22690387": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "الخزرجي، نزار عبد الكريم فيصل"
+        }
+      },
+      "Q22697483": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Kazari"
+        }
+      },
+      "Q2315123": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Kuzari"
+        }
+      },
+      "Q2380189": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Lake Hazar"
+        }
+      },
+      "Q2500160": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "FK Khazar Sumgayit"
+        }
+      },
+      "Q2623445": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "zh": "Tzitzak"
+        }
+      },
+      "Q2698378": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Gawril Katsarov"
+        }
+      },
+      "Q27652109": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Hazarların Hücumu"
+        }
+      },
+      "Q281111": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "ghazal"
+        }
+      },
+      "Q29488": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Cercis siliquastrum"
+        }
+      },
+      "Q2996356": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Hazar"
+        }
+      },
+      "Q30414842": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cazarian",
+          "pt": "Cazarian"
+        }
+      },
+      "Q31896817": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Khazarien"
+        }
+      },
+      "Q35424041": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Khazarka"
+        }
+      },
+      "Q36544075": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Efrén Cázares"
+        }
+      },
+      "Q3655371": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "list of Khazar rulers",
+          "ru": "list of Khazar rulers"
+        }
+      },
+      "Q3660718": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Anji Arena"
+        }
+      },
+      "Q36946248": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Chasar"
+        }
+      },
+      "Q37215668": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Kazarian"
+        }
+      },
+      "Q37221692": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Cazares"
+        }
+      },
+      "Q37302892": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cazarin"
+        }
+      },
+      "Q37314675": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Kazar"
+        }
+      },
+      "Q37445027": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Casarin"
+        }
+      },
+      "Q37494473": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Casal"
+        }
+      },
+      "Q37540296": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Casari"
+        }
+      },
+      "Q3849504": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kazaroza"
+        }
+      },
+      "Q4151984": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Хазары гулямы на службе у халифов"
+        }
+      },
+      "Q4203571": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Khazar Isayev"
+        }
+      },
+      "Q4208001": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kazarov Mosque"
+        }
+      },
+      "Q42139": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Casalmaggiore"
+        }
+      },
+      "Q42294": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Casalpusterlengo"
+        }
+      },
+      "Q42363": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Casarile"
+        }
+      },
+      "Q43338": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "basalt"
+        }
+      },
+      "Q43475556": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenská"
+        }
+      },
+      "Q4414898": {
+        "descriptions": {
+          "ar": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "de": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "en": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "es": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "fa": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "fr": "peuplement rural municipal russe",
+          "hi": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "it": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "ja": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "ko": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "nl": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "pl": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "pt": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "ru": "сельское поселение в Дербентском районе Дагестана России",
+          "tr": "human settlement in Derbentsky District, Republic of Dagestan, Russia",
+          "zh": "human settlement in Derbentsky District, Republic of Dagestan, Russia"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Khazarsky selsoviet",
+          "de": "Khazarsky selsoviet",
+          "en": "Khazarsky selsoviet",
+          "es": "Khazarsky selsoviet",
+          "fa": "Khazarsky selsoviet",
+          "fr": "Khazarsky selsoviet",
+          "hi": "Khazarsky selsoviet",
+          "it": "Khazarsky selsoviet",
+          "ja": "Khazarsky selsoviet",
+          "ko": "Khazarsky selsoviet",
+          "nl": "Khazarsky selsoviet",
+          "pl": "Khazarsky selsoviet",
+          "pt": "Khazarsky selsoviet",
+          "ru": "Khazarsky selsoviet",
+          "tr": "Khazarsky selsoviet",
+          "zh": "Khazarsky selsoviet"
+        }
+      },
+      "Q44754058": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenská"
+        }
+      },
+      "Q4494640": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Khazar",
+          "en": "Khazar",
+          "es": "Khazar",
+          "hi": "Khazar",
+          "pt": "Khazar",
+          "ru": "Khazar"
+        }
+      },
+      "Q4494645": {
+        "descriptions": {
+          "ar": "",
+          "de": "",
+          "en": "",
+          "es": "",
+          "fa": "",
+          "fr": "",
+          "hi": "",
+          "it": "",
+          "ja": "",
+          "ko": "",
+          "nl": "",
+          "pl": "",
+          "pt": "",
+          "ru": "",
+          "tr": "",
+          "zh": ""
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Khazars in fiction",
+          "de": "Khazars in fiction",
+          "en": "Khazars in fiction",
+          "es": "Khazars in fiction",
+          "fa": "Khazars in fiction",
+          "fr": "Khazars in fiction",
+          "hi": "Khazars in fiction",
+          "it": "Khazars in fiction",
+          "ja": "Khazars in fiction",
+          "ko": "Khazars in fiction",
+          "nl": "Khazars in fiction",
+          "pl": "Khazars in fiction",
+          "pt": "Khazars in fiction",
+          "ru": "Khazars in fiction",
+          "tr": "Khazars in fiction",
+          "zh": "Khazars in fiction"
+        }
+      },
+      "Q45252676": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenská"
+        }
+      },
+      "Q45319683": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenská"
+        }
+      },
+      "Q45627754": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenská"
+        }
+      },
+      "Q46129883": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenská"
+        }
+      },
+      "Q5088680": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Chazaria incarnata"
+        }
+      },
+      "Q5088681": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Chazaria"
+        }
+      },
+      "Q519822": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Khazret Sultan"
+        }
+      },
+      "Q526313": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Khazar",
+          "es": "Khazar",
+          "fr": "Khazar",
+          "pt": "Khazar"
+        }
+      },
+      "Q5484": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Caspian Sea",
+          "es": "Caspian Sea",
+          "fr": "Caspian Sea"
+        }
+      },
+      "Q55365795": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "es": "Kazarosian"
+        }
+      },
+      "Q55586161": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Cázares"
+        }
+      },
+      "Q5663668": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Khazar Guran-e Olya"
+        }
+      },
+      "Q5790963": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Khazarabad-e Atemadi"
+        }
+      },
+      "Q5793912": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Khezrdin"
+        }
+      },
+      "Q581780": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Banu Khazraj"
+        }
+      },
+      "Q5840247": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Tarreh-e Khezr"
+        }
+      },
+      "Q5848950": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ar": "Khezr Qeshlaq"
+        }
+      },
+      "Q63354935": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "hi": "Khajraha railway station"
+        }
+      },
+      "Q65099701": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Chazarin"
+        }
+      },
+      "Q65234402": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Kazari"
+        }
+      },
+      "Q695939": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Khazar Lankaran FC",
+          "es": "Khazar Lankaran FC",
+          "fr": "Khazar Lankaran FC",
+          "pt": "Khazar Lankaran FC",
+          "ru": "Khazar Lankaran FC"
+        }
+      },
+      "Q703324": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Khazar Islands"
+        }
+      },
+      "Q71405717": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Khazari Branch Post Office"
+        }
+      },
+      "Q723471": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Shamakhi FK"
+        }
+      },
+      "Q83534452": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Kasárenské námestie"
+        }
+      },
+      "Q841437": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "pt": "Wild Hunt"
+        }
+      },
+      "Q920558": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "it": "Cazaril-Tambourès"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

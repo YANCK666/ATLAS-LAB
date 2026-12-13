@@ -1,0 +1,2377 @@
+{
+  "discovery": {
+    "hits": {
+      "Q17051429": {
+        "labels": {
+          "en": "Gulidjan",
+          "pt": "Gulidjan",
+          "es": "Gulidjan",
+          "fr": "Gulidjan",
+          "de": "Gulidjan",
+          "ru": "Gulidjan",
+          "ar": "Gulidjan",
+          "zh": "Gulidjan",
+          "ja": "Gulidjan",
+          "ko": "Gulidjan",
+          "it": "Gulidjan",
+          "fa": "Gulidjan",
+          "tr": "Gulidjan",
+          "nl": "Gulidjan",
+          "pl": "Gulidjan",
+          "hi": "Gulidjan"
+        },
+        "descriptions": {
+          "en": "Aboriginal Australian language of the Gulidjan people",
+          "pt": "Aboriginal Australian language of the Gulidjan people",
+          "es": "lengua",
+          "fr": "langue pama-nyungan",
+          "de": "Sprache",
+          "ru": "Aboriginal Australian language of the Gulidjan people",
+          "ar": "Aboriginal Australian language of the Gulidjan people",
+          "zh": "Aboriginal Australian language of the Gulidjan people",
+          "ja": "Aboriginal Australian language of the Gulidjan people",
+          "ko": "Aboriginal Australian language of the Gulidjan people",
+          "it": "lingua",
+          "fa": "Aboriginal Australian language of the Gulidjan people",
+          "tr": "Aboriginal Australian language of the Gulidjan people",
+          "nl": "taal",
+          "pl": "Aboriginal Australian language of the Gulidjan people",
+          "hi": "Aboriginal Australian language of the Gulidjan people"
+        },
+        "exact": true
+      },
+      "Q5617663": {
+        "labels": {
+          "en": "Gulidjan people",
+          "pt": "Gulidjan people",
+          "es": "Gulidjan people",
+          "fr": "Gulidjan people",
+          "de": "Gulidjan people",
+          "ru": "Gulidjan people",
+          "ar": "Gulidjan people",
+          "zh": "Gulidjan people",
+          "ja": "Gulidjan people",
+          "ko": "Gulidjan people",
+          "it": "Gulidjan people",
+          "fa": "Gulidjan people",
+          "tr": "Gulidjan people",
+          "nl": "Gulidjan people",
+          "pl": "Gulidjan people",
+          "hi": "Gulidjan people"
+        },
+        "descriptions": {
+          "en": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "pt": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "es": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "fr": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "de": "Ethnie",
+          "ru": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "ar": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "zh": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "ja": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "ko": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "it": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "fa": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "tr": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "nl": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "pl": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "hi": "aboriginal Australian people of the Lake Colac region in Victoria"
+        },
+        "exact": false
+      },
+      "Q1009509": {
+        "labels": {
+          "en": "Colac",
+          "fr": "Colac"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q17401488": {
+        "labels": {
+          "en": "Colaconema",
+          "fr": "Colaconema"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q10456650": {
+        "labels": {
+          "en": "Colacogloea",
+          "fr": "Colacogloea"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q289498": {
+        "labels": {
+          "en": "Colacium",
+          "fr": "Colacium"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q2258441": {
+        "labels": {
+          "en": "Colac"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q4304754": {
+        "labels": {
+          "en": "Colactis",
+          "fr": "Colactis"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5141862": {
+        "labels": {
+          "en": "Colac Bay / Ōraka"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q99944586": {
+        "labels": {
+          "en": "Colacicchi"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5141865": {
+        "labels": {
+          "fr": "Colac"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q8103680": {
+        "labels": {
+          "fr": "kalach"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q17051429": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Gulidjan"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "colac"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma gulidjan"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Colac"
+            },
+            {
+              "language": "en",
+              "value": "Kolakngat language"
+            },
+            {
+              "language": "en",
+              "value": "Gulidjan language"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q17051429$f741a680-4692-450b-8e4b-ab3a7eb713d5",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "ac8ce0eb2aee500f93443c85f173bdbfece859a4",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 34770,
+                    "id": "Q34770"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q17051429$DEE49230-B900-400D-BAAC-C04D9FECC2EA",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q5617663": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Gulidjan people"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q5617663$7F81BDC5-9E71-45EA-907C-1C27C0D5969E",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Gulidjan Country.svg",
+        "pageid": 201731675,
+        "size": 899,
+        "wordcount": 145,
+        "snippet": "org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English <span class=\"searchmatch\">Gulidjan</span> Country determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-06T05:26:20Z",
+        "query": "Gulidjan language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Map of the traditional lands of the Gulidjan people.png",
+        "pageid": 71042967,
+        "size": 354,
+        "wordcount": 158,
+        "snippet": "Attribution-Share Alike 4.0 truetrue English author name string: D A R C 12345 Wikimedia username: D A R C 12345 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-15T17:54:32Z",
+        "query": "Gulidjan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Great Egret (Ardea alba) - Flickr - patrickkavanagh (1).jpg",
+        "pageid": 160435687,
+        "size": 786,
+        "wordcount": 136,
+        "snippet": "date: 16 February 2025 operator: Flickr described at URL: https://www.flickr.com/photos/patrick_k59/54329950047/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-18T20:57:15Z",
+        "query": "Gulidjan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sharp-tailed Sandpiper (Calidris acuminata) (54163557838).jpg",
+        "pageid": 183245957,
+        "size": 596,
+        "wordcount": 131,
+        "snippet": "com/people/patrick_k59/ Flickr user ID: 63175631@N02 determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described at URL: https://www.flickr.com/photos/patrick_k59/54163557838/",
+        "timestamp": "2026-02-06T08:22:49Z",
+        "query": "Gulidjan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Australian Pelican (Pelecanus conspicillatus) - Flickr - patrickkavanagh.jpg",
+        "pageid": 145935943,
+        "size": 833,
+        "wordcount": 152,
+        "snippet": "com/photos/patrick_k59/53546923136/ operator: Flickr URL: https://live.staticflickr.com/65535/53546923136_4c20a9e8c3_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-10T08:52:06Z",
+        "query": "Gulidjan standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2007-09-21, nr. 646.pdf",
+        "pageid": 24708052,
+        "size": 339,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-06T10:10:37Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2011-02-25, nr. 144.pdf",
+        "pageid": 24713157,
+        "size": 338,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2024-11-12T15:36:19Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2007-10-04, nr. 675.pdf",
+        "pageid": 24708084,
+        "size": 337,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-06T10:11:05Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1943-03-27, nr. 073.pdf",
+        "pageid": 24464556,
+        "size": 427,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:11:19Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1945-11-21, nr. 267.pdf",
+        "pageid": 24475141,
+        "size": 430,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-01-26T10:16:18Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1946-12-12, nr. 288.pdf",
+        "pageid": 24461325,
+        "size": 426,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-08-30T12:51:13Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1945-01-05, nr. 004.pdf",
+        "pageid": 24467061,
+        "size": 453,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-06-17T04:29:18Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1944-03-14, nr. 062.pdf",
+        "pageid": 24465980,
+        "size": 427,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:21:08Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1942-02-09, nr. 033.pdf",
+        "pageid": 24456884,
+        "size": 426,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T06:35:05Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1945-04-28, nr. 098.pdf",
+        "pageid": 24460165,
+        "size": 423,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-01-07T14:06:17Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1887-04-22, nr. 17.pdf",
+        "pageid": 24440453,
+        "size": 411,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:25:03Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-03-25, nr. 072.pdf",
+        "pageid": 24458664,
+        "size": 423,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-07-19T14:04:54Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1943-02-09, nr. 033.pdf",
+        "pageid": 24464369,
+        "size": 430,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:09:31Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-02-07, nr. 031.pdf",
+        "pageid": 24458440,
+        "size": 426,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-03-30T23:17:10Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1892-07-08, nr. 077.pdf",
+        "pageid": 24449558,
+        "size": 411,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2024-07-28T10:57:19Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1949-02-14, nr. 037.pdf",
+        "pageid": 24464194,
+        "size": 426,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:07:57Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2001-04-24, nr. 207.pdf",
+        "pageid": 24686970,
+        "size": 335,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T18:59:37Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1885-05-07, nr. 028.pdf",
+        "pageid": 24440346,
+        "size": 410,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:24:13Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1888-12-16, nr. 205.pdf",
+        "pageid": 24440929,
+        "size": 415,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:28:29Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1882-02-28, nr. 266.pdf",
+        "pageid": 24436633,
+        "size": 415,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:10:37Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1881-08-28, nr. 119.pdf",
+        "pageid": 24436145,
+        "size": 413,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-12-31T15:04:29Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1946-12-11, nr. 287.pdf",
+        "pageid": 24461321,
+        "size": 480,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-03-27T04:32:47Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-05-27, nr. 122.pdf",
+        "pageid": 24458882,
+        "size": 421,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-02-08T06:09:07Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2003-01-22, nr. 33.pdf",
+        "pageid": 24689407,
+        "size": 336,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T19:14:54Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2009-01-12, nr. 25.pdf",
+        "pageid": 24710321,
+        "size": 336,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-12-03T12:48:38Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-02-02, nr. 027.pdf",
+        "pageid": 24458401,
+        "size": 426,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T06:38:49Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1888-12-17, nr. 206.pdf",
+        "pageid": 24440930,
+        "size": 415,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2024-12-29T15:26:33Z",
+        "query": "Colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1877-04-09, nr. 079.pdf",
+        "pageid": 24434202,
+        "size": 412,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-05-07T09:03:27Z",
+        "query": "Colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 1999-01-15, nr. 7.pdf",
+        "pageid": 24684874,
+        "size": 335,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-01-26T17:40:04Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1944-08-02, nr. 178.pdf",
+        "pageid": 24466544,
+        "size": 428,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:23:31Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Banner.jpg",
+        "pageid": 57945436,
+        "size": 474,
+        "wordcount": 166,
+        "snippet": "Wikimedia username: Mattinbgn author name string: Mattinbgn URL: https://commons.wikimedia.org/wiki/user:Mattinbgn determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:48Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:ColacMurrayStreet.JPG",
+        "pageid": 9091941,
+        "size": 830,
+        "wordcount": 166,
+        "snippet": "Victoria Date 7 January 2010 (according to Exif data) Source Own work Author Mattinbgn Other versions This image has an extracted file: <span class=\"searchmatch\">Colac</span> <span class=\"searchmatch\">Banner</span>.jpg.",
+        "timestamp": "2025-12-11T17:48:46Z",
+        "query": "colac banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:The annual report of the Zoological and Acclimatisation Society of Victoria, and report of the annual meeting of the Society (IA annualreportzoo25zool).pdf",
+        "pageid": 92099097,
+        "size": 1182,
+        "wordcount": 1,
+        "snippet": "1\nYork, Queensland\n... 1\nAngatthella, Queensland 1\nDromn\nEssendon.\nKew\n<span class=\"searchmatch\">Colac</span>\nCarlton ...\nNewport.\nMalvern.\nSandhurst\nMelbourne\nDargo\n.\nMurchison\nCarlton",
+        "timestamp": "2022-07-17T22:19:40Z",
+        "query": "colac banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Barwon ballads and school verses (IA barwonballadssch00cuth).pdf",
+        "pageid": 94832705,
+        "size": 714,
+        "wordcount": 7,
+        "snippet": "PAGE\n\nxix\n\nIntroduction\n\nDedicatory Sonnet\n\nBARJVON\n\n\nCONTENTS\n\nX\n\nLake <span class=\"searchmatch\">Colac</span>\n\nAt Spring Creek\n\nThe Break-up of the Drought\nWattle Blossom Revisited\nGrass-Tree",
+        "timestamp": "2025-09-05T22:57:48Z",
+        "query": "colac banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:\"Festival of the lilies\" - being the fifth Easter Monday concert under the auspices of the Methodist Social Union (IA festivaloflilies00unse 0).pdf",
+        "pageid": 202034428,
+        "size": 1167,
+        "wordcount": 14,
+        "snippet": "HON?\n\nD.D.\n\nREV.\n\nJ.\n\nWM.\n\nGy ATICENS?\n\nBRIGGS,\n\nD.D.\n\nay\n\nrs\n\nLaymen:\n<span class=\"searchmatch\">COLAC</span>.\n\nAMBROSE\n\nBate\n\nKENT.\n\nBUGLE.\n\n7\nROWELL.\n\n&#039;\n\nT. G. MASON.\n\nR. J. SCORE",
+        "timestamp": "2026-10-19T21:40:43Z",
+        "query": "colac banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Musae sacræ- ... 1652 (IA bim early-english-books-1641-1700 musae-sacr- ailmer-john 1652).pdf",
+        "pageid": 198843177,
+        "size": 1484,
+        "wordcount": 14,
+        "snippet": "\nOY\n\n&quot;EcyA9v\n\n7\n\n\n4%\nWt\nWH\nbk.\n\nAO\n\n#:Caps\nvg - be CR\n\nTRE7\n\n&quot;W\n\nAtqui <span class=\"searchmatch\">colac</span> handicwultzm Acontinetire abrlavigkar”\n. Pontivaga navis, .. CEC\ni An.\nConcitavig",
+        "timestamp": "2026-09-08T21:21:41Z",
+        "query": "colac banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Harpers' popular cyclopædia of United States history from the aboriginal period, containing brief sketches of important events and conspicous actors (IA cu31924077730657).pdf",
+        "pageid": 98166176,
+        "size": 1282,
+        "wordcount": 15,
+        "snippet": "Harpers&#039; popular cyclopædia <span class=\"searchmatch\">of</span> United States history from the aboriginal period, containing brief sketches <span class=\"searchmatch\">of</span> important events and conspicous actors   (",
+        "timestamp": "2026-10-29T09:06:19Z",
+        "query": "colac coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Annual report of the Acclimatisation Society of Victoria - with the addresses delivered at the annual meeting of the Society... 1st-7th (1862-1871) (IA annualreportacc2accl).pdf",
+        "pageid": 91790453,
+        "size": 1295,
+        "wordcount": 7,
+        "snippet": "Halifax, A. W., Iiyneton.\n\nDraper, Rev. D. J-, St. Kilda.\n\nHancock, A. &amp; B., <span class=\"searchmatch\">Colac</span>.\n\nDutfield, A. J., Melbourne Club.\n\nHardinadd, — Port Albert.\n\nDuncan, Captain",
+        "timestamp": "2023-08-26T18:56:40Z",
+        "query": "colac banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:A visit to the court of Morocco (IA visittocourtofmo00learrich).pdf",
+        "pageid": 97042634,
+        "size": 828,
+        "wordcount": 7,
+        "snippet": "A visit to the court <span class=\"searchmatch\">of</span> Morocco   (  ) Author Leared, Arthur, 1822-1879 Title A visit to the court <span class=\"searchmatch\">of</span> Morocco Publisher London, S. Low, Marston, Searle",
+        "timestamp": "2023-07-01T06:59:52Z",
+        "query": "colac coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Old Melbourne memories (IA oldmelbournememo00bold).pdf",
+        "pageid": 95903249,
+        "size": 886,
+        "wordcount": 1,
+        "snippet": "1, 1931. Public domain works must be out <span class=\"searchmatch\">of</span> copyright in both the United States and in the source country <span class=\"searchmatch\">of</span> the work in order to be hosted on the Commons",
+        "timestamp": "2024-08-20T05:53:24Z",
+        "query": "colac coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Old Melbourne Memories.djvu",
+        "pageid": 21500881,
+        "size": 721,
+        "wordcount": 7,
+        "snippet": "Description Australian writer and novelist Date <span class=\"searchmatch\">of</span> birth/death 6 August 1826  11 March 1915  Location <span class=\"searchmatch\">of</span> birth/death London  Melbourne  Authority file :",
+        "timestamp": "2025-10-22T05:57:50Z",
+        "query": "colac coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Journal, 1890-1895 (IA mhg794778427jo1890).pdf",
+        "pageid": 204300609,
+        "size": 1678,
+        "wordcount": 14,
+        "snippet": " 1895, loose scraps found in the journal and two photographs <span class=\"searchmatch\">of</span> Deane on the summit <span class=\"searchmatch\">of</span> Mt. Monadnock in New Hampshire. 249-288, 1-200, 1-114 p. ; 27",
+        "timestamp": "2026-12-05T10:42:59Z",
+        "query": "colac coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:The Examiner 1810-07-15- Iss 133 (IA sim examiner-a-weekly-paper-on-politics-literature-music 1810-07-15 133).pdf",
+        "pageid": 98203921,
+        "size": 1758,
+        "wordcount": 21,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-11-05T09:15:18Z",
+        "query": "colac coat of arms"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald colour.png",
+        "pageid": 164049989,
+        "size": 268,
+        "wordcount": 167,
+        "snippet": "English <span class=\"searchmatch\">Colac</span> Herald Logo author name string: The <span class=\"searchmatch\">Colac</span> Herald Wikimedia username: The <span class=\"searchmatch\">Colac</span> Herald URL: https://commons.wikimedia.org/wiki/User:The_<span class=\"searchmatch\">Colac</span>_Herald",
+        "timestamp": "2025-12-11T17:48:56Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Hotel Port Adelaide 01.jpg",
+        "pageid": 197071006,
+        "size": 346,
+        "wordcount": 120,
+        "snippet": "Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Colac</span> Hotel, Port Adelaide heading: 149.8478889531521 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:38Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 4.jpg",
+        "pageid": 196279509,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 149.55497359721804 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:43Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Hotel Port Adelaide 02.jpg",
+        "pageid": 197070994,
+        "size": 347,
+        "wordcount": 120,
+        "snippet": "Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Colac</span> Hotel, Port Adelaide heading: 153.02074048680151 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:38Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 1.jpg",
+        "pageid": 196279501,
+        "size": 418,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 140.8862916006339 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:39Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 5.jpg",
+        "pageid": 196279510,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 146.94374846475068 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:46Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Reformer building.jpg",
+        "pageid": 169508228,
+        "size": 256,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:47:29Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 3.jpg",
+        "pageid": 196279502,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 148.90531914893617 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:42Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald building, Murray St, Colac.jpg",
+        "pageid": 169507691,
+        "size": 331,
+        "wordcount": 165,
+        "snippet": "CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1 heading: 220.6 degree",
+        "timestamp": "2026-02-21T18:47:07Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac fc icon.png",
+        "pageid": 79158130,
+        "size": 327,
+        "wordcount": 22,
+        "snippet": "English Wikimedia username: Fma12 URL: https://commons.wikimedia.org/wiki/user:Fma12 author name string: Fma12 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-03-24T21:15:50Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 2.jpg",
+        "pageid": 196279504,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 146.21178821178822 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:42Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 6.jpg",
+        "pageid": 196279630,
+        "size": 413,
+        "wordcount": 131,
+        "snippet": "English View from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 88.076171875 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:47Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald newspaper front page from the 23 April 2025.jpg",
+        "pageid": 164049753,
+        "size": 387,
+        "wordcount": 157,
+        "snippet": "The <span class=\"searchmatch\">Colac</span> Herald Wikimedia username: The <span class=\"searchmatch\">Colac</span> Herald URL: https://commons.wikimedia.org/wiki/User:The_<span class=\"searchmatch\">Colac</span>_Herald determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:58Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald current building.jpg",
+        "pageid": 169510190,
+        "size": 258,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:57Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Thomatis-Colac College.png",
+        "pageid": 116742731,
+        "size": 306,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-26T21:51:02Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald Masthead Evolution.png",
+        "pageid": 169604032,
+        "size": 253,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:48:08Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald Award Honour Roll.jpg",
+        "pageid": 170112358,
+        "size": 261,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:48:46Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Kit body colac fc.png",
+        "pageid": 79158131,
+        "size": 304,
+        "wordcount": 158,
+        "snippet": "English URL: https://commons.wikimedia.org/wiki/user:Fma12 Wikimedia username: Fma12 author name string: Fma12 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-05-22T21:54:48Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:HMAS Colac SLV H91.108 1430.jpeg",
+        "pageid": 27823951,
+        "size": 337,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-14T03:06:50Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald Masthead Evolution horizontal.png",
+        "pageid": 169604206,
+        "size": 253,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:54Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Memorial Anzac Day 2017.jpg",
+        "pageid": 66881394,
+        "size": 496,
+        "wordcount": 158,
+        "snippet": "Wikimedia username: Jeanne50 URL: https://commons.wikimedia.org/wiki/user:Jeanne50 author name string: Jeanne50 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:59Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:G41 Shunting NQR wagons at Colac 1959.jpg",
+        "pageid": 87870066,
+        "size": 573,
+        "wordcount": 136,
+        "snippet": "BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English G41 Shunting NQR wagons at <span class=\"searchmatch\">Colac</span> 1959 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-21T00:59:07Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Victoria LGAs pre- vs post-amalgamation Colac Otway.png",
+        "pageid": 176379999,
+        "size": 1534,
+        "wordcount": 132,
+        "snippet": "org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English A map of <span class=\"searchmatch\">Colac</span> Otway Shire showing the predecessor LGAs that overlapped the area before",
+        "timestamp": "2026-04-22T01:55:13Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Community Library Learning Centre.jpg",
+        "pageid": 48277794,
+        "size": 331,
+        "wordcount": 161,
+        "snippet": "https://commons.wikimedia.org/wiki/user:Roslyn_Cousins Wikimedia username: Roslyn Cousins author name string: Roslyn Cousins determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-03-24T21:15:40Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Printing Press in Colac Herald offices.jpg",
+        "pageid": 169506433,
+        "size": 301,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-23T20:56:49Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:HMAS Colac SLV H91.108 1431.jpeg",
+        "pageid": 27823975,
+        "size": 338,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-21T23:37:16Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colac Herald paper at Ballarat Rural Press.jpg",
+        "pageid": 169509475,
+        "size": 261,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:46:16Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Glen Alvie, Colac.jpg",
+        "pageid": 193638530,
+        "size": 375,
+        "wordcount": 102,
+        "snippet": "org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English Glen Alvie Homestead, <span class=\"searchmatch\">Colac</span> determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-23T11:21:21Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Australia-Map-VIC-LGA-Colac Otway.png",
+        "pageid": 1963321,
+        "size": 355,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-10-03T04:11:46Z",
+        "query": "colac standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2008-02-12, nr. 110.pdf",
+        "pageid": 24709186,
+        "size": 338,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-12-08T20:10:41Z",
+        "query": "colac flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1878-06-03, nr. 122.pdf",
+        "pageid": 24435262,
+        "size": 411,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-06-27T23:31:49Z",
+        "query": "colac flag"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Gulidjan",
+        "language": "en",
+        "entity": "Q17051429",
+        "source": "https://www.wikidata.org/wiki/Q17051429",
+        "status": "candidate"
+      },
+      {
+        "text": "Colac",
+        "language": "en",
+        "entity": "Q17051429",
+        "source": "https://www.wikidata.org/wiki/Q17051429",
+        "status": "candidate"
+      },
+      {
+        "text": "Kolakngat language",
+        "language": "en",
+        "entity": "Q17051429",
+        "source": "https://www.wikidata.org/wiki/Q17051429",
+        "status": "candidate"
+      },
+      {
+        "text": "Gulidjan language",
+        "language": "en",
+        "entity": "Q17051429",
+        "source": "https://www.wikidata.org/wiki/Q17051429",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma gulidjan",
+        "language": "es",
+        "entity": "Q17051429",
+        "source": "https://www.wikidata.org/wiki/Q17051429",
+        "status": "candidate"
+      },
+      {
+        "text": "colac",
+        "language": "fr",
+        "entity": "Q17051429",
+        "source": "https://www.wikidata.org/wiki/Q17051429",
+        "status": "candidate"
+      },
+      {
+        "text": "Gulidjan people",
+        "language": "en",
+        "entity": "Q5617663",
+        "source": "https://www.wikidata.org/wiki/Q5617663",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Gulidjan",
+      "en|Colac",
+      "en|Kolakngat language",
+      "en|Gulidjan language",
+      "es|Idioma gulidjan",
+      "fr|colac",
+      "en|Gulidjan people"
+    ],
+    "commons_queries_done": [
+      "Gulidjan flag",
+      "Gulidjan banner",
+      "Gulidjan coat of arms",
+      "Gulidjan standard",
+      "Colac flag",
+      "Colac banner",
+      "Colac coat of arms",
+      "Colac standard",
+      "Kolakngat language flag",
+      "Kolakngat language banner",
+      "Kolakngat language coat of arms",
+      "Kolakngat language standard",
+      "Gulidjan language flag",
+      "Gulidjan language banner",
+      "Gulidjan language coat of arms",
+      "Gulidjan language standard",
+      "Idioma gulidjan flag",
+      "Idioma gulidjan banner",
+      "Idioma gulidjan coat of arms",
+      "Idioma gulidjan standard",
+      "colac flag",
+      "colac banner",
+      "colac coat of arms",
+      "colac standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Gulidjan",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Colac",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Kolakngat language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Gulidjan language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma gulidjan",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "colac",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Gulidjan",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Colac",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Kolakngat language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Gulidjan language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma gulidjan",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "colac",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Gulidjan Country.svg",
+        "pageid": 201731675,
+        "size": 899,
+        "wordcount": 145,
+        "snippet": "org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English <span class=\"searchmatch\">Gulidjan</span> Country determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-06T05:26:20Z",
+        "query": "Gulidjan language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Map of the traditional lands of the Gulidjan people.png",
+        "pageid": 71042967,
+        "size": 354,
+        "wordcount": 158,
+        "snippet": "Attribution-Share Alike 4.0 truetrue English author name string: D A R C 12345 Wikimedia username: D A R C 12345 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-15T17:54:32Z",
+        "query": "Gulidjan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Great Egret (Ardea alba) - Flickr - patrickkavanagh (1).jpg",
+        "pageid": 160435687,
+        "size": 786,
+        "wordcount": 136,
+        "snippet": "date: 16 February 2025 operator: Flickr described at URL: https://www.flickr.com/photos/patrick_k59/54329950047/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-18T20:57:15Z",
+        "query": "Gulidjan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sharp-tailed Sandpiper (Calidris acuminata) (54163557838).jpg",
+        "pageid": 183245957,
+        "size": 596,
+        "wordcount": 131,
+        "snippet": "com/people/patrick_k59/ Flickr user ID: 63175631@N02 determination method or <span class=\"searchmatch\">standard</span>: SHA-1 described at URL: https://www.flickr.com/photos/patrick_k59/54163557838/",
+        "timestamp": "2026-02-06T08:22:49Z",
+        "query": "Gulidjan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Australian Pelican (Pelecanus conspicillatus) - Flickr - patrickkavanagh.jpg",
+        "pageid": 145935943,
+        "size": 833,
+        "wordcount": 152,
+        "snippet": "com/photos/patrick_k59/53546923136/ operator: Flickr URL: https://live.staticflickr.com/65535/53546923136_4c20a9e8c3_o.jpg determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-10T08:52:06Z",
+        "query": "Gulidjan standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2007-09-21, nr. 646.pdf",
+        "pageid": 24708052,
+        "size": 339,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-06T10:10:37Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2011-02-25, nr. 144.pdf",
+        "pageid": 24713157,
+        "size": 338,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2024-11-12T15:36:19Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2007-10-04, nr. 675.pdf",
+        "pageid": 24708084,
+        "size": 337,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-06T10:11:05Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1943-03-27, nr. 073.pdf",
+        "pageid": 24464556,
+        "size": 427,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:11:19Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1945-11-21, nr. 267.pdf",
+        "pageid": 24475141,
+        "size": 430,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-01-26T10:16:18Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1946-12-12, nr. 288.pdf",
+        "pageid": 24461325,
+        "size": 426,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-08-30T12:51:13Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1945-01-05, nr. 004.pdf",
+        "pageid": 24467061,
+        "size": 453,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-06-17T04:29:18Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1944-03-14, nr. 062.pdf",
+        "pageid": 24465980,
+        "size": 427,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:21:08Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1942-02-09, nr. 033.pdf",
+        "pageid": 24456884,
+        "size": 426,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T06:35:05Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1945-04-28, nr. 098.pdf",
+        "pageid": 24460165,
+        "size": 423,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-01-07T14:06:17Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1887-04-22, nr. 17.pdf",
+        "pageid": 24440453,
+        "size": 411,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:25:03Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-03-25, nr. 072.pdf",
+        "pageid": 24458664,
+        "size": 423,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-07-19T14:04:54Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1943-02-09, nr. 033.pdf",
+        "pageid": 24464369,
+        "size": 430,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:09:31Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-02-07, nr. 031.pdf",
+        "pageid": 24458440,
+        "size": 426,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-03-30T23:17:10Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1892-07-08, nr. 077.pdf",
+        "pageid": 24449558,
+        "size": 411,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2024-07-28T10:57:19Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1949-02-14, nr. 037.pdf",
+        "pageid": 24464194,
+        "size": 426,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:07:57Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2001-04-24, nr. 207.pdf",
+        "pageid": 24686970,
+        "size": 335,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T18:59:37Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1885-05-07, nr. 028.pdf",
+        "pageid": 24440346,
+        "size": 410,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:24:13Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1888-12-16, nr. 205.pdf",
+        "pageid": 24440929,
+        "size": 415,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:28:29Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1882-02-28, nr. 266.pdf",
+        "pageid": 24436633,
+        "size": 415,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T05:10:37Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1881-08-28, nr. 119.pdf",
+        "pageid": 24436145,
+        "size": 413,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-12-31T15:04:29Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1946-12-11, nr. 287.pdf",
+        "pageid": 24461321,
+        "size": 480,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-03-27T04:32:47Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-05-27, nr. 122.pdf",
+        "pageid": 24458882,
+        "size": 421,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-02-08T06:09:07Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2003-01-22, nr. 33.pdf",
+        "pageid": 24689407,
+        "size": 336,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T19:14:54Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2009-01-12, nr. 25.pdf",
+        "pageid": 24710321,
+        "size": 336,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-12-03T12:48:38Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea 1 1944-02-02, nr. 027.pdf",
+        "pageid": 24458401,
+        "size": 426,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T06:38:49Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1888-12-17, nr. 206.pdf",
+        "pageid": 24440930,
+        "size": 415,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2024-12-29T15:26:33Z",
+        "query": "Colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1877-04-09, nr. 079.pdf",
+        "pageid": 24434202,
+        "size": 412,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-05-07T09:03:27Z",
+        "query": "Colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 1999-01-15, nr. 7.pdf",
+        "pageid": 24684874,
+        "size": 335,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-01-26T17:40:04Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea a 2-a 1944-08-02, nr. 178.pdf",
+        "pageid": 24466544,
+        "size": 428,
+        "wordcount": 1,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2023-05-09T07:23:31Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Banner.jpg",
+        "pageid": 57945436,
+        "size": 474,
+        "wordcount": 166,
+        "snippet": "Wikimedia username: Mattinbgn author name string: Mattinbgn URL: https://commons.wikimedia.org/wiki/user:Mattinbgn determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:48Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:ColacMurrayStreet.JPG",
+        "pageid": 9091941,
+        "size": 830,
+        "wordcount": 166,
+        "snippet": "Victoria Date 7 January 2010 (according to Exif data) Source Own work Author Mattinbgn Other versions This image has an extracted file: <span class=\"searchmatch\">Colac</span> <span class=\"searchmatch\">Banner</span>.jpg.",
+        "timestamp": "2025-12-11T17:48:46Z",
+        "query": "colac banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The annual report of the Zoological and Acclimatisation Society of Victoria, and report of the annual meeting of the Society (IA annualreportzoo25zool).pdf",
+        "pageid": 92099097,
+        "size": 1182,
+        "wordcount": 1,
+        "snippet": "1\nYork, Queensland\n... 1\nAngatthella, Queensland 1\nDromn\nEssendon.\nKew\n<span class=\"searchmatch\">Colac</span>\nCarlton ...\nNewport.\nMalvern.\nSandhurst\nMelbourne\nDargo\n.\nMurchison\nCarlton",
+        "timestamp": "2022-07-17T22:19:40Z",
+        "query": "colac banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Barwon ballads and school verses (IA barwonballadssch00cuth).pdf",
+        "pageid": 94832705,
+        "size": 714,
+        "wordcount": 7,
+        "snippet": "PAGE\n\nxix\n\nIntroduction\n\nDedicatory Sonnet\n\nBARJVON\n\n\nCONTENTS\n\nX\n\nLake <span class=\"searchmatch\">Colac</span>\n\nAt Spring Creek\n\nThe Break-up of the Drought\nWattle Blossom Revisited\nGrass-Tree",
+        "timestamp": "2025-09-05T22:57:48Z",
+        "query": "colac banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:\"Festival of the lilies\" - being the fifth Easter Monday concert under the auspices of the Methodist Social Union (IA festivaloflilies00unse 0).pdf",
+        "pageid": 202034428,
+        "size": 1167,
+        "wordcount": 14,
+        "snippet": "HON?\n\nD.D.\n\nREV.\n\nJ.\n\nWM.\n\nGy ATICENS?\n\nBRIGGS,\n\nD.D.\n\nay\n\nrs\n\nLaymen:\n<span class=\"searchmatch\">COLAC</span>.\n\nAMBROSE\n\nBate\n\nKENT.\n\nBUGLE.\n\n7\nROWELL.\n\n&#039;\n\nT. G. MASON.\n\nR. J. SCORE",
+        "timestamp": "2026-10-19T21:40:43Z",
+        "query": "colac banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Musae sacræ- ... 1652 (IA bim early-english-books-1641-1700 musae-sacr- ailmer-john 1652).pdf",
+        "pageid": 198843177,
+        "size": 1484,
+        "wordcount": 14,
+        "snippet": "\nOY\n\n&quot;EcyA9v\n\n7\n\n\n4%\nWt\nWH\nbk.\n\nAO\n\n#:Caps\nvg - be CR\n\nTRE7\n\n&quot;W\n\nAtqui <span class=\"searchmatch\">colac</span> handicwultzm Acontinetire abrlavigkar”\n. Pontivaga navis, .. CEC\ni An.\nConcitavig",
+        "timestamp": "2026-09-08T21:21:41Z",
+        "query": "colac banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Harpers' popular cyclopædia of United States history from the aboriginal period, containing brief sketches of important events and conspicous actors (IA cu31924077730657).pdf",
+        "pageid": 98166176,
+        "size": 1282,
+        "wordcount": 15,
+        "snippet": "Harpers&#039; popular cyclopædia <span class=\"searchmatch\">of</span> United States history from the aboriginal period, containing brief sketches <span class=\"searchmatch\">of</span> important events and conspicous actors   (",
+        "timestamp": "2026-10-29T09:06:19Z",
+        "query": "colac coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Annual report of the Acclimatisation Society of Victoria - with the addresses delivered at the annual meeting of the Society... 1st-7th (1862-1871) (IA annualreportacc2accl).pdf",
+        "pageid": 91790453,
+        "size": 1295,
+        "wordcount": 7,
+        "snippet": "Halifax, A. W., Iiyneton.\n\nDraper, Rev. D. J-, St. Kilda.\n\nHancock, A. &amp; B., <span class=\"searchmatch\">Colac</span>.\n\nDutfield, A. J., Melbourne Club.\n\nHardinadd, — Port Albert.\n\nDuncan, Captain",
+        "timestamp": "2023-08-26T18:56:40Z",
+        "query": "colac banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A visit to the court of Morocco (IA visittocourtofmo00learrich).pdf",
+        "pageid": 97042634,
+        "size": 828,
+        "wordcount": 7,
+        "snippet": "A visit to the court <span class=\"searchmatch\">of</span> Morocco   (  ) Author Leared, Arthur, 1822-1879 Title A visit to the court <span class=\"searchmatch\">of</span> Morocco Publisher London, S. Low, Marston, Searle",
+        "timestamp": "2023-07-01T06:59:52Z",
+        "query": "colac coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Old Melbourne memories (IA oldmelbournememo00bold).pdf",
+        "pageid": 95903249,
+        "size": 886,
+        "wordcount": 1,
+        "snippet": "1, 1931. Public domain works must be out <span class=\"searchmatch\">of</span> copyright in both the United States and in the source country <span class=\"searchmatch\">of</span> the work in order to be hosted on the Commons",
+        "timestamp": "2024-08-20T05:53:24Z",
+        "query": "colac coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Old Melbourne Memories.djvu",
+        "pageid": 21500881,
+        "size": 721,
+        "wordcount": 7,
+        "snippet": "Description Australian writer and novelist Date <span class=\"searchmatch\">of</span> birth/death 6 August 1826  11 March 1915  Location <span class=\"searchmatch\">of</span> birth/death London  Melbourne  Authority file :",
+        "timestamp": "2025-10-22T05:57:50Z",
+        "query": "colac coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Journal, 1890-1895 (IA mhg794778427jo1890).pdf",
+        "pageid": 204300609,
+        "size": 1678,
+        "wordcount": 14,
+        "snippet": " 1895, loose scraps found in the journal and two photographs <span class=\"searchmatch\">of</span> Deane on the summit <span class=\"searchmatch\">of</span> Mt. Monadnock in New Hampshire. 249-288, 1-200, 1-114 p. ; 27",
+        "timestamp": "2026-12-05T10:42:59Z",
+        "query": "colac coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:The Examiner 1810-07-15- Iss 133 (IA sim examiner-a-weekly-paper-on-politics-literature-music 1810-07-15 133).pdf",
+        "pageid": 98203921,
+        "size": 1758,
+        "wordcount": 21,
+        "snippet": "This work is in the public domain in its country <span class=\"searchmatch\">of</span> origin and other countries and areas where the copyright term is the author&#039;s life plus 100 years or",
+        "timestamp": "2026-11-05T09:15:18Z",
+        "query": "colac coat of arms"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald colour.png",
+        "pageid": 164049989,
+        "size": 268,
+        "wordcount": 167,
+        "snippet": "English <span class=\"searchmatch\">Colac</span> Herald Logo author name string: The <span class=\"searchmatch\">Colac</span> Herald Wikimedia username: The <span class=\"searchmatch\">Colac</span> Herald URL: https://commons.wikimedia.org/wiki/User:The_<span class=\"searchmatch\">Colac</span>_Herald",
+        "timestamp": "2025-12-11T17:48:56Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Hotel Port Adelaide 01.jpg",
+        "pageid": 197071006,
+        "size": 346,
+        "wordcount": 120,
+        "snippet": "Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Colac</span> Hotel, Port Adelaide heading: 149.8478889531521 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:38Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 4.jpg",
+        "pageid": 196279509,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 149.55497359721804 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:43Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Hotel Port Adelaide 02.jpg",
+        "pageid": 197070994,
+        "size": 347,
+        "wordcount": 120,
+        "snippet": "Creative Commons Attribution 4.0 truetrue English <span class=\"searchmatch\">Colac</span> Hotel, Port Adelaide heading: 153.02074048680151 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:38Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 1.jpg",
+        "pageid": 196279501,
+        "size": 418,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 140.8862916006339 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:39Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 5.jpg",
+        "pageid": 196279510,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 146.94374846475068 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:46Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Reformer building.jpg",
+        "pageid": 169508228,
+        "size": 256,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:47:29Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 3.jpg",
+        "pageid": 196279502,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 148.90531914893617 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:42Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald building, Murray St, Colac.jpg",
+        "pageid": 169507691,
+        "size": 331,
+        "wordcount": 165,
+        "snippet": "CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1 heading: 220.6 degree",
+        "timestamp": "2026-02-21T18:47:07Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac fc icon.png",
+        "pageid": 79158130,
+        "size": 327,
+        "wordcount": 22,
+        "snippet": "English Wikimedia username: Fma12 URL: https://commons.wikimedia.org/wiki/user:Fma12 author name string: Fma12 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-03-24T21:15:50Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 2.jpg",
+        "pageid": 196279504,
+        "size": 419,
+        "wordcount": 131,
+        "snippet": "from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 146.21178821178822 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:42Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac railway station 2026 6.jpg",
+        "pageid": 196279630,
+        "size": 413,
+        "wordcount": 131,
+        "snippet": "English View from a V/Line service to Warrnambool of <span class=\"searchmatch\">Colac</span> railway station in July 2026 heading: 88.076171875 degree determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-21T13:34:47Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald newspaper front page from the 23 April 2025.jpg",
+        "pageid": 164049753,
+        "size": 387,
+        "wordcount": 157,
+        "snippet": "The <span class=\"searchmatch\">Colac</span> Herald Wikimedia username: The <span class=\"searchmatch\">Colac</span> Herald URL: https://commons.wikimedia.org/wiki/User:The_<span class=\"searchmatch\">Colac</span>_Herald determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:58Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald current building.jpg",
+        "pageid": 169510190,
+        "size": 258,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:57Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Thomatis-Colac College.png",
+        "pageid": 116742731,
+        "size": 306,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-26T21:51:02Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald Masthead Evolution.png",
+        "pageid": 169604032,
+        "size": 253,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:48:08Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald Award Honour Roll.jpg",
+        "pageid": 170112358,
+        "size": 261,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:48:46Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Kit body colac fc.png",
+        "pageid": 79158131,
+        "size": 304,
+        "wordcount": 158,
+        "snippet": "English URL: https://commons.wikimedia.org/wiki/user:Fma12 Wikimedia username: Fma12 author name string: Fma12 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-05-22T21:54:48Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:HMAS Colac SLV H91.108 1430.jpeg",
+        "pageid": 27823951,
+        "size": 337,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-14T03:06:50Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald Masthead Evolution horizontal.png",
+        "pageid": 169604206,
+        "size": 253,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:54Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Memorial Anzac Day 2017.jpg",
+        "pageid": 66881394,
+        "size": 496,
+        "wordcount": 158,
+        "snippet": "Wikimedia username: Jeanne50 URL: https://commons.wikimedia.org/wiki/user:Jeanne50 author name string: Jeanne50 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-11T17:48:59Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:G41 Shunting NQR wagons at Colac 1959.jpg",
+        "pageid": 87870066,
+        "size": 573,
+        "wordcount": 136,
+        "snippet": "BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue English G41 Shunting NQR wagons at <span class=\"searchmatch\">Colac</span> 1959 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-21T00:59:07Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Victoria LGAs pre- vs post-amalgamation Colac Otway.png",
+        "pageid": 176379999,
+        "size": 1534,
+        "wordcount": 132,
+        "snippet": "org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English A map of <span class=\"searchmatch\">Colac</span> Otway Shire showing the predecessor LGAs that overlapped the area before",
+        "timestamp": "2026-04-22T01:55:13Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Community Library Learning Centre.jpg",
+        "pageid": 48277794,
+        "size": 331,
+        "wordcount": 161,
+        "snippet": "https://commons.wikimedia.org/wiki/user:Roslyn_Cousins Wikimedia username: Roslyn Cousins author name string: Roslyn Cousins determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-03-24T21:15:40Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Printing Press in Colac Herald offices.jpg",
+        "pageid": 169506433,
+        "size": 301,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-23T20:56:49Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:HMAS Colac SLV H91.108 1431.jpeg",
+        "pageid": 27823975,
+        "size": 338,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-21T23:37:16Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colac Herald paper at Ballarat Rural Press.jpg",
+        "pageid": 169509475,
+        "size": 261,
+        "wordcount": 161,
+        "snippet": "author name string: WillBS.CH Wikimedia username: WillBS.CH URL: https://commons.wikimedia.org/wiki/User:WillBS.CH determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-21T18:46:16Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Glen Alvie, Colac.jpg",
+        "pageid": 193638530,
+        "size": 375,
+        "wordcount": 102,
+        "snippet": "org/licenses/by/4.0CC BY 4.0 Creative Commons Attribution 4.0 truetrue English Glen Alvie Homestead, <span class=\"searchmatch\">Colac</span> determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-23T11:21:21Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Australia-Map-VIC-LGA-Colac Otway.png",
+        "pageid": 1963321,
+        "size": 355,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2023-10-03T04:11:46Z",
+        "query": "colac standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României. Partea I 2008-02-12, nr. 110.pdf",
+        "pageid": 24709186,
+        "size": 338,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2025-12-08T20:10:41Z",
+        "query": "colac flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Monitorul Oficial al României 1878-06-03, nr. 122.pdf",
+        "pageid": 24435262,
+        "size": 411,
+        "wordcount": 7,
+        "snippet": "public authorities and organizations, such as armorial bearings, seals, <span class=\"searchmatch\">flags</span>, emblems, shields, badges and medals; (d) means of payment; (e) news and",
+        "timestamp": "2026-06-27T23:31:49Z",
+        "query": "colac flag"
+      }
+    }
+  ],
+  "name": "Gulidjan"
+}

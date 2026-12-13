@@ -1,0 +1,803 @@
+{
+  "discovery": {
+    "hits": {
+      "Q2530880": {
+        "labels": {
+          "en": "Mehinako people",
+          "pt": "Mehinako people",
+          "es": "Mehinako people",
+          "fr": "Mehinako people",
+          "de": "Mehinako people",
+          "ru": "Mehinako people",
+          "ar": "Mehinako people",
+          "zh": "Mehinako people",
+          "ja": "Mehinako people",
+          "ko": "Mehinako people",
+          "it": "Mehinako people",
+          "fa": "Mehinako people",
+          "tr": "Mehinako people",
+          "nl": "Mehinako people",
+          "pl": "Mehinako people",
+          "hi": "Mehinako people"
+        },
+        "descriptions": {
+          "en": "ethnic group",
+          "pt": "povo indígena Mehinako",
+          "es": "ethnic group",
+          "fr": "ethnic group",
+          "de": "indigenes Volk in Brasilien",
+          "ru": "ethnic group",
+          "ar": "ethnic group",
+          "zh": "ethnic group",
+          "ja": "ethnic group",
+          "ko": "ethnic group",
+          "it": "ethnic group",
+          "fa": "ethnic group",
+          "tr": "ethnic group",
+          "nl": "volk",
+          "pl": "ethnic group",
+          "hi": "ethnic group"
+        },
+        "exact": true
+      },
+      "Q3501838": {
+        "labels": {
+          "es": "Mehinaku",
+          "de": "Mehinaku",
+          "it": "Mehinaku"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q139712451": {
+        "labels": {
+          "es": "Mehinaku",
+          "de": "Mehinaku",
+          "it": "Mehinaku"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q139949873": {
+        "labels": {
+          "es": "Mehinaku",
+          "de": "Mehinaku",
+          "it": "Mehinaku"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q140232545": {
+        "labels": {
+          "es": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village",
+          "de": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village",
+          "it": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q140730810": {
+        "labels": {
+          "es": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village.",
+          "de": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village.",
+          "it": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village."
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q137482874": {
+        "labels": {
+          "es": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR.",
+          "de": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR.",
+          "it": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR."
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q2530880": {
+        "labels": {
+          "nl": {
+            "language": "nl",
+            "value": "Mehinako"
+          },
+          "en": {
+            "language": "en",
+            "value": "Mehinako people"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Mehináku"
+          },
+          "it": {
+            "language": "it",
+            "value": "Mehinaku"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "میہیناکو"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Meinacos"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Мехінаку"
+          },
+          "es": {
+            "language": "es",
+            "value": "Mehináku"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Mehináku"
+          },
+          "de": {
+            "language": "de",
+            "value": "Mehinako"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Mehinako"
+          },
+          "avk": {
+            "language": "avk",
+            "value": "Mehináku mikrasane"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "شعب مهيناكو"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Mehinakus"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "mehinaku"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Mehinako"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Mehinakular"
+          }
+        },
+        "aliases": {
+          "es": [
+            {
+              "language": "es",
+              "value": "Mehinaku"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "Mehináku"
+            },
+            {
+              "language": "de",
+              "value": "Meinacos"
+            }
+          ],
+          "pt-br": [
+            {
+              "language": "pt-br",
+              "value": "Meinaco"
+            },
+            {
+              "language": "pt-br",
+              "value": "Meinacu"
+            },
+            {
+              "language": "pt-br",
+              "value": "Meinaku"
+            }
+          ]
+        },
+        "claims": {
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "78c418b23321d5fb4f222a26fe622872b500743b",
+                "datavalue": {
+                  "value": "Indios para 1894 00.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q2530880$eb1b78c8-4d01-63da-1002-9179540f1f51",
+              "rank": "normal"
+            }
+          ],
+          "P1705": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P1705",
+                "hash": "b8be27f6b7cf2ba0d2e6de2f41f1dfb23ce6c3fc",
+                "datavalue": {
+                  "value": {
+                    "text": "Mehinako",
+                    "language": "mis"
+                  },
+                  "type": "monolingualtext"
+                },
+                "datatype": "monolingualtext"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P407": [
+                  {
+                    "snaktype": "value",
+                    "property": "P407",
+                    "hash": "72d8e191939da11cede96c882664cde34fcd79d2",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 626753,
+                        "id": "Q626753"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P407"
+              ],
+              "id": "Q2530880$58528F45-EA24-42AB-8248-654BA8B8DFCA",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ba459005ad9174c72e84da66f79181044eb3e03",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "85fda3d0b2f37160323dd0e0c6ab8551c0781425",
+                        "datavalue": {
+                          "value": "https://pib.socioambiental.org/pt/Quadro_Geral_dos_Povos",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "55dc85701a466fb941a0592ab70405b675fccada",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-01-23T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 155,
+                    "id": "Q155"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2530880$3af30fc9-4b00-c5f8-c8b8-ee54a9ee827d",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "2e5c00d017851096eb4b049c89cdc83871a03ec3",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 103817,
+                    "id": "Q103817"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2530880$7B94B140-145F-4239-A89B-613E56FC1CCA",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                },
+                {
+                  "hash": "5ba459005ad9174c72e84da66f79181044eb3e03",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "85fda3d0b2f37160323dd0e0c6ab8551c0781425",
+                        "datavalue": {
+                          "value": "https://pib.socioambiental.org/pt/Quadro_Geral_dos_Povos",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "55dc85701a466fb941a0592ab70405b675fccada",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-01-23T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Indios para 1894 00.jpg",
+        "pageid": 5588974,
+        "size": 445,
+        "wordcount": 27,
+        "snippet": "org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English expression, gesture or body pose: standing determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-16T15:04:10Z",
+        "query": "Meinacos standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Colar Mehinaku.jpg",
+        "pageid": 126441962,
+        "size": 506,
+        "wordcount": 168,
+        "snippet": "string: Luizpuodzius Wikimedia username: Luizpuodzius URL: https://commons.wikimedia.org/wiki/User:Luizpuodzius determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-15T21:29:56Z",
+        "query": "Mehinaku standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Bows and arrows in central Brazil (IA cu31924089417905).pdf",
+        "pageid": 98213612,
+        "size": 1408,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-14T02:16:57Z",
+        "query": "Mehinaku standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Abhandlungen der Mathematisch-Physikalischen Classe der Königlich Bayerischen Akademie der Wissenschaften (IA abhandlungender241910knig).pdf",
+        "pageid": 91450025,
+        "size": 996,
+        "wordcount": 24,
+        "snippet": "abhandlungender241910knig described at URL: https://archive.org/download/abhandlungender241910knig/abhandlungender241910knig.pdf determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-01T19:08:56Z",
+        "query": "Mehinaku standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:ISBN 9789233037984 UNESCO Atlas de las lenguas del mundo en peligro - Segunda edición 2010 - 189453spa.pdf",
+        "pageid": 163434890,
+        "size": 500,
+        "wordcount": 152,
+        "snippet": "las lenguas del mundo en peligro - Segunda edición 2010 (traducción de la tercea edición del original en inglés) determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-28T21:52:51Z",
+        "query": "Mehinaku standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:ISBN 9789232040961 UNESCO Atlas des langues en danger dans le monde - Seconde édition 2010 - 189451fre.pdf",
+        "pageid": 163434888,
+        "size": 595,
+        "wordcount": 174,
+        "snippet": "danger dans le monde - Seconde édition 2010 (traduction en français de la troisième édition de l&#039;original anglais) determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-28T21:52:50Z",
+        "query": "Mehinaku standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Mehinako people",
+        "language": "en",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Meinacos",
+        "language": "pt",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehináku",
+        "language": "es",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehinaku",
+        "language": "es",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehinako",
+        "language": "fr",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehinako",
+        "language": "de",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehináku",
+        "language": "de",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Meinacos",
+        "language": "de",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehinaku",
+        "language": "it",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehinakular",
+        "language": "tr",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      },
+      {
+        "text": "Mehinako",
+        "language": "nl",
+        "entity": "Q2530880",
+        "source": "https://www.wikidata.org/wiki/Q2530880",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Mehinako people",
+      "pt|Meinacos",
+      "es|Mehináku",
+      "es|Mehinaku",
+      "fr|Mehinako",
+      "de|Mehinako",
+      "de|Mehináku",
+      "de|Meinacos",
+      "it|Mehinaku",
+      "tr|Mehinakular",
+      "nl|Mehinako"
+    ],
+    "commons_queries_done": [
+      "Mehinako flag",
+      "Mehinako banner",
+      "Mehinako coat of arms",
+      "Mehinako standard",
+      "Mehinako people flag",
+      "Mehinako people banner",
+      "Mehinako people coat of arms",
+      "Mehinako people standard",
+      "Meinacos flag",
+      "Meinacos banner",
+      "Meinacos coat of arms",
+      "Meinacos standard",
+      "Mehináku flag",
+      "Mehináku banner",
+      "Mehináku coat of arms",
+      "Mehináku standard",
+      "Mehinaku flag",
+      "Mehinaku banner",
+      "Mehinaku coat of arms",
+      "Mehinaku standard",
+      "Mehinakular flag",
+      "Mehinakular banner",
+      "Mehinakular coat of arms",
+      "Mehinakular standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinako",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinako people",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Meinacos",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehináku",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinaku",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinakular",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinako",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinako people",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Meinacos",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehináku",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinaku",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Mehinakular",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Indios para 1894 00.jpg",
+        "pageid": 5588974,
+        "size": 445,
+        "wordcount": 27,
+        "snippet": "org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English expression, gesture or body pose: standing determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-16T15:04:10Z",
+        "query": "Meinacos standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Colar Mehinaku.jpg",
+        "pageid": 126441962,
+        "size": 506,
+        "wordcount": 168,
+        "snippet": "string: Luizpuodzius Wikimedia username: Luizpuodzius URL: https://commons.wikimedia.org/wiki/User:Luizpuodzius determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-15T21:29:56Z",
+        "query": "Mehinaku standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Bows and arrows in central Brazil (IA cu31924089417905).pdf",
+        "pageid": 98213612,
+        "size": 1408,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-14T02:16:57Z",
+        "query": "Mehinaku standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Abhandlungen der Mathematisch-Physikalischen Classe der Königlich Bayerischen Akademie der Wissenschaften (IA abhandlungender241910knig).pdf",
+        "pageid": 91450025,
+        "size": 996,
+        "wordcount": 24,
+        "snippet": "abhandlungender241910knig described at URL: https://archive.org/download/abhandlungender241910knig/abhandlungender241910knig.pdf determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-01T19:08:56Z",
+        "query": "Mehinaku standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:ISBN 9789233037984 UNESCO Atlas de las lenguas del mundo en peligro - Segunda edición 2010 - 189453spa.pdf",
+        "pageid": 163434890,
+        "size": 500,
+        "wordcount": 152,
+        "snippet": "las lenguas del mundo en peligro - Segunda edición 2010 (traducción de la tercea edición del original en inglés) determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-28T21:52:51Z",
+        "query": "Mehinaku standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:ISBN 9789232040961 UNESCO Atlas des langues en danger dans le monde - Seconde édition 2010 - 189451fre.pdf",
+        "pageid": 163434888,
+        "size": 595,
+        "wordcount": 174,
+        "snippet": "danger dans le monde - Seconde édition 2010 (traduction en français de la troisième édition de l&#039;original anglais) determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-28T21:52:50Z",
+        "query": "Mehinaku standard"
+      }
+    }
+  ],
+  "name": "Mehinako"
+}

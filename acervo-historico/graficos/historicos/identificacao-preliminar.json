@@ -1,0 +1,1631 @@
+{
+  "counts": {
+    "total": 102,
+    "identity_candidates": 46,
+    "period_candidates": 13,
+    "territory_candidates": 34
+  },
+  "records": [
+    {
+      "name": "Coat of Arms of Belz Principality.svg",
+      "file": "513c49c23b3f7e713dbef4107ff4158b66fda7f7497a93bbfb021bbe6a7237ff.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Belz_Principality.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Italy (1848-1870).svg",
+      "file": "9754905d4cb76f6a3d794e3c94edb2d797cd5869ecd498d24388ebe484448543.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Italy_(1848-1870).svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": "Kingdom of Italy",
+      "period_candidates": [
+        {
+          "from_year": 1848,
+          "to_year": 1870
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Italy",
+          "years": [
+            1914
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1720-1815).svg",
+      "file": "e066f69cf0bee701160ceb9b15efbef438ac9b6d9e66f58bcd36f04c0e95b09c.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1720-1815).svg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [
+        {
+          "from_year": 1720,
+          "to_year": 1815
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1815-1831).svg",
+      "file": "ef5c24184282869948e6085af12bf7c669f52e3655284d709f591251b2e97340.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1815-1831).svg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [
+        {
+          "from_year": 1815,
+          "to_year": 1831
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1831-1848).svg",
+      "file": "2138165ba5094b46a0ba49cc4b5719315c7a884f79b1d440df5b10a473052e72.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1831-1848).svg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [
+        {
+          "from_year": 1831,
+          "to_year": 1848
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1833-1848).jpg",
+      "file": "dba812da20f1c7052e464537807f3c19d141ebb186de7d2aa29889264327de16.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1833-1848).jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [
+        {
+          "from_year": 1833,
+          "to_year": 1848
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1833-1848).png",
+      "file": "4ea40c4ae0979e3cd49e11f4e8cca4a8b23584541068e2c5cd60d6ee982fba01.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1833-1848).png",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [
+        {
+          "from_year": 1833,
+          "to_year": 1848
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1848).svg",
+      "file": "ad98efe4f40c5a7768f4c27f60a870b8de2f3ec843cb04298a188692b2a463e6.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1848).svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 2.jpg",
+      "file": "0e413bdc85a1f8479b80a2f1e5b3de95ccd092450404ad56914296305a8cf81d.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_2.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 3.jpg",
+      "file": "b6aed8bb8372ebf1b581d84dc5ff40cc5b2ecd2f1780a993965769a5269bf4db.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_3.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 4.jpg",
+      "file": "01335272705404d50e6bc44546d0fec61aef4b4a05864920ec37d08452b539bb.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_4.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 5.jpg",
+      "file": "d92554c0704f22104f9421e0490ba11ebe565f5599a4ebfe073441cf427a3b6b.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_5.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 6.jpg",
+      "file": "89e7efb3526c20677dbd9360f948dfc83a1bb7fe37bf356aa9e0b9f2ae38e599.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_6.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 7.jpg",
+      "file": "47e6ab846d780d59feaf003121331b889a9ef6b96eb0112521ff7d759c73b328.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_7.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 8.jpg",
+      "file": "66c8b1a917e9145f15fbd5b98a286c595e26ead697787e119bade1234f79eb00.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_8.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Kingdom of Sardinia",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Kingdom of Sardinia",
+          "years": [
+            1783,
+            1800,
+            1815
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the Sultanate of Morocco.svg",
+      "file": "4b1bfda7b7369b79acfc90cb779c92d6664255dbead69692adaa68f45362cb2b.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Sultanate_of_Morocco.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of arms of the United Kingdom (2022, variant 2).svg",
+      "file": "9f174df23d430fa5fd2afb7a84c05cdcd2579a870212514e8dd9d158e6c63ec3.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(2022,_variant_2).svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Early Coat of Arms of the Republic of Danzig (Napoleonic).svg",
+      "file": "d166fb233a92c18ae31cef345c57fb65f531dcfa53edbde905ea8c7e42a3114e.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Early_Coat_of_Arms_of_the_Republic_of_Danzig_(Napoleonic).svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Republic of Danzig",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Emblem of the Empire of Great(er) Manchuria for the Commonswiki Graphics Lab.png",
+      "file": "8826c950082f4250a6c78c9525247280f0916f21797211d61c3ccb15370d4ea2.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Empire_of_Great(er)_Manchuria_for_the_Commonswiki_Graphics_Lab.png",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Almoravid dynasty 1073 1147.svg",
+      "file": "c877fb0a30b4d24e98464804fe3e3ad68be0c712dfa33d51558df3f689ef100b.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Almoravid_dynasty_1073_1147.svg",
+      "license": "Public domain",
+      "identity_candidate": "Almoravid dynasty",
+      "period_candidates": [
+        {
+          "from_year": 1073,
+          "to_year": 1147
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Almoravid dynasty",
+          "years": [
+            1100
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Idrisid dynasty (780 1070) (1258 1659).svg",
+      "file": "d4f04e29662101740e317ac05ae7c0a1011e15818b351dc8a174efeb9929e536.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Idrisid_dynasty_(780_1070)_(1258_1659).svg",
+      "license": "Public domain",
+      "identity_candidate": "Idrisid dynasty",
+      "period_candidates": [
+        {
+          "from_year": 780,
+          "to_year": 1070
+        },
+        {
+          "from_year": 1258,
+          "to_year": 1659
+        }
+      ],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Korean Empire (1905-1910).png",
+      "file": "3ef34614619ae9c0f63b06a6e22a8f1f6d411b99a3b4bebbc824d844cee768ae.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Korean_Empire_(1905-1910).png",
+      "license": "CC0",
+      "identity_candidate": "Korean Empire",
+      "period_candidates": [
+        {
+          "from_year": 1905,
+          "to_year": 1910
+        }
+      ],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Marinid and Saadi Dynasty (1258-1420) (1554-1659).svg",
+      "file": "75bbca6aeb90aa548b3cd500b0e120253093c544a63c8ccc7f1f7daa8210d3f7.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Marinid_and_Saadi_Dynasty_(1258-1420)_(1554-1659).svg",
+      "license": "Public domain",
+      "identity_candidate": "Marinid dynasty",
+      "period_candidates": [
+        {
+          "from_year": 1258,
+          "to_year": 1420
+        },
+        {
+          "from_year": 1554,
+          "to_year": 1659
+        }
+      ],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Tang Dynasty (China).png",
+      "file": "aa88fad77144f8fd31ff6ef77f71921f978b6d381b1fa7cf2cc779c166c09241.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tang_Dynasty_(China).png",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Tang Dynasty",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Tang Dynasty.png",
+      "file": "b64e367789dd7053d54d89086add96915c57f2fe5db8bfad551737e75037e6a0.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tang_Dynasty.png",
+      "license": "CC0",
+      "identity_candidate": "Tang Dynasty",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Empire of Vietnam (1945).svg",
+      "file": "afea3352beac3f9a1babd5639377c2d94d144d9394b700d6f32ff99f69a5b79c.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Empire_of_Vietnam_(1945).svg",
+      "license": "Public domain",
+      "identity_candidate": "Empire of Vietnam",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Frankish Empire.svg",
+      "file": "8c0b13573b708dcbf7fa17ce75cca0d5501542591fb45913ce4debe387bb139a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Frankish_Empire.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Kingdom of Spain.svg",
+      "file": "5545d8dde14728d56a147452d2821a608a34354319b1d2562be9c272e95191da.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Spain.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Late Tang dynasty army (rectangle).svg",
+      "file": "117e3e4a1a236c41a32a9c02c3ee54f009feca74519564ee02b141774d9ca2ce.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Late_Tang_dynasty_army_(rectangle).svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Tang Dynasty",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Republic of Formosa and Empire of Japan.png",
+      "file": "e9d6563cb7ccf29550b664bcd692ae8a32f902c240d687aabbba2985aa4a3f24.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_and_Empire_of_Japan.png",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Roman Empire.svg",
+      "file": "bc3ffb670d93c82b95283c3599f9ac9581f4c699eb545dee490b6147f7c20c08.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Roman_Empire.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": "Roman Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Roman Empire",
+          "years": [
+            -1,
+            100,
+            200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Grand Coat of Arms of Grand Duchy of Poznań.svg",
+      "file": "122d8eb8bfb6cca8449448fd10dc2051b00aef6baf116f506c1b0962cbdc203c.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Coat_of_Arms_of_Grand_Duchy_of_Pozna%C5%84.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Imperial Coat of Arms of the Empire of Austria.svg",
+      "file": "24abc64d67e17d139621a716e0425c9b80b5b760cb286a80ea3aaa0836994dd3.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_Coat_of_Arms_of_the_Empire_of_Austria.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Late Coat of Arms of the Republic of Danzig (Napoleonic).svg",
+      "file": "d6e875a9ec8ec7b8f4415e87f70d780886d3d9987940b857e3ecaa491b713bc9.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Late_Coat_of_Arms_of_the_Republic_of_Danzig_(Napoleonic).svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Republic of Danzig",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Lesser Coat of Arms of the Republic of Danzig (Napoleonic).svg",
+      "file": "0459aa04a8c5aa73dce7a6a168ece037bcc61d8db1fb6efe290e64dece6108f1.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lesser_Coat_of_Arms_of_the_Republic_of_Danzig_(Napoleonic).svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Republic of Danzig",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Lesser coat of arms of the Russian Empire.svg",
+      "file": "849b73241a752df5a42097be51cc11093803b8771f152a4cb658d76c3b9fbacf.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_the_Russian_Empire.svg",
+      "license": "Public domain",
+      "identity_candidate": "Russian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Russian Empire",
+          "years": [
+            1783,
+            1800,
+            1815,
+            1878,
+            1880,
+            1900,
+            1914
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Royal Coat of Arms of the Kingdom of Scotland.svg",
+      "file": "06fd3d7f7c3b0873cd34a13065e3c9b6fa7464d305157505a30247a437f09347.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Coat_of_Arms_of_the_Kingdom_of_Scotland.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+      "file": "460dd63ea309aa3955576b7940f62c51248b08bbeab18a791b94f92acea8b5c1.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_coat_of_arms_of_the_United_Kingdom_(St._Edward%27s_Crown).svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Suryaprabha. Detail of banner, Tang dynasty, 8th century, Dunhuang. British Museum.jpg",
+      "file": "e196be93df1a9a219804863af7b935d3faa373b1117dfcd467c74376d21df59f.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Suryaprabha._Detail_of_banner,_Tang_dynasty,_8th_century,_Dunhuang._British_Museum.jpg",
+      "license": "Public domain",
+      "identity_candidate": "Tang Dynasty",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Tang Dynasty Speculative Banner.png",
+      "file": "c49dcbe0b7930a934feee1f2a00b239723f532836fb33e293414fc78eecd916b.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Tang_Dynasty_Speculative_Banner.png",
+      "license": "CC0",
+      "identity_candidate": "Tang Dynasty",
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "The Republic of Morocco flag علم راية الجمهورية المغربية Drapeau Republique du Maroc Tagduda Tamerrukit.png",
+      "file": "f01b01a97a283394142d910facfce28316aadf5f9a6d8c67fd2297eb01d04560.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Republic_of_Morocco_flag_%D8%B9%D9%84%D9%85_%D8%B1%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9_Drapeau_Republique_du_Maroc_Tagduda_Tamerrukit.png",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "The Royal coat of arms of the United Kingdom at Law Courts Building, Sydney.jpg",
+      "file": "6ef4b209720212cf966867fa48ef040101bbaf7d5f1f828af8f738485291c7b7.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Royal_coat_of_arms_of_the_United_Kingdom_at_Law_Courts_Building,_Sydney.jpg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "The flag of China (Republic of ) in sydney.JPG",
+      "file": "b1714ba075741ff14387a9908884bd6165b0eb0c0e8414e6f5cf086e5d0320c7.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_flag_of_China_(Republic_of_)_in_sydney.JPG",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Banner of the Holy Roman Emperor with haloes (1430-1806).svg",
+      "file": "63e9d8e825bf7134483b5a5d2a15ea9a92f186f81fbbcc0d9dbceb874aa0612e.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Holy Roman Empire",
+      "period_candidates": [
+        {
+          "from_year": 1430,
+          "to_year": 1806
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Holy Roman Empire",
+          "years": [
+            1000,
+            1100,
+            1200,
+            1279,
+            1300,
+            1400,
+            1492,
+            1500,
+            1530,
+            1600,
+            1650,
+            1700,
+            1715
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Carthaginian Empire flag (local).svg",
+      "file": "567b300d95be15c29ee18a80f842bdd539a40e55afdd4d3ccf0534192330106d.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carthaginian_Empire_flag_(local).svg",
+      "license": "CC BY 4.0",
+      "identity_candidate": "Carthaginian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Carthaginian Empire",
+          "years": [
+            -500,
+            -400,
+            -323,
+            -300
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of Arms of the Roman Catholic Military Ordinariate of Canada.svg",
+      "file": "fd7f088bc91c37ad4a5068a609188e2dd2acd931ddcd1af95de5f7121765980f.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Roman_Catholic_Military_Ordinariate_of_Canada.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Coat of Arms of the Russian Federation.svg",
+      "file": "bb6f3c799dad93f1996032182082052012d9c3445669fb98a5f6a900473b2aeb.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Russian_Federation.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Derafsh kaviani 2.svg",
+      "file": "5c524765c48bfd1dbe237a367525332efa993bfa1cdd1dfba248864b033405a2.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Derafsh_kaviani_2.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Sasanian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Sasanian Empire",
+          "years": [
+            500,
+            600,
+            700
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Derafsh kaviani.svg",
+      "file": "686d751b9e48025a57b8fcca71291e6269deb0c8be72e6061e29b6017173c1f5.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Derafsh_kaviani.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Sasanian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Sasanian Empire",
+          "years": [
+            500,
+            600,
+            700
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Derafsh kaviyani.svg",
+      "file": "fcf1bf4ebb1b00144c4fc145ce37b0612d01b2aebbf04bc0f01ce4f0507d587f.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Derafsh_kaviyani.svg",
+      "license": "CC0",
+      "identity_candidate": "Sasanian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Sasanian Empire",
+          "years": [
+            500,
+            600,
+            700
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Emblem of the Imperial State of Iran.svg",
+      "file": "3d2bac4e157226db58ed766585d72eed56b4ea7c397092de34dd4f0e6cdb97ae.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Imperial_State_of_Iran.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": "Iran",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Iran",
+          "years": [
+            1920,
+            1930,
+            1938,
+            1945,
+            1960,
+            1994,
+            2000,
+            2010
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Ethnic Macedonian flag with blue center.svg",
+      "file": "3c28d2e2d1fbf14d949d8a1c5e17c24a6936d608a37a3b35f7459cfba702f95a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ethnic_Macedonian_flag_with_blue_center.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag Tanit Symbol.svg",
+      "file": "fc1b3db0f6d253cc1cd489ec5c610efb75948c61efec0c22ad57e6afb9f12423.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_Tanit_Symbol.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Carthaginian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Carthaginian Empire",
+          "years": [
+            -500,
+            -400,
+            -323,
+            -300
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Drugovo Municipality, North Macedonia.svg",
+      "file": "c059042af7d95f2e983864f2483ab67b187ada8f6e8e781d44e2fb253c5fb3da.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Drugovo_Municipality,_North_Macedonia.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Greek Macedonia.svg",
+      "file": "54f51d070dfa561f0b2249124eb8b09cac395cbd47f887c12aefc7a9111d8c1a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Greek_Macedonia.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Macedonia (1992–1995), 3-2.svg",
+      "file": "b5c00dff076b099f801eaa4bdb8752a3630dfaa94395fd99ba148dd37924472a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Macedonia_(1992%E2%80%931995),_3-2.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [
+        {
+          "from_year": 1992,
+          "to_year": 1995
+        }
+      ],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Macedonia (1992–1995).svg",
+      "file": "3a35e9e9352b6a0ed674a6a1ab80b4e617d2dfc914944d60f5305d7481e065a0.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Macedonia_(1992%E2%80%931995).svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [
+        {
+          "from_year": 1992,
+          "to_year": 1995
+        }
+      ],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Makedonska Kamenica Municipality, North Macedonia.svg",
+      "file": "965fc241df7e72b075b333af890f678885bd2b5ca8fbb24c324016384d210b60.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Makedonska_Kamenica_Municipality,_North_Macedonia.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of Turkey.svg",
+      "file": "5a47e932cdb371d9708d8c9a209d3acfd006cdd3ee7dd38ae44df6180e170e90.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Macedonians in Serbia.svg",
+      "file": "33a45e531ad205a1578fd2d67caa2042d4daf54a6d08141b128232ce4e8ac469.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Macedonians_in_Serbia.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the Makedonska Kamenica Municipality, North Macedonia.svg",
+      "file": "f21ffd2ecc238e3caf1228c2407b484f16af9e806030424263f02f8ed73bd0b4.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Makedonska_Kamenica_Municipality,_North_Macedonia.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Flag of the President of Tajikistan.svg",
+      "file": "b0b560110ab9915c34912df9381f6e30422f65e5a87d865fe539a823fff2d4c7.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_President_of_Tajikistan.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Golden Sassanid Vexillum.svg",
+      "file": "4b5777b706af6f2f1ea2026143bf5df85948428cb8d886d7aa9d43a3239ba7f1.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Sassanid_Vexillum.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Sasanian Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Sasanian Empire",
+          "years": [
+            500,
+            600,
+            700
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Han Chinese flag.svg",
+      "file": "d9f76830ee9c40fa82fa565b5024d6b14edfd546e54c768d13b4960237137c5c.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Han_Chinese_flag.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Labarum (Saltire Pattern).svg",
+      "file": "6a924a62298994ad4a3dec12323f61da38228afb0e55878326d63bfb4bc7fe41.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Labarum_(Saltire_Pattern).svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Roman Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Roman Empire",
+          "years": [
+            -1,
+            100,
+            200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Labarum of Constantine III.svg",
+      "file": "5e24b8a9c09bb98082eb31adc8d82a123eb3ca5f8123411e4ea525e352471fe0.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Labarum_of_Constantine_III.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": "Roman Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Roman Empire",
+          "years": [
+            -1,
+            100,
+            200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Lion and Sun Emblem of Persia.svg",
+      "file": "6091665ca22fcfa9005cffed74c51eee47976d1183c7875884e0155385a1219e.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lion_and_Sun_Emblem_of_Persia.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Military flag of the Roman Republic (19th century).svg",
+      "file": "046b53e95b6d8184a6e474756b6d85550204ae840712a45dae1dc1ebc0608bca.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Military_flag_of_the_Roman_Republic_(19th_century).svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Nome standard.svg",
+      "file": "47977cd1ea4d2814917468201539790703011311f3bc35f37822932d7c75f0d9.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nome_standard.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "North Macedonia flag wordmark mk.svg",
+      "file": "b7ef4a6a8118c37e9e46a6c9d4b561c4113b38d199de65d5fd61f4ffecfcc16e.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:North_Macedonia_flag_wordmark_mk.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "North Macedonia flag wordmark.svg",
+      "file": "c8055412efc1adb7f824e3e2ffee47ed60fc5c0c1f83093738e7392d8f330a3d.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:North_Macedonia_flag_wordmark.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Pre-Qing Chinese Imperial Banner.svg",
+      "file": "287a54c3067a6543320e901b815238bb7f70b00ee2fa30d7dc5cd5073a88e9e0.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pre-Qing_Chinese_Imperial_Banner.svg",
+      "license": "CC0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Roman Military banner-2.svg",
+      "file": "1ef11c37262cfba8c9e30f71999df66774701942935c390cefc396af34efc582.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Military_banner-2.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Roman Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Roman Empire",
+          "years": [
+            -1,
+            100,
+            200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Roman Military banner.svg",
+      "file": "01f6e34a019368533594cd10b60bf51da95a9735ed6e466266b140022d25e2a1.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Military_banner.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Roman Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Roman Empire",
+          "years": [
+            -1,
+            100,
+            200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Standard of Cyrus the Great (Blue).svg",
+      "file": "3657c55eda290822b600f268fb59fc625554a57e4b84e25c845ea0b6d955030b.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Standard_of_Cyrus_the_Great_(Blue).svg",
+      "license": "Public domain",
+      "identity_candidate": "Achaemenid Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Achaemenid Empire",
+          "years": [
+            -500,
+            -400
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Standard of Cyrus the Great.svg",
+      "file": "d9d1edd04e0d74e934d623eb8924c29d86726bc4bd4c4b46ad1a8e79a246f758.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Standard_of_Cyrus_the_Great.svg",
+      "license": "Public domain",
+      "identity_candidate": "Achaemenid Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Achaemenid Empire",
+          "years": [
+            -500,
+            -400
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Sun of Vergina black.svg",
+      "file": "2c4509c5cf78180ad781b508a971c82497df310ad38153225990ff70ee218f49.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sun_of_Vergina_black.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Macedon and Hellenic League",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Macedon and Hellenic League",
+          "years": [
+            -200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexilloid of the Roman Empire.svg",
+      "file": "154781112b4033f4271972fceaabbe899b296aea477ff7044ff51c7a750cba1a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexilloid_of_the_Roman_Empire.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": "Roman Empire",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Roman Empire",
+          "years": [
+            -1,
+            100,
+            200
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Anglorum.svg",
+      "file": "fb3ce13a164c2003de1213404e92ea204bfaed6db4644ba77e4c46338e02a867.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Anglorum.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Flamingorum.svg",
+      "file": "a3807c44b30b6d80b66b1096745f4c7d2e58f6475dd626b864b4727358650f36.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Flamingorum.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Francorum.svg",
+      "file": "30ba8b3f979c38643057d7ad9e125473e93bb4c4df91e3511ae403d670c73be5.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Francorum.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Innocent III.svg",
+      "file": "786e9b12f4959362fa72453aa52df1363aafab775f466edfede3eecf296053df.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Innocent_III.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Italorum.svg",
+      "file": "cdb05912ff777cca523dcd9ac9fc1b30fbda91228dfd365ff7b6a39a540102ae.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Italorum.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Regni Hierosolymae.svg",
+      "file": "75117f1dc41cda2b0a54a67c2c65dfe1d4f161d0e6cd645c4f7a656151628f03.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Regni_Hierosolymae.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Sanctae Romanae Ecclesiae.svg",
+      "file": "4dda0ed5d33d109b69210e28953673ad0d0190fdf147ec1bc8ed3d8fc72636a0.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Sanctae_Romanae_Ecclesiae.svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum Willelmi Ducis.svg",
+      "file": "8e5e836f1796a108b0399d4ecf3f827ec035a27955b4cb6de931f7f3c6f4c813.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Willelmi_Ducis.svg",
+      "license": "CC BY 3.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum mensis Vicipaediae Americae Latinae et Caribaeorum 2024-la.svg",
+      "file": "59bce0085e946bd9f94ad212a558a3257acaedb0964e673a7501c76b02c8aed5.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_mensis_Vicipaediae_Americae_Latinae_et_Caribaeorum_2024-la.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum mensis Vicipaediae Americae Latinae et Cariborum 2023-la.svg",
+      "file": "0b56efd7fe419729f6ea4bbd640ba4e736c67d94816462f8d4d6985b20c43aa5.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_mensis_Vicipaediae_Americae_Latinae_et_Cariborum_2023-la.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum mensis Vicipaediae Americae Latinae et regionis Caribicae 2026-la.svg",
+      "file": "7650c77d42a6b5653f597ba3b5fd9aa0ee480d1c4c9c1995780ad32d6125f11c.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_mensis_Vicipaediae_Americae_Latinae_et_regionis_Caribicae_2026-la.svg",
+      "license": "CC BY-SA 4.0",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Internal Troops of Ukraine.svg",
+      "file": "7657faa92949cc5e49905de38b1a57471960802af9d7d71d6765f1717bc782c6.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Internal_Troops_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Ukrainian Air Assault Forces.svg",
+      "file": "bcc5024f5cc941268f9e2a1d5b86e67ae60d9e506da7b1304a369595bb6f8986.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Ukrainian_Air_Assault_Forces.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Ukrainian Navy.svg",
+      "file": "67207e3ccef3b154397754f5dcc703516b33c791624579541cbf042e165f7791.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Ukrainian_Navy.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Ukrainian Special Operations Forces.svg",
+      "file": "cc9cb4d2e38b90d7d6732edeb9f32c41ba61e5eeaac5bc195510aafd3f43373b.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Ukrainian_Special_Operations_Forces.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Head of the National Guard of Ukraine.svg",
+      "file": "b7fd5685e570fa66835e832f1b38498c7733356b5fb83df4efa13a0ddf9b4acf.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_National_Guard_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Head of the National Police of Ukraine.svg",
+      "file": "deb5c2b472b6227c81ba4fd90eb62de74e38c8dfae6633ddb0ca9d02b01a0043.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_National_Police_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Head of the Security Service of Ukraine.svg",
+      "file": "d9a278f46b383bad07730ddc3f75dd44805ddd2d6e5e70f1e968f3c686dcc05a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_Security_Service_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Head of the State Border Guard Service of Ukraine.svg",
+      "file": "9ed1520c9747f7058fae0b98cc52eb4aaa663e9d3b9b60cd5c0555f8bc7ba3a0.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_State_Border_Guard_Service_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Head of the State Emergency Service of Ukraine.svg",
+      "file": "b2f1926df9f85ce8288aa9ba9723f0d9dcf2691d677b90f8d759e5579e54d7ed.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_State_Emergency_Service_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Head of the State Tax Service of Ukraine.svg",
+      "file": "9ed18a911a3adfd9b287bfb62ed41f9272472082bb2137dfc8a496d59deca5bf.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_State_Tax_Service_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Interior Minister of Ukraine.svg",
+      "file": "0a12931392ce97712530f39156572f49e00c2c5714a6d5a396ea5a68cc4d2a90.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Interior_Minister_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "Vexillum of the Minister of Defence of Ukraine.svg",
+      "file": "b744ae744218416f4362307cdb6270fa70b8152850ada9910949a2cb52a5a520.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Minister_of_Defence_of_Ukraine.svg",
+      "license": "Public domain",
+      "identity_candidate": null,
+      "period_candidates": [],
+      "territory_candidates": [],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    },
+    {
+      "name": "War flag of the Imperial State of Iran.svg",
+      "file": "5a63e86605efa49b50e64b39af98f243a7cd4fef251aa606ec78469359adbe8f.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:War_flag_of_the_Imperial_State_of_Iran.svg",
+      "license": "Public domain",
+      "identity_candidate": "Iran",
+      "period_candidates": [],
+      "territory_candidates": [
+        {
+          "name": "Iran",
+          "years": [
+            1920,
+            1930,
+            1938,
+            1945,
+            1960,
+            1994,
+            2000,
+            2010
+          ]
+        }
+      ],
+      "status": "unverified",
+      "date_basis": "filename_only",
+      "search_origin": null
+    }
+  ]
+}

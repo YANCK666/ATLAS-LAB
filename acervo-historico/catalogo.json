@@ -8077,6 +8077,23 @@
       "source": "https://www.britannica.com/topic/flag-of-Germany",
       "status": "reconstrução vetorial própria; datas e tonalidades a verificar",
       "category": "bandeira"
+    },
+    {
+      "names": [
+        "Byzantine Empire",
+        "Eastern Roman Empire",
+        "Império Bizantino",
+        "Império Romano do Oriente",
+        "Palaiologos"
+      ],
+      "from": null,
+      "to": null,
+      "file": "atlas-local:byzantine-palaiologan-c1350",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\"><defs><clipPath id=\"p\"><path d=\"M0 0H110Q220 0 280 100Q220 200 110 200H0Z\"/></clipPath></defs><g clip-path=\"url(#p)\"><rect width=\"280\" height=\"200\" fill=\"#b90000\"/><path d=\"M100 0H140V200H100Z M0 80H280V120H0Z\" fill=\"#ffca00\"/><g fill=\"#ffca00\" font-family=\"serif\" font-size=\"66\" font-weight=\"bold\"><text x=\"0\" y=\"69\" transform=\"translate(62 0) scale(-1 1)\">B</text><text x=\"155\" y=\"69\">B</text><text x=\"0\" y=\"188\" transform=\"translate(62 0) scale(-1 1)\">B</text><text x=\"155\" y=\"188\">B</text></g></g></svg>",
+      "category": "estandarte imperial",
+      "source": "https://pt.wikipedia.org/wiki/Bandeiras_e_emblemas_bizantinos",
+      "referenceDate": "c. 1350",
+      "status": "reconstrução esquemática própria baseada na referência visual fornecida; intervalo de uso não validado"
     }
   ],
   "sources": [

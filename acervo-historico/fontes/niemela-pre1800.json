@@ -1,0 +1,4499 @@
+{
+  "attribution": "Fredrik Niemelä, Flags Repository",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://github.com/niemela/flags",
+  "records": [
+    {
+      "id": "aceh-sultanate",
+      "name": "Aceh Sultanate (1496–1903)",
+      "periods": [
+        [
+          1496,
+          1903
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/aceh-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "adal-sultanate",
+      "name": "Adal Sultanate (1415–1577)",
+      "periods": [
+        [
+          1415,
+          1577
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/adal-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "afsharid-empire",
+      "name": "Afsharid Iran (1736–1796)",
+      "periods": [
+        [
+          1736,
+          1796
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/afsharid-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "al-muntafiq",
+      "name": "Al-Muntafiq (1530–1918)",
+      "periods": [
+        [
+          1530,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/al-muntafiq.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "alwar-state",
+      "name": "Alwar State (1770–1949)",
+      "periods": [
+        [
+          1770,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/alwar-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "anconine-republic",
+      "name": "Anconine Republic (1797–1798)",
+      "periods": [
+        [
+          1797,
+          1798
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/anconine-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "anhalt-dessau",
+      "name": "Anhalt-Dessau (1396–1853)",
+      "periods": [
+        [
+          1396,
+          1853
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/anhalt-dessau.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ankole",
+      "name": "Ankole (1500–1967)",
+      "periods": [
+        [
+          1500,
+          1967
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ankole.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "appeal-to-heaven",
+      "name": "Appeal to Heaven flag",
+      "periods": [
+        [
+          1775,
+          null
+        ]
+      ],
+      "types": [
+        "historical",
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/appeal-to-heaven.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-AR",
+      "name": "Appenzell Ausserrhoden (Switzerland)",
+      "periods": [
+        [
+          1597,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-AR.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-AI",
+      "name": "Appenzell Innerrhoden (Switzerland)",
+      "periods": [
+        [
+          1597,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-AI.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "aq-qoyunlu",
+      "name": "Aq Qoyunlu (1378–1508)",
+      "periods": [
+        [
+          1378,
+          1508
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/aq-qoyunlu.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "arenberg",
+      "name": "Arenberg (1549–1810)",
+      "periods": [
+        [
+          1549,
+          1810
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/arenberg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "asahan-sultanate",
+      "name": "Asahan Sultanate (1630–1946)",
+      "periods": [
+        [
+          1630,
+          1946
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/asahan-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ashanti",
+      "name": "Ashanti Kingdom",
+      "periods": [
+        [
+          1701,
+          1902
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ashanti.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "AT",
+      "name": "Austria",
+      "periods": [
+        [
+          1230,
+          1918
+        ],
+        [
+          1945,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/AT.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bahawalpur-state",
+      "name": "Bahawalpur State (1690–1955)",
+      "periods": [
+        [
+          1690,
+          1955
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bahawalpur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bani-khalid-emirate",
+      "name": "Bani Khalid Emirate (1669–1796)",
+      "periods": [
+        [
+          1669,
+          1796
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bani-khalid-emirate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "banswara-state",
+      "name": "Banswara State (1497–1949)",
+      "periods": [
+        [
+          1497,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/banswara-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "banten-sultanate",
+      "name": "Banten Sultanate (1527–1813)",
+      "periods": [
+        [
+          1527,
+          1813
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/banten-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "baroda-state",
+      "name": "Baroda State",
+      "periods": [
+        [
+          1721,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/baroda-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "batavian-republic",
+      "name": "Batavian Republic",
+      "periods": [
+        [
+          1795,
+          1806
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/batavian-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bavaria-landshut",
+      "name": "Bavaria-Landshut (1353–1503)",
+      "periods": [
+        [
+          1353,
+          1503
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bavaria-landshut.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bavaria-munich",
+      "name": "Bavaria-Munich (1392–1505)",
+      "periods": [
+        [
+          1392,
+          1505
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bavaria-munich.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "benares-state",
+      "name": "Benares State (1770–1948)",
+      "periods": [
+        [
+          1770,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/benares-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bengal-subah",
+      "name": "Bengal Subah",
+      "periods": [
+        [
+          1576,
+          1757
+        ]
+      ],
+      "types": [
+        "historical",
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bengal-subah.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-BE",
+      "name": "Bern (Switzerland)",
+      "periods": [
+        [
+          1289,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-BE.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bikaner-state",
+      "name": "Bikaner State (1465–1947)",
+      "periods": [
+        [
+          1465,
+          1947
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bikaner-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bornu-empire",
+      "name": "Bornu Empire",
+      "periods": [
+        [
+          1380,
+          1893
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bornu-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "british-east-india_1801",
+      "name": "British East India Company (1707–1801)",
+      "periods": [
+        [
+          1707,
+          1801
+        ]
+      ],
+      "types": [
+        "historical",
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/british-east-india_1801.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "british-east-india_1707",
+      "name": "British East India Company (to 1707)",
+      "periods": [
+        [
+          1600,
+          1707
+        ]
+      ],
+      "types": [
+        "historical",
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/british-east-india_1707.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "buganda",
+      "name": "Buganda (1420–1966)",
+      "periods": [
+        [
+          1420,
+          1966
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/buganda.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "bunyoro",
+      "name": "Bunyoro (1600–1899)",
+      "periods": [
+        [
+          1600,
+          1899
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/bunyoro.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "byzantine",
+      "name": "Byzantine Empire (Palaiologan banner, c.1261–1453)",
+      "periods": [
+        [
+          1261,
+          1453
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/byzantine.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cape-colony",
+      "name": "Cape Colony (1795–1910)",
+      "periods": [
+        [
+          1795,
+          1910
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cape-colony.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "carnatic-state",
+      "name": "Carnatic state (1692–1855)",
+      "periods": [
+        [
+          1692,
+          1855
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/carnatic-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "chitral-state",
+      "name": "Chitral State (1571–1969)",
+      "periods": [
+        [
+          1571,
+          1969
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/chitral-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cisalpine-republic",
+      "name": "Cisalpine Republic",
+      "periods": [
+        [
+          1797,
+          1802
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cisalpine-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cispadane-republic",
+      "name": "Cispadane Republic",
+      "periods": [
+        [
+          1797,
+          1797
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cispadane-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cisrhenian-republic",
+      "name": "Cisrhenian Republic (from 1797)",
+      "periods": [
+        [
+          1797,
+          null
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cisrhenian-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "commonwealth-of-england",
+      "name": "Commonwealth of England (1649–1660)",
+      "periods": [
+        [
+          1649,
+          1660
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/commonwealth-of-england.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "comtat-venaissin",
+      "name": "Comtat Venaissin (1274–1791)",
+      "periods": [
+        [
+          1274,
+          1791
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/comtat-venaissin.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "confederate-ireland",
+      "name": "Confederate Ireland (1642–1652)",
+      "periods": [
+        [
+          1642,
+          1652
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/confederate-ireland.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "IE-C",
+      "name": "Connacht (Ireland)",
+      "periods": [
+        [
+          1500,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/IE-C.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cooch-behar",
+      "name": "Cooch Behar (1586–1949)",
+      "periods": [
+        [
+          1586,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cooch-behar.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "FR-20R",
+      "name": "Corsica (France)",
+      "periods": [
+        [
+          1762,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/FR-20R.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cossack-hetmanate",
+      "name": "Cossack Hetmanate (1649–1764)",
+      "periods": [
+        [
+          1649,
+          1764
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cossack-hetmanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "county-of-oldenburg",
+      "name": "County of Oldenburg (1091–1774)",
+      "periods": [
+        [
+          1091,
+          1774
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/county-of-oldenburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "county-of-urgell",
+      "name": "County of Urgell (785–1413)",
+      "periods": [
+        [
+          785,
+          1413
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/county-of-urgell.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "crimean-khanate",
+      "name": "Crimean Khanate",
+      "periods": [
+        [
+          1441,
+          1783
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/crimean-khanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "croatia-in-personal-union-with-hungary",
+      "name": "Croatia in personal union with Hungary (1102–1526)",
+      "periods": [
+        [
+          1102,
+          1526
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/croatia-in-personal-union-with-hungary.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "cross-of-burgundy",
+      "name": "Cross of Burgundy",
+      "periods": [
+        [
+          1506,
+          1843
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/cross-of-burgundy.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "crown-of-castile",
+      "name": "Crown of Castile (1230–1715)",
+      "periods": [
+        [
+          1230,
+          1715
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/crown-of-castile.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "crown-of-the-kingdom-of-poland",
+      "name": "Crown of the Kingdom of Poland (1386–1795)",
+      "periods": [
+        [
+          1386,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/crown-of-the-kingdom-of-poland.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "dahomey",
+      "name": "Dahomey",
+      "periods": [
+        [
+          1600,
+          1904
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/dahomey.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "periods": [
+        [
+          1748,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/DK.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "DK_naval",
+      "name": "Denmark (Splitflag)",
+      "periods": [
+        [
+          1748,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/DK_naval.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchies-of-silesia",
+      "name": "Duchies of Silesia (1335–1742)",
+      "periods": [
+        [
+          1335,
+          1742
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchies-of-silesia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-aquitaine",
+      "name": "Duchy of Aquitaine (841–1449)",
+      "periods": [
+        [
+          841,
+          1449
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-aquitaine.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-brabant",
+      "name": "Duchy of Brabant (1183–1795)",
+      "periods": [
+        [
+          1183,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-brabant.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-brittany",
+      "name": "Duchy of Brittany (939–1547)",
+      "periods": [
+        [
+          939,
+          1547
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-brittany.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-burgundy",
+      "name": "Duchy of Burgundy (880–1477)",
+      "periods": [
+        [
+          880,
+          1477
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-burgundy.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-carniola",
+      "name": "Duchy of Carniola (1364–1918)",
+      "periods": [
+        [
+          1364,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-carniola.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-cleves",
+      "name": "Duchy of Cleves (1092–1795)",
+      "periods": [
+        [
+          1092,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-cleves.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "courland_civil",
+      "name": "Duchy of Courland and Semigallia (civil flag)",
+      "periods": [
+        [
+          1561,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/courland_civil.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "courland",
+      "name": "Duchy of Courland and Semigallia (state flag)",
+      "periods": [
+        [
+          1561,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/courland.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-ferrara",
+      "name": "Duchy of Ferrara (1264–1597)",
+      "periods": [
+        [
+          1264,
+          1597
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-ferrara.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-gascony",
+      "name": "Duchy of Gascony (602–1453)",
+      "periods": [
+        [
+          602,
+          1453
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-gascony.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-holstein",
+      "name": "Duchy of Holstein (1474–1867)",
+      "periods": [
+        [
+          1474,
+          1867
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-holstein.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-lorraine",
+      "name": "Duchy of Lorraine (959–1766)",
+      "periods": [
+        [
+          959,
+          1766
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-lorraine.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-luxembourg",
+      "name": "Duchy of Luxembourg (1353–1795)",
+      "periods": [
+        [
+          1353,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-luxembourg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-mantua",
+      "name": "Duchy of Mantua (1530–1797)",
+      "periods": [
+        [
+          1530,
+          1797
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-mantua.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-masovia",
+      "name": "Duchy of Masovia (1138–1526)",
+      "periods": [
+        [
+          1138,
+          1526
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-masovia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-milan",
+      "name": "Duchy of Milan",
+      "periods": [
+        [
+          1450,
+          1535
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-milan.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-montferrat",
+      "name": "Duchy of Montferrat (1574–1708)",
+      "periods": [
+        [
+          1574,
+          1708
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-montferrat.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-parma",
+      "name": "Duchy of Parma and Piacenza",
+      "periods": [
+        [
+          1545,
+          1859
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-parma.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-pomerania",
+      "name": "Duchy of Pomerania (1121–1637)",
+      "periods": [
+        [
+          1121,
+          1637
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-pomerania.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-prussia",
+      "name": "Duchy of Prussia (1525–1618)",
+      "periods": [
+        [
+          1525,
+          1618
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-prussia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-saxe-altenburg",
+      "name": "Duchy of Saxe-Altenburg (1602–1918)",
+      "periods": [
+        [
+          1602,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-saxe-altenburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-saxe-eisenach",
+      "name": "Duchy of Saxe-Eisenach (1596–1809)",
+      "periods": [
+        [
+          1596,
+          1809
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-saxe-eisenach.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-saxe-lauenburg",
+      "name": "Duchy of Saxe-Lauenburg (1296–1876)",
+      "periods": [
+        [
+          1296,
+          1876
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-saxe-lauenburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-saxe-weimar",
+      "name": "Duchy of Saxe-Weimar (1572–1809)",
+      "periods": [
+        [
+          1572,
+          1809
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-saxe-weimar.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-teschen",
+      "name": "Duchy of Teschen (1281–1918)",
+      "periods": [
+        [
+          1281,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-teschen.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "duchy-of-wurttemberg",
+      "name": "Duchy of Württemberg (1495–1803)",
+      "periods": [
+        [
+          1495,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/duchy-of-wurttemberg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "durrani-empire",
+      "name": "Durrani Empire (1747–1826)",
+      "periods": [
+        [
+          1747,
+          1826
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/durrani-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "dutch-brazil",
+      "name": "Dutch Brazil (1630–1654)",
+      "periods": [
+        [
+          1630,
+          1654
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/dutch-brazil.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "dutch-gold-coast",
+      "name": "Dutch Gold Coast (1598–1872)",
+      "periods": [
+        [
+          1598,
+          1872
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/dutch-gold-coast.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "electoral-palatinate",
+      "name": "Electoral Palatinate (1085–1803)",
+      "periods": [
+        [
+          1085,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/electoral-palatinate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "electorate-of-bavaria",
+      "name": "Electorate of Bavaria (1623–1805)",
+      "periods": [
+        [
+          1623,
+          1805
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/electorate-of-bavaria.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "electorate-of-cologne",
+      "name": "Electorate of Cologne (953–1803)",
+      "periods": [
+        [
+          953,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/electorate-of-cologne.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "electorate-of-hanover",
+      "name": "Electorate of Hanover (1692–1814)",
+      "periods": [
+        [
+          1692,
+          1814
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/electorate-of-hanover.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "electorate-of-mainz",
+      "name": "Electorate of Mainz (780–1803)",
+      "periods": [
+        [
+          780,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/electorate-of-mainz.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "electorate-of-saxony",
+      "name": "Electorate of Saxony (1356–1806)",
+      "periods": [
+        [
+          1356,
+          1806
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/electorate-of-saxony.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "emirate-of-beihan",
+      "name": "Emirate of Beihan (1680–1967)",
+      "periods": [
+        [
+          1680,
+          1967
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/emirate-of-beihan.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "emirate-of-bukhara",
+      "name": "Emirate of Bukhara (1785–1920)",
+      "periods": [
+        [
+          1785,
+          1920
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/emirate-of-bukhara.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "emirate-of-dhala",
+      "name": "Emirate of Dhala (1500–1967)",
+      "periods": [
+        [
+          1500,
+          1967
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/emirate-of-dhala.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "emirate-of-diriyah",
+      "name": "Emirate of Diriyah (First Saudi State)",
+      "periods": [
+        [
+          1744,
+          1818
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/emirate-of-diriyah.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "emirate-of-granada",
+      "name": "Emirate of Granada",
+      "periods": [
+        [
+          1232,
+          1492
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/emirate-of-granada.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "emirate-of-harar",
+      "name": "Emirate of Harar",
+      "periods": [
+        [
+          1647,
+          1887
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/emirate-of-harar.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "GB-ENG",
+      "name": "England (United Kingdom)",
+      "periods": [
+        [
+          1300,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/GB-ENG.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "etrurian-republic",
+      "name": "Etrurian Republic (1799–1801)",
+      "periods": [
+        [
+          1799,
+          1801
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/etrurian-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "periods": [
+        [
+          1794,
+          1814
+        ],
+        [
+          1830,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/FR.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "FR_1794",
+      "name": "France (1790–1794)",
+      "periods": [
+        [
+          1790,
+          1794
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/FR_1794.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "france-royal",
+      "name": "France (Royal Standard, c.1638–1790)",
+      "periods": [
+        [
+          1638,
+          1790
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/france-royal.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-FR",
+      "name": "Fribourg (Switzerland)",
+      "periods": [
+        [
+          1478,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-FR.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "gadsden",
+      "name": "Gadsden flag",
+      "periods": [
+        [
+          1775,
+          null
+        ]
+      ],
+      "types": [
+        "historical",
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/gadsden.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "gorizia-and-gradisca",
+      "name": "Gorizia and Gradisca (1754–1919)",
+      "periods": [
+        [
+          1754,
+          1919
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/gorizia-and-gradisca.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "goryeo",
+      "name": "Goryeo",
+      "periods": [
+        [
+          918,
+          1392
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/goryeo.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "livonia-governorate",
+      "name": "Governorate of Livonia (Russian Empire)",
+      "periods": [
+        [
+          1796,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/livonia-governorate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "grand-duchy-of-lithuania",
+      "name": "Grand Duchy of Lithuania",
+      "periods": [
+        [
+          1300,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/grand-duchy-of-lithuania.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "grand-duchy-of-tuscany",
+      "name": "Grand Duchy of Tuscany",
+      "periods": [
+        [
+          1569,
+          1859
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/grand-duchy-of-tuscany.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "gujarat-sultanate",
+      "name": "Gujarat Sultanate (1407–1573)",
+      "periods": [
+        [
+          1407,
+          1573
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/gujarat-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "gwalior-state",
+      "name": "Gwalior State",
+      "periods": [
+        [
+          1731,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/gwalior-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "habsburg-spain",
+      "name": "Habsburg Spain (1516–1700)",
+      "periods": [
+        [
+          1516,
+          1700
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/habsburg-spain.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "DE-HH",
+      "name": "Hamburg (Germany)",
+      "periods": [
+        [
+          1751,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/DE-HH.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "hanseatic-league",
+      "name": "Hanseatic League",
+      "periods": [
+        [
+          1200,
+          1669
+        ]
+      ],
+      "types": [
+        "historical",
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/hanseatic-league.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "hanthawaddy-kingdom",
+      "name": "Hanthawaddy Kingdom (1287–1552)",
+      "periods": [
+        [
+          1287,
+          1552
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/hanthawaddy-kingdom.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "helvetic-republic",
+      "name": "Helvetic Republic",
+      "periods": [
+        [
+          1799,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/helvetic-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "holy-roman-empire",
+      "name": "Holy Roman Empire (Imperial Banner, c.1400–1806)",
+      "periods": [
+        [
+          1400,
+          1806
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/holy-roman-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "hunza-state",
+      "name": "Hunza State (1600–1974)",
+      "periods": [
+        [
+          1600,
+          1974
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/hunza-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "idar-state",
+      "name": "Idar State (1257–1948)",
+      "periods": [
+        [
+          1257,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/idar-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "isaaq-chieftainship",
+      "name": "Isaaq chieftainship (1749–1884)",
+      "periods": [
+        [
+          1749,
+          1884
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/isaaq-chieftainship.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "jaipur-state",
+      "name": "Jaipur State",
+      "periods": [
+        [
+          1700,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/jaipur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "janjira-state",
+      "name": "Janjira State (1489–1948)",
+      "periods": [
+        [
+          1489,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/janjira-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "jawhar-state",
+      "name": "Jawhar State (1343–1947)",
+      "periods": [
+        [
+          1343,
+          1947
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/jawhar-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "judicate-of-arborea",
+      "name": "Judicate of Arborea (800–1420)",
+      "periods": [
+        [
+          800,
+          1420
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/judicate-of-arborea.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "junagadh-state",
+      "name": "Junagadh State (1748–1948)",
+      "periods": [
+        [
+          1748,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/junagadh-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kahlur-state",
+      "name": "Kahlur State (697–1948)",
+      "periods": [
+        [
+          697,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kahlur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kathiri-sultanate",
+      "name": "Kathiri Sultanate (1379–1967)",
+      "periods": [
+        [
+          1379,
+          1967
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kathiri-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "khanate-of-bukhara",
+      "name": "Khanate of Bukhara",
+      "periods": [
+        [
+          1500,
+          1785
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/khanate-of-bukhara.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "khanate-of-kalat",
+      "name": "Khanate of Kalat",
+      "periods": [
+        [
+          1666,
+          1955
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/khanate-of-kalat.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "khanate-of-kokand",
+      "name": "Khanate of Kokand",
+      "periods": [
+        [
+          1709,
+          1876
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/khanate-of-kokand.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kharan-state",
+      "name": "Kharan State (1697–1955)",
+      "periods": [
+        [
+          1697,
+          1955
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kharan-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-bohemia",
+      "name": "Kingdom of Bohemia",
+      "periods": [
+        [
+          1200,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-bohemia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-candia",
+      "name": "Kingdom of Candia (1205–1669)",
+      "periods": [
+        [
+          1205,
+          1669
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-candia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-castile",
+      "name": "Kingdom of Castile (1065–1833)",
+      "periods": [
+        [
+          1065,
+          1833
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-castile.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-champasak",
+      "name": "Kingdom of Champasak",
+      "periods": [
+        [
+          1713,
+          1904
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-champasak.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-cochin",
+      "name": "Kingdom of Cochin",
+      "periods": [
+        [
+          1102,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-cochin.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-galicia-and-lodomeria",
+      "name": "Kingdom of Galicia and Lodomeria (1772–1918)",
+      "periods": [
+        [
+          1772,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-galicia-and-lodomeria.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "halych-volhynia",
+      "name": "Kingdom of Galicia–Volhynia (c. 1199–1349)",
+      "periods": [
+        [
+          1199,
+          1349
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/halych-volhynia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-granada",
+      "name": "Kingdom of Granada (1492–1833)",
+      "periods": [
+        [
+          1492,
+          1833
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-granada.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-hungary",
+      "name": "Kingdom of Hungary",
+      "periods": [
+        [
+          1200,
+          1399
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-hungary.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-imereti",
+      "name": "Kingdom of Imereti (1260–1810)",
+      "periods": [
+        [
+          1260,
+          1810
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-imereti.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-jerusalem",
+      "name": "Kingdom of Jerusalem",
+      "periods": [
+        [
+          1099,
+          1291
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-jerusalem.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-kakheti",
+      "name": "Kingdom of Kakheti (1465–1762)",
+      "periods": [
+        [
+          1465,
+          1762
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-kakheti.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-kartli-kakheti",
+      "name": "Kingdom of Kartli-Kakheti (1762–1801)",
+      "periods": [
+        [
+          1762,
+          1801
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-kartli-kakheti.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-kongo",
+      "name": "Kingdom of Kongo",
+      "periods": [
+        [
+          1390,
+          1914
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-kongo.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-kotte",
+      "name": "Kingdom of Kotte (1412–1597)",
+      "periods": [
+        [
+          1412,
+          1597
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-kotte.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-leon",
+      "name": "Kingdom of Leon (910–1833)",
+      "periods": [
+        [
+          910,
+          1833
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-leon.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-luang-phrabang",
+      "name": "Kingdom of Luang Phrabang",
+      "periods": [
+        [
+          1707,
+          1893
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-luang-phrabang.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-majorca",
+      "name": "Kingdom of Majorca (1229–1715)",
+      "periods": [
+        [
+          1229,
+          1715
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-majorca.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mysore",
+      "name": "Kingdom of Mysore (1799–1947)",
+      "periods": [
+        [
+          1799,
+          1947
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mysore.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prussia_1750",
+      "name": "Kingdom of Prussia (1701–1750)",
+      "periods": [
+        [
+          1701,
+          1750
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prussia_1750.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prussia_1801",
+      "name": "Kingdom of Prussia (1750–1801)",
+      "periods": [
+        [
+          1750,
+          1801
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prussia_1801.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-sanwi",
+      "name": "Kingdom of Sanwi (1700–1896)",
+      "periods": [
+        [
+          1700,
+          1896
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-sanwi.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-sardinia",
+      "name": "Kingdom of Sardinia",
+      "periods": [
+        [
+          1720,
+          1848
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-sardinia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-seville",
+      "name": "Kingdom of Seville (1248–1833)",
+      "periods": [
+        [
+          1248,
+          1833
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-seville.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-travancore",
+      "name": "Kingdom of Travancore",
+      "periods": [
+        [
+          1729,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-travancore.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-trinacria",
+      "name": "Kingdom of Trinacria (1282–1442)",
+      "periods": [
+        [
+          1282,
+          1442
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-trinacria.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "tungning",
+      "name": "Kingdom of Tungning",
+      "periods": [
+        [
+          1661,
+          1683
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/tungning.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kingdom-of-vientiane",
+      "name": "Kingdom of Vientiane (1707–1828)",
+      "periods": [
+        [
+          1707,
+          1828
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kingdom-of-vientiane.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "kolhapur-state",
+      "name": "Kolhapur State (1707–1949)",
+      "periods": [
+        [
+          1707,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/kolhapur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "konbaung-dynasty",
+      "name": "Konbaung dynasty (1752–1885)",
+      "periods": [
+        [
+          1752,
+          1885
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/konbaung-dynasty.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "landgraviate-of-hesse-darmstadt",
+      "name": "Landgraviate of Hesse-Darmstadt (1567–1806)",
+      "periods": [
+        [
+          1567,
+          1806
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/landgraviate-of-hesse-darmstadt.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "las-bela-state",
+      "name": "Las Bela State (1742–1955)",
+      "periods": [
+        [
+          1742,
+          1955
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/las-bela-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "IE-L",
+      "name": "Leinster (Ireland)",
+      "periods": [
+        [
+          1500,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/IE-L.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "LI_1852",
+      "name": "Liechtenstein (1719–1852)",
+      "periods": [
+        [
+          1719,
+          1852
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/LI_1852.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "lordship-of-ireland",
+      "name": "Lordship of Ireland (1171–1542)",
+      "periods": [
+        [
+          1171,
+          1542
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/lordship-of-ireland.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-LU",
+      "name": "Lucerne (Switzerland)",
+      "periods": [
+        [
+          1386,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-LU.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mahra-sultanate",
+      "name": "Mahra Sultanate (1432–1967)",
+      "periods": [
+        [
+          1432,
+          1967
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mahra-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "makran",
+      "name": "Makran (1701–1955)",
+      "periods": [
+        [
+          1701,
+          1955
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/makran.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mali-empire",
+      "name": "Mali Empire",
+      "periods": [
+        [
+          1235,
+          1670
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mali-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "maratha-empire",
+      "name": "Maratha Empire",
+      "periods": [
+        [
+          1674,
+          1818
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/maratha-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "margraviate-of-brandenburg",
+      "name": "Margraviate of Brandenburg (1157–1806)",
+      "periods": [
+        [
+          1157,
+          1806
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/margraviate-of-brandenburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "margraviate-of-meissen",
+      "name": "Margraviate of Meissen (965–1423)",
+      "periods": [
+        [
+          965,
+          1423
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/margraviate-of-meissen.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "MQ_2018",
+      "name": "Martinique (France, 1766-2018)",
+      "periods": [
+        [
+          1766,
+          2018
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/MQ_2018.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mataram-sultanate",
+      "name": "Mataram Sultanate (1586–1755)",
+      "periods": [
+        [
+          1586,
+          1755
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mataram-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "moldavia",
+      "name": "Moldavia",
+      "periods": [
+        [
+          1400,
+          1862
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/moldavia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "moravian-serbia",
+      "name": "Moravian Serbia (1365–1403)",
+      "periods": [
+        [
+          1365,
+          1403
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/moravian-serbia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mosquitia",
+      "name": "Mosquitia (1687–1894)",
+      "periods": [
+        [
+          1687,
+          1894
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mosquitia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "moultrie",
+      "name": "Moultrie flag",
+      "periods": [
+        [
+          1775,
+          null
+        ]
+      ],
+      "types": [
+        "historical",
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/moultrie.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mount-lebanon-emirate",
+      "name": "Mount Lebanon Emirate (1516–1840)",
+      "periods": [
+        [
+          1516,
+          1840
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mount-lebanon-emirate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "mughal-empire",
+      "name": "Mughal Empire (Alam, 1526–1857)",
+      "periods": [
+        [
+          1526,
+          1857
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/mughal-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "IE-M",
+      "name": "Munster (Ireland)",
+      "periods": [
+        [
+          1500,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/IE-M.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "nakhichevan-khanate",
+      "name": "Nakhichevan Khanate",
+      "periods": [
+        [
+          1747,
+          1828
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/nakhichevan-khanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "NL_1652",
+      "name": "Netherlands (Prince's Flag, to 1652)",
+      "periods": [
+        [
+          1572,
+          1652
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/NL_1652.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-NW",
+      "name": "Nidwalden (Switzerland)",
+      "periods": [
+        [
+          1291,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-NW.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "FR-NOR",
+      "name": "Normandy (France)",
+      "periods": [
+        [
+          1180,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/FR-NOR.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "GB-NIR_alternative",
+      "name": "Northern Ireland (Saint Patrick's Saltire, alternative)",
+      "periods": [
+        [
+          1783,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/GB-NIR_alternative.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "norwegian-jarldom-of-orkney",
+      "name": "Norwegian Jarldom of Orkney (892–1471)",
+      "periods": [
+        [
+          892,
+          1471
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/norwegian-jarldom-of-orkney.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "offenburg",
+      "name": "Offenburg (from 1148)",
+      "periods": [
+        [
+          1148,
+          null
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/offenburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "oudh-state",
+      "name": "Oudh State (1732–1859)",
+      "periods": [
+        [
+          1732,
+          1859
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/oudh-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "pagaruyung-kingdom",
+      "name": "Pagaruyung Kingdom (1347–1833)",
+      "periods": [
+        [
+          1347,
+          1833
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/pagaruyung-kingdom.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "palanpur-state",
+      "name": "Palanpur State (1370–1948)",
+      "periods": [
+        [
+          1370,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/palanpur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "palatinate-neuburg",
+      "name": "Palatinate-Neuburg (1505–1808)",
+      "periods": [
+        [
+          1505,
+          1808
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/palatinate-neuburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "parthenopean-republic",
+      "name": "Parthenopean Republic (1799–1799)",
+      "periods": [
+        [
+          1799,
+          1799
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/parthenopean-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "patria-del-friuli",
+      "name": "Patria del Friuli (1077–1433)",
+      "periods": [
+        [
+          1077,
+          1433
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/patria-del-friuli.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "polish-lithuanian-commonwealth",
+      "name": "Polish–Lithuanian Commonwealth",
+      "periods": [
+        [
+          1569,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/polish-lithuanian-commonwealth.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "porbandar-state",
+      "name": "Porbandar State (1193–1948)",
+      "periods": [
+        [
+          1193,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/porbandar-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "pratapgarh-state",
+      "name": "Pratapgarh State (1775–1949)",
+      "periods": [
+        [
+          1775,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/pratapgarh-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-minden",
+      "name": "Prince-Bishopric of Minden (1180–1648)",
+      "periods": [
+        [
+          1180,
+          1648
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-minden.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-montenegro",
+      "name": "Prince-Bishopric of Montenegro (1516–1852)",
+      "periods": [
+        [
+          1516,
+          1852
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-montenegro.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-munster",
+      "name": "Prince-Bishopric of Münster (1180–1803)",
+      "periods": [
+        [
+          1180,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-munster.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-regensburg",
+      "name": "Prince-Bishopric of Regensburg (1201–1803)",
+      "periods": [
+        [
+          1201,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-regensburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-strasbourg",
+      "name": "Prince-Bishopric of Strasbourg (982–1803)",
+      "periods": [
+        [
+          982,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-strasbourg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-trent",
+      "name": "Prince-Bishopric of Trent (1027–1803)",
+      "periods": [
+        [
+          1027,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-trent.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-utrecht",
+      "name": "Prince-Bishopric of Utrecht (1024–1528)",
+      "periods": [
+        [
+          1024,
+          1528
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-utrecht.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-warmia",
+      "name": "Prince-Bishopric of Warmia (1243–1772)",
+      "periods": [
+        [
+          1243,
+          1772
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-warmia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prince-bishopric-of-wurzburg",
+      "name": "Prince-Bishopric of Würzburg (1168–1803)",
+      "periods": [
+        [
+          1168,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prince-bishopric-of-wurzburg.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-abkhazia",
+      "name": "Principality of Abkhazia (1463–1570)",
+      "periods": [
+        [
+          1463,
+          1570
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-abkhazia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-ansbach",
+      "name": "Principality of Ansbach (1486–1806)",
+      "periods": [
+        [
+          1486,
+          1806
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-ansbach.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-bayreuth",
+      "name": "Principality of Bayreuth (1486–1810)",
+      "periods": [
+        [
+          1486,
+          1810
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-bayreuth.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-guria",
+      "name": "Principality of Guria (1490–1829)",
+      "periods": [
+        [
+          1490,
+          1829
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-guria.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-hohenzollern-sigmaringen",
+      "name": "Principality of Hohenzollern-Sigmaringen (1576–1850)",
+      "periods": [
+        [
+          1576,
+          1850
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-hohenzollern-sigmaringen.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-reuss-greiz",
+      "name": "Principality of Reuss-Greiz (1778–1919)",
+      "periods": [
+        [
+          1778,
+          1919
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-reuss-greiz.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-salm-salm",
+      "name": "Principality of Salm-Salm (1574–1811)",
+      "periods": [
+        [
+          1574,
+          1811
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-salm-salm.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-schwarzburg-sondershausen",
+      "name": "Principality of Schwarzburg-Sondershausen (1599–1920)",
+      "periods": [
+        [
+          1599,
+          1920
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-schwarzburg-sondershausen.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-waldeck",
+      "name": "Principality of Waldeck (1180–1918)",
+      "periods": [
+        [
+          1180,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-waldeck.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "principality-of-wales",
+      "name": "Principality of Wales (1216–1542)",
+      "periods": [
+        [
+          1216,
+          1542
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/principality-of-wales.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "prinsenvlag",
+      "name": "Prinsenvlag (Dutch Republic)",
+      "periods": [
+        [
+          1572,
+          1660
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/prinsenvlag.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "rajpipla-state",
+      "name": "Rajpipla State (1340–1948)",
+      "periods": [
+        [
+          1340,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/rajpipla-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "rampur-state",
+      "name": "Rampur State (1719–1949)",
+      "periods": [
+        [
+          1719,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/rampur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "regency-of-algiers",
+      "name": "Regency of Algiers (1516–1830)",
+      "periods": [
+        [
+          1516,
+          1830
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/regency-of-algiers.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-ancona",
+      "name": "Republic of Ancona (1000–1532)",
+      "periods": [
+        [
+          1000,
+          1532
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-ancona.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-cospaia",
+      "name": "Republic of Cospaia (1440–1826)",
+      "periods": [
+        [
+          1440,
+          1826
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-cospaia.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "genoa",
+      "name": "Republic of Genoa (c.1099–1797)",
+      "periods": [
+        [
+          1099,
+          1797
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/genoa.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-lucca",
+      "name": "Republic of Lucca",
+      "periods": [
+        [
+          1160,
+          1805
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-lucca.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-pisa",
+      "name": "Republic of Pisa (1000–1406)",
+      "periods": [
+        [
+          1000,
+          1406
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-pisa.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-ragusa",
+      "name": "Republic of Ragusa",
+      "periods": [
+        [
+          1358,
+          1808
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-ragusa.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-siena",
+      "name": "Republic of Siena (1125–1555)",
+      "periods": [
+        [
+          1125,
+          1555
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-siena.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-swellendam",
+      "name": "Republic of Swellendam (1795–1795)",
+      "periods": [
+        [
+          1795,
+          1795
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-swellendam.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "republic-of-venice",
+      "name": "Republic of Venice",
+      "periods": [
+        [
+          1200,
+          1797
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/republic-of-venice.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "roman-republic",
+      "name": "Roman Republic",
+      "periods": [
+        [
+          1798,
+          1799
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/roman-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "RU",
+      "name": "Russia",
+      "periods": [
+        [
+          1696,
+          1917
+        ],
+        [
+          1991,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/RU.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "RU_naval",
+      "name": "Russia (Saint Andrew's Ensign)",
+      "periods": [
+        [
+          1712,
+          1917
+        ],
+        [
+          1992,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/RU_naval.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ryukyu-kingdom",
+      "name": "Ryukyu Kingdom (1429–1879)",
+      "periods": [
+        [
+          1429,
+          1879
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ryukyu-kingdom.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sachin-state",
+      "name": "Sachin State (1791–1948)",
+      "periods": [
+        [
+          1791,
+          1948
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sachin-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "safavid-empire",
+      "name": "Safavid Iran (1501–1736)",
+      "periods": [
+        [
+          1576,
+          1736
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/safavid-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "safavid-empire_1665",
+      "name": "Safavid Iran (1665)",
+      "periods": [
+        [
+          1665,
+          1665
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/safavid-empire_1665.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sandur-state",
+      "name": "Sandur State (1713–1949)",
+      "periods": [
+        [
+          1713,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sandur-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-SH",
+      "name": "Schaffhausen (Switzerland)",
+      "periods": [
+        [
+          1218,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-SH.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "schaumburg-lippe",
+      "name": "Schaumburg-Lippe (1643–1918)",
+      "periods": [
+        [
+          1643,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/schaumburg-lippe.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "GB-SCT",
+      "name": "Scotland (United Kingdom)",
+      "periods": [
+        [
+          1500,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/GB-SCT.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "serbian-despotate",
+      "name": "Serbian Despotate (1402–1537)",
+      "periods": [
+        [
+          1402,
+          1537
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/serbian-despotate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "shahpura-state",
+      "name": "Shahpura State (1629–1949)",
+      "periods": [
+        [
+          1629,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/shahpura-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "shilluk-kingdom",
+      "name": "Shilluk Kingdom (1490–1865)",
+      "periods": [
+        [
+          1490,
+          1865
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/shilluk-kingdom.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "TH_1817",
+      "name": "Siam (1782–1817)",
+      "periods": [
+        [
+          1782,
+          1817
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/TH_1817.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "TH_1782",
+      "name": "Siam (Ayutthaya period, until 1782)",
+      "periods": [
+        [
+          1680,
+          1782
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/TH_1782.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sikh-empire",
+      "name": "Sikh Empire",
+      "periods": [
+        [
+          1799,
+          1849
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sikh-empire.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sirohi-state",
+      "name": "Sirohi State (1405–1949)",
+      "periods": [
+        [
+          1405,
+          1949
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sirohi-state.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-SO",
+      "name": "Solothurn (Switzerland)",
+      "periods": [
+        [
+          1443,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-SO.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "US-MD-somerset-county",
+      "name": "Somerset County, Maryland (United States)",
+      "periods": [
+        [
+          1694,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/US-MD-somerset-county.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "smom",
+      "name": "Sovereign Military Order of Malta",
+      "periods": [
+        [
+          1200,
+          null
+        ]
+      ],
+      "types": [
+        "organization"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/smom.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ES_1931",
+      "name": "Spain (1785–1873; 1875–1931)",
+      "periods": [
+        [
+          1785,
+          1873
+        ],
+        [
+          1875,
+          1931
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ES_1931.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ES_1760",
+      "name": "Spain (Bourbon ensign, 1701–1760)",
+      "periods": [
+        [
+          1701,
+          1760
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ES_1760.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ES_1785",
+      "name": "Spain (Bourbon ensign, 1760–1785)",
+      "periods": [
+        [
+          1760,
+          1785
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ES_1785.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ES_civil",
+      "name": "Spain (civil flag)",
+      "periods": [
+        [
+          1785,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ES_civil.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ES_naval",
+      "name": "Spain (naval jack)",
+      "periods": [
+        [
+          1785,
+          null
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ES_naval.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "state-of-lippe",
+      "name": "State of Lippe (1123–1946)",
+      "periods": [
+        [
+          1123,
+          1946
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/state-of-lippe.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "state-of-muskogee",
+      "name": "State of Muskogee (1799–1803)",
+      "periods": [
+        [
+          1799,
+          1803
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/state-of-muskogee.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "teutonic-order",
+      "name": "State of the Teutonic Order",
+      "periods": [
+        [
+          1200,
+          1525
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/teutonic-order.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sultanate-of-banjar",
+      "name": "Sultanate of Banjar (1526–1860)",
+      "periods": [
+        [
+          1526,
+          1860
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sultanate-of-banjar.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sultanate-of-gowa",
+      "name": "Sultanate of Gowa (1320–1911)",
+      "periods": [
+        [
+          1320,
+          1911
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sultanate-of-gowa.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sultanate-of-lahej",
+      "name": "Sultanate of Lahej (1728–1967)",
+      "periods": [
+        [
+          1728,
+          1967
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sultanate-of-lahej.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "sultanate-of-siak-sri-indrapura",
+      "name": "Sultanate of Siak Sri Indrapura (1723–1946)",
+      "periods": [
+        [
+          1723,
+          1946
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/sultanate-of-siak-sri-indrapura.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ternate-sultanate",
+      "name": "Ternate Sultanate (1257–1946)",
+      "periods": [
+        [
+          1257,
+          1946
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ternate-sultanate.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "transylvania",
+      "name": "Transylvania (Grand Principality, until 1918)",
+      "periods": [
+        [
+          1765,
+          1918
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/transylvania.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "IE-U",
+      "name": "Ulster (Ireland)",
+      "periods": [
+        [
+          1500,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/IE-U.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "united-colonies",
+      "name": "United Colonies",
+      "periods": [
+        [
+          1775,
+          1777
+        ]
+      ],
+      "types": [
+        "historical",
+        "intergovernmental"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/united-colonies.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "GB_1801",
+      "name": "United Kingdom (pre-1801 Union Flag)",
+      "periods": [
+        [
+          1606,
+          1801
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/GB_1801.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "united-provinces-of-new-granada",
+      "name": "United Provinces of New Granada (181–1816)",
+      "periods": [
+        [
+          181,
+          1816
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/united-provinces-of-new-granada.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "US_1818",
+      "name": "United States (15 stars, 1795–1818)",
+      "periods": [
+        [
+          1795,
+          1818
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/US_1818.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "US_1795",
+      "name": "United States (Betsy Ross flag, 1777–1795)",
+      "periods": [
+        [
+          1777,
+          1795
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/US_1795.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "US_1777",
+      "name": "United States (Grand Union flag, 1775–1777)",
+      "periods": [
+        [
+          1775,
+          1777
+        ]
+      ],
+      "types": [
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/US_1777.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-UR",
+      "name": "Uri (Switzerland)",
+      "periods": [
+        [
+          1291,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-UR.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "vermont-republic",
+      "name": "Vermont Republic",
+      "periods": [
+        [
+          1777,
+          1791
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/vermont-republic.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "viceroyalty-of-new-spain",
+      "name": "Viceroyalty of New Spain (1535–1821)",
+      "periods": [
+        [
+          1535,
+          1821
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/viceroyalty-of-new-spain.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "viscounts-of-bearn",
+      "name": "Viscounts of Béarn (801–1607)",
+      "periods": [
+        [
+          801,
+          1607
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/viscounts-of-bearn.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "ID-YO",
+      "name": "Yogyakarta (Special Region of Indonesia)",
+      "periods": [
+        [
+          1755,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/ID-YO.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "zand-dynasty",
+      "name": "Zand Iran (1751–1794)",
+      "periods": [
+        [
+          1751,
+          1794
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/zand-dynasty.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "zaporizhian-sich",
+      "name": "Zaporizhian Sich (c. 1556–1775)",
+      "periods": [
+        [
+          1556,
+          1775
+        ]
+      ],
+      "types": [
+        "historical",
+        "country"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/zaporizhian-sich.json",
+      "graphicStatus": "pending-license-review"
+    },
+    {
+      "id": "CH-ZG",
+      "name": "Zug (Switzerland)",
+      "periods": [
+        [
+          1319,
+          null
+        ]
+      ],
+      "types": [
+        "subdivision"
+      ],
+      "source": "https://github.com/niemela/flags/blob/main/data/CH-ZG.json",
+      "graphicStatus": "pending-license-review"
+    }
+  ]
+}

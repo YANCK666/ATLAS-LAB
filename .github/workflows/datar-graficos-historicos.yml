@@ -45,6 +45,13 @@ jobs:
                   names=[n for n in names if n in territory_names]
                   assert names
                   exact.append({'names':names,'entity':None,'kind':'standard','from':start*10000+101,'to':end*10000+1231,'source':reference,'identity_exact':True,'status':'reconstruction','date_precision':'approximate'})
+              if not exact and a['file'].endswith('.svg'):
+                  for territory in sorted(territory_names,key=len,reverse=True):
+                      if not re.match(r'^Flag of (?:the )?'+re.escape(territory)+r'(?= \(|\.)',name,re.I): continue
+                      for r in dated:
+                          if r.get('entity') and r.get('from') is not None and r.get('to') is not None and r['from']<=r['to']:
+                              exact.append({**r,'names':[territory],'search_origin':r.get('names'),'identity_exact':False,'status':'provisional_title_match'})
+                      break
               status='dated_candidate' if exact else 'review_identity' if dated else 'missing_date' if matches else 'unmatched'
               if status=='unmatched' and re.search(r'\b(map|locator|coin|cashcoin|banknote|medal)\b',name,re.I):
                   status='excluded_non_symbol'

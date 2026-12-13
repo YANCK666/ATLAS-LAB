@@ -45,6 +45,33 @@ def error(name,stage,exc):
     save()
 
 aliases={'USSR':'Soviet Union','Korea, Republic of':'South Korea','Korea, Democratic People’s Republic of':'North Korea'}
+# Territory identity is independent of the search that discovered a symbol.
+def territory_index():
+    by_name={norm(n):n for n in names}
+    by_name.update({norm(v):k for k,v in aliases.items() if k in names})
+    candidates={}
+    for discovery in state['discoveries'].values():
+        for qid,hit in discovery.get('hits',{}).items():
+            labels=list(hit.get('labels',{}).values())
+            entity=discovery.get('claims',{}).get(qid,{})
+            labels += [v.get('value','') for v in entity.get('labels',{}).values()]
+            labels += [v.get('value','') for vs in entity.get('aliases',{}).values() for v in vs]
+            matches={by_name[norm(v)] for v in labels if isinstance(v,str) and norm(v) in by_name}
+            candidates.setdefault(qid,set()).update(matches)
+    return {qid:sorted(v) for qid,v in candidates.items() if len(v)==1}
+def route_records(records):
+    identities=territory_index()
+    for r in records:
+        if not r.get('entity'): continue
+        r.setdefault('search_origin',r.get('names',[]))
+        target=identities.get(r['entity'],[])
+        r['names']=target
+        r['identity_exact']=bool(target)
+        r['territory_status']='matched' if target else 'unresolved'
+    return records
+route_records(state['records'])
+save()
+
 now=int(time.time())
 pending=sorted(names,key=lambda n:state['entities'].get(n,{}).get('checked',0))
 deadline=time.monotonic()+float(os.getenv('ATLAS_BUDGET_SECONDS','1800'))
@@ -139,6 +166,7 @@ for name in pending:
                     if not isinstance(file,str): continue
                     start=date(qualifier(c,'P580')); end=date(qualifier(c,'P582'))
                     found.append({'names':[name,query],'from':start,'to':end,'file':file,'source':'https://www.wikidata.org/wiki/'+qid,'status':'unverified','entity':qid,'kind':kind,'rank':c.get('rank'),'identity_exact':d['hits'].get(qid,{}).get('exact',False)})
+        route_records(found)
         memory=root/'memoria'
         memory.mkdir(exist_ok=True)
         import hashlib
@@ -153,7 +181,7 @@ for name in pending:
         # Preserve candidates for consultation; uncertainty is metadata, not a deletion rule.
         existing={json.dumps(r,sort_keys=True):r for r in state['records']}
         existing.update({json.dumps(r,sort_keys=True):r for r in found})
-        state['records']=list(existing.values())
+        state['records']=route_records(list(existing.values()))
         state['entities'][name]={'status':'candidates_available' if found else 'evidence_saved' if evidence else 'investigation_pending','checked':now,'candidates':list(d['hits'])}
         save()
     except Exception as exc: error(name,'investigation',exc)

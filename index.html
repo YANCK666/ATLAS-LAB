@@ -6108,10 +6108,13 @@ function atlasLoadCatalog(){
 
 async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  await atlasLoadCatalog();
- aliases=[...new Set([name,...aliases,record.modernAlias].filter(Boolean).flatMap(atlasMemoryNames))];
+ const boundaryNames=(record.modernRefs||[]).map(x=>x?.name).filter(Boolean);
+ aliases=[...new Set([name,...aliases,record.modernAlias,...boundaryNames].filter(Boolean).flatMap(atlasMemoryNames))];
  const keys=new Set(aliases.map(atlasIdentityKey));
  const known=record.id||atlasHistoricalIndex.get(atlasIdentityKey(name));
- const ids=new Set([known,record.relatedId,...aliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
+ // A geometria histórica já identificou o território. Reutilize também os IDs
+ // ligados à divisa e suas referências territoriais modernas na busca de símbolos.
+ const ids=new Set([known,record.relatedId,...(record.geographicIds||[]),...aliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
  const collectLocal=()=>atlasLocalSymbols.filter(x=>x.names.some(n=>keys.has(atlasIdentityKey(n)))||ids.has(x.entity)).map(x=>[x.entity||known||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']);
  const candidates=collectLocal();
  for(const id of ids)if(Array.isArray(atlasArchive.flags[id]))candidates.push(...atlasArchive.flags[id]);

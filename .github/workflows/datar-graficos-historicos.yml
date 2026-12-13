@@ -3,11 +3,15 @@ on:
   push:
     paths:
       - '.github/workflows/datar-graficos-historicos.yml'
+  workflow_run:
+    workflows: ['Baixar imagens historicas']
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   datar:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +25,8 @@ jobs:
           def norm(s):
               return unicodedata.normalize('NFC',s.removeprefix('File:').replace('_',' ').strip()).casefold()
           records=collections.defaultdict(list)
-          for r in state['records']:
+          catalog=json.loads((root/'catalogo.json').read_text())
+          for r in state['records']+catalog.get('records',[]):
               if isinstance(r.get('file'),str) and r.get('kind') in ('flag','coat_of_arms','coat','arms','emblem','standard','coat of arms'):
                   records[norm(r['file'])].append(r)
           out={}
@@ -39,6 +44,7 @@ jobs:
           (dest/'index-temporal.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
           (dest/'resultado-temporal.json').write_text(json.dumps(dict(counts),indent=2))
           print(dict(counts))
+          print('SVGs temporalmente elegiveis:',sum(a['file'].endswith('.svg') and bool(a['exact_candidates']) for a in out.values()))
           PY
           git config user.name atlas-acervo
           git config user.email atlas-acervo@users.noreply.github.com

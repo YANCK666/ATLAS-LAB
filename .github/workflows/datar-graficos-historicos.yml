@@ -29,12 +29,21 @@ jobs:
           for r in state['records']+catalog.get('records',[]):
               if isinstance(r.get('file'),str) and r.get('kind') in ('flag','coat_of_arms','coat','arms','emblem','standard','coat of arms'):
                   records[norm(r['file'])].append(r)
+          territories=json.loads((root/'territorios-mapa.json').read_text())['records']
+          territory_names={t['name'] for t in territories}
+          # Curated historical reconstruction, not a contemporary national flag.
+          anchors={'Labarum of Constantine the Great.svg':(['Rome (Constantinus)','Eastern Roman Empire','Western Roman Empire'],312,476,'https://www.britannica.com/topic/labarum')}
           out={}
           counts=collections.Counter()
           for name,a in assets.items():
               matches=records[norm(name)]
               dated=[{k:r.get(k) for k in ('names','entity','kind','from','to','source','identity_exact','status')} for r in matches if r.get('from') is not None or r.get('to') is not None]
               exact=[r for r in dated if r['identity_exact'] is True and (r['from'] is None or r['to'] is None or r['from']<=r['to'])]
+              if name in anchors and a['file'].endswith('.svg'):
+                  names,start,end,reference=anchors[name]
+                  names=[n for n in names if n in territory_names]
+                  assert names
+                  exact.append({'names':names,'entity':None,'kind':'standard','from':start*10000+101,'to':end*10000+1231,'source':reference,'identity_exact':True,'status':'reconstruction','date_precision':'approximate'})
               status='dated_candidate' if exact else 'review_identity' if dated else 'missing_date' if matches else 'unmatched'
               out[name]={**a,'temporal_status':status,'historical_records':dated,'exact_candidates':exact}
               counts[status]+=1

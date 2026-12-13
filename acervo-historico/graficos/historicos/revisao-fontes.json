@@ -1,0 +1,1478 @@
+{
+  "records": [
+    {
+      "name": "Banner of the Holy Roman Emperor with haloes (1430-1806).svg",
+      "file": "63e9d8e825bf7134483b5a5d2a15ea9a92f186f81fbbcc0d9dbceb874aa0612e.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).svg",
+      "license": "CC BY-SA 3.0",
+      "identity_candidate": "Holy Roman Empire",
+      "period_candidates": [
+        {
+          "from_year": 1430,
+          "to_year": 1806
+        }
+      ],
+      "territory_candidates": [
+        {
+          "name": "Holy Roman Empire",
+          "years": [
+            1000,
+            1100,
+            1200,
+            1279,
+            1300,
+            1400,
+            1492,
+            1500,
+            1530,
+            1600,
+            1650,
+            1700,
+            1715
+          ]
+        }
+      ],
+      "status": "corroborated_reconstruction",
+      "date_basis": "filename_only",
+      "search_origin": null,
+      "identity": "Holy Roman Empire",
+      "kind": "imperial_standard",
+      "from_year": 1430,
+      "to_year": 1806,
+      "date_precision": "approximate",
+      "references": [
+        "https://www.crwflags.com/Fotw/FLAGS/de_roman.html",
+        "https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).svg"
+      ],
+      "note": "Independent secondary source corroborates double-headed eagle with halos; not a national flag."
+    }
+  ],
+  "pending": [
+    {
+      "name": "Coat of Arms of Belz Principality.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Belz_Principality.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Italy (1848-1870).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Italy_(1848-1870).svg",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1720-1815).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1720-1815).svg",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1815-1831).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1815-1831).svg",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1831-1848).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1831-1848).svg",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1833-1848).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1833-1848).jpg",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1833-1848).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1833-1848).png",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia (1848).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_(1848).svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_2.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_3.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_4.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 5.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_5.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 6.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_6.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 7.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_7.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Kingdom of Sardinia 8.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_Sardinia_8.jpg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the Sultanate of Morocco.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Sultanate_of_Morocco.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of arms of the United Kingdom (2022, variant 2).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(2022,_variant_2).svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Early Coat of Arms of the Republic of Danzig (Napoleonic).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Early_Coat_of_Arms_of_the_Republic_of_Danzig_(Napoleonic).svg",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Emblem of the Empire of Great(er) Manchuria for the Commonswiki Graphics Lab.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Empire_of_Great(er)_Manchuria_for_the_Commonswiki_Graphics_Lab.png",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Almoravid dynasty 1073 1147.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Almoravid_dynasty_1073_1147.svg",
+      "missing": [
+        "independent historical verification"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Idrisid dynasty (780 1070) (1258 1659).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Idrisid_dynasty_(780_1070)_(1258_1659).svg",
+      "missing": [
+        "independent historical verification",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Korean Empire (1905-1910).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Korean_Empire_(1905-1910).png",
+      "missing": [
+        "independent historical verification",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Marinid and Saadi Dynasty (1258-1420) (1554-1659).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Marinid_and_Saadi_Dynasty_(1258-1420)_(1554-1659).svg",
+      "missing": [
+        "independent historical verification",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Tang Dynasty (China).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tang_Dynasty_(China).png",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Tang Dynasty.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tang_Dynasty.png",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Empire of Vietnam (1945).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Empire_of_Vietnam_(1945).svg",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Frankish Empire.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Frankish_Empire.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Kingdom of Spain.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Spain.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Late Tang dynasty army (rectangle).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Late_Tang_dynasty_army_(rectangle).svg",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Republic of Formosa and Empire of Japan.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_and_Empire_of_Japan.png",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Roman Empire.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Roman_Empire.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Grand Coat of Arms of Grand Duchy of Poznań.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Coat_of_Arms_of_Grand_Duchy_of_Pozna%C5%84.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Imperial Coat of Arms of the Empire of Austria.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_Coat_of_Arms_of_the_Empire_of_Austria.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Late Coat of Arms of the Republic of Danzig (Napoleonic).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Late_Coat_of_Arms_of_the_Republic_of_Danzig_(Napoleonic).svg",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Lesser Coat of Arms of the Republic of Danzig (Napoleonic).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lesser_Coat_of_Arms_of_the_Republic_of_Danzig_(Napoleonic).svg",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Lesser coat of arms of the Russian Empire.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lesser_coat_of_arms_of_the_Russian_Empire.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Royal Coat of Arms of the Kingdom of Scotland.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Coat_of_Arms_of_the_Kingdom_of_Scotland.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Royal coat of arms of the United Kingdom (St. Edward's Crown).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_coat_of_arms_of_the_United_Kingdom_(St._Edward%27s_Crown).svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Suryaprabha. Detail of banner, Tang dynasty, 8th century, Dunhuang. British Museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Suryaprabha._Detail_of_banner,_Tang_dynasty,_8th_century,_Dunhuang._British_Museum.jpg",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Tang Dynasty Speculative Banner.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Tang_Dynasty_Speculative_Banner.png",
+      "missing": [
+        "independent historical verification",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "The Republic of Morocco flag علم راية الجمهورية المغربية Drapeau Republique du Maroc Tagduda Tamerrukit.png",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Republic_of_Morocco_flag_%D8%B9%D9%84%D9%85_%D8%B1%D8%A7%D9%8A%D8%A9_%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9_Drapeau_Republique_du_Maroc_Tagduda_Tamerrukit.png",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "The Royal coat of arms of the United Kingdom at Law Courts Building, Sydney.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Royal_coat_of_arms_of_the_United_Kingdom_at_Law_Courts_Building,_Sydney.jpg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "The flag of China (Republic of ) in sydney.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:The_flag_of_China_(Republic_of_)_in_sydney.JPG",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Carthaginian Empire flag (local).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carthaginian_Empire_flag_(local).svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of Arms of the Roman Catholic Military Ordinariate of Canada.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Roman_Catholic_Military_Ordinariate_of_Canada.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Coat of Arms of the Russian Federation.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_the_Russian_Federation.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Derafsh kaviani 2.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Derafsh_kaviani_2.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Derafsh kaviani.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Derafsh_kaviani.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Derafsh kaviyani.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Derafsh_kaviyani.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Emblem of the Imperial State of Iran.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Imperial_State_of_Iran.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Ethnic Macedonian flag with blue center.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ethnic_Macedonian_flag_with_blue_center.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag Tanit Symbol.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_Tanit_Symbol.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Drugovo Municipality, North Macedonia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Drugovo_Municipality,_North_Macedonia.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Greek Macedonia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Greek_Macedonia.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Macedonia (1992–1995), 3-2.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Macedonia_(1992%E2%80%931995),_3-2.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Macedonia (1992–1995).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Macedonia_(1992%E2%80%931995).svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Makedonska Kamenica Municipality, North Macedonia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Makedonska_Kamenica_Municipality,_North_Macedonia.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of Turkey.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Macedonians in Serbia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Macedonians_in_Serbia.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the Makedonska Kamenica Municipality, North Macedonia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Makedonska_Kamenica_Municipality,_North_Macedonia.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Flag of the President of Tajikistan.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_President_of_Tajikistan.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Golden Sassanid Vexillum.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Sassanid_Vexillum.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Han Chinese flag.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Han_Chinese_flag.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Labarum (Saltire Pattern).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Labarum_(Saltire_Pattern).svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Labarum of Constantine III.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Labarum_of_Constantine_III.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Lion and Sun Emblem of Persia.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lion_and_Sun_Emblem_of_Persia.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Military flag of the Roman Republic (19th century).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Military_flag_of_the_Roman_Republic_(19th_century).svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Nome standard.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nome_standard.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "North Macedonia flag wordmark mk.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:North_Macedonia_flag_wordmark_mk.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "North Macedonia flag wordmark.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:North_Macedonia_flag_wordmark.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Pre-Qing Chinese Imperial Banner.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pre-Qing_Chinese_Imperial_Banner.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Roman Military banner-2.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Military_banner-2.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Roman Military banner.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roman_Military_banner.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Standard of Cyrus the Great (Blue).svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Standard_of_Cyrus_the_Great_(Blue).svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Standard of Cyrus the Great.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Standard_of_Cyrus_the_Great.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Sun of Vergina black.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sun_of_Vergina_black.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexilloid of the Roman Empire.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexilloid_of_the_Roman_Empire.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Anglorum.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Anglorum.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Flamingorum.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Flamingorum.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Francorum.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Francorum.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Innocent III.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Innocent_III.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Italorum.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Italorum.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Regni Hierosolymae.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Regni_Hierosolymae.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Sanctae Romanae Ecclesiae.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Sanctae_Romanae_Ecclesiae.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum Willelmi Ducis.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_Willelmi_Ducis.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum mensis Vicipaediae Americae Latinae et Caribaeorum 2024-la.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_mensis_Vicipaediae_Americae_Latinae_et_Caribaeorum_2024-la.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum mensis Vicipaediae Americae Latinae et Cariborum 2023-la.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_mensis_Vicipaediae_Americae_Latinae_et_Cariborum_2023-la.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum mensis Vicipaediae Americae Latinae et regionis Caribicae 2026-la.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_mensis_Vicipaediae_Americae_Latinae_et_regionis_Caribicae_2026-la.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Internal Troops of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Internal_Troops_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Ukrainian Air Assault Forces.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Ukrainian_Air_Assault_Forces.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Ukrainian Navy.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Ukrainian_Navy.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Commander-in-Chief of the Ukrainian Special Operations Forces.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Commander-in-Chief_of_the_Ukrainian_Special_Operations_Forces.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Head of the National Guard of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_National_Guard_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Head of the National Police of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_National_Police_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Head of the Security Service of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_Security_Service_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Head of the State Border Guard Service of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_State_Border_Guard_Service_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Head of the State Emergency Service of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_State_Emergency_Service_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Head of the State Tax Service of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Head_of_the_State_Tax_Service_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Interior Minister of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Interior_Minister_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "Vexillum of the Minister of Defence of Ukraine.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vexillum_of_the_Minister_of_Defence_of_Ukraine.svg",
+      "missing": [
+        "independent historical verification",
+        "identity",
+        "period",
+        "territory"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    },
+    {
+      "name": "War flag of the Imperial State of Iran.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:War_flag_of_the_Imperial_State_of_Iran.svg",
+      "missing": [
+        "independent historical verification",
+        "period"
+      ],
+      "next_sources": [
+        "specialist vexillology",
+        "museum or archive",
+        "historical publication"
+      ]
+    }
+  ],
+  "policy": "Only corroborated records eligible; retain unresolved files; search alternative sources; no map changes."
+}

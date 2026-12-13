@@ -22,14 +22,15 @@ jobs:
           idx=dest/'index.json'
           assets=json.loads(idx.read_text()) if idx.exists() else {}
           state=json.loads((root/'adquiridos.json').read_text())
-          names=set()
+          import re,unicodedata
+          def norm(s): return unicodedata.normalize('NFC',s.removeprefix('File:').replace('_',' ')).casefold()
+          dated={}
           for r in state.get('records',[]):
               f=r.get('file')
-              if isinstance(f,str) and (r.get('to') or (r.get('from') or 99999999)<19000000): names.add(f)
-          for d in state.get('discoveries',{}).values():
-              for c in d.get('commons',[]):
-                  f=c.get('title','')
-                  if f.startswith('File:') and any(w in f.lower() for w in ('historical','empire','kingdom','dynasty','sultanate','republic of','duchy','principality')): names.add(f[5:])
+              a,b=r.get('from'),r.get('to')
+              if isinstance(f,str) and isinstance(a,int) and isinstance(b,int) and a<=b and r.get('identity_exact') is True and r.get('entity') and r.get('kind') in ('flag','coat_of_arms','coat','arms','emblem','standard'):
+                  dated.setdefault(norm(f),[]).append(r)
+          names={k for k in (r.get('file') for rs in dated.values() for r in rs) if isinstance(k,str)}
           def get(url):
               req=urllib.request.Request(url,headers={'User-Agent':'AtlasHistoricalArchive/1.0 (https://github.com/YANCK666/ATLAS-LAB)'})
               with urllib.request.urlopen(req,timeout=30) as r: return r.read(12000001)
@@ -41,7 +42,7 @@ jobs:
                   q=urllib.parse.urlencode({'action':'query','list':'search','srnamespace':6,'srsearch':term+' filetype:svg','srlimit':30,'format':'json'})
                   hits=json.loads(get('https://commons.wikimedia.org/w/api.php?'+q))['query']['search']
                   discovery[term]=[h['title'][5:] for h in hits if h['title'].startswith('File:') and h['title'].lower().endswith('.svg')]
-                  names.update(discovery[term])
+                  names.update(f for f in discovery[term] if norm(f) in dated)
               except Exception as e: discovery[term]={'error':str(e)}
           (dest/'descobertas-antiguidade.json').write_text(json.dumps(discovery,ensure_ascii=False,indent=2))
           priority={f for v in discovery.values() if isinstance(v,list) for f in v}
@@ -49,6 +50,7 @@ jobs:
           start=time.monotonic()
           for f in sorted(names,key=lambda f:(f not in priority,f)):
               if time.monotonic()-start>2100: break
+              if norm(f) not in dated: continue
               if f in assets: continue
               try:
                   q=urllib.parse.urlencode({'action':'query','titles':'File:'+f,'prop':'imageinfo','iiprop':'url|extmetadata|mime','format':'json','redirects':1})
@@ -70,7 +72,7 @@ jobs:
                   idx.write_text(json.dumps(assets,ensure_ascii=False,indent=2))
               except Exception as e: errors.append({'file':f,'error':str(e)})
               time.sleep(1)
-          (dest/'resultado.json').write_text(json.dumps({'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors},ensure_ascii=False,indent=2))
+          (dest/'resultado.json').write_text(json.dumps({'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors,'dated_eligible':len(names),'policy':'identity and bounded dates before download'},ensure_ascii=False,indent=2))
           print('Candidatos:',len(names),'Arquivos unicos:',len({v['file'] for v in assets.values()}))
           PY
           git config user.name atlas-acervo

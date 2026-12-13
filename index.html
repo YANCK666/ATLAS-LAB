@@ -6074,11 +6074,20 @@ function atlasDiscoveryRecords(discoveries){
 }
 const atlasCatalogStates=new Map();
 function atlasLoadCatalog(){
- const sources=['catalogo.json','adquiridos.json'];
+ const sources=['graficos/historicos/index-temporal.json','catalogo.json','adquiridos.json'];
  const pendingSources=sources.map(file=>{
   const existing=atlasCatalogStates.get(file);
   if(existing)return existing;
   const pending=Promise.resolve().then(()=>fetch('./acervo-historico/'+file,{cache:'no-store',signal:AbortSignal.timeout(8000)})).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(c=>{
+   if(file==='graficos/historicos/index-temporal.json'){
+    const records=[];
+    for(const [name,asset] of Object.entries(c)){
+      if(!/^[a-f0-9]{64}\.svg$/i.test(asset.file||''))continue;
+      atlasResolvedFlagURLs.set(name,'./acervo-historico/graficos/historicos/'+encodeURIComponent(asset.file));
+      for(const x of asset.exact_candidates||[])records.push({...x,file:name,source:asset.source||x.source});
+    }
+    c={records};
+   }
    if(!Array.isArray(c.records)&&!c.discoveries)throw Error('Catálogo inválido');
    for(const x of [...(c.records||[]),...atlasDiscoveryRecords(c.discoveries)]){
     if(!Array.isArray(x.names)||(x.from!=null&&!Number.isFinite(x.from))||(x.to!=null&&!Number.isFinite(x.to))||!x.file)continue;

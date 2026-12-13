@@ -4933,9 +4933,25 @@
     "source": "https://commons.wikimedia.org/wiki/File:Labarum_of_Constantine_the_Great.svg",
     "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Labarum_of_Constantine_I.svg\" title=\"File:Labarum of Constantine I.svg\">Labarum_of_Constantine_I.svg</a>: <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Vexilloid_of_the_Roman_Empire.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vexilloid_of_the_Roman_Empire.svg/40px-Vexilloid_of_the_Roman_Empire.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"35\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vexilloid_of_the_Roman_Empire.svg/60px-Vexilloid_of_the_Roman_Empire.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"245\" data-file-height=\"343\"></a></span> <b><a href=\"//commons.wikimedia.org/wiki/User:TRAJAN_117\" title=\"User:TRAJAN 117\">TRAJAN 117</a></b></li>\n<li><a href=\"//commons.wikimedia.org/wiki/File:Vexilloid_of_the_Roman_Empire.svg\" title=\"File:Vexilloid of the Roman Empire.svg\">Vexilloid_of_the_Roman_Empire.svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:Ssolbergj\" title=\"User:Ssolbergj\">Ssolbergj</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Philly_boy92\" class=\"mw-redirect\" title=\"User:Philly boy92\">Philly boy92</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Philly_boy92\" class=\"mw-redirect\" title=\"User talk:Philly boy92\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "temporal_status": "unmatched",
+    "temporal_status": "dated_candidate",
     "historical_records": [],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Rome (Constantinus)",
+          "Eastern Roman Empire",
+          "Western Roman Empire"
+        ],
+        "entity": null,
+        "kind": "standard",
+        "from": 3120101,
+        "to": 4761231,
+        "source": "https://www.britannica.com/topic/labarum",
+        "identity_exact": true,
+        "status": "reconstruction",
+        "date_precision": "approximate"
+      }
+    ]
   },
   "Lion and Sun (Pahlavi Dynasty).svg": {
     "file": "2da74230b2086464c1324c7b5b8aa625f7c0fa665370bb36b8a2fd8149cadcf0.svg",

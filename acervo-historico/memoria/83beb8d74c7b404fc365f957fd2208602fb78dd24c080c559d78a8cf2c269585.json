@@ -1,1 +1,510 @@
-{"name": "Narangga", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Narangga", "status": "manual_review"}}, {"kind": "commons_candidate", "status": "unverified", "record": {"ns": 6, "title": "File:Lam-ang Statue.jpg", "pageid": 185632778, "size": 1617, "wordcount": 183, "snippet": "of Lam-ang”). Iloko Estatua ni Lam-ang a mangparmek iti higante a buaya, a naibatay iti epiko a Biag ni Lam-ang determination method or <span class=\"searchmatch\">standard</span>: SHA-1", "timestamp": "2026-06-30T15:46:12Z", "query": "Narangga standard"}}, {"kind": "commons_candidate", "status": "unverified", "record": {"ns": 6, "title": "File:University of Michigan (IA afn5335.0001.001.umich.edu).pdf", "pageid": 94771460, "size": 953, "wordcount": 7, "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1", "timestamp": "2026-01-28T11:40:30Z", "query": "Narangga standard"}}, {"kind": "commons_candidate", "status": "unverified", "record": {"ns": 6, "title": "File:La flore Sanscrite - essai d'explication des noms sanscrits servant à dėsigner les principales plantes de l'Inde d'aprés leur étymologie (IA BIUSante pharma 018520).pdf", "pageid": 92912851, "size": 1290, "wordcount": 21, "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1", "timestamp": "2026-08-26T16:51:04Z", "query": "Narangga standard"}}], "discovery": {"hits": {"Q13591127": {"labels": {"en": "Narungga", "pt": "Narungga", "es": "Narungga", "fr": "Narungga", "de": "Narungga", "ru": "Narungga", "ar": "Narungga", "zh": "Narungga", "ja": "Narungga", "ko": "Narungga", "it": "Narungga", "fa": "Narungga", "tr": "Narungga", "nl": "Narungga", "pl": "Narungga", "hi": "Narungga"}, "descriptions": {"en": "Australian Aboriginal language", "pt": "Australian Aboriginal language", "es": "lengua aborigen australiana", "fr": "langue pama-nyungan", "de": "Sprache", "ru": "Australian Aboriginal language", "ar": "Australian Aboriginal language", "zh": "Australian Aboriginal language", "ja": "Australian Aboriginal language", "ko": "Australian Aboriginal language", "it": "lingua", "fa": "Australian Aboriginal language", "tr": "Avustralya'da konuşulan Pama-Nyunga dili", "nl": "taal", "pl": "Australian Aboriginal language", "hi": "Australian Aboriginal language"}, "exact": false}, "Q28943085": {"labels": {"en": "Narungga", "fr": "Narungga", "tr": "Narungga"}, "descriptions": {}, "exact": false}, "Q579597": {"labels": {"en": "Narungga", "fr": "Narungga", "tr": "Narungga"}, "descriptions": {}, "exact": false}, "Q94995544": {"labels": {"en": "Narungga", "fr": "Narungga", "tr": "Narungga"}, "descriptions": {}, "exact": false}, "Q869251": {"labels": {"tr": "Nishi-Nippon Railroad"}, "descriptions": {}, "exact": false}, "Q6974560": {"labels": {"tr": "national nature reserve"}, "descriptions": {}, "exact": false}, "Q24781391": {"labels": {"tr": "Bifunctional NAD(P)H-hydrate repair enzyme Nnr"}, "descriptions": {}, "exact": false}, "Q1656081": {"labels": {"tr": "Connemara Airport"}, "descriptions": {}, "exact": false}, "Q62185860": {"labels": {"tr": "nnr"}, "descriptions": {}, "exact": false}, "Q62186585": {"labels": {"tr": "nnr"}, "descriptions": {}, "exact": false}, "Q62153605": {"labels": {"tr": "nnr"}, "descriptions": {}, "exact": false}}, "claims": {"Q13591127": {"labels": {"pms": {"language": "pms", "value": "Lenga narungga"}, "en": {"language": "en", "value": "Narungga"}, "diq": {"language": "diq", "value": "Naranggaki"}, "en-gb": {"language": "en-gb", "value": "Narungga"}, "sw": {"language": "sw", "value": "Kinarungga"}, "et": {"language": "et", "value": "naranga keel"}, "fr": {"language": "fr", "value": "narungga"}, "es": {"language": "es", "value": "Idioma narangga"}, "tr": {"language": "tr", "value": "Narungga"}}, "aliases": {"sw": [{"language": "sw", "value": "Kinarangga"}], "tr": [{"language": "tr", "value": "nnr"}]}, "claims": {"P17": [{"mainsnak": {"snaktype": "value", "property": "P17", "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e", "datavalue": {"value": {"entity-type": "item", "numeric-id": 408, "id": "Q408"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}, "type": "statement", "id": "Q13591127$28DC8D04-A01C-4367-9759-34A41FA3951A", "rank": "normal", "references": [{"hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5", "snaks": {"P854": [{"snaktype": "value", "property": "P854", "hash": "e867a77647d1ba932f790bf1915a4b3657effc44", "datavalue": {"value": "https://scriptsource.org/country/AU", "type": "string"}, "datatype": "url"}], "P1476": [{"snaktype": "value", "property": "P1476", "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19", "datavalue": {"value": {"text": "ScriptSource - Australia", "language": "en"}, "type": "monolingualtext"}, "datatype": "monolingualtext"}], "P813": [{"snaktype": "value", "property": "P813", "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9", "datavalue": {"value": {"time": "+2023-08-21T00:00:00Z", "timezone": 0, "before": 0, "after": 0, "precision": 11, "calendarmodel": "http://www.wikidata.org/entity/Q1985727"}, "type": "time"}, "datatype": "time"}]}, "snaks-order": ["P854", "P1476", "P813"]}]}], "P31": [{"mainsnak": {"snaktype": "value", "property": "P31", "hash": "c440785a2008a11dd4d479cc54a091c8dc5f89d5", "datavalue": {"value": {"entity-type": "item", "numeric-id": 45762, "id": "Q45762"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}, "type": "statement", "id": "Q13591127$FD0AA32C-A09A-4B95-A278-999F8BCEBD86", "rank": "normal", "references": [{"hash": "9c6b207bc3bb1675fde331391de6d6b9517b9b71", "snaks": {"P854": [{"snaktype": "value", "property": "P854", "hash": "48afbe44c08a4a08c60eaf4c14305727fb618b40", "datavalue": {"value": "https://www.ethnologue.com/language/nnr", "type": "string"}, "datatype": "url"}]}, "snaks-order": ["P854"]}]}, {"mainsnak": {"snaktype": "value", "property": "P31", "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea", "datavalue": {"value": {"entity-type": "item", "numeric-id": 38058796, "id": "Q38058796"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}, "type": "statement", "id": "Q13591127$6361E64D-CE08-4A1C-B9D0-F72D990DA54D", "rank": "normal", "references": [{"hash": "a47046e5c359bcb9b6ad7932bf6b7e6e9cea6326", "snaks": {"P854": [{"snaktype": "value", "property": "P854", "hash": "50804d4cce274016351f461a848d98e68e459cf4", "datavalue": {"value": "https://iso639-3.sil.org/code/nnr", "type": "string"}, "datatype": "url"}]}, "snaks-order": ["P854"]}]}]}}}, "commons": [{"ns": 6, "title": "File:Lam-ang Statue.jpg", "pageid": 185632778, "size": 1617, "wordcount": 183, "snippet": "of Lam-ang”). Iloko Estatua ni Lam-ang a mangparmek iti higante a buaya, a naibatay iti epiko a Biag ni Lam-ang determination method or <span class=\"searchmatch\">standard</span>: SHA-1", "timestamp": "2026-06-30T15:46:12Z", "query": "Narangga standard"}, {"ns": 6, "title": "File:University of Michigan (IA afn5335.0001.001.umich.edu).pdf", "pageid": 94771460, "size": 953, "wordcount": 7, "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1", "timestamp": "2026-01-28T11:40:30Z", "query": "Narangga standard"}, {"ns": 6, "title": "File:La flore Sanscrite - essai d'explication des noms sanscrits servant à dėsigner les principales plantes de l'Inde d'aprés leur étymologie (IA BIUSante pharma 018520).pdf", "pageid": 92912851, "size": 1290, "wordcount": 21, "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1", "timestamp": "2026-08-26T16:51:04Z", "query": "Narangga standard"}], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it", "fa", "tr", "nl", "pl", "hi"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [{"text": "Narungga", "language": "en", "entity": "Q13591127", "source": "https://www.wikidata.org/wiki/Q13591127", "status": "candidate"}, {"text": "Idioma narangga", "language": "es", "entity": "Q13591127", "source": "https://www.wikidata.org/wiki/Q13591127", "status": "candidate"}, {"text": "narungga", "language": "fr", "entity": "Q13591127", "source": "https://www.wikidata.org/wiki/Q13591127", "status": "candidate"}, {"text": "Narungga", "language": "tr", "entity": "Q13591127", "source": "https://www.wikidata.org/wiki/Q13591127", "status": "candidate"}, {"text": "nnr", "language": "tr", "entity": "Q13591127", "source": "https://www.wikidata.org/wiki/Q13591127", "status": "candidate"}], "expanded_done": ["en|Narungga", "es|Idioma narangga", "fr|narungga", "tr|Narungga", "tr|nnr"], "commons_queries_done": ["Narangga flag", "Narangga banner", "Narangga coat of arms", "Narangga standard"], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Narangga", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {
+      "Q13591127": {
+        "aliases": {
+          "sw": [
+            {
+              "language": "sw",
+              "value": "Kinarangga"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "nnr"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q13591127$28DC8D04-A01C-4367-9759-34A41FA3951A",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "5ad5ebe6dda4a296044df1132b134c8475c0e9b5",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "e867a77647d1ba932f790bf1915a4b3657effc44",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/AU",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "30ec6d8e122558f1c2e6a9b475a1dc351507ce19",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Australia",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "c440785a2008a11dd4d479cc54a091c8dc5f89d5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 45762,
+                    "id": "Q45762"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q13591127$FD0AA32C-A09A-4B95-A278-999F8BCEBD86",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "9c6b207bc3bb1675fde331391de6d6b9517b9b71",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "48afbe44c08a4a08c60eaf4c14305727fb618b40",
+                        "datavalue": {
+                          "value": "https://www.ethnologue.com/language/nnr",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 38058796,
+                    "id": "Q38058796"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q13591127$6361E64D-CE08-4A1C-B9D0-F72D990DA54D",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a47046e5c359bcb9b6ad7932bf6b7e6e9cea6326",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "50804d4cce274016351f461a848d98e68e459cf4",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/nnr",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "diq": {
+            "language": "diq",
+            "value": "Naranggaki"
+          },
+          "en": {
+            "language": "en",
+            "value": "Narungga"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Narungga"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma narangga"
+          },
+          "et": {
+            "language": "et",
+            "value": "naranga keel"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "narungga"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga narungga"
+          },
+          "sw": {
+            "language": "sw",
+            "value": "Kinarungga"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Narungga"
+          }
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Lam-ang Statue.jpg",
+        "pageid": 185632778,
+        "size": 1617,
+        "wordcount": 183,
+        "snippet": "of Lam-ang”). Iloko Estatua ni Lam-ang a mangparmek iti higante a buaya, a naibatay iti epiko a Biag ni Lam-ang determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-30T15:46:12Z",
+        "query": "Narangga standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:University of Michigan (IA afn5335.0001.001.umich.edu).pdf",
+        "pageid": 94771460,
+        "size": 953,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-01-28T11:40:30Z",
+        "query": "Narangga standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:La flore Sanscrite - essai d'explication des noms sanscrits servant à dėsigner les principales plantes de l'Inde d'aprés leur étymologie (IA BIUSante pharma 018520).pdf",
+        "pageid": 92912851,
+        "size": 1290,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-26T16:51:04Z",
+        "query": "Narangga standard"
+      }
+    ],
+    "commons_queries_done": [
+      "Narangga flag",
+      "Narangga banner",
+      "Narangga coat of arms",
+      "Narangga standard"
+    ],
+    "equivalences": [
+      {
+        "text": "Narungga",
+        "language": "en",
+        "entity": "Q13591127",
+        "source": "https://www.wikidata.org/wiki/Q13591127",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma narangga",
+        "language": "es",
+        "entity": "Q13591127",
+        "source": "https://www.wikidata.org/wiki/Q13591127",
+        "status": "candidate"
+      },
+      {
+        "text": "narungga",
+        "language": "fr",
+        "entity": "Q13591127",
+        "source": "https://www.wikidata.org/wiki/Q13591127",
+        "status": "candidate"
+      },
+      {
+        "text": "Narungga",
+        "language": "tr",
+        "entity": "Q13591127",
+        "source": "https://www.wikidata.org/wiki/Q13591127",
+        "status": "candidate"
+      },
+      {
+        "text": "nnr",
+        "language": "tr",
+        "entity": "Q13591127",
+        "source": "https://www.wikidata.org/wiki/Q13591127",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Narungga",
+      "es|Idioma narangga",
+      "fr|narungga",
+      "tr|Narungga",
+      "tr|nnr"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Narangga",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {
+      "Q13591127": {
+        "descriptions": {
+          "ar": "Australian Aboriginal language",
+          "de": "Sprache",
+          "en": "Australian Aboriginal language",
+          "es": "lengua aborigen australiana",
+          "fa": "Australian Aboriginal language",
+          "fr": "langue pama-nyungan",
+          "hi": "Australian Aboriginal language",
+          "it": "lingua",
+          "ja": "Australian Aboriginal language",
+          "ko": "Australian Aboriginal language",
+          "nl": "taal",
+          "pl": "Australian Aboriginal language",
+          "pt": "Australian Aboriginal language",
+          "ru": "Australian Aboriginal language",
+          "tr": "Avustralya'da konuşulan Pama-Nyunga dili",
+          "zh": "Australian Aboriginal language"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Narungga",
+          "de": "Narungga",
+          "en": "Narungga",
+          "es": "Narungga",
+          "fa": "Narungga",
+          "fr": "Narungga",
+          "hi": "Narungga",
+          "it": "Narungga",
+          "ja": "Narungga",
+          "ko": "Narungga",
+          "nl": "Narungga",
+          "pl": "Narungga",
+          "pt": "Narungga",
+          "ru": "Narungga",
+          "tr": "Narungga",
+          "zh": "Narungga"
+        }
+      },
+      "Q1656081": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Connemara Airport"
+        }
+      },
+      "Q24781391": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Bifunctional NAD(P)H-hydrate repair enzyme Nnr"
+        }
+      },
+      "Q28943085": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Narungga",
+          "fr": "Narungga",
+          "tr": "Narungga"
+        }
+      },
+      "Q579597": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Narungga",
+          "fr": "Narungga",
+          "tr": "Narungga"
+        }
+      },
+      "Q62153605": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "nnr"
+        }
+      },
+      "Q62185860": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "nnr"
+        }
+      },
+      "Q62186585": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "nnr"
+        }
+      },
+      "Q6974560": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "national nature reserve"
+        }
+      },
+      "Q869251": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "tr": "Nishi-Nippon Railroad"
+        }
+      },
+      "Q94995544": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Narungga",
+          "fr": "Narungga",
+          "tr": "Narungga"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Narangga",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lam-ang Statue.jpg",
+        "pageid": 185632778,
+        "size": 1617,
+        "wordcount": 183,
+        "snippet": "of Lam-ang”). Iloko Estatua ni Lam-ang a mangparmek iti higante a buaya, a naibatay iti epiko a Biag ni Lam-ang determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-30T15:46:12Z",
+        "query": "Narangga standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:University of Michigan (IA afn5335.0001.001.umich.edu).pdf",
+        "pageid": 94771460,
+        "size": 953,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-01-28T11:40:30Z",
+        "query": "Narangga standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:La flore Sanscrite - essai d'explication des noms sanscrits servant à dėsigner les principales plantes de l'Inde d'aprés leur étymologie (IA BIUSante pharma 018520).pdf",
+        "pageid": 92912851,
+        "size": 1290,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-26T16:51:04Z",
+        "query": "Narangga standard"
+      }
+    }
+  ],
+  "name": "Narangga"
+}

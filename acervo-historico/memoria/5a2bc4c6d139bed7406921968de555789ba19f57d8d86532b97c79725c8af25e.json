@@ -1,2492 +1,27 @@
 {
   "discovery": {
-    "hits": {
-      "Q918556": {
-        "labels": {
-          "en": "Pamunkey",
-          "pt": "Pamunkey",
-          "es": "Pamunkey",
-          "fr": "Pamunkey",
-          "de": "Pamunkey",
-          "ru": "Pamunkey",
-          "ar": "Pamunkey",
-          "zh": "Pamunkey",
-          "ja": "Pamunkey",
-          "ko": "Pamunkey",
-          "it": "Pamunkey",
-          "fa": "Pamunkey",
-          "tr": "Pamunkey",
-          "nl": "Pamunkey",
-          "pl": "Pamunkey",
-          "hi": "Pamunkey"
-        },
-        "descriptions": {
-          "en": "ethnic group and federally-recognized Native American tribe",
-          "pt": "ethnic group and federally-recognized Native American tribe",
-          "es": "ethnic group and federally-recognized Native American tribe",
-          "fr": "pamunkey",
-          "de": "native Americans, Indianerstamm in den USA",
-          "ru": "ethnic group and federally-recognized Native American tribe",
-          "ar": "ethnic group and federally-recognized Native American tribe",
-          "zh": "ethnic group and federally-recognized Native American tribe",
-          "ja": "ethnic group and federally-recognized Native American tribe",
-          "ko": "ethnic group and federally-recognized Native American tribe",
-          "it": "ethnic group and federally-recognized Native American tribe",
-          "fa": "ethnic group and federally-recognized Native American tribe",
-          "tr": "ethnic group and federally-recognized Native American tribe",
-          "nl": "etnische groep",
-          "pl": "ethnic group and federally-recognized Native American tribe",
-          "hi": "ethnic group and federally-recognized Native American tribe"
-        },
-        "exact": true
-      },
-      "Q2054792": {
-        "labels": {
-          "en": "Pamunkey River",
-          "pt": "Pamunkey River",
-          "es": "Pamunkey River",
-          "fr": "Pamunkey River",
-          "de": "Pamunkey River",
-          "ru": "Pamunkey River",
-          "ar": "Pamunkey River",
-          "zh": "Pamunkey River",
-          "ja": "Pamunkey River",
-          "ko": "Pamunkey River",
-          "it": "Pamunkey River",
-          "fa": "Pamunkey River",
-          "tr": "Pamunkey River",
-          "nl": "Pamunkey River",
-          "pl": "Pamunkey River",
-          "hi": "Pamunkey River"
-        },
-        "descriptions": {
-          "en": "river in Virginia, United States",
-          "pt": "river in Virginia, United States",
-          "es": "río de Estados Unidos",
-          "fr": "cours d'eau aux États-Unis",
-          "de": "Fluss in den Vereinigten Staaten",
-          "ru": "river in Virginia, United States",
-          "ar": "نهر في الولايات المتحدة الأمريكية",
-          "zh": "美国河流",
-          "ja": "アメリカ合衆国を流れる河川",
-          "ko": "river in Virginia, United States",
-          "it": "river in Virginia, United States",
-          "fa": "river in Virginia, United States",
-          "tr": "river in Virginia, United States",
-          "nl": "rivier",
-          "pl": "river in Virginia, United States",
-          "hi": "वर्जीनिया, संयुक्त राज्य में नदी"
-        },
-        "exact": true
-      },
-      "Q124362439": {
-        "labels": {
-          "en": "Pamunkey",
-          "pt": "Pamunkey",
-          "es": "Pamunkey",
-          "fr": "Pamunkey",
-          "de": "Pamunkey",
-          "ru": "Pamunkey",
-          "ar": "Pamunkey",
-          "zh": "Pamunkey",
-          "ja": "Pamunkey",
-          "ko": "Pamunkey",
-          "it": "Pamunkey",
-          "fa": "Pamunkey",
-          "tr": "Pamunkey",
-          "nl": "Pamunkey",
-          "pl": "Pamunkey",
-          "hi": "Pamunkey"
-        },
-        "descriptions": {
-          "en": "extinct unclassified language of Virginia, United States",
-          "pt": "extinct unclassified language of Virginia, United States",
-          "es": "extinct unclassified language of Virginia, United States",
-          "fr": "extinct unclassified language of Virginia, United States",
-          "de": "extinct unclassified language of Virginia, United States",
-          "ru": "extinct unclassified language of Virginia, United States",
-          "ar": "extinct unclassified language of Virginia, United States",
-          "zh": "extinct unclassified language of Virginia, United States",
-          "ja": "extinct unclassified language of Virginia, United States",
-          "ko": "extinct unclassified language of Virginia, United States",
-          "it": "extinct unclassified language of Virginia, United States",
-          "fa": "extinct unclassified language of Virginia, United States",
-          "tr": "extinct unclassified language of Virginia, United States",
-          "nl": "extinct unclassified language of Virginia, United States",
-          "pl": "extinct unclassified language of Virginia, United States",
-          "hi": "extinct unclassified language of Virginia, United States"
-        },
-        "exact": true
-      },
-      "Q7129456": {
-        "labels": {
-          "en": "Pamunkey Regional Library",
-          "pt": "Pamunkey Regional Library",
-          "es": "Pamunkey Regional Library",
-          "fr": "Pamunkey Regional Library",
-          "de": "Pamunkey Regional Library",
-          "ru": "Pamunkey Regional Library",
-          "ar": "Pamunkey Regional Library",
-          "zh": "Pamunkey Regional Library",
-          "ja": "Pamunkey Regional Library",
-          "ko": "Pamunkey Regional Library",
-          "it": "Pamunkey Regional Library",
-          "fa": "Pamunkey Regional Library",
-          "tr": "Pamunkey Regional Library",
-          "nl": "Pamunkey Regional Library",
-          "pl": "Pamunkey Regional Library",
-          "hi": "Pamunkey Regional Library"
-        },
-        "descriptions": {
-          "en": "library",
-          "pt": "library",
-          "es": "library",
-          "fr": "bibliothèque",
-          "de": "Bibliothek",
-          "ru": "библиотека",
-          "ar": "مكتبة",
-          "zh": "图书馆",
-          "ja": "図書館",
-          "ko": "도서관",
-          "it": "library",
-          "fa": "library",
-          "tr": "library",
-          "nl": "bibliotheek in Verenigde Staten van Amerika",
-          "pl": "library",
-          "hi": "library"
-        },
-        "exact": false
-      },
-      "Q7129454": {
-        "labels": {
-          "en": "Pamunkey Indian Reservation",
-          "pt": "Pamunkey Indian Reservation",
-          "es": "Pamunkey Indian Reservation",
-          "fr": "Pamunkey Indian Reservation",
-          "de": "Pamunkey Indian Reservation",
-          "ru": "Pamunkey Indian Reservation",
-          "ar": "Pamunkey Indian Reservation",
-          "zh": "Pamunkey Indian Reservation",
-          "ja": "Pamunkey Indian Reservation",
-          "ko": "Pamunkey Indian Reservation",
-          "it": "Pamunkey Indian Reservation",
-          "fa": "Pamunkey Indian Reservation",
-          "tr": "Pamunkey Indian Reservation",
-          "nl": "Pamunkey Indian Reservation",
-          "pl": "Pamunkey Indian Reservation",
-          "hi": "Pamunkey Indian Reservation"
-        },
-        "descriptions": {
-          "en": "Native American reservation in Virgina, established 1646",
-          "pt": "Native American reservation in Virgina, established 1646",
-          "es": "Native American reservation in Virgina, established 1646",
-          "fr": "Native American reservation in Virgina, established 1646",
-          "de": "archäologische Stätte in den Vereinigten Staaten",
-          "ru": "Native American reservation in Virgina, established 1646",
-          "ar": "موقع أثري في مقاطعة كينغ ويليام، فيرجينيا، الولايات المتحدة",
-          "zh": "Native American reservation in Virgina, established 1646",
-          "ja": "Native American reservation in Virgina, established 1646",
-          "ko": "Native American reservation in Virgina, established 1646",
-          "it": "Native American reservation in Virgina, established 1646",
-          "fa": "Native American reservation in Virgina, established 1646",
-          "tr": "Native American reservation in Virgina, established 1646",
-          "nl": "archeologische vindplaats in Verenigde Staten van Amerika",
-          "pl": "Native American reservation in Virgina, established 1646",
-          "hi": "Native American reservation in Virgina, established 1646"
-        },
-        "exact": false
-      },
-      "Q1568169": {
-        "labels": {
-          "en": "Pamunkey Creek",
-          "pt": "Pamunkey Creek",
-          "es": "Pamunkey Creek",
-          "fr": "Pamunkey Creek",
-          "de": "Pamunkey Creek",
-          "ru": "Pamunkey Creek",
-          "ar": "Pamunkey Creek",
-          "zh": "Pamunkey Creek",
-          "ja": "Pamunkey Creek",
-          "ko": "Pamunkey Creek",
-          "it": "Pamunkey Creek",
-          "fa": "Pamunkey Creek",
-          "tr": "Pamunkey Creek",
-          "nl": "Pamunkey Creek",
-          "pl": "Pamunkey Creek",
-          "hi": "Pamunkey Creek"
-        },
-        "descriptions": {
-          "en": "river in Virginia, United States",
-          "pt": "river in Virginia, United States",
-          "es": "río de Estados Unidos",
-          "fr": "cours d'eau aux États-Unis",
-          "de": "Fluss in den Vereinigten Staaten",
-          "ru": "river in Virginia, United States",
-          "ar": "نهر في الولايات المتحدة الأمريكية",
-          "zh": "river in Virginia, United States",
-          "ja": "river in Virginia, United States",
-          "ko": "river in Virginia, United States",
-          "it": "river in Virginia, United States",
-          "fa": "river in Virginia, United States",
-          "tr": "river in Virginia, United States",
-          "nl": "rivier in Verenigde Staten van Amerika",
-          "pl": "river in Virginia, United States",
-          "hi": "वर्जीनिया, अमेरिका की नदी"
-        },
-        "exact": false
-      },
-      "Q7129455": {
-        "labels": {
-          "en": "Pamunkey Indian Tribe Museum",
-          "pt": "Pamunkey Indian Tribe Museum",
-          "es": "Pamunkey Indian Tribe Museum",
-          "fr": "Pamunkey Indian Tribe Museum",
-          "de": "Pamunkey Indian Tribe Museum",
-          "ru": "Pamunkey Indian Tribe Museum",
-          "ar": "Pamunkey Indian Tribe Museum",
-          "zh": "Pamunkey Indian Tribe Museum",
-          "ja": "Pamunkey Indian Tribe Museum",
-          "ko": "Pamunkey Indian Tribe Museum",
-          "it": "Pamunkey Indian Tribe Museum",
-          "fa": "Pamunkey Indian Tribe Museum",
-          "tr": "Pamunkey Indian Tribe Museum",
-          "nl": "Pamunkey Indian Tribe Museum",
-          "pl": "Pamunkey Indian Tribe Museum",
-          "hi": "Pamunkey Indian Tribe Museum"
-        },
-        "descriptions": {
-          "en": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "pt": "Museu em Virgínia, Estados Unidos",
-          "es": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "fr": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "de": "Museum in den Vereinigten Staaten",
-          "ru": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "ar": "متحف في الولايات المتحدة الأمريكية",
-          "zh": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "ja": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "ko": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "it": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "fa": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "tr": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "nl": "museum in Virginia, de Verenigde Staten",
-          "pl": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
-          "hi": "tribal museum located on the Pamunkey Indian Reservation in Virginia"
-        },
-        "exact": false
-      },
-      "Q18158195": {
-        "labels": {
-          "en": "Pamunkey Group",
-          "pt": "Pamunkey Group",
-          "es": "Pamunkey Group",
-          "fr": "Pamunkey Group",
-          "de": "Pamunkey Group",
-          "ru": "Pamunkey Group",
-          "ar": "Pamunkey Group",
-          "zh": "Pamunkey Group",
-          "ja": "Pamunkey Group",
-          "ko": "Pamunkey Group",
-          "it": "Pamunkey Group",
-          "fa": "Pamunkey Group",
-          "tr": "Pamunkey Group",
-          "nl": "Pamunkey Group",
-          "pl": "Pamunkey Group",
-          "hi": "Pamunkey Group"
-        },
-        "descriptions": {
-          "en": "geologic stratigraphic unit in Virginia, United States",
-          "pt": "geologic stratigraphic unit in Virginia, United States",
-          "es": "geologic stratigraphic unit in Virginia, United States",
-          "fr": "geologic stratigraphic unit in Virginia, United States",
-          "de": "geologic stratigraphic unit in Virginia, United States",
-          "ru": "geologic stratigraphic unit in Virginia, United States",
-          "ar": "geologic stratigraphic unit in Virginia, United States",
-          "zh": "geologic stratigraphic unit in Virginia, United States",
-          "ja": "geologic stratigraphic unit in Virginia, United States",
-          "ko": "geologic stratigraphic unit in Virginia, United States",
-          "it": "geologic stratigraphic unit in Virginia, United States",
-          "fa": "geologic stratigraphic unit in Virginia, United States",
-          "tr": "geologic stratigraphic unit in Virginia, United States",
-          "nl": "geologic stratigraphic unit in Virginia, United States",
-          "pl": "geologic stratigraphic unit in Virginia, United States",
-          "hi": "geologic stratigraphic unit in Virginia, United States"
-        },
-        "exact": false
-      },
-      "Q117576172": {
-        "labels": {
-          "en": "Pamunkey Indian Baptist Church Cemetery",
-          "pt": "Pamunkey Indian Baptist Church Cemetery",
-          "es": "Pamunkey Indian Baptist Church Cemetery",
-          "fr": "Pamunkey Indian Baptist Church Cemetery",
-          "de": "Pamunkey Indian Baptist Church Cemetery",
-          "ru": "Pamunkey Indian Baptist Church Cemetery",
-          "ar": "Pamunkey Indian Baptist Church Cemetery",
-          "zh": "Pamunkey Indian Baptist Church Cemetery",
-          "ja": "Pamunkey Indian Baptist Church Cemetery",
-          "ko": "Pamunkey Indian Baptist Church Cemetery",
-          "it": "Pamunkey Indian Baptist Church Cemetery",
-          "fa": "Pamunkey Indian Baptist Church Cemetery",
-          "tr": "Pamunkey Indian Baptist Church Cemetery",
-          "nl": "Pamunkey Indian Baptist Church Cemetery",
-          "pl": "Pamunkey Indian Baptist Church Cemetery",
-          "hi": "Pamunkey Indian Baptist Church Cemetery"
-        },
-        "descriptions": {
-          "en": "cemetery in King William County, Virginia, United States",
-          "pt": "cemetery in King William County, Virginia, United States",
-          "es": "cemetery in King William County, Virginia, United States",
-          "fr": "cemetery in King William County, Virginia, United States",
-          "de": "cemetery in King William County, Virginia, United States",
-          "ru": "cemetery in King William County, Virginia, United States",
-          "ar": "cemetery in King William County, Virginia, United States",
-          "zh": "cemetery in King William County, Virginia, United States",
-          "ja": "cemetery in King William County, Virginia, United States",
-          "ko": "cemetery in King William County, Virginia, United States",
-          "it": "cemetery in King William County, Virginia, United States",
-          "fa": "cemetery in King William County, Virginia, United States",
-          "tr": "cemetery in King William County, Virginia, United States",
-          "nl": "cemetery in King William County, Virginia, United States",
-          "pl": "cemetery in King William County, Virginia, United States",
-          "hi": "cemetery in King William County, Virginia, United States"
-        },
-        "exact": false
-      },
-      "Q122565025": {
-        "labels": {
-          "en": "Pamunkey Estates",
-          "pt": "Pamunkey Estates",
-          "es": "Pamunkey Estates",
-          "fr": "Pamunkey Estates",
-          "de": "Pamunkey Estates",
-          "ru": "Pamunkey Estates",
-          "ar": "Pamunkey Estates",
-          "zh": "Pamunkey Estates",
-          "ja": "Pamunkey Estates",
-          "ko": "Pamunkey Estates",
-          "it": "Pamunkey Estates",
-          "fa": "Pamunkey Estates",
-          "tr": "Pamunkey Estates",
-          "pl": "Pamunkey Estates",
-          "hi": "Pamunkey Estates"
-        },
-        "descriptions": {
-          "en": "hamlet in Virginia, United States",
-          "pt": "hamlet in Virginia, United States",
-          "es": "hamlet in Virginia, United States",
-          "fr": "hamlet in Virginia, United States",
-          "de": "hamlet in Virginia, United States",
-          "ru": "hamlet in Virginia, United States",
-          "ar": "مستوطنة في مقاطعة هانوفر، الولايات المتحدة",
-          "zh": "hamlet in Virginia, United States",
-          "ja": "hamlet in Virginia, United States",
-          "ko": "hamlet in Virginia, United States",
-          "it": "hamlet in Virginia, United States",
-          "fa": "hamlet in Virginia, United States",
-          "tr": "hamlet in Virginia, United States",
-          "pl": "hamlet in Virginia, United States",
-          "hi": "hamlet in Virginia, United States"
-        },
-        "exact": false
-      },
-      "Q121774113": {
-        "labels": {
-          "nl": "Pamunkey"
-        },
-        "descriptions": {
-          "nl": "Wikimedia-doorverwijspagina"
-        },
-        "exact": true
-      }
-    },
     "claims": {
-      "Q918556": {
-        "labels": {
-          "de": {
-            "language": "de",
-            "value": "Pamunkey"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "パムンキー"
-          },
-          "en": {
-            "language": "en",
-            "value": "Pamunkey"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Pamunkey"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Pamunkey"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Pamunkey"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "pamunkey"
-          },
-          "bg": {
-            "language": "bg",
-            "value": "Памунки"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "بامونكى"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Pamunkey"
-          },
-          "be": {
-            "language": "be",
-            "value": "Паменкэ"
-          },
-          "nds": {
-            "language": "nds",
-            "value": "Pamunkey"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Паманки"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Pamunkijci"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Pamunkey Indian Tribe"
-            },
-            {
-              "language": "en",
-              "value": "Parnunkey"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Pamunkijke"
-            },
-            {
-              "language": "sl",
-              "value": "Pamunkijec"
-            },
-            {
-              "language": "sl",
-              "value": "Pamunkijka"
-            },
-            {
-              "language": "sl",
-              "value": "pamunkijski"
-            }
-          ]
-        },
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q918556$7308de90-4cc1-7e92-0e34-778333154282",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "4f4dede45601ec9dd41cf3c751868314b387d370",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 57050425,
-                            "id": "Q57050425"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P5981": [
-                      {
-                        "snaktype": "value",
-                        "property": "P5981",
-                        "hash": "6da0abd8813fcdc4d62f6972e38a1a94c01a5022",
-                        "datavalue": {
-                          "value": "Pamunkey_Tribe",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P5981"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "40d53eabbc4ad48e7fa4a056ae4cb836c40f58d5",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 7129454,
-                    "id": "Q7129454"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q918556$6d4ae077-4149-e438-d7ab-0598ff538090",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "4f4dede45601ec9dd41cf3c751868314b387d370",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 57050425,
-                            "id": "Q57050425"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P5981": [
-                      {
-                        "snaktype": "value",
-                        "property": "P5981",
-                        "hash": "6da0abd8813fcdc4d62f6972e38a1a94c01a5022",
-                        "datavalue": {
-                          "value": "Pamunkey_Tribe",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P5981"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "aafeb487708c837828783185f818c2e267e444de",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 41710,
-                    "id": "Q41710"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q918556$E0B6F12E-7401-45D0-AA76-CCAABC352A0E",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "350d34c344f32f9acd8934619f6e909b74ed43e1",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 7840353,
-                    "id": "Q7840353"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P580": [
-                  {
-                    "snaktype": "value",
-                    "property": "P580",
-                    "hash": "cf11dff75e65df0c1276a80d6be48f8650a55ffc",
-                    "datavalue": {
-                      "value": {
-                        "time": "+2015-07-02T00:00:00Z",
-                        "timezone": 0,
-                        "before": 0,
-                        "after": 0,
-                        "precision": 11,
-                        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                      },
-                      "type": "time"
-                    },
-                    "datatype": "time"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P580"
-              ],
-              "id": "Q918556$8103b066-462a-f926-cc30-71838d04c536",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "ac2a2be14549c6ca093162e6df7b206be6322491",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "1143bcab761ae022f070e504362a75fbecae3257",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 127419548,
-                            "id": "Q127419548"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q2054792": {
-        "labels": {
-          "nl": {
-            "language": "nl",
-            "value": "Pamunkey"
-          },
-          "en": {
-            "language": "en",
-            "value": "Pamunkey River"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Pamunkey River"
-          },
-          "it": {
-            "language": "it",
-            "value": "Pamunkey River"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Pamunkey"
-          },
-          "cy": {
-            "language": "cy",
-            "value": "Afon Pamunkey"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Abhainn Pamunkey"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "帕蒙基河"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Pamunkey"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "نهر بامونكى"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "Pamunkey"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Ríu Pamunkey"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Pamunkey"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Pamunkey River"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "パマンキー川"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Паманки"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "نهر بامونكي"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "पामंकी नदी"
-          }
-        },
-        "aliases": {
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Pamunkey River"
-            },
-            {
-              "language": "sl",
-              "value": "reka Pamunkey"
-            }
-          ]
-        },
-        "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "11e951c094d102ff8dbf6c502679e32590d3d210",
-                "datavalue": {
-                  "value": "Pamunkey River, Lanexa.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q2054792$f66f588e-41d7-0daa-64c4-7e313aabcd00",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "c95bf1ba2fdd4c7e8a89c263122d0c437e257beb",
-                "datavalue": {
-                  "value": "Yorkrivermap.png",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q2054792$113A483C-55E6-4D9E-961D-6C5108F36046",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "732ec1c90a6f0694c7db9a71bf09fe7f2b674172",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "9123b0de1cc9c3954366ba797d598e4e1ea4146f",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 10000,
-                            "id": "Q10000"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2054792$F85CB4DA-F97B-4F9D-A472-00CB1BFBDCA5",
-              "rank": "normal"
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "022cfa939036efc7df0a122ab5d3c6f5ecb2dcb9",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 337204,
-                    "id": "Q337204"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2054792$d7f4ca34-40f5-ee20-889d-19f87703fbb7",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "e555572ea35890bf4828392c7ec6750f98f2cfc5",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 337270,
-                    "id": "Q337270"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2054792$efcdbe4b-4d73-af12-abd9-329894db417e",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "ce7c2b055b918d5ccd240468eb25d27245839bb7",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 341679,
-                    "id": "Q341679"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2054792$393d3197-4542-cc76-7739-a6bcd51e7379",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "dd45321988007d0a8aecb379f2609835f3c3ba08",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 341708,
-                    "id": "Q341708"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2054792$d7744d13-4445-2ecf-600e-039d4a641f8a",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "abe1fef15ca7c678e5cb6a039e5bda82c75b62df",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4022,
-                    "id": "Q4022"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q2054792$D1B13E51-83C1-4202-A847-47BADDC04FAF",
-              "rank": "normal"
-            }
-          ],
-          "P625": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P625",
-                "hash": "14843efde33470aed342a7ebe6b358410f578a3b",
-                "datavalue": {
-                  "value": {
-                    "latitude": 37.52361111111111,
-                    "longitude": -76.8,
-                    "altitude": null,
-                    "precision": 0.0002777777777777778,
-                    "globe": "http://www.wikidata.org/entity/Q2"
-                  },
-                  "type": "globecoordinate"
-                },
-                "datatype": "globe-coordinate"
-              },
-              "type": "statement",
-              "id": "Q2054792$3FBE7B7A-35B5-4C88-9E0A-D8FE7E3CBD3F",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q124362439": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Pamunkey language"
-            }
-          ]
-        },
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q124362439$0b11073d-40ca-1bfc-66d5-afdddc1fefb9",
-              "rank": "normal"
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 38058796,
-                    "id": "Q38058796"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q124362439$e3e598ce-cdbb-46d7-9aac-87172701b970",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q121774113": {
-        "labels": {
-          "nl": {
-            "language": "nl",
-            "value": "Pamunkey"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4167410,
-                    "id": "Q4167410"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q121774113$AF913C15-6680-414B-8DAB-609DCE289A06",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
-      "Q7129456": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey Regional Library"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7129456$646B7800-4830-4277-94FA-C4AC1E2863F8",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "a530aabb6d363c71768d45a75a40450964e34338",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "13d4344cad07e44d7dd1187f350d3cd39f817a96",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 69460865,
-                            "id": "Q69460865"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "7c001fe2776ff41412162f85f7af4b103474abb6",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2019-10-01T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "809e365991ed0bfcaece4f2ad9ac4eafdbfb4e13",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1370,
-                    "id": "Q1370"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7129456$2E192D1F-9A84-4029-8A86-B751416C746E",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "a530aabb6d363c71768d45a75a40450964e34338",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "13d4344cad07e44d7dd1187f350d3cd39f817a96",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 69460865,
-                            "id": "Q69460865"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "7c001fe2776ff41412162f85f7af4b103474abb6",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2019-10-01T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P571": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P571",
-                "hash": "5038bd0cf5334e5197d76b18bc793ad9813d4fe6",
-                "datavalue": {
-                  "value": {
-                    "time": "+1942-00-00T00:00:00Z",
-                    "timezone": 0,
-                    "before": 0,
-                    "after": 0,
-                    "precision": 9,
-                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                  },
-                  "type": "time"
-                },
-                "datatype": "time"
-              },
-              "type": "statement",
-              "id": "Q7129456$1FEACD5C-4AB5-4A07-8669-CACA191FD9F2",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "ad4cea2246b1f8d6e6128478c654b8763d6ff805",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P4656": [
-                      {
-                        "snaktype": "value",
-                        "property": "P4656",
-                        "hash": "c65d216fa01ca8cbcfcdfde5881e298c237fda75",
-                        "datavalue": {
-                          "value": "https://en.wikipedia.org/w/index.php?title=Pamunkey_Regional_Library&oldid=918648298",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143",
-                    "P4656"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "2b1b7c70877f03ec719d8cdf2f4b4e557321ec53",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 26271642,
-                    "id": "Q26271642"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7129456$0CC0684C-D158-435B-ABD7-7829F25D671C",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "a530aabb6d363c71768d45a75a40450964e34338",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "13d4344cad07e44d7dd1187f350d3cd39f817a96",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 69460865,
-                            "id": "Q69460865"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P813": [
-                      {
-                        "snaktype": "value",
-                        "property": "P813",
-                        "hash": "7c001fe2776ff41412162f85f7af4b103474abb6",
-                        "datavalue": {
-                          "value": {
-                            "time": "+2019-10-01T00:00:00Z",
-                            "timezone": 0,
-                            "before": 0,
-                            "after": 0,
-                            "precision": 11,
-                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                          },
-                          "type": "time"
-                        },
-                        "datatype": "time"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P813"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q7129454": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey Indian Reservation"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "reserva índia Pamunkey"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Паманки (индейская резервация)"
-          },
-          "ur": {
-            "language": "ur",
-            "value": "پامونکی انڈین ریزرویشن"
-          }
-        },
-        "aliases": {
-          "en": [
-            {
-              "language": "en",
-              "value": "Pamunkey Indian Reservation Archaeological District"
-            }
-          ]
-        },
-        "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "b99d81e5bb961b1584866ecd3dd526765f8a259f",
-                "datavalue": {
-                  "value": "Pamunkey Indian Reservation cabin.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q7129454$2FD2DB9E-42D9-460D-8856-FD40A64EBF57",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "q7129454$E43FB0CB-6BAA-4044-B74B-0F190FF2754D",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "022cfa939036efc7df0a122ab5d3c6f5ecb2dcb9",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 337204,
-                    "id": "Q337204"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "q7129454$5542F752-8735-4FF3-A15F-2B4514F7971D",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P571": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P571",
-                "hash": "cac98dc56e389f8206d66b76fb2dbefa2b138fa2",
-                "datavalue": {
-                  "value": {
-                    "time": "+1658-00-00T00:00:00Z",
-                    "timezone": 0,
-                    "before": 0,
-                    "after": 0,
-                    "precision": 9,
-                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                  },
-                  "type": "time"
-                },
-                "datatype": "time"
-              },
-              "type": "statement",
-              "id": "Q7129454$97026A1B-8FB7-40DB-9152-ED488D13D86B",
-              "rank": "deprecated",
-              "references": [
-                {
-                  "hash": "5a6cbef035524f77184413b6d756c6a2a0efa235",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P4656": [
-                      {
-                        "snaktype": "value",
-                        "property": "P4656",
-                        "hash": "c5e0a169f3e6bb0aca4b757f5cba97473025af2c",
-                        "datavalue": {
-                          "value": "https://en.wikipedia.org/w/index.php?title=Pamunkey_Indian_Reservation&oldid=852264925",
-                          "type": "string"
-                        },
-                        "datatype": "url"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143",
-                    "P4656"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P571",
-                "hash": "43a37d0127156cd4cdee2a4f64228d5412bbf161",
-                "datavalue": {
-                  "value": {
-                    "time": "+1646-00-00T00:00:00Z",
-                    "timezone": 0,
-                    "before": 0,
-                    "after": 0,
-                    "precision": 9,
-                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                  },
-                  "type": "time"
-                },
-                "datatype": "time"
-              },
-              "type": "statement",
-              "id": "Q7129454$408b5656-4975-bfd8-8aeb-02a00457fad3",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "4f4dede45601ec9dd41cf3c751868314b387d370",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 57050425,
-                            "id": "Q57050425"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P5981": [
-                      {
-                        "snaktype": "value",
-                        "property": "P5981",
-                        "hash": "6da0abd8813fcdc4d62f6972e38a1a94c01a5022",
-                        "datavalue": {
-                          "value": "Pamunkey_Tribe",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P5981"
-                  ]
-                },
-                {
-                  "hash": "34551d3f42ee07fad4c198ee270edec1883c4fb0",
-                  "snaks": {
-                    "P248": [
-                      {
-                        "snaktype": "value",
-                        "property": "P248",
-                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 57050425,
-                            "id": "Q57050425"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ],
-                    "P5981": [
-                      {
-                        "snaktype": "value",
-                        "property": "P5981",
-                        "hash": "f25a453d4229d394de770685962fec5573e599ca",
-                        "datavalue": {
-                          "value": "Treaty_Ending_the_Third_Anglo-Powhatan_War_1646",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P248",
-                    "P5981"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "4441c653c09b7127b7d39c2f526a738ab5fbd6a9",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 839954,
-                    "id": "Q839954"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7129454$429157A5-068F-4D62-B1C5-93F1265EAA32",
-              "rank": "normal"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "6d660758b7a3ffb268248d037b42b4f55b841a4a",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 5398059,
-                    "id": "Q5398059"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7129454$823F1462-068E-4E37-9537-36FA48036E5F",
-              "rank": "normal"
-            }
-          ],
-          "P625": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P625",
-                "hash": "580d4a945fb6d48cdce50fd9d7a44ad102bfd46c",
-                "datavalue": {
-                  "value": {
-                    "latitude": 37.5747,
-                    "longitude": -77.0014,
-                    "altitude": null,
-                    "precision": 0.0001,
-                    "globe": "http://www.wikidata.org/entity/Q2"
-                  },
-                  "type": "globecoordinate"
-                },
-                "datatype": "globe-coordinate"
-              },
-              "type": "statement",
-              "id": "q7129454$9DAC9ADF-107E-48E5-8D43-5CFBC73BC70E",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q1568169": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey Creek"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "Pamunkey"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Ríu Pamunkey Creek"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Pamunkey Creek"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Pamunkey Creek"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Pamunkey Creek"
-          },
-          "hi": {
-            "language": "hi",
-            "value": "पामंकी क्रीक"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q1568169$D1ABEE82-0AFF-41CA-A60A-C7370D519DC8",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                },
-                {
-                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
-                  "snaks": {
-                    "P590": [
-                      {
-                        "snaktype": "value",
-                        "property": "P590",
-                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
-                        "datavalue": {
-                          "value": "1472035",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P590"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "acd52809366a139ecf734ce6047b584b698c1523",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 506202,
-                    "id": "Q506202"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q1568169$12fc339c-4831-b2cb-d47d-cad5467db258",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
-                  "snaks": {
-                    "P590": [
-                      {
-                        "snaktype": "value",
-                        "property": "P590",
-                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
-                        "datavalue": {
-                          "value": "1472035",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P590"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "b2556547b4b58139ab8b897e932216e839d8d42b",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 506225,
-                    "id": "Q506225"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q1568169$cca59aa0-4c39-9adf-5779-eab83aeef667",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
-                  "snaks": {
-                    "P590": [
-                      {
-                        "snaktype": "value",
-                        "property": "P590",
-                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
-                        "datavalue": {
-                          "value": "1472035",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P590"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "abe1fef15ca7c678e5cb6a039e5bda82c75b62df",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 4022,
-                    "id": "Q4022"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "q1568169$AD45A43E-B0CA-4A73-BEA7-3FDA07A2178F",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                },
-                {
-                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
-                  "snaks": {
-                    "P590": [
-                      {
-                        "snaktype": "value",
-                        "property": "P590",
-                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
-                        "datavalue": {
-                          "value": "1472035",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P590"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P625": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P625",
-                "hash": "24b319afc4f0a226c2f9950bc18612e61733ca5b",
-                "datavalue": {
-                  "value": {
-                    "latitude": 38.1062475,
-                    "longitude": -77.837494,
-                    "altitude": null,
-                    "precision": 0.011416352311064,
-                    "globe": "http://www.wikidata.org/entity/Q2"
-                  },
-                  "type": "globecoordinate"
-                },
-                "datatype": "globe-coordinate"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P518": [
-                  {
-                    "snaktype": "value",
-                    "property": "P518",
-                    "hash": "544b353c2ef8ad17b20e5e38254f37c3b3858ebf",
-                    "datavalue": {
-                      "value": {
-                        "entity-type": "item",
-                        "numeric-id": 1233637,
-                        "id": "Q1233637"
-                      },
-                      "type": "wikibase-entityid"
-                    },
-                    "datatype": "wikibase-item"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P518"
-              ],
-              "id": "Q1568169$F7CEFF1A-B43B-4564-B118-2506D56025D7",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
-                  "snaks": {
-                    "P590": [
-                      {
-                        "snaktype": "value",
-                        "property": "P590",
-                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
-                        "datavalue": {
-                          "value": "1472035",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P590"
-                  ]
-                }
-              ]
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P625",
-                "hash": "b25831b45e2a237284d686dc03350080d5cf08c5",
-                "datavalue": {
-                  "value": {
-                    "latitude": 38.224578,
-                    "longitude": -78.0702778,
-                    "altitude": null,
-                    "precision": 1e-07,
-                    "globe": "http://www.wikidata.org/entity/Q2"
-                  },
-                  "type": "globecoordinate"
-                },
-                "datatype": "globe-coordinate"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P518": [
-                  {
-                    "snaktype": "value",
-                    "property": "P518",
-                    "hash": "2c7de14bc888b5d4d007acc4940641fc46b79ba0",
-                    "datavalue": {
-                      "value": {
-                        "entity-type": "item",
-                        "numeric-id": 7376362,
-                        "id": "Q7376362"
-                      },
-                      "type": "wikibase-entityid"
-                    },
-                    "datatype": "wikibase-item"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P518"
-              ],
-              "id": "Q1568169$d7cff24f-4fb0-4dee-e768-bd807546845c",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
-                  "snaks": {
-                    "P590": [
-                      {
-                        "snaktype": "value",
-                        "property": "P590",
-                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
-                        "datavalue": {
-                          "value": "1472035",
-                          "type": "string"
-                        },
-                        "datatype": "external-id"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P590"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q7129455": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey Indian Tribe Museum"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P18": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P18",
-                "hash": "0a99f1c445468c65353e78c9e9f4c89bca8526b3",
-                "datavalue": {
-                  "value": "Pamunkey Indian Museum.jpg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q7129455$C99F57C5-91DA-4AFC-A664-5309D6913D85",
-              "rank": "normal"
-            }
-          ],
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "q7129455$AFF568EC-BC41-46CD-8B48-4FA2CE28E9A0",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P131": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P131",
-                "hash": "809e365991ed0bfcaece4f2ad9ac4eafdbfb4e13",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 1370,
-                    "id": "Q1370"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "q7129455$595426C0-2909-4D7D-9BB9-159419F30291",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P571": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P571",
-                "hash": "1ef48a0d906c0c6a36f4526ac4f1a6196d639453",
-                "datavalue": {
-                  "value": {
-                    "time": "+1979-01-01T00:00:00Z",
-                    "timezone": 0,
-                    "before": 0,
-                    "after": 0,
-                    "precision": 9,
-                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-                  },
-                  "type": "time"
-                },
-                "datatype": "time"
-              },
-              "type": "statement",
-              "id": "Q7129455$CA8FE874-6F6A-4061-98B9-826FC6131386",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "4cb858cccdb4e3c1fbe0aac4e40c2715bed4b17c",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 33506,
-                    "id": "Q33506"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q7129455$1076B4DD-4A07-4DC5-9786-0D58952332B5",
-              "rank": "normal"
-            }
-          ],
-          "P625": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P625",
-                "hash": "4c870bc3c767bb8de902178d47580ef967457571",
-                "datavalue": {
-                  "value": {
-                    "latitude": 37.5755,
-                    "longitude": -77.0022,
-                    "altitude": null,
-                    "precision": 0.0001,
-                    "globe": "http://www.wikidata.org/entity/Q2"
-                  },
-                  "type": "globecoordinate"
-                },
-                "datatype": "globe-coordinate"
-              },
-              "type": "statement",
-              "id": "q7129455$E73B718F-1D83-43E3-B4A7-A58BB051ED43",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      },
-      "Q18158195": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey Group"
-          }
-        },
-        "aliases": {},
-        "claims": {
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "0c4be3959e5d9817a7cb119dfcffa02a1b265dc0",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 824979,
-                    "id": "Q824979"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q18158195$3C46CA5C-ED6B-4D81-9764-7EF7D8916466",
-              "rank": "normal"
-            }
-          ]
-        }
-      },
       "Q117576172": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Pamunkey Indian Baptist Church Cemetery"
-          }
-        },
         "aliases": {},
         "claims": {
-          "P17": [
+          "P131": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "property": "P131",
+                "hash": "022cfa939036efc7df0a122ab5d3c6f5ecb2dcb9",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
+                    "numeric-id": 337204,
+                    "id": "Q337204"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q117576172$0E914E0F-CBE5-433D-B906-B1EB5D7368B0",
+              "id": "Q117576172$2323982E-9D43-4454-8A51-B8ADC739CB21",
               "rank": "normal",
               "references": [
                 {
@@ -2549,24 +84,24 @@
               ]
             }
           ],
-          "P131": [
+          "P17": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P131",
-                "hash": "022cfa939036efc7df0a122ab5d3c6f5ecb2dcb9",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
                 "datavalue": {
                   "value": {
                     "entity-type": "item",
-                    "numeric-id": 337204,
-                    "id": "Q337204"
+                    "numeric-id": 30,
+                    "id": "Q30"
                   },
                   "type": "wikibase-entityid"
                 },
                 "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q117576172$2323982E-9D43-4454-8A51-B8ADC739CB21",
+              "id": "Q117576172$0E914E0F-CBE5-433D-B906-B1EB5D7368B0",
               "rank": "normal",
               "references": [
                 {
@@ -2732,15 +267,47 @@
               ]
             }
           ]
-        }
-      },
-      "Q122565025": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Pamunkey Estates"
+            "value": "Pamunkey Indian Baptist Church Cemetery"
           }
+        }
+      },
+      "Q121774113": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0ebb78ffecd3415a2dbc8db900881ff784fead2a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4167410,
+                    "id": "Q4167410"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q121774113$AF913C15-6680-414B-8DAB-609DCE289A06",
+              "rank": "normal"
+            }
+          ]
         },
+        "labels": {
+          "nl": {
+            "language": "nl",
+            "value": "Pamunkey"
+          }
+        }
+      },
+      "Q122565025": {
         "aliases": {
           "en": [
             {
@@ -2754,27 +321,6 @@
           ]
         },
         "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 30,
-                    "id": "Q30"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q122565025$3036435C-E021-43A7-B9B0-FD8EBE1FBBC4",
-              "rank": "normal"
-            }
-          ],
           "P131": [
             {
               "mainsnak": {
@@ -2853,6 +399,27 @@
                   ]
                 }
               ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q122565025$3036435C-E021-43A7-B9B0-FD8EBE1FBBC4",
+              "rank": "normal"
             }
           ],
           "P31": [
@@ -3108,6 +675,2040 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Pamunkey Estates"
+          }
+        }
+      },
+      "Q124362439": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Pamunkey language"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124362439$0b11073d-40ca-1bfc-66d5-afdddc1fefb9",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "70a07ae56b544e65db3786ddea24ab07f3e869ea",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 38058796,
+                    "id": "Q38058796"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q124362439$e3e598ce-cdbb-46d7-9aac-87172701b970",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Pamunkey"
+          }
+        }
+      },
+      "Q1568169": {
+        "aliases": {},
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "acd52809366a139ecf734ce6047b584b698c1523",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 506202,
+                    "id": "Q506202"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1568169$12fc339c-4831-b2cb-d47d-cad5467db258",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
+                  "snaks": {
+                    "P590": [
+                      {
+                        "snaktype": "value",
+                        "property": "P590",
+                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
+                        "datavalue": {
+                          "value": "1472035",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P590"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "b2556547b4b58139ab8b897e932216e839d8d42b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 506225,
+                    "id": "Q506225"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1568169$cca59aa0-4c39-9adf-5779-eab83aeef667",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
+                  "snaks": {
+                    "P590": [
+                      {
+                        "snaktype": "value",
+                        "property": "P590",
+                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
+                        "datavalue": {
+                          "value": "1472035",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P590"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1568169$D1ABEE82-0AFF-41CA-A60A-C7370D519DC8",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                },
+                {
+                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
+                  "snaks": {
+                    "P590": [
+                      {
+                        "snaktype": "value",
+                        "property": "P590",
+                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
+                        "datavalue": {
+                          "value": "1472035",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P590"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "abe1fef15ca7c678e5cb6a039e5bda82c75b62df",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4022,
+                    "id": "Q4022"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q1568169$AD45A43E-B0CA-4A73-BEA7-3FDA07A2178F",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                },
+                {
+                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
+                  "snaks": {
+                    "P590": [
+                      {
+                        "snaktype": "value",
+                        "property": "P590",
+                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
+                        "datavalue": {
+                          "value": "1472035",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P590"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "24b319afc4f0a226c2f9950bc18612e61733ca5b",
+                "datavalue": {
+                  "value": {
+                    "latitude": 38.1062475,
+                    "longitude": -77.837494,
+                    "altitude": null,
+                    "precision": 0.011416352311064,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P518": [
+                  {
+                    "snaktype": "value",
+                    "property": "P518",
+                    "hash": "544b353c2ef8ad17b20e5e38254f37c3b3858ebf",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 1233637,
+                        "id": "Q1233637"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P518"
+              ],
+              "id": "Q1568169$F7CEFF1A-B43B-4564-B118-2506D56025D7",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
+                  "snaks": {
+                    "P590": [
+                      {
+                        "snaktype": "value",
+                        "property": "P590",
+                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
+                        "datavalue": {
+                          "value": "1472035",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P590"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "b25831b45e2a237284d686dc03350080d5cf08c5",
+                "datavalue": {
+                  "value": {
+                    "latitude": 38.224578,
+                    "longitude": -78.0702778,
+                    "altitude": null,
+                    "precision": 1e-07,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P518": [
+                  {
+                    "snaktype": "value",
+                    "property": "P518",
+                    "hash": "2c7de14bc888b5d4d007acc4940641fc46b79ba0",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 7376362,
+                        "id": "Q7376362"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P518"
+              ],
+              "id": "Q1568169$d7cff24f-4fb0-4dee-e768-bd807546845c",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "0c6dbb28a0c7293f930f4bf51e78723a271236ce",
+                  "snaks": {
+                    "P590": [
+                      {
+                        "snaktype": "value",
+                        "property": "P590",
+                        "hash": "832cb4eba75f376244f0a7e5a454088465897b16",
+                        "datavalue": {
+                          "value": "1472035",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P590"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "ast": {
+            "language": "ast",
+            "value": "Ríu Pamunkey Creek"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Pamunkey Creek"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Pamunkey Creek"
+          },
+          "en": {
+            "language": "en",
+            "value": "Pamunkey Creek"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "पामंकी क्रीक"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Pamunkey Creek"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "Pamunkey"
+          }
+        }
+      },
+      "Q18158195": {
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "0c4be3959e5d9817a7cb119dfcffa02a1b265dc0",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 824979,
+                    "id": "Q824979"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q18158195$3C46CA5C-ED6B-4D81-9764-7EF7D8916466",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Pamunkey Group"
+          }
+        }
+      },
+      "Q2054792": {
+        "aliases": {
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Pamunkey River"
+            },
+            {
+              "language": "sl",
+              "value": "reka Pamunkey"
+            }
+          ]
+        },
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "022cfa939036efc7df0a122ab5d3c6f5ecb2dcb9",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 337204,
+                    "id": "Q337204"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2054792$d7f4ca34-40f5-ee20-889d-19f87703fbb7",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "e555572ea35890bf4828392c7ec6750f98f2cfc5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 337270,
+                    "id": "Q337270"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2054792$efcdbe4b-4d73-af12-abd9-329894db417e",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "ce7c2b055b918d5ccd240468eb25d27245839bb7",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 341679,
+                    "id": "Q341679"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2054792$393d3197-4542-cc76-7739-a6bcd51e7379",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "dd45321988007d0a8aecb379f2609835f3c3ba08",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 341708,
+                    "id": "Q341708"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2054792$d7744d13-4445-2ecf-600e-039d4a641f8a",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2054792$F85CB4DA-F97B-4F9D-A472-00CB1BFBDCA5",
+              "rank": "normal"
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "11e951c094d102ff8dbf6c502679e32590d3d210",
+                "datavalue": {
+                  "value": "Pamunkey River, Lanexa.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q2054792$f66f588e-41d7-0daa-64c4-7e313aabcd00",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "c95bf1ba2fdd4c7e8a89c263122d0c437e257beb",
+                "datavalue": {
+                  "value": "Yorkrivermap.png",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q2054792$113A483C-55E6-4D9E-961D-6C5108F36046",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "732ec1c90a6f0694c7db9a71bf09fe7f2b674172",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "9123b0de1cc9c3954366ba797d598e4e1ea4146f",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 10000,
+                            "id": "Q10000"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "abe1fef15ca7c678e5cb6a039e5bda82c75b62df",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 4022,
+                    "id": "Q4022"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2054792$D1B13E51-83C1-4202-A847-47BADDC04FAF",
+              "rank": "normal"
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "14843efde33470aed342a7ebe6b358410f578a3b",
+                "datavalue": {
+                  "value": {
+                    "latitude": 37.52361111111111,
+                    "longitude": -76.8,
+                    "altitude": null,
+                    "precision": 0.0002777777777777778,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q2054792$3FBE7B7A-35B5-4C88-9E0A-D8FE7E3CBD3F",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "نهر بامونكي"
+          },
+          "arz": {
+            "language": "arz",
+            "value": "نهر بامونكى"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Ríu Pamunkey"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Pamunkey"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Pamunkey River"
+          },
+          "cy": {
+            "language": "cy",
+            "value": "Afon Pamunkey"
+          },
+          "en": {
+            "language": "en",
+            "value": "Pamunkey River"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Pamunkey River"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Abhainn Pamunkey"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "पामंकी नदी"
+          },
+          "it": {
+            "language": "it",
+            "value": "Pamunkey River"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "パマンキー川"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Pamunkey"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Pamunkey"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Паманки"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Pamunkey"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "Pamunkey"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "帕蒙基河"
+          }
+        }
+      },
+      "Q7129454": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Pamunkey Indian Reservation Archaeological District"
+            }
+          ]
+        },
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "022cfa939036efc7df0a122ab5d3c6f5ecb2dcb9",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 337204,
+                    "id": "Q337204"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q7129454$5542F752-8735-4FF3-A15F-2B4514F7971D",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q7129454$E43FB0CB-6BAA-4044-B74B-0F190FF2754D",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "b99d81e5bb961b1584866ecd3dd526765f8a259f",
+                "datavalue": {
+                  "value": "Pamunkey Indian Reservation cabin.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q7129454$2FD2DB9E-42D9-460D-8856-FD40A64EBF57",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "4441c653c09b7127b7d39c2f526a738ab5fbd6a9",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 839954,
+                    "id": "Q839954"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7129454$429157A5-068F-4D62-B1C5-93F1265EAA32",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "6d660758b7a3ffb268248d037b42b4f55b841a4a",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 5398059,
+                    "id": "Q5398059"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7129454$823F1462-068E-4E37-9537-36FA48036E5F",
+              "rank": "normal"
+            }
+          ],
+          "P571": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P571",
+                "hash": "cac98dc56e389f8206d66b76fb2dbefa2b138fa2",
+                "datavalue": {
+                  "value": {
+                    "time": "+1658-00-00T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 9,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              },
+              "type": "statement",
+              "id": "Q7129454$97026A1B-8FB7-40DB-9152-ED488D13D86B",
+              "rank": "deprecated",
+              "references": [
+                {
+                  "hash": "5a6cbef035524f77184413b6d756c6a2a0efa235",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P4656": [
+                      {
+                        "snaktype": "value",
+                        "property": "P4656",
+                        "hash": "c5e0a169f3e6bb0aca4b757f5cba97473025af2c",
+                        "datavalue": {
+                          "value": "https://en.wikipedia.org/w/index.php?title=Pamunkey_Indian_Reservation&oldid=852264925",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143",
+                    "P4656"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P571",
+                "hash": "43a37d0127156cd4cdee2a4f64228d5412bbf161",
+                "datavalue": {
+                  "value": {
+                    "time": "+1646-00-00T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 9,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              },
+              "type": "statement",
+              "id": "Q7129454$408b5656-4975-bfd8-8aeb-02a00457fad3",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "4f4dede45601ec9dd41cf3c751868314b387d370",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 57050425,
+                            "id": "Q57050425"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P5981": [
+                      {
+                        "snaktype": "value",
+                        "property": "P5981",
+                        "hash": "6da0abd8813fcdc4d62f6972e38a1a94c01a5022",
+                        "datavalue": {
+                          "value": "Pamunkey_Tribe",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P5981"
+                  ]
+                },
+                {
+                  "hash": "34551d3f42ee07fad4c198ee270edec1883c4fb0",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 57050425,
+                            "id": "Q57050425"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P5981": [
+                      {
+                        "snaktype": "value",
+                        "property": "P5981",
+                        "hash": "f25a453d4229d394de770685962fec5573e599ca",
+                        "datavalue": {
+                          "value": "Treaty_Ending_the_Third_Anglo-Powhatan_War_1646",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P5981"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "580d4a945fb6d48cdce50fd9d7a44ad102bfd46c",
+                "datavalue": {
+                  "value": {
+                    "latitude": 37.5747,
+                    "longitude": -77.0014,
+                    "altitude": null,
+                    "precision": 0.0001,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "q7129454$9DAC9ADF-107E-48E5-8D43-5CFBC73BC70E",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "ca": {
+            "language": "ca",
+            "value": "reserva índia Pamunkey"
+          },
+          "en": {
+            "language": "en",
+            "value": "Pamunkey Indian Reservation"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Паманки (индейская резервация)"
+          },
+          "ur": {
+            "language": "ur",
+            "value": "پامونکی انڈین ریزرویشن"
+          }
+        }
+      },
+      "Q7129455": {
+        "aliases": {},
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "809e365991ed0bfcaece4f2ad9ac4eafdbfb4e13",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1370,
+                    "id": "Q1370"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q7129455$595426C0-2909-4D7D-9BB9-159419F30291",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "q7129455$AFF568EC-BC41-46CD-8B48-4FA2CE28E9A0",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "0a99f1c445468c65353e78c9e9f4c89bca8526b3",
+                "datavalue": {
+                  "value": "Pamunkey Indian Museum.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q7129455$C99F57C5-91DA-4AFC-A664-5309D6913D85",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "4cb858cccdb4e3c1fbe0aac4e40c2715bed4b17c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 33506,
+                    "id": "Q33506"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7129455$1076B4DD-4A07-4DC5-9786-0D58952332B5",
+              "rank": "normal"
+            }
+          ],
+          "P571": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P571",
+                "hash": "1ef48a0d906c0c6a36f4526ac4f1a6196d639453",
+                "datavalue": {
+                  "value": {
+                    "time": "+1979-01-01T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 9,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              },
+              "type": "statement",
+              "id": "Q7129455$CA8FE874-6F6A-4061-98B9-826FC6131386",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "4c870bc3c767bb8de902178d47580ef967457571",
+                "datavalue": {
+                  "value": {
+                    "latitude": 37.5755,
+                    "longitude": -77.0022,
+                    "altitude": null,
+                    "precision": 0.0001,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "q7129455$E73B718F-1D83-43E3-B4A7-A58BB051ED43",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Pamunkey Indian Tribe Museum"
+          }
+        }
+      },
+      "Q7129456": {
+        "aliases": {},
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "809e365991ed0bfcaece4f2ad9ac4eafdbfb4e13",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1370,
+                    "id": "Q1370"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7129456$2E192D1F-9A84-4029-8A86-B751416C746E",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a530aabb6d363c71768d45a75a40450964e34338",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "13d4344cad07e44d7dd1187f350d3cd39f817a96",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 69460865,
+                            "id": "Q69460865"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "7c001fe2776ff41412162f85f7af4b103474abb6",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2019-10-01T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7129456$646B7800-4830-4277-94FA-C4AC1E2863F8",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a530aabb6d363c71768d45a75a40450964e34338",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "13d4344cad07e44d7dd1187f350d3cd39f817a96",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 69460865,
+                            "id": "Q69460865"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "7c001fe2776ff41412162f85f7af4b103474abb6",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2019-10-01T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "2b1b7c70877f03ec719d8cdf2f4b4e557321ec53",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 26271642,
+                    "id": "Q26271642"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q7129456$0CC0684C-D158-435B-ABD7-7829F25D671C",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "a530aabb6d363c71768d45a75a40450964e34338",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "13d4344cad07e44d7dd1187f350d3cd39f817a96",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 69460865,
+                            "id": "Q69460865"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "7c001fe2776ff41412162f85f7af4b103474abb6",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2019-10-01T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P571": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P571",
+                "hash": "5038bd0cf5334e5197d76b18bc793ad9813d4fe6",
+                "datavalue": {
+                  "value": {
+                    "time": "+1942-00-00T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 9,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              },
+              "type": "statement",
+              "id": "Q7129456$1FEACD5C-4AB5-4A07-8669-CACA191FD9F2",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "ad4cea2246b1f8d6e6128478c654b8763d6ff805",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P4656": [
+                      {
+                        "snaktype": "value",
+                        "property": "P4656",
+                        "hash": "c65d216fa01ca8cbcfcdfde5881e298c237fda75",
+                        "datavalue": {
+                          "value": "https://en.wikipedia.org/w/index.php?title=Pamunkey_Regional_Library&oldid=918648298",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143",
+                    "P4656"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Pamunkey Regional Library"
+          }
+        }
+      },
+      "Q918556": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Pamunkey Indian Tribe"
+            },
+            {
+              "language": "en",
+              "value": "Parnunkey"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Pamunkijke"
+            },
+            {
+              "language": "sl",
+              "value": "Pamunkijec"
+            },
+            {
+              "language": "sl",
+              "value": "Pamunkijka"
+            },
+            {
+              "language": "sl",
+              "value": "pamunkijski"
+            }
+          ]
+        },
+        "claims": {
+          "P131": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P131",
+                "hash": "40d53eabbc4ad48e7fa4a056ae4cb836c40f58d5",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 7129454,
+                    "id": "Q7129454"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q918556$6d4ae077-4149-e438-d7ab-0598ff538090",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "4f4dede45601ec9dd41cf3c751868314b387d370",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 57050425,
+                            "id": "Q57050425"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P5981": [
+                      {
+                        "snaktype": "value",
+                        "property": "P5981",
+                        "hash": "6da0abd8813fcdc4d62f6972e38a1a94c01a5022",
+                        "datavalue": {
+                          "value": "Pamunkey_Tribe",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P5981"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "be4c6eafa2984964f04be85667263f5642ba1a72",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 30,
+                    "id": "Q30"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q918556$7308de90-4cc1-7e92-0e34-778333154282",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "4f4dede45601ec9dd41cf3c751868314b387d370",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "e346ce78f77a1d345fd8d3bdb7b66d7e5d72bed4",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 57050425,
+                            "id": "Q57050425"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ],
+                    "P5981": [
+                      {
+                        "snaktype": "value",
+                        "property": "P5981",
+                        "hash": "6da0abd8813fcdc4d62f6972e38a1a94c01a5022",
+                        "datavalue": {
+                          "value": "Pamunkey_Tribe",
+                          "type": "string"
+                        },
+                        "datatype": "external-id"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248",
+                    "P5981"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q918556$E0B6F12E-7401-45D0-AA76-CCAABC352A0E",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "350d34c344f32f9acd8934619f6e909b74ed43e1",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 7840353,
+                    "id": "Q7840353"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P580": [
+                  {
+                    "snaktype": "value",
+                    "property": "P580",
+                    "hash": "cf11dff75e65df0c1276a80d6be48f8650a55ffc",
+                    "datavalue": {
+                      "value": {
+                        "time": "+2015-07-02T00:00:00Z",
+                        "timezone": 0,
+                        "before": 0,
+                        "after": 0,
+                        "precision": 11,
+                        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                      },
+                      "type": "time"
+                    },
+                    "datatype": "time"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P580"
+              ],
+              "id": "Q918556$8103b066-462a-f926-cc30-71838d04c536",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "ac2a2be14549c6ca093162e6df7b206be6322491",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "1143bcab761ae022f070e504362a75fbecae3257",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 127419548,
+                            "id": "Q127419548"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labels": {
+          "arz": {
+            "language": "arz",
+            "value": "بامونكى"
+          },
+          "be": {
+            "language": "be",
+            "value": "Паменкэ"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Памунки"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "pamunkey"
+          },
+          "de": {
+            "language": "de",
+            "value": "Pamunkey"
+          },
+          "en": {
+            "language": "en",
+            "value": "Pamunkey"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Pamunkey"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "パムンキー"
+          },
+          "nds": {
+            "language": "nds",
+            "value": "Pamunkey"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Pamunkey"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Паманки"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Pamunkey"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Pamunkijci"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Pamunkey"
+          }
         }
       }
     },
@@ -5943,29 +5544,52 @@
         "query": "Pamunkey language standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Pamunkey flag",
+      "Pamunkey banner",
+      "Pamunkey coat of arms",
+      "Pamunkey standard",
+      "Pamunkey Indian Tribe flag",
+      "Pamunkey Indian Tribe banner",
+      "Pamunkey Indian Tribe coat of arms",
+      "Pamunkey Indian Tribe standard",
+      "Parnunkey flag",
+      "Parnunkey banner",
+      "Parnunkey coat of arms",
+      "Parnunkey standard",
+      "Паманки flag",
+      "Паманки banner",
+      "Паманки coat of arms",
+      "Паманки standard",
+      "パムンキー flag",
+      "パムンキー banner",
+      "パムンキー coat of arms",
+      "パムンキー standard",
+      "Pamunkey River flag",
+      "Pamunkey River banner",
+      "Pamunkey River coat of arms",
+      "Pamunkey River standard",
+      "نهر بامونكي flag",
+      "نهر بامونكي banner",
+      "نهر بامونكي coat of arms",
+      "نهر بامونكي standard",
+      "帕蒙基河 flag",
+      "帕蒙基河 banner",
+      "帕蒙基河 coat of arms",
+      "帕蒙基河 standard",
+      "パマンキー川 flag",
+      "パマンキー川 banner",
+      "パマンキー川 coat of arms",
+      "パマンキー川 standard",
+      "पामंकी नदी flag",
+      "पामंकी नदी banner",
+      "पामंकी नदी coat of arms",
+      "पामंकी नदी standard",
+      "Pamunkey language flag",
+      "Pamunkey language banner",
+      "Pamunkey language coat of arms",
+      "Pamunkey language standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Pamunkey",
@@ -6222,52 +5846,6 @@
       "en|Pamunkey Estates, VA",
       "en|Pamunkey Estates, Virginia"
     ],
-    "commons_queries_done": [
-      "Pamunkey flag",
-      "Pamunkey banner",
-      "Pamunkey coat of arms",
-      "Pamunkey standard",
-      "Pamunkey Indian Tribe flag",
-      "Pamunkey Indian Tribe banner",
-      "Pamunkey Indian Tribe coat of arms",
-      "Pamunkey Indian Tribe standard",
-      "Parnunkey flag",
-      "Parnunkey banner",
-      "Parnunkey coat of arms",
-      "Parnunkey standard",
-      "Паманки flag",
-      "Паманки banner",
-      "Паманки coat of arms",
-      "Паманки standard",
-      "パムンキー flag",
-      "パムンキー banner",
-      "パムンキー coat of arms",
-      "パムンキー standard",
-      "Pamunkey River flag",
-      "Pamunkey River banner",
-      "Pamunkey River coat of arms",
-      "Pamunkey River standard",
-      "نهر بامونكي flag",
-      "نهر بامونكي banner",
-      "نهر بامونكي coat of arms",
-      "نهر بامونكي standard",
-      "帕蒙基河 flag",
-      "帕蒙基河 banner",
-      "帕蒙基河 coat of arms",
-      "帕蒙基河 standard",
-      "パマンキー川 flag",
-      "パマンキー川 banner",
-      "パマンキー川 coat of arms",
-      "パマンキー川 standard",
-      "पामंकी नदी flag",
-      "पामंकी नदी banner",
-      "पामंकी नदी coat of arms",
-      "पामंकी नदी standard",
-      "Pamunkey language flag",
-      "Pamunkey language banner",
-      "Pamunkey language coat of arms",
-      "Pamunkey language standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -6335,7 +5913,429 @@
         "query": "Pamunkey language",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q117576172": {
+        "descriptions": {
+          "ar": "cemetery in King William County, Virginia, United States",
+          "de": "cemetery in King William County, Virginia, United States",
+          "en": "cemetery in King William County, Virginia, United States",
+          "es": "cemetery in King William County, Virginia, United States",
+          "fa": "cemetery in King William County, Virginia, United States",
+          "fr": "cemetery in King William County, Virginia, United States",
+          "hi": "cemetery in King William County, Virginia, United States",
+          "it": "cemetery in King William County, Virginia, United States",
+          "ja": "cemetery in King William County, Virginia, United States",
+          "ko": "cemetery in King William County, Virginia, United States",
+          "nl": "cemetery in King William County, Virginia, United States",
+          "pl": "cemetery in King William County, Virginia, United States",
+          "pt": "cemetery in King William County, Virginia, United States",
+          "ru": "cemetery in King William County, Virginia, United States",
+          "tr": "cemetery in King William County, Virginia, United States",
+          "zh": "cemetery in King William County, Virginia, United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Indian Baptist Church Cemetery",
+          "de": "Pamunkey Indian Baptist Church Cemetery",
+          "en": "Pamunkey Indian Baptist Church Cemetery",
+          "es": "Pamunkey Indian Baptist Church Cemetery",
+          "fa": "Pamunkey Indian Baptist Church Cemetery",
+          "fr": "Pamunkey Indian Baptist Church Cemetery",
+          "hi": "Pamunkey Indian Baptist Church Cemetery",
+          "it": "Pamunkey Indian Baptist Church Cemetery",
+          "ja": "Pamunkey Indian Baptist Church Cemetery",
+          "ko": "Pamunkey Indian Baptist Church Cemetery",
+          "nl": "Pamunkey Indian Baptist Church Cemetery",
+          "pl": "Pamunkey Indian Baptist Church Cemetery",
+          "pt": "Pamunkey Indian Baptist Church Cemetery",
+          "ru": "Pamunkey Indian Baptist Church Cemetery",
+          "tr": "Pamunkey Indian Baptist Church Cemetery",
+          "zh": "Pamunkey Indian Baptist Church Cemetery"
+        }
+      },
+      "Q121774113": {
+        "descriptions": {
+          "nl": "Wikimedia-doorverwijspagina"
+        },
+        "exact": true,
+        "labels": {
+          "nl": "Pamunkey"
+        }
+      },
+      "Q122565025": {
+        "descriptions": {
+          "ar": "مستوطنة في مقاطعة هانوفر، الولايات المتحدة",
+          "de": "hamlet in Virginia, United States",
+          "en": "hamlet in Virginia, United States",
+          "es": "hamlet in Virginia, United States",
+          "fa": "hamlet in Virginia, United States",
+          "fr": "hamlet in Virginia, United States",
+          "hi": "hamlet in Virginia, United States",
+          "it": "hamlet in Virginia, United States",
+          "ja": "hamlet in Virginia, United States",
+          "ko": "hamlet in Virginia, United States",
+          "pl": "hamlet in Virginia, United States",
+          "pt": "hamlet in Virginia, United States",
+          "ru": "hamlet in Virginia, United States",
+          "tr": "hamlet in Virginia, United States",
+          "zh": "hamlet in Virginia, United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Estates",
+          "de": "Pamunkey Estates",
+          "en": "Pamunkey Estates",
+          "es": "Pamunkey Estates",
+          "fa": "Pamunkey Estates",
+          "fr": "Pamunkey Estates",
+          "hi": "Pamunkey Estates",
+          "it": "Pamunkey Estates",
+          "ja": "Pamunkey Estates",
+          "ko": "Pamunkey Estates",
+          "pl": "Pamunkey Estates",
+          "pt": "Pamunkey Estates",
+          "ru": "Pamunkey Estates",
+          "tr": "Pamunkey Estates",
+          "zh": "Pamunkey Estates"
+        }
+      },
+      "Q124362439": {
+        "descriptions": {
+          "ar": "extinct unclassified language of Virginia, United States",
+          "de": "extinct unclassified language of Virginia, United States",
+          "en": "extinct unclassified language of Virginia, United States",
+          "es": "extinct unclassified language of Virginia, United States",
+          "fa": "extinct unclassified language of Virginia, United States",
+          "fr": "extinct unclassified language of Virginia, United States",
+          "hi": "extinct unclassified language of Virginia, United States",
+          "it": "extinct unclassified language of Virginia, United States",
+          "ja": "extinct unclassified language of Virginia, United States",
+          "ko": "extinct unclassified language of Virginia, United States",
+          "nl": "extinct unclassified language of Virginia, United States",
+          "pl": "extinct unclassified language of Virginia, United States",
+          "pt": "extinct unclassified language of Virginia, United States",
+          "ru": "extinct unclassified language of Virginia, United States",
+          "tr": "extinct unclassified language of Virginia, United States",
+          "zh": "extinct unclassified language of Virginia, United States"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Pamunkey",
+          "de": "Pamunkey",
+          "en": "Pamunkey",
+          "es": "Pamunkey",
+          "fa": "Pamunkey",
+          "fr": "Pamunkey",
+          "hi": "Pamunkey",
+          "it": "Pamunkey",
+          "ja": "Pamunkey",
+          "ko": "Pamunkey",
+          "nl": "Pamunkey",
+          "pl": "Pamunkey",
+          "pt": "Pamunkey",
+          "ru": "Pamunkey",
+          "tr": "Pamunkey",
+          "zh": "Pamunkey"
+        }
+      },
+      "Q1568169": {
+        "descriptions": {
+          "ar": "نهر في الولايات المتحدة الأمريكية",
+          "de": "Fluss in den Vereinigten Staaten",
+          "en": "river in Virginia, United States",
+          "es": "río de Estados Unidos",
+          "fa": "river in Virginia, United States",
+          "fr": "cours d'eau aux États-Unis",
+          "hi": "वर्जीनिया, अमेरिका की नदी",
+          "it": "river in Virginia, United States",
+          "ja": "river in Virginia, United States",
+          "ko": "river in Virginia, United States",
+          "nl": "rivier in Verenigde Staten van Amerika",
+          "pl": "river in Virginia, United States",
+          "pt": "river in Virginia, United States",
+          "ru": "river in Virginia, United States",
+          "tr": "river in Virginia, United States",
+          "zh": "river in Virginia, United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Creek",
+          "de": "Pamunkey Creek",
+          "en": "Pamunkey Creek",
+          "es": "Pamunkey Creek",
+          "fa": "Pamunkey Creek",
+          "fr": "Pamunkey Creek",
+          "hi": "Pamunkey Creek",
+          "it": "Pamunkey Creek",
+          "ja": "Pamunkey Creek",
+          "ko": "Pamunkey Creek",
+          "nl": "Pamunkey Creek",
+          "pl": "Pamunkey Creek",
+          "pt": "Pamunkey Creek",
+          "ru": "Pamunkey Creek",
+          "tr": "Pamunkey Creek",
+          "zh": "Pamunkey Creek"
+        }
+      },
+      "Q18158195": {
+        "descriptions": {
+          "ar": "geologic stratigraphic unit in Virginia, United States",
+          "de": "geologic stratigraphic unit in Virginia, United States",
+          "en": "geologic stratigraphic unit in Virginia, United States",
+          "es": "geologic stratigraphic unit in Virginia, United States",
+          "fa": "geologic stratigraphic unit in Virginia, United States",
+          "fr": "geologic stratigraphic unit in Virginia, United States",
+          "hi": "geologic stratigraphic unit in Virginia, United States",
+          "it": "geologic stratigraphic unit in Virginia, United States",
+          "ja": "geologic stratigraphic unit in Virginia, United States",
+          "ko": "geologic stratigraphic unit in Virginia, United States",
+          "nl": "geologic stratigraphic unit in Virginia, United States",
+          "pl": "geologic stratigraphic unit in Virginia, United States",
+          "pt": "geologic stratigraphic unit in Virginia, United States",
+          "ru": "geologic stratigraphic unit in Virginia, United States",
+          "tr": "geologic stratigraphic unit in Virginia, United States",
+          "zh": "geologic stratigraphic unit in Virginia, United States"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Group",
+          "de": "Pamunkey Group",
+          "en": "Pamunkey Group",
+          "es": "Pamunkey Group",
+          "fa": "Pamunkey Group",
+          "fr": "Pamunkey Group",
+          "hi": "Pamunkey Group",
+          "it": "Pamunkey Group",
+          "ja": "Pamunkey Group",
+          "ko": "Pamunkey Group",
+          "nl": "Pamunkey Group",
+          "pl": "Pamunkey Group",
+          "pt": "Pamunkey Group",
+          "ru": "Pamunkey Group",
+          "tr": "Pamunkey Group",
+          "zh": "Pamunkey Group"
+        }
+      },
+      "Q2054792": {
+        "descriptions": {
+          "ar": "نهر في الولايات المتحدة الأمريكية",
+          "de": "Fluss in den Vereinigten Staaten",
+          "en": "river in Virginia, United States",
+          "es": "río de Estados Unidos",
+          "fa": "river in Virginia, United States",
+          "fr": "cours d'eau aux États-Unis",
+          "hi": "वर्जीनिया, संयुक्त राज्य में नदी",
+          "it": "river in Virginia, United States",
+          "ja": "アメリカ合衆国を流れる河川",
+          "ko": "river in Virginia, United States",
+          "nl": "rivier",
+          "pl": "river in Virginia, United States",
+          "pt": "river in Virginia, United States",
+          "ru": "river in Virginia, United States",
+          "tr": "river in Virginia, United States",
+          "zh": "美国河流"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Pamunkey River",
+          "de": "Pamunkey River",
+          "en": "Pamunkey River",
+          "es": "Pamunkey River",
+          "fa": "Pamunkey River",
+          "fr": "Pamunkey River",
+          "hi": "Pamunkey River",
+          "it": "Pamunkey River",
+          "ja": "Pamunkey River",
+          "ko": "Pamunkey River",
+          "nl": "Pamunkey River",
+          "pl": "Pamunkey River",
+          "pt": "Pamunkey River",
+          "ru": "Pamunkey River",
+          "tr": "Pamunkey River",
+          "zh": "Pamunkey River"
+        }
+      },
+      "Q7129454": {
+        "descriptions": {
+          "ar": "موقع أثري في مقاطعة كينغ ويليام، فيرجينيا، الولايات المتحدة",
+          "de": "archäologische Stätte in den Vereinigten Staaten",
+          "en": "Native American reservation in Virgina, established 1646",
+          "es": "Native American reservation in Virgina, established 1646",
+          "fa": "Native American reservation in Virgina, established 1646",
+          "fr": "Native American reservation in Virgina, established 1646",
+          "hi": "Native American reservation in Virgina, established 1646",
+          "it": "Native American reservation in Virgina, established 1646",
+          "ja": "Native American reservation in Virgina, established 1646",
+          "ko": "Native American reservation in Virgina, established 1646",
+          "nl": "archeologische vindplaats in Verenigde Staten van Amerika",
+          "pl": "Native American reservation in Virgina, established 1646",
+          "pt": "Native American reservation in Virgina, established 1646",
+          "ru": "Native American reservation in Virgina, established 1646",
+          "tr": "Native American reservation in Virgina, established 1646",
+          "zh": "Native American reservation in Virgina, established 1646"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Indian Reservation",
+          "de": "Pamunkey Indian Reservation",
+          "en": "Pamunkey Indian Reservation",
+          "es": "Pamunkey Indian Reservation",
+          "fa": "Pamunkey Indian Reservation",
+          "fr": "Pamunkey Indian Reservation",
+          "hi": "Pamunkey Indian Reservation",
+          "it": "Pamunkey Indian Reservation",
+          "ja": "Pamunkey Indian Reservation",
+          "ko": "Pamunkey Indian Reservation",
+          "nl": "Pamunkey Indian Reservation",
+          "pl": "Pamunkey Indian Reservation",
+          "pt": "Pamunkey Indian Reservation",
+          "ru": "Pamunkey Indian Reservation",
+          "tr": "Pamunkey Indian Reservation",
+          "zh": "Pamunkey Indian Reservation"
+        }
+      },
+      "Q7129455": {
+        "descriptions": {
+          "ar": "متحف في الولايات المتحدة الأمريكية",
+          "de": "Museum in den Vereinigten Staaten",
+          "en": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "es": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "fa": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "fr": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "hi": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "it": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "ja": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "ko": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "nl": "museum in Virginia, de Verenigde Staten",
+          "pl": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "pt": "Museu em Virgínia, Estados Unidos",
+          "ru": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "tr": "tribal museum located on the Pamunkey Indian Reservation in Virginia",
+          "zh": "tribal museum located on the Pamunkey Indian Reservation in Virginia"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Indian Tribe Museum",
+          "de": "Pamunkey Indian Tribe Museum",
+          "en": "Pamunkey Indian Tribe Museum",
+          "es": "Pamunkey Indian Tribe Museum",
+          "fa": "Pamunkey Indian Tribe Museum",
+          "fr": "Pamunkey Indian Tribe Museum",
+          "hi": "Pamunkey Indian Tribe Museum",
+          "it": "Pamunkey Indian Tribe Museum",
+          "ja": "Pamunkey Indian Tribe Museum",
+          "ko": "Pamunkey Indian Tribe Museum",
+          "nl": "Pamunkey Indian Tribe Museum",
+          "pl": "Pamunkey Indian Tribe Museum",
+          "pt": "Pamunkey Indian Tribe Museum",
+          "ru": "Pamunkey Indian Tribe Museum",
+          "tr": "Pamunkey Indian Tribe Museum",
+          "zh": "Pamunkey Indian Tribe Museum"
+        }
+      },
+      "Q7129456": {
+        "descriptions": {
+          "ar": "مكتبة",
+          "de": "Bibliothek",
+          "en": "library",
+          "es": "library",
+          "fa": "library",
+          "fr": "bibliothèque",
+          "hi": "library",
+          "it": "library",
+          "ja": "図書館",
+          "ko": "도서관",
+          "nl": "bibliotheek in Verenigde Staten van Amerika",
+          "pl": "library",
+          "pt": "library",
+          "ru": "библиотека",
+          "tr": "library",
+          "zh": "图书馆"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Pamunkey Regional Library",
+          "de": "Pamunkey Regional Library",
+          "en": "Pamunkey Regional Library",
+          "es": "Pamunkey Regional Library",
+          "fa": "Pamunkey Regional Library",
+          "fr": "Pamunkey Regional Library",
+          "hi": "Pamunkey Regional Library",
+          "it": "Pamunkey Regional Library",
+          "ja": "Pamunkey Regional Library",
+          "ko": "Pamunkey Regional Library",
+          "nl": "Pamunkey Regional Library",
+          "pl": "Pamunkey Regional Library",
+          "pt": "Pamunkey Regional Library",
+          "ru": "Pamunkey Regional Library",
+          "tr": "Pamunkey Regional Library",
+          "zh": "Pamunkey Regional Library"
+        }
+      },
+      "Q918556": {
+        "descriptions": {
+          "ar": "ethnic group and federally-recognized Native American tribe",
+          "de": "native Americans, Indianerstamm in den USA",
+          "en": "ethnic group and federally-recognized Native American tribe",
+          "es": "ethnic group and federally-recognized Native American tribe",
+          "fa": "ethnic group and federally-recognized Native American tribe",
+          "fr": "pamunkey",
+          "hi": "ethnic group and federally-recognized Native American tribe",
+          "it": "ethnic group and federally-recognized Native American tribe",
+          "ja": "ethnic group and federally-recognized Native American tribe",
+          "ko": "ethnic group and federally-recognized Native American tribe",
+          "nl": "etnische groep",
+          "pl": "ethnic group and federally-recognized Native American tribe",
+          "pt": "ethnic group and federally-recognized Native American tribe",
+          "ru": "ethnic group and federally-recognized Native American tribe",
+          "tr": "ethnic group and federally-recognized Native American tribe",
+          "zh": "ethnic group and federally-recognized Native American tribe"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Pamunkey",
+          "de": "Pamunkey",
+          "en": "Pamunkey",
+          "es": "Pamunkey",
+          "fa": "Pamunkey",
+          "fr": "Pamunkey",
+          "hi": "Pamunkey",
+          "it": "Pamunkey",
+          "ja": "Pamunkey",
+          "ko": "Pamunkey",
+          "nl": "Pamunkey",
+          "pl": "Pamunkey",
+          "pt": "Pamunkey",
+          "ru": "Pamunkey",
+          "tr": "Pamunkey",
+          "zh": "Pamunkey"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

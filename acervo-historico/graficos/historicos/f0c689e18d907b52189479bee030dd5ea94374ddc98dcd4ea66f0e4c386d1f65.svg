@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" 
+	  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg"
+	width="440"
+	height="440">
+	
+	<rect x="10" y="10" width="420" height="420" stroke-width="2" stroke="black" fill="none" />
+	<rect x="20" y="20" width="400" height="400" stroke-width="1" stroke="grey" fill="none" />
+	<line x1="20" y1="120" x2="420" y2="120" stroke-width="0.5" stroke="grey" />
+	<line x1="20" y1="220" x2="420" y2="220" stroke-width="1" stroke="black" />
+	<line x1="400" y1="200" x2="420" y2="220" stroke-width="1" stroke="black" />
+	<line x1="400" y1="240" x2="420" y2="220" stroke-width="1" stroke="black" />
+	<line x1="20" y1="320" x2="420" y2="320" stroke-width="0.5" stroke="grey" />
+	
+	<line x1="120" y1="20" x2="120" y2="420" stroke-width="0.5" stroke="grey" />
+	<line x1="220" y1="20" x2="220" y2="420" stroke-width="1" stroke="black" />
+	<line x1="220" y1="20" x2="240" y2="40" stroke-width="1" stroke="black" />
+	<line x1="220" y1="20" x2="200" y2="40" stroke-width="1" stroke="black" />
+	<line x1="210" y1="120" x2="230" y2="120" stroke-width="1" stroke="black" />
+	<line x1="210" y1="320" x2="230" y2="320" stroke-width="1" stroke="black" />
+	
+	<text x="190" y="150" font-size="30">1</text>
+	<text x="190" y="250" font-size="30">0</text>
+	<text x="180" y="350" font-size="30">-1</text>
+	<text x="370" y="250" font-size="40">∞</text>
+	<text x="30" y="250" font-size="40">-∞</text>
+	<line x1="320" y1="20" x2="320" y2="420" stroke-width="0.5" stroke="grey" />
+	
+	<circle cx="220" cy="220" r="5" fill="red" />
+	<line x1="220" y1="120" x2="420" y2="120" stroke-width="5" stroke="red" />
+	<line x1="20" y1="320" x2="220" y2="320" stroke-width="5" stroke="red" />
+	
+</svg>

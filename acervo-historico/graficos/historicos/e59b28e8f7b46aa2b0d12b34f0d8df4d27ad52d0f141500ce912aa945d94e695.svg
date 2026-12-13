@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="230" height="290" id="Tanit">
+<defs><style type="text/css">
+circle, polyline {fill:none; stroke:#000; stroke-width:10px}
+</style></defs>
+<title>Symbol of the goddess Tanit</title>
+<circle id="head" cx="115" cy="66" r="45"/>
+<polyline id="arms" points="25,115 205,115"/>
+<polyline id="body" points="105,112 50,255 180,255 125,112"/></svg>

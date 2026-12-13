@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   width="299.91061"
+   height="224.35101"
+   sodipodi:docname="Labarum_(Derafsh_Pattern).svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata8">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : -175.14899 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1 : -175.14899 : 1"
+       inkscape:persp3d-origin="0.5 : -175.31565 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective3035"
+       inkscape:persp3d-origin="0.5 : -175.31565 : 1"
+       inkscape:vp_z="1 : -175.14899 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : -175.14899 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3252"
+       inkscape:persp3d-origin="0.5 : -175.31565 : 1"
+       inkscape:vp_z="1 : -175.14899 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : -175.14899 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     id="namedview4"
+     showgrid="false"
+     inkscape:zoom="1.6263456"
+     inkscape:cx="218.28079"
+     inkscape:cy="41.811531"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid3242"
+       originx="-0.044666719"
+       originy="-156.33245" />
+  </sodipodi:namedview>
+  <rect
+     x="30.861038"
+     y="22.826591"
+     width="237.37375"
+     height="162.54745"
+     id="rect53"
+     style="fill:#9f0707;fill-opacity:1;stroke:#9f0807;stroke-width:1.1481;stroke-opacity:1" />
+  <path
+     id="rect53-3"
+     style="fill:#ffc425;stroke:#8a7967;stroke-width:1.13582"
+     d="M 50.516362,33.58093 150.29238,97.37161 250.51862,33.47227 Z m 208.784158,8.99966 -96.61178,62.45045 96.61179,61.8729 z m 9.34783,142.14944 H 49.63697 30.726568 L 30.827539,25.43118 H 250.51708 268.21357 V 42.14581 Z M 250.60488,176.03438 150.06407,112.79535 50.071752,176.03437 Z M 40.567225,166.81652 137.43667,105.24657 40.567225,42.42461 Z"
+     sodipodi:nodetypes="cccccccccccccccccccccccc" />
+  <ellipse
+     cx="12.998982"
+     cy="15.185154"
+     id="circle55"
+     style="fill:#b2a97e;stroke:#000000;stroke-width:1.19469"
+     rx="12.446304"
+     ry="14.539527" />
+  <ellipse
+     cx="13.000095"
+     cy="15.185154"
+     id="circle57"
+     style="fill:#e0ddc7;stroke-width:1.19469"
+     rx="6.1501989"
+     ry="7.1845407" />
+  <path
+     d="m 23.409182,17.54171 h 16.0166 V 16.3305 H 23.208003 c 0.04643,0.39126 0.114972,0.79671 0.201179,1.21121 z"
+     id="path59"
+     style="fill:#c4bb98" />
+  <path
+     d="M 24.47585,20.81762 H 39.425782 V 18.83297 H 23.741898 c 0.19344,0.64303 0.426665,1.30158 0.733952,1.98465 z"
+     id="path61"
+     style="fill:#8a7967" />
+  <path
+     d="M 23.208003,16.3305 H 39.425782 V 13.5866 H 23.161587 c -0.06965,0.82512 -0.07185,1.74319 0.04637,2.7439 z"
+     id="path63"
+     style="fill:#dbd8bd" />
+  <path
+     d="m 23.741898,18.83297 h 15.683884 v -1.29126 h -16.0166 c 0.08623,0.41966 0.198969,0.85094 0.332716,1.29126 z"
+     id="path65"
+     style="fill:#b2a97e" />
+  <path
+     d="M 23.337344,12.29534 C 23.263284,12.69433 23.20248,13.1243 23.16269,13.5866 H 39.426888 V 12.29534 Z"
+     id="path67"
+     style="fill:#c4bb98" />
+  <path
+     d="M 39.425782,9.2531499 H 24.354271 c 0,0 -0.387985,0.66627 -0.730644,1.8309901 h 15.802155 z"
+     id="path69"
+     style="fill:#8a7967" />
+  <path
+     d="M 39.425782,11.08542 H 23.623627 c -0.105002,0.3564 -0.20339,0.76445 -0.287396,1.21121 h 16.089551 z"
+     id="path71"
+     style="fill:#b2a97e" />
+  <polyline
+     points="192.142,279.81 206.005,279.81 206.005,270.854 192.033,270.854  "
+     id="polyline73"
+     style="fill:none;stroke:#000000"
+     transform="matrix(1.1053556,0,0,1.2912546,-188.28296,-340.48834)" />
+  <ellipse
+     cx="286.91162"
+     cy="15.185154"
+     id="circle75"
+     style="fill:#b2a97e;stroke:#000000;stroke-width:1.19469"
+     rx="12.446304"
+     ry="14.539527" />
+  <ellipse
+     cx="286.91162"
+     cy="15.185154"
+     id="circle77"
+     style="fill:#e0ddc7;stroke-width:1.19469"
+     rx="6.1501989"
+     ry="7.1845407" />
+  <path
+     d="M 276.50129,17.54171 H 260.48472 V 16.3305 h 16.21776 c -0.0453,0.39126 -0.1138,0.79671 -0.20119,1.21121 z"
+     id="path79"
+     style="fill:#c4bb98" />
+  <path
+     d="m 275.43574,20.81762 h -14.94991 v -1.98465 h 15.68607 c -0.19453,0.64303 -0.42778,1.30158 -0.73616,1.98465 z"
+     id="path81"
+     style="fill:#8a7967" />
+  <path
+     d="m 276.70248,16.3305 h -16.21776 v -2.7439 h 16.2653 c 0.0709,0.82512 0.0709,1.74319 -0.0474,2.7439 z"
+     id="path83"
+     style="fill:#dbd8bd" />
+  <path
+     d="m 276.1719,18.83297 h -15.68607 v -1.29126 h 16.01657 c -0.0872,0.41966 -0.19896,0.85094 -0.3305,1.29126 z"
+     id="path85"
+     style="fill:#b2a97e" />
+  <path
+     d="m 276.57538,12.29534 c 0.0752,0.39899 0.13376,0.82896 0.17464,1.29126 h -16.2653 v -1.29126 z"
+     id="path87"
+     style="fill:#c4bb98" />
+  <path
+     d="m 260.48472,9.2531499 h 15.0715 c 0,0 0.38909,0.66627 0.73176,1.8309901 h -15.80326 z"
+     id="path89"
+     style="fill:#8a7967" />
+  <path
+     d="m 260.48472,11.08542 h 15.80326 c 0.10614,0.3564 0.20336,0.76445 0.2874,1.21121 h -16.09066 z"
+     id="path91"
+     style="fill:#b2a97e" />
+  <polyline
+     points="419.857,279.81 405.994,279.81 405.994,270.854 419.967,270.854  "
+     id="polyline93"
+     style="fill:none;stroke:#000000"
+     transform="matrix(1.1053556,0,0,1.2912546,-188.28296,-340.48834)" />
+  <rect
+     x="30.861038"
+     y="7.266778"
+     width="237.37375"
+     height="17.022657"
+     id="rect95"
+     style="fill:#5a1400" />
+  <g
+     id="g97"
+     transform="matrix(1.1056071,0,0,1.1922299,-188.3598,-314.08442)">
+    <rect
+       x="198.28101"
+       y="281.362"
+       width="214.7"
+       height="2.454"
+       id="rect99"
+       style="fill:#b42e34" />
+    <rect
+       x="198.28101"
+       y="277.35501"
+       width="214.7"
+       height="2.0109999"
+       id="rect101"
+       style="fill:#5a1400" />
+    <rect
+       x="198.28101"
+       y="275.27301"
+       width="214.7"
+       height="2.0829999"
+       id="rect103"
+       style="fill:#642000" />
+    <rect
+       x="198.28101"
+       y="279.367"
+       width="214.7"
+       height="1.995"
+       id="rect105"
+       style="fill:#642000" />
+    <rect
+       x="198.28101"
+       y="269.53799"
+       width="214.7"
+       height="1.719"
+       id="rect107"
+       style="fill:#b42e34" />
+    <rect
+       x="198.28101"
+       y="271.25601"
+       width="214.7"
+       height="1.227"
+       id="rect109"
+       style="fill:#b93d3d" />
+    <rect
+       x="198.28101"
+       y="273.20999"
+       width="214.7"
+       height="2.063"
+       id="rect111"
+       style="fill:#b42e34" />
+    <rect
+       x="198.28101"
+       y="272.483"
+       width="214.7"
+       height="0.727"
+       id="rect113"
+       style="fill:#9f0707;fill-opacity:1" />
+  </g>
+  <rect
+     x="30.861038"
+     y="7.266778"
+     width="237.37375"
+     height="17.022657"
+     id="rect115"
+     style="fill:none;stroke:#5a1400;stroke-width:1.1481" />
+  <rect
+     x="30.861038"
+     y="191.18379"
+     width="237.37375"
+     height="32.593182"
+     id="rect117"
+     style="fill:#ffc425;stroke:#ac792b;stroke-width:1.1481" />
+  <rect
+     x="30.861038"
+     y="185.37407"
+     width="237.37375"
+     height="5.8097358"
+     id="rect119"
+     style="fill:#ffc425;stroke:#ac792b;stroke-width:1.1481" />
+  <g
+     id="g121"
+     transform="matrix(1.1056071,0,0,1.1922299,-188.3598,-314.08442)">
+    <polygon
+       points="201.689,423.457 201.46,423.457 199.443,420.586 199.443,419.201 203.708,419.201 203.708,420.586 "
+       id="polygon123"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="205.955,423.457 205.726,423.457 203.708,420.586 203.708,419.201 207.974,419.201 207.974,420.586 "
+       id="polygon125"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="210.22,423.457 209.992,423.457 207.974,420.586 207.974,419.201 212.24,419.201 212.24,420.586 "
+       id="polygon127"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="214.486,423.457 214.257,423.457 212.24,420.586 212.24,419.201 216.505,419.201 216.505,420.586 "
+       id="polygon129"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="218.751,423.457 218.523,423.457 216.505,420.586 216.505,419.201 220.771,419.201 220.771,420.586 "
+       id="polygon131"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="223.017,423.457 222.789,423.457 220.771,420.586 220.771,419.201 225.037,419.201 225.037,420.586 "
+       id="polygon133"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="227.283,423.457 227.054,423.457 225.037,420.586 225.037,419.201 229.302,419.201 229.302,420.586 "
+       id="polygon135"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="231.548,423.457 231.32,423.457 229.302,420.586 229.302,419.201 233.568,419.201 233.568,420.586 "
+       id="polygon137"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="235.814,423.457 235.585,423.457 233.568,420.586 233.568,419.201 237.833,419.201 237.833,420.586 "
+       id="polygon139"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="240.08,423.457 239.851,423.457 237.833,420.586 237.833,419.201 242.099,419.201 242.099,420.586 "
+       id="polygon141"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="244.345,423.457 244.117,423.457 242.099,420.586 242.099,419.201 246.365,419.201 246.365,420.586 "
+       id="polygon143"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="248.611,423.457 248.382,423.457 246.365,420.586 246.365,419.201 250.63,419.201 250.63,420.586 "
+       id="polygon145"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="252.876,423.457 252.648,423.457 250.63,420.586 250.63,419.201 254.896,419.201 254.896,420.586 "
+       id="polygon147"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="257.142,423.457 256.914,423.457 254.896,420.586 254.896,419.201 259.162,419.201 259.162,420.586 "
+       id="polygon149"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="261.408,423.457 261.179,423.457 259.162,420.586 259.162,419.201 263.427,419.201 263.427,420.586 "
+       id="polygon151"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="265.673,423.457 265.445,423.457 263.427,420.586 263.427,419.201 267.693,419.201 267.693,420.586 "
+       id="polygon153"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="269.939,423.457 269.71,423.457 267.693,420.586 267.693,419.201 271.958,419.201 271.958,420.586 "
+       id="polygon155"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="274.205,423.457 273.976,423.457 271.958,420.586 271.958,419.201 276.224,419.201 276.224,420.586 "
+       id="polygon157"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="278.47,423.457 278.242,423.457 276.224,420.586 276.224,419.201 280.49,419.201 280.49,420.586 "
+       id="polygon159"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="282.736,423.457 282.507,423.457 280.49,420.586 280.49,419.201 284.755,419.201 284.755,420.586 "
+       id="polygon161"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="287.001,423.457 286.773,423.457 284.755,420.586 284.755,419.201 289.021,419.201 289.021,420.586 "
+       id="polygon163"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="291.267,423.457 291.039,423.457 289.021,420.586 289.021,419.201 293.287,419.201 293.287,420.586 "
+       id="polygon165"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="295.533,423.457 295.304,423.457 293.287,420.586 293.287,419.201 297.552,419.201 297.552,420.586 "
+       id="polygon167"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="299.798,423.457 299.57,423.457 297.552,420.586 297.552,419.201 301.818,419.201 301.818,420.586 "
+       id="polygon169"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="304.064,423.457 303.835,423.457 301.818,420.586 301.818,419.201 306.083,419.201 306.083,420.586 "
+       id="polygon171"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="308.33,423.457 308.102,423.457 306.083,420.586 306.083,419.201 310.35,419.201 310.35,420.586 "
+       id="polygon173"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="312.596,423.457 312.367,423.457 310.35,420.586 310.35,419.201 314.615,419.201 314.615,420.586 "
+       id="polygon175"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="316.861,423.457 316.633,423.457 314.615,420.586 314.615,419.201 318.881,419.201 318.881,420.586 "
+       id="polygon177"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="321.127,423.457 320.898,423.457 318.881,420.586 318.881,419.201 323.146,419.201 323.146,420.586 "
+       id="polygon179"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="325.393,423.457 325.164,423.457 323.146,420.586 323.146,419.201 327.412,419.201 327.412,420.586 "
+       id="polygon181"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="329.658,423.457 329.43,423.457 327.412,420.586 327.412,419.201 331.678,419.201 331.678,420.586 "
+       id="polygon183"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="333.924,423.457 333.695,423.457 331.678,420.586 331.678,419.201 335.943,419.201 335.943,420.586 "
+       id="polygon185"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="338.189,423.457 337.961,423.457 335.943,420.586 335.943,419.201 340.209,419.201 340.209,420.586 "
+       id="polygon187"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="342.455,423.457 342.227,423.457 340.209,420.586 340.209,419.201 344.475,419.201 344.475,420.586 "
+       id="polygon189"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="346.721,423.457 346.492,423.457 344.475,420.586 344.475,419.201 348.74,419.201 348.74,420.586 "
+       id="polygon191"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="350.986,423.457 350.758,423.457 348.74,420.586 348.74,419.201 353.006,419.201 353.006,420.586 "
+       id="polygon193"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="355.252,423.457 355.023,423.457 353.006,420.586 353.006,419.201 357.271,419.201 357.271,420.586 "
+       id="polygon195"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="359.518,423.457 359.289,423.457 357.271,420.586 357.271,419.201 361.537,419.201 361.537,420.586 "
+       id="polygon197"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="363.783,423.457 363.555,423.457 361.537,420.586 361.537,419.201 365.803,419.201 365.803,420.586 "
+       id="polygon199"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="368.049,423.457 367.82,423.457 365.803,420.586 365.803,419.201 370.068,419.201 370.068,420.586 "
+       id="polygon201"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="372.314,423.457 372.086,423.457 370.068,420.586 370.068,419.201 374.334,419.201 374.334,420.586 "
+       id="polygon203"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="376.58,423.457 376.352,423.457 374.334,420.586 374.334,419.201 378.6,419.201 378.6,420.586 "
+       id="polygon205"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="380.846,423.457 380.617,423.457 378.6,420.586 378.6,419.201 382.865,419.201 382.865,420.586 "
+       id="polygon207"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="385.111,423.457 384.883,423.457 382.865,420.586 382.865,419.201 387.131,419.201 387.131,420.586 "
+       id="polygon209"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="389.377,423.457 389.148,423.457 387.131,420.586 387.131,419.201 391.396,419.201 391.396,420.586 "
+       id="polygon211"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="393.643,423.457 393.414,423.457 391.396,420.586 391.396,419.201 395.662,419.201 395.662,420.586 "
+       id="polygon213"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="397.908,423.457 397.68,423.457 395.662,420.586 395.662,419.201 399.928,419.201 399.928,420.586 "
+       id="polygon215"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="402.174,423.457 401.945,423.457 399.928,420.586 399.928,419.201 404.193,419.201 404.193,420.586 "
+       id="polygon217"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="406.439,423.457 406.211,423.457 404.193,420.586 404.193,419.201 408.459,419.201 408.459,420.586 "
+       id="polygon219"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+    <polygon
+       points="410.705,423.457 410.477,423.457 408.459,420.586 408.459,419.201 412.725,419.201 412.725,420.586 "
+       id="polygon221"
+       style="fill:none;stroke:#ac792b;stroke-width:0.7" />
+  </g>
+  <g
+     id="g223"
+     transform="matrix(1.1056071,0,0,1.1922299,-188.3598,-314.08442)">
+    <line
+       x1="200.494"
+       y1="423.80099"
+       x2="200.494"
+       y2="451.42001"
+       id="line225"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="202.61501"
+       y1="423.80099"
+       x2="202.61501"
+       y2="451.42001"
+       id="line227"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="204.73599"
+       y1="423.80099"
+       x2="204.73599"
+       y2="451.42001"
+       id="line229"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="206.85699"
+       y1="423.80099"
+       x2="206.85699"
+       y2="451.42001"
+       id="line231"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="208.979"
+       y1="423.80099"
+       x2="208.979"
+       y2="451.42001"
+       id="line233"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="211.10001"
+       y1="423.80099"
+       x2="211.10001"
+       y2="451.42001"
+       id="line235"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="213.22099"
+       y1="423.80099"
+       x2="213.22099"
+       y2="451.42001"
+       id="line237"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="215.342"
+       y1="423.80099"
+       x2="215.342"
+       y2="451.42001"
+       id="line239"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="217.464"
+       y1="423.80099"
+       x2="217.464"
+       y2="451.42001"
+       id="line241"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="219.58501"
+       y1="423.80099"
+       x2="219.58501"
+       y2="451.42001"
+       id="line243"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="221.707"
+       y1="423.80099"
+       x2="221.707"
+       y2="451.42001"
+       id="line245"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="223.828"
+       y1="423.80099"
+       x2="223.828"
+       y2="451.42001"
+       id="line247"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="225.94901"
+       y1="423.80099"
+       x2="225.94901"
+       y2="451.42001"
+       id="line249"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="228.07001"
+       y1="423.80099"
+       x2="228.07001"
+       y2="451.42001"
+       id="line251"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="230.19099"
+       y1="423.80099"
+       x2="230.19099"
+       y2="451.42001"
+       id="line253"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="232.312"
+       y1="423.80099"
+       x2="232.312"
+       y2="451.42001"
+       id="line255"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="234.433"
+       y1="423.80099"
+       x2="234.433"
+       y2="451.42001"
+       id="line257"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="236.554"
+       y1="423.80099"
+       x2="236.554"
+       y2="451.42001"
+       id="line259"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="238.675"
+       y1="423.80099"
+       x2="238.675"
+       y2="451.42001"
+       id="line261"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="240.79601"
+       y1="423.80099"
+       x2="240.79601"
+       y2="451.42001"
+       id="line263"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="242.91701"
+       y1="423.80099"
+       x2="242.91701"
+       y2="451.42001"
+       id="line265"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="245.03999"
+       y1="423.80099"
+       x2="245.03999"
+       y2="451.42001"
+       id="line267"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="247.161"
+       y1="423.80099"
+       x2="247.161"
+       y2="451.42001"
+       id="line269"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="249.282"
+       y1="423.80099"
+       x2="249.282"
+       y2="451.42001"
+       id="line271"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="251.403"
+       y1="423.80099"
+       x2="251.403"
+       y2="451.42001"
+       id="line273"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="253.524"
+       y1="423.80099"
+       x2="253.524"
+       y2="451.42001"
+       id="line275"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="255.646"
+       y1="423.80099"
+       x2="255.646"
+       y2="451.42001"
+       id="line277"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="257.767"
+       y1="423.80099"
+       x2="257.767"
+       y2="451.42001"
+       id="line279"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="259.888"
+       y1="423.80099"
+       x2="259.888"
+       y2="451.42001"
+       id="line281"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="262.009"
+       y1="423.80099"
+       x2="262.009"
+       y2="451.42001"
+       id="line283"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="264.13"
+       y1="423.80099"
+       x2="264.13"
+       y2="451.42001"
+       id="line285"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="266.25101"
+       y1="423.80099"
+       x2="266.25101"
+       y2="451.42001"
+       id="line287"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="268.37299"
+       y1="423.80099"
+       x2="268.37299"
+       y2="451.42001"
+       id="line289"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="270.49399"
+       y1="423.80099"
+       x2="270.49399"
+       y2="451.42001"
+       id="line291"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="272.61499"
+       y1="423.80099"
+       x2="272.61499"
+       y2="451.42001"
+       id="line293"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="274.73599"
+       y1="423.80099"
+       x2="274.73599"
+       y2="451.42001"
+       id="line295"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="276.85699"
+       y1="423.80099"
+       x2="276.85699"
+       y2="451.42001"
+       id="line297"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="278.978"
+       y1="423.80099"
+       x2="278.978"
+       y2="451.42001"
+       id="line299"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="281.10001"
+       y1="423.80099"
+       x2="281.10001"
+       y2="451.42001"
+       id="line301"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="283.22101"
+       y1="423.80099"
+       x2="283.22101"
+       y2="451.42001"
+       id="line303"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="285.34201"
+       y1="423.80099"
+       x2="285.34201"
+       y2="451.42001"
+       id="line305"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="287.46301"
+       y1="423.80099"
+       x2="287.46301"
+       y2="451.42001"
+       id="line307"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="289.58499"
+       y1="423.80099"
+       x2="289.58499"
+       y2="451.42001"
+       id="line309"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="291.707"
+       y1="423.80099"
+       x2="291.707"
+       y2="451.42001"
+       id="line311"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="293.828"
+       y1="423.80099"
+       x2="293.828"
+       y2="451.42001"
+       id="line313"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="295.94901"
+       y1="423.80099"
+       x2="295.94901"
+       y2="451.42001"
+       id="line315"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="298.07001"
+       y1="423.80099"
+       x2="298.07001"
+       y2="451.42001"
+       id="line317"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="300.19101"
+       y1="423.80099"
+       x2="300.19101"
+       y2="451.42001"
+       id="line319"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="302.31201"
+       y1="423.80099"
+       x2="302.31201"
+       y2="451.42001"
+       id="line321"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="304.43301"
+       y1="423.80099"
+       x2="304.43301"
+       y2="451.42001"
+       id="line323"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="306.55499"
+       y1="423.80099"
+       x2="306.55499"
+       y2="451.42001"
+       id="line325"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="308.67599"
+       y1="423.80099"
+       x2="308.67599"
+       y2="451.42001"
+       id="line327"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="310.797"
+       y1="423.80099"
+       x2="310.797"
+       y2="451.42001"
+       id="line329"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="312.918"
+       y1="423.80099"
+       x2="312.918"
+       y2="451.42001"
+       id="line331"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="315.039"
+       y1="423.80099"
+       x2="315.039"
+       y2="451.42001"
+       id="line333"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="317.16"
+       y1="423.80099"
+       x2="317.16"
+       y2="451.42001"
+       id="line335"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="319.28101"
+       y1="423.80099"
+       x2="319.28101"
+       y2="451.42001"
+       id="line337"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="321.40201"
+       y1="423.80099"
+       x2="321.40201"
+       y2="451.42001"
+       id="line339"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="323.52301"
+       y1="423.80099"
+       x2="323.52301"
+       y2="451.42001"
+       id="line341"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="325.64499"
+       y1="423.80099"
+       x2="325.64499"
+       y2="451.42001"
+       id="line343"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="327.76599"
+       y1="423.80099"
+       x2="327.76599"
+       y2="451.42001"
+       id="line345"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="329.88901"
+       y1="423.80099"
+       x2="329.88901"
+       y2="451.42001"
+       id="line347"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="332.01001"
+       y1="423.80099"
+       x2="332.01001"
+       y2="451.42001"
+       id="line349"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="334.13101"
+       y1="423.80099"
+       x2="334.13101"
+       y2="451.42001"
+       id="line351"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="336.25201"
+       y1="423.80099"
+       x2="336.25201"
+       y2="451.42001"
+       id="line353"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="338.37299"
+       y1="423.80099"
+       x2="338.37299"
+       y2="451.42001"
+       id="line355"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="340.49399"
+       y1="423.80099"
+       x2="340.49399"
+       y2="451.42001"
+       id="line357"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="342.61499"
+       y1="423.80099"
+       x2="342.61499"
+       y2="451.42001"
+       id="line359"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="344.73599"
+       y1="423.80099"
+       x2="344.73599"
+       y2="451.42001"
+       id="line361"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="346.85699"
+       y1="423.80099"
+       x2="346.85699"
+       y2="451.42001"
+       id="line363"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="348.979"
+       y1="423.80099"
+       x2="348.979"
+       y2="451.42001"
+       id="line365"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="351.10001"
+       y1="423.80099"
+       x2="351.10001"
+       y2="451.42001"
+       id="line367"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="353.22101"
+       y1="423.80099"
+       x2="353.22101"
+       y2="451.42001"
+       id="line369"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="355.34201"
+       y1="423.80099"
+       x2="355.34201"
+       y2="451.42001"
+       id="line371"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="357.46301"
+       y1="423.80099"
+       x2="357.46301"
+       y2="451.42001"
+       id="line373"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="359.58401"
+       y1="423.80099"
+       x2="359.58401"
+       y2="451.42001"
+       id="line375"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="361.70499"
+       y1="423.80099"
+       x2="361.70499"
+       y2="451.42001"
+       id="line377"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="363.82599"
+       y1="423.80099"
+       x2="363.82599"
+       y2="451.42001"
+       id="line379"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="365.94901"
+       y1="423.80099"
+       x2="365.94901"
+       y2="451.42001"
+       id="line381"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="368.07001"
+       y1="423.80099"
+       x2="368.07001"
+       y2="451.42001"
+       id="line383"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="370.19101"
+       y1="423.80099"
+       x2="370.19101"
+       y2="451.42001"
+       id="line385"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="372.31299"
+       y1="423.80099"
+       x2="372.31299"
+       y2="451.42001"
+       id="line387"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="374.43399"
+       y1="423.80099"
+       x2="374.43399"
+       y2="451.42001"
+       id="line389"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="376.55499"
+       y1="423.80099"
+       x2="376.55499"
+       y2="451.42001"
+       id="line391"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="378.67599"
+       y1="423.80099"
+       x2="378.67599"
+       y2="451.42001"
+       id="line393"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="380.797"
+       y1="423.80099"
+       x2="380.797"
+       y2="451.42001"
+       id="line395"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="382.918"
+       y1="423.80099"
+       x2="382.918"
+       y2="451.42001"
+       id="line397"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="385.039"
+       y1="423.80099"
+       x2="385.039"
+       y2="451.42001"
+       id="line399"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="387.16"
+       y1="423.80099"
+       x2="387.16"
+       y2="451.42001"
+       id="line401"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="389.28101"
+       y1="423.80099"
+       x2="389.28101"
+       y2="451.42001"
+       id="line403"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="391.40201"
+       y1="423.80099"
+       x2="391.40201"
+       y2="451.42001"
+       id="line405"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="393.52301"
+       y1="423.80099"
+       x2="393.52301"
+       y2="451.42001"
+       id="line407"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="395.64499"
+       y1="423.80099"
+       x2="395.64499"
+       y2="451.42001"
+       id="line409"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="397.76599"
+       y1="423.80099"
+       x2="397.76599"
+       y2="451.42001"
+       id="line411"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="399.88699"
+       y1="423.80099"
+       x2="399.88699"
+       y2="451.42001"
+       id="line413"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="402.01001"
+       y1="423.80099"
+       x2="402.01001"
+       y2="451.42001"
+       id="line415"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="404.13101"
+       y1="423.80099"
+       x2="404.13101"
+       y2="451.42001"
+       id="line417"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="406.25201"
+       y1="423.80099"
+       x2="406.25201"
+       y2="451.42001"
+       id="line419"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="408.37299"
+       y1="423.80099"
+       x2="408.37299"
+       y2="451.42001"
+       id="line421"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+    <line
+       x1="410.49399"
+       y1="423.80099"
+       x2="410.49399"
+       y2="451.42001"
+       id="line423"
+       style="fill:none;stroke:#ac792b;stroke-width:0.8" />
+  </g>
+  <path
+     d="m 74.955333,85.95306 c -10.677763,0 -19.332681,8.65535 -19.332681,19.33267 0,10.67735 8.655713,19.33269 19.332681,19.33269 10.67697,0 19.332691,-8.65534 19.332691,-19.33269 0,-10.67732 -8.65492,-19.33267 -19.332691,-19.33267 z"
+     id="path425"
+     style="fill:#ffc425;stroke:#8a7967;stroke-width:1.35119"
+     sodipodi:nodetypes="sssss" />
+  <path
+     d="m 149.6775,39.23054 c -10.67776,0 -19.33268,8.65535 -19.33268,19.33267 0,10.67735 8.65572,19.33269 19.33268,19.33269 10.67697,0 19.33269,-8.65534 19.33269,-19.33269 0,-10.67732 -8.65492,-19.33267 -19.33269,-19.33267 z"
+     id="path425-7"
+     style="fill:#ffc425;stroke:#8a7967;stroke-width:1.35119"
+     sodipodi:nodetypes="sssss" />
+  <path
+     d="m 149.06263,130.54616 c -10.67776,0 -19.33268,8.65535 -19.33268,19.33267 0,10.67735 8.65572,19.33269 19.33268,19.33269 10.67697,0 19.33269,-8.65534 19.33269,-19.33269 0,-10.67732 -8.65492,-19.33267 -19.33269,-19.33267 z"
+     id="path425-7-0"
+     style="fill:#ffc425;stroke:#8a7967;stroke-width:1.35119"
+     sodipodi:nodetypes="sssss" />
+  <path
+     d="m 224.6923,85.96438 c -10.67776,0 -19.33268,8.65535 -19.33268,19.33267 0,10.67735 8.65572,19.33269 19.33268,19.33269 10.67697,0 19.33269,-8.65534 19.33269,-19.33269 0,-10.67732 -8.65492,-19.33267 -19.33269,-19.33267 z"
+     id="path425-7-5"
+     style="fill:#ffc425;stroke:#8a7967;stroke-width:1.35119"
+     sodipodi:nodetypes="sssss" />
+</svg>

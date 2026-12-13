@@ -1,6 +1,35 @@
 {
-  "candidates": 499,
-  "downloaded_references": 249,
-  "unique_files": 249,
-  "errors": []
+  "candidates": 784,
+  "downloaded_references": 503,
+  "unique_files": 503,
+  "errors": [
+    {
+      "file": "The birds of the Japanese Empire (IA birdsofjapanesee00seeb).pdf",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "The birds of the Japanese Empire (IA cu31924000118319).pdf",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "The book of Ser Marco Polo - the Venetian concerning the kingdoms and marvels of the East (1903) (14583033817).jpg",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "The book of Ser Marco Polo - the Venetian concerning the kingdoms and marvels of the East (1903) (14583088857).jpg",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "The book of Ser Marco Polo - the Venetian concerning the kingdoms and marvels of the East (1903) (14769218292).jpg",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "The book of Ser Marco Polo, the Venetian - concerning the kingdoms and marvels of the East (IA bookofsermarcopo02polo 0).pdf",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "The book of Ser Marco Polo, the Venetian - concerning the kingdoms and marvels of the East (IA bookofsermarcopo02polo).pdf",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
 }

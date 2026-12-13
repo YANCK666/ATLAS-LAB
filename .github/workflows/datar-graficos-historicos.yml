@@ -33,6 +33,7 @@ jobs:
           territory_names={t['name'] for t in territories}
           # Curated historical reconstruction, not a contemporary national flag.
           anchors={'Labarum of Constantine the Great.svg':(['Rome (Constantinus)','Eastern Roman Empire','Western Roman Empire'],312,476,'https://www.britannica.com/topic/labarum')}
+          anchors.update({'Achaemenid Falcon.svg':(['Achaemenid Empire'],-550,-330,'https://commons.wikimedia.org/wiki/File:Achaemenid_Falcon.svg'),'Derafsh Kaviani flag of the late Sassanid Empire.svg':(['Sasanian Empire'],500,651,'https://commons.wikimedia.org/wiki/File:Derafsh_Kaviani_flag_of_the_late_Sassanid_Empire.svg'),'Carthage standard.svg':(['Carthaginian Empire','Carthage'],-500,-146,'https://commons.wikimedia.org/wiki/File:Carthage_standard.svg'),'Sun of Vergina.svg':(['Macedon and Hellenic League'],-336,-168,'https://commons.wikimedia.org/wiki/File:Sun_of_Vergina.svg')})
           out={}
           counts=collections.Counter()
           for name,a in assets.items():

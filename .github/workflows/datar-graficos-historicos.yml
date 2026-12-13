@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           python - <<'PY'
-          import json,pathlib,unicodedata,collections
+          import json,pathlib,unicodedata,collections,re
           root=pathlib.Path('acervo-historico')
           dest=root/'graficos'/'historicos'
           assets=json.loads((dest/'index.json').read_text())
@@ -46,6 +46,8 @@ jobs:
                   assert names
                   exact.append({'names':names,'entity':None,'kind':'standard','from':start*10000+101,'to':end*10000+1231,'source':reference,'identity_exact':True,'status':'reconstruction','date_precision':'approximate'})
               status='dated_candidate' if exact else 'review_identity' if dated else 'missing_date' if matches else 'unmatched'
+              if status=='unmatched' and re.search(r'\b(map|locator|coin|cashcoin|banknote|medal)\b',name,re.I):
+                  status='excluded_non_symbol'
               out[name]={**a,'temporal_status':status,'historical_records':dated,'exact_candidates':exact}
               counts[status]+=1
           assert len(out)==len(assets)

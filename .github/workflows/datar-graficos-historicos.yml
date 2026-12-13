@@ -34,6 +34,27 @@ jobs:
           # Curated historical reconstruction, not a contemporary national flag.
           anchors={'Labarum of Constantine the Great.svg':(['Rome (Constantinus)','Eastern Roman Empire','Western Roman Empire'],312,476,'https://www.britannica.com/topic/labarum')}
           anchors.update({'Achaemenid Falcon.svg':(['Achaemenid Empire'],-550,-330,'https://commons.wikimedia.org/wiki/File:Achaemenid_Falcon.svg'),'Derafsh Kaviani flag of the late Sassanid Empire.svg':(['Sasanian Empire'],500,651,'https://commons.wikimedia.org/wiki/File:Derafsh_Kaviani_flag_of_the_late_Sassanid_Empire.svg'),'Carthage standard.svg':(['Carthaginian Empire','Carthage'],-500,-146,'https://commons.wikimedia.org/wiki/File:Carthage_standard.svg'),'Sun of Vergina.svg':(['Macedon and Hellenic League'],-336,-168,'https://commons.wikimedia.org/wiki/File:Sun_of_Vergina.svg')})
+          # Expand the temporal audit from every acquired asset and every
+          # existing dated candidate; resolve QIDs only through the map inventory.
+          candidates=json.loads((root/'datas-candidatas.json').read_text()) if (root/'datas-candidatas.json').exists() else []
+          qid_to_territories=collections.defaultdict(set)
+          by_norm={norm(t):t for t in territory_names}
+          for territory,discovery in state.get('discoveries',{}).items():
+              if territory not in territory_names: continue
+              for qid,hit in discovery.get('hits',{}).items():
+                  labels=list(hit.get('labels',{}).values())
+                  if any(norm(label)==norm(territory) for label in labels if isinstance(label,str)):
+                      qid_to_territories[qid].add(territory)
+          candidate_by_file=collections.defaultdict(list)
+          for c in candidates:
+              f=c.get('file')
+              if isinstance(f,str): candidate_by_file[norm(f)].append(c)
+          for filename,rows in candidate_by_file.items():
+              for c in rows:
+                  qid=c.get('entity')
+                  targets=qid_to_territories.get(qid,set())
+                  if len(targets)==1 and isinstance(c.get('from_year'),int) and isinstance(c.get('to_year'),int) and c['from_year']<=c['to_year']:
+                      records[filename].append({'names':[next(iter(targets))],'entity':qid,'kind':'flag','from':c['from_year']*10000+101,'to':c['to_year']*10000+1231,'source':c.get('source'),'identity_exact':True,'status':'candidate','date_precision':c.get('precision','year')})
           out={}
           counts=collections.Counter()
           for name,a in assets.items():

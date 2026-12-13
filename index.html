@@ -6108,10 +6108,12 @@ function atlasLoadCatalog(){
 
 function atlasRankHistoricalSymbols(entries,date){
  entries=entries.map(e=>{const r=e.row.slice();const m=String(r[1]||'').match(/\((\d{3,4})\s*[–—-]\s*(\d{3,4})\)/);if(m&&Number(m[1])<=Number(m[2])){let changed=false;if(atlasDateNumber(r[2])==null){r[2]=Number(m[1])*10000+101;changed=true;}if(atlasDateNumber(r[3])==null){r[3]=(Number(m[2])+1)*10000+101;changed=true;}if(changed)r[4]=(r[4]||'Acervo')+' · período aproximado extraído do nome do arquivo';}return {...e,row:r};});
- const rank=e=>{const r=e.row,from=atlasDateNumber(r[2]),to=atlasDateNumber(r[3]);const valid=from!=null&&from<=date&&(to==null||date<to);const uncertain=from==null&&(to==null||date<to);return (e.exact?0:3)+(valid?0:uncertain?1:2);};
- const distance=e=>{const r=e.row;return Math.min(...[atlasDateNumber(r[2]),atlasDateNumber(r[3])].filter(v=>v!=null).map(v=>Math.abs(v-date)),Infinity);};
- const sorted=entries.filter(e=>e.row[1]).sort((a,b)=>rank(a)-rank(b)||distance(a)-distance(b));
- return [...new Map(sorted.map(e=>[e.row[1],e]).reverse()).values()].reverse().map(e=>{const r=e.row.slice();const k=rank(e);r[4]=(k>=3?'Referência territorial relacionada · ':'')+(k%3===2?'Referência fora da época consultada · ':k%3===1?'Data inicial não documentada · ':'')+(r[4]||'Acervo');return r;});
+ const kind=e=>{const r=e.row,t=String(r[1]||'')+' '+String(r[4]||'')+' '+String(e.kind||'');return /standard|banner|estandarte|pendón|banner|brasão|coat.of.arms|emblem|emblema|seal|selo|symbol|símbolo|königsbanner|palaiologan/i.test(t)?0:/flag|bandeira|P41/i.test(t)?1:2;};
+ const temporal=e=>{const r=e.row,f=atlasDateNumber(r[2]),t=atlasDateNumber(r[3]);return f!=null&&f<=date&&(t==null||date<t)?0:f==null&&(t==null||date<t)?1:2;};
+ const rank=e=>temporal(e)*4+(e.exact?0:2);
+ const distance=e=>{const r=e.row;return temporal(e)===0?0:Math.min(...[atlasDateNumber(r[2]),atlasDateNumber(r[3])].filter(v=>v!=null).map(v=>Math.abs(v-date)),Infinity);};
+ const sorted=entries.filter(e=>e.row[1]).sort((a,b)=>rank(a)-rank(b)||distance(a)-distance(b)||(temporal(a)!==0?kind(a)-kind(b):0));
+ return [...new Map(sorted.map(e=>[e.row[1],e]).reverse()).values()].reverse().map(e=>{const r=e.row.slice();r[4]=(!e.exact?'Referência territorial relacionada · ':'')+(temporal(e)===2?'Referência fora da época consultada; não representa o período · ':temporal(e)===1?'Data inicial não documentada · ':'')+(r[4]||'Acervo');return r;});
 }
 async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  await atlasLoadCatalog();
@@ -6123,7 +6125,7 @@ async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  const exactIds=new Set([known,...identityAliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
  const geoIds=new Set([record.relatedId,...(record.geographicIds||[]),...geographicNames.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
  const entries=[];
- const collect=()=>{for(const x of atlasLocalSymbols){const exact=exactIds.has(x.entity)||(!x.entity&&x.names.some(n=>exactKeys.has(atlasIdentityKey(n))));if(exact||geoIds.has(x.entity)||x.names.some(n=>geoKeys.has(atlasIdentityKey(n))))entries.push({exact,row:[x.entity||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']});}for(const id of new Set([...exactIds,...geoIds]))for(const row of atlasArchive.flags[id]||[])entries.push({exact:exactIds.has(id),row});};
+ const collect=()=>{for(const x of atlasLocalSymbols){const exact=exactIds.has(x.entity)||(!x.entity&&x.names.some(n=>exactKeys.has(atlasIdentityKey(n))));if(exact||geoIds.has(x.entity)||x.names.some(n=>geoKeys.has(atlasIdentityKey(n))))entries.push({exact,kind:x.kind||x.type,row:[x.entity||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']});}for(const id of new Set([...exactIds,...geoIds]))for(const row of atlasArchive.flags[id]||[])entries.push({exact:exactIds.has(id),row});};
  collect();
  const jobs=[...atlasCatalogStates.values()].map(p=>Promise.resolve(p));
  jobs.push((async()=>{const id=known||await atlasEntity(name,identityAliases);if(id)exactIds.add(id);for(const row of await atlasFlagRows())if(exactIds.has(row[0])||geoIds.has(row[0]))entries.push({exact:exactIds.has(row[0]),row});})());

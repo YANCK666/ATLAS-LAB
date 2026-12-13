@@ -6108,35 +6108,27 @@ function atlasLoadCatalog(){
 
 async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  await atlasLoadCatalog();
+ const identityAliases=aliases.slice();
  const boundaryNames=(record.modernRefs||[]).map(x=>x?.name).filter(Boolean);
  aliases=[...new Set([name,...aliases,record.modernAlias,...boundaryNames].filter(Boolean).flatMap(atlasMemoryNames))];
- const keys=new Set(aliases.map(atlasIdentityKey));
+ const keys=new Set([name,...identityAliases].filter(Boolean).flatMap(atlasMemoryNames).map(atlasIdentityKey));
  const known=record.id||atlasHistoricalIndex.get(atlasIdentityKey(name));
  // A geometria histórica já identificou o território. Reutilize também os IDs
  // ligados à divisa e suas referências territoriais modernas na busca de símbolos.
- const ids=new Set([known,record.relatedId,...(record.geographicIds||[]),...aliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
+ const ids=new Set([known,...identityAliases.map(n=>atlasHistoricalIndex.get(atlasIdentityKey(n))||atlasArchive.entities[n])].filter(Boolean));
  const collectLocal=()=>atlasLocalSymbols.filter(x=>x.names.some(n=>keys.has(atlasIdentityKey(n)))||ids.has(x.entity)).map(x=>[x.entity||known||'local',x.file,x.from??null,x.to??null,x.source||'Acervo local']);
  const candidates=collectLocal();
  for(const id of ids)if(Array.isArray(atlasArchive.flags[id]))candidates.push(...atlasArchive.flags[id]);
 
- const day=v=>{const n=atlasDateNumber(v);if(n==null)return null;const a=Math.abs(n),t=new Date(0);t.setUTCFullYear(Math.floor(a/10000)*(n<0?-1:1),Math.floor(a/100)%100-1,a%100);return t.getTime()/86400000;};
- const target=day(date);
- const distance=r=>Math.min(...[day(r[2]),day(r[3])].filter(v=>v!=null).map(v=>Math.abs(v-target)));
  const select=()=>{
- const unique=[...new Map(candidates.filter(r=>r[1]).map(r=>[JSON.stringify(r.slice(0,4)),r])).values()];
- const exact=atlasValidFlags(unique.filter(r=>atlasDateNumber(r[2])!=null),date);
- if(exact.length)return exact;
- const before=unique.filter(r=>atlasDateNumber(r[3])!=null&&atlasDateNumber(r[3])<=date).sort((a,b)=>distance(a)-distance(b))[0];
- const after=unique.filter(r=>atlasDateNumber(r[2])!=null&&atlasDateNumber(r[2])>date).sort((a,b)=>distance(a)-distance(b))[0];
- const refs=[before,after].filter(Boolean).map(r=>[...r.slice(0,4),'Referência fora da época consultada · '+(r[2]||'início desconhecido')+' a '+(r[3]||'fim desconhecido')+' · '+(r[4]||'Acervo')]);
- const undated=unique.filter(r=>atlasDateNumber(r[2])==null&&atlasDateNumber(r[3])==null).map(r=>[...r.slice(0,4),'Data não documentada · '+(r[4]||'Acervo')]);
- return refs.length?refs:undated;
+ const unique=[...new Map(candidates.filter(r=>r[1]&&atlasDateNumber(r[2])!=null).map(r=>[JSON.stringify(r.slice(0,4)),r])).values()];
+ return atlasValidFlags(unique,date);
  };
  const local=select();
- const merge=rows=>{for(const row of rows||[]){if(!row?.[1])continue;const names=aliases.slice();const x={names,entity:row[0],file:row[1],from:atlasDateNumber(row[2]),to:atlasDateNumber(row[3]),source:row[4]||'Acervo complementar'};if(!atlasLocalSymbols.some(y=>y.file===x.file&&y.from===x.from&&y.to===x.to&&y.names.some(n=>keys.has(atlasIdentityKey(n)))))atlasLocalSymbols.push(x);}return rows||[];};
+ const merge=rows=>{for(const row of rows||[]){if(!row?.[1])continue;const names=[name,...identityAliases].filter(Boolean);const x={names,entity:row[0],file:row[1],from:atlasDateNumber(row[2]),to:atlasDateNumber(row[3]),source:row[4]||'Acervo complementar'};if(!atlasLocalSymbols.some(y=>y.file===x.file&&y.from===x.from&&y.to===x.to&&y.names.some(n=>keys.has(atlasIdentityKey(n)))))atlasLocalSymbols.push(x);}return rows||[];};
  const jobs=[...atlasCatalogStates.values()].map(p=>Promise.resolve(p).then(()=>collectLocal()));
- jobs.push(Promise.resolve().then(async()=>{const id=known||await atlasEntity(name,aliases);if(!id)return [];ids.add(id);candidates.push(...collectLocal());return merge((await atlasFlagRows()).filter(r=>ids.has(r[0])));}));
- jobs.push(Promise.resolve().then(async()=>{const id=known||await atlasEntity(name,aliases);if(!id)return [];const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims&ids='+encodeURIComponent(id));return merge((j.entities?.[id]?.claims?.P41||[]).filter(q=>q.rank!=='deprecated'&&q.mainsnak?.datavalue?.value).map(q=>[id,q.mainsnak.datavalue.value,q.qualifiers?.P580?.[0]?.datavalue?.value?.time||null,q.qualifiers?.P582?.[0]?.datavalue?.value?.time||null,'Wikidata P41']));}));
+ jobs.push(Promise.resolve().then(async()=>{const id=known||await atlasEntity(name,identityAliases);if(!id)return [];ids.add(id);candidates.push(...collectLocal());return merge((await atlasFlagRows()).filter(r=>ids.has(r[0])));}));
+ jobs.push(Promise.resolve().then(async()=>{const id=known||await atlasEntity(name,identityAliases);if(!id)return [];const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims&ids='+encodeURIComponent(id));return merge((j.entities?.[id]?.claims?.P41||[]).filter(q=>q.rank!=='deprecated'&&q.mainsnak?.datavalue?.value).map(q=>[id,q.mainsnak.datavalue.value,q.qualifiers?.P580?.[0]?.datavalue?.value?.time||null,q.qualifiers?.P582?.[0]?.datavalue?.value?.time||null,'Wikidata P41']));}));
  const pending=jobs.map(p=>p.then(rows=>{candidates.push(...rows);return select();}).catch(()=>[]));
  if(local.some(r=>atlasDateNumber(r[2])!=null&&atlasDateNumber(r[2])<=date&&(atlasDateNumber(r[3])==null||date<atlasDateNumber(r[3]))))return local;
  return new Promise(resolve=>{let remaining=pending.length;for(const p of pending)p.then(rows=>{if(rows.some(r=>atlasDateNumber(r[2])!=null&&atlasDateNumber(r[2])<=date&&(atlasDateNumber(r[3])==null||date<atlasDateNumber(r[3]))))resolve(rows);if(--remaining===0)resolve(select());});});

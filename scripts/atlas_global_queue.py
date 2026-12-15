@@ -10,7 +10,7 @@ import atlas_open_documents as documents
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
-ROUTE_GENERATION='description-first-visual-rank-v6'
+ROUTE_GENERATION='documentary-epoch-and-geometric-family-v7'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):
@@ -211,6 +211,17 @@ def main():
             for ident,v in docs.items():
                 if ident in by_id:
                     target_record=records.setdefault(ident,{'attempts':0})
+                    # Retain each dated documentary image and source event across subsequent searches.
+                    ledger=target_record.setdefault('documentary_version_ledger',[])
+                    events=target_record.setdefault('documentary_chronology',[])
+                    for finding in (target_record.get('documentary_evidence',{}),v):
+                        for doc in finding.get('documents',[]):
+                            for img in doc.get('image_references',[]):
+                                if img.get('state')!='retrieved_decoded_reference':continue
+                                entry={**img,'document_source':doc['url'],'document_published':img.get('document_published') or doc.get('document_published'),'validity_not_inferred':True}
+                                if not any(x.get('sha256')==entry.get('sha256') and x.get('document_source')==entry['document_source'] and x.get('document_published')==entry.get('document_published') for x in ledger):ledger.append(entry)
+                        for event in finding.get('chronology',[]):
+                            if event.get('source_text_confirmed') and event not in events:events.append(event)
                     target_record.update(documentary_evidence=v,documentary_generation=ROUTE_GENERATION)
                 else:
                     atomic_json(ROOT/'historical-documentary'/f'{ident}.json',v)

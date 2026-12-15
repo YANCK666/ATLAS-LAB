@@ -5,12 +5,13 @@
       "https://park.org/Japan/Public/Hiroshima/htmleng/eintro.htm"
     ],
     "IND-20011": [
+      "https://missiontelangana.com/official-emblem-of-telangana-state/",
+      "https://www.newindianexpress.com/cities/hyderabad/2015/Mar/27/revised-telangana-state-emblem-published-in-gazette-734261.html",
+      "https://aptnus.yolasite.com/resources/2015GAD_MS171.PDF",
       "https://nlcbharat.org/emblems/",
       "https://www.newindianexpress.com/states/andhra-pradesh/2014/May/31/telangana-state-emblem-looks-simple-yet-profound-619441.html",
       "https://en.wikipedia.org/wiki/Emblem_of_Telangana",
-      "https://www.deccanchronicle.com/140530/nation-current-affairs/article/kakatiya-arch-charminar-telangana-state-logo",
-      "https://telangana.com/gk/symbols.html",
-      "https://www.indiatoday.in/india/south/story/telangana-to-have-new-logo-194930-2014-05-29"
+      "https://www.deccanchronicle.com/140530/nation-current-affairs/article/kakatiya-arch-charminar-telangana-state-logo"
     ],
     "AGO-1874": [
       "https://commons.wikimedia.org/wiki/Flags_of_provinces_of_Angola",
@@ -95,7 +96,16 @@
       {
         "page": "https://www.newindianexpress.com/states/andhra-pradesh/2014/May/31/telangana-state-emblem-looks-simple-yet-profound-619441.html",
         "url": "https://cf-images.assettype.com/TNIE%2Fimport%2F2014%2F5%2F31%2F5%2Foriginal%2F31emb.png?auto=format%2Ccompress&fit=max&w=480",
-        "label": "Illustration in dated 31 May 2014 article concerning the Telangana state emblem; may represent earlier version"
+        "label": "Illustration in dated 31 May 2014 article concerning the Telangana state emblem; may represent earlier version",
+        "documentary_version": "initial_design_documented_2014-05-31",
+        "document_published": "2014-05-31"
+      },
+      {
+        "page": "https://missiontelangana.com/official-emblem-of-telangana-state/",
+        "url": "https://i0.wp.com/missiontelangana.com/wp-content/uploads/2014/05/Telangana-Logo_final.jpg?resize=839%2C831",
+        "label": "Emblem illustration explicitly offered for download in dated report on approved initial design",
+        "documentary_version": "initial_design_documented_2014-05-30",
+        "document_published": "2014-05-30"
       }
     ]
   },
@@ -125,6 +135,45 @@
           "Provincial flags of Angola"
         ],
         "claim": "national subdivision index, not an assertion about the individual province"
+      }
+    ]
+  },
+  "source_events": {
+    "IND-20011": [
+      {
+        "page": "https://missiontelangana.com/official-emblem-of-telangana-state/",
+        "date": "2014-05-30",
+        "event": "initial_design_reported_approved",
+        "document_published": "2014-05-30",
+        "required_terms": [
+          "May 30, 2014",
+          "approved by him",
+          "emblem contains the historic Kakatiya Toranam and Charminar"
+        ],
+        "scope": "initial design reported prior to state formation; publication is not validity start"
+      },
+      {
+        "page": "https://www.newindianexpress.com/cities/hyderabad/2015/Mar/27/revised-telangana-state-emblem-published-in-gazette-734261.html",
+        "date": "2015-03-26",
+        "event": "revised_emblem_gazette_publication_reported",
+        "document_published": "2015-03-27",
+        "required_terms": [
+          "27 Mar 2015",
+          "revised state emblem was published in the Gazette on Thursday",
+          "below the Lion Capital"
+        ],
+        "scope": "documented revised description; image must still be compared, not assumed"
+      },
+      {
+        "page": "https://aptnus.yolasite.com/resources/2015GAD_MS171.PDF",
+        "date": "2015-03-26",
+        "event": "revised_emblem_notification",
+        "required_terms": [
+          "26th March, 2015",
+          "below the Lion Capital",
+          "Revised State Emblem"
+        ],
+        "scope": "dated notification located in independent mirror; not an image adoption inference"
       }
     ]
   }

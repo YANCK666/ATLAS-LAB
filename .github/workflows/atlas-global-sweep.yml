@@ -7,6 +7,7 @@ on:
       - 'scripts/atlas_global_queue.py'
       - 'scripts/atlas_open_documents.py'
       - 'scripts/atlas_evidence_rank.py'
+      - 'scripts/atlas_geometric_match.py'
       - 'scripts/atlas_symbol_language.py'
       - 'scripts/atlas-documentary-sources.json'
       - 'scripts/atlas-global-config.json'
@@ -32,6 +33,7 @@ jobs:
             scripts/atlas_global_queue.py
             scripts/atlas_open_documents.py
             scripts/atlas_evidence_rank.py
+            scripts/atlas_geometric_match.py
             scripts/atlas_symbol_language.py
             scripts/atlas-documentary-sources.json
             scripts/atlas-global-config.json
@@ -77,9 +79,16 @@ jobs:
           else
             echo "::warning::Extrator PDF indisponível; as rotas HTML/registro continuam."
           fi
+      - name: Preparar comparação geométrica opcional
+        run: |
+          if python3 -m pip install --disable-pip-version-check --only-binary=:all: --target "$RUNNER_TEMP/atlas-geometry" opencv-python-headless==4.11.0.86; then
+            echo "PYTHONPATH=$RUNNER_TEMP/atlas-geometry:$RUNNER_TEMP/atlas-pdf" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Comparação geométrica indisponível; a comparação por pixels continua."
+          fi
       - name: Executar lotes territoriais com checkpoint
         run: |
-          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py scripts/atlas_open_documents.py scripts/atlas_evidence_rank.py scripts/atlas_symbol_language.py
+          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py scripts/atlas_open_documents.py scripts/atlas_evidence_rank.py scripts/atlas_geometric_match.py scripts/atlas_symbol_language.py
           args=()
           [ "$ATLAS_RETRY" != true ] || args+=(--retry-unresolved)
           [ ! -d atlas-seed ] || args+=(--seed-dir atlas-seed)

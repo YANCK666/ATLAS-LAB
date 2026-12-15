@@ -19,7 +19,7 @@ def contains_alias(text,aliases):
     return any(((' '+norm(a)+' ') in n) or (any(ord(c)>127 for c in a) and len(a)>1 and norm(a) in n) for a in aliases if len(norm(a))>=3 or any(ord(c)>127 for c in a))
 class Document(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.parts=[];self.buf=[];self.title=[];self.head=[];self.images=[];self.links=[];self.skip=0;self.in_title=False;self.in_heading=False;self.anchor=None;self.og_images=[];self.positioned_images=[]
+        super().__init__(convert_charrefs=True);self.parts=[];self.buf=[];self.title=[];self.head=[];self.images=[];self.links=[];self.skip=0;self.in_title=False;self.in_heading=False;self.anchor=None;self.og_images=[];self.positioned_images=[];self.published=[]
     def flush(self):
         p=' '.join(' '.join(self.buf).split());self.buf=[]
         if p:self.parts.append(p)
@@ -30,6 +30,7 @@ class Document(HTMLParser):
         if tag in ('p','h1','h2','h3','li','tr','br','div','section','article'):self.flush()
         if tag=='title':self.in_title=True
         if tag=='h1':self.in_heading=True
+        if tag=='meta' and a.get('property') in ('article:published_time','og:published_time') and a.get('content'):self.published.append(a['content'][:10])
         if tag=='meta' and a.get('property')=='og:image' and a.get('content'):self.og_images.append(a['content'])
         if tag=='img':
             src=a.get('data-src') or a.get('src')
@@ -107,11 +108,11 @@ def discover(engine,target,seeds):
             attempts.append({'provider':'linked_public_encyclopedia','found':len(ent.get('sitelinks',{}))})
         except Exception as exc:attempts.append({'provider':'linked_public_encyclopedia','error':str(exc)})
     return list(dict.fromkeys(urls))[:7],attempts
-def research(engine,target,seeds,assets,observations,known_images,context_sources,pool):
+def research(engine,target,seeds,assets,observations,known_images,context_sources,pool,source_events):
     aliases=list(dict.fromkeys(target.get('aliases',[])+[target.get('name','')]+target.get('extra_aliases',[])))
     aliases=[a for a in aliases if a]
     urls,attempts=discover(engine,target,seeds)
-    evidence=[];pending=list(urls);seen=set();external_count=0
+    evidence=[];pending=list(urls);seen=set();external_count=0;chronology=[]
     while pending and len(seen)<8:
         url=pending.pop(0)
         if url in seen:continue
@@ -129,7 +130,15 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
                 doc.feed(raw.decode(charset,'replace'));doc.flush()
             else:raise ValueError('unsupported document MIME '+mime)
             title,territory_match,passages=scoped_passages(doc,aliases)
-            rec.update(title=title[:240],territory_in_title=territory_match,passages=passages)
+            rec.update(title=title[:240],territory_in_title=territory_match,passages=passages,document_published=next((v for v in doc.published if re.fullmatch(r'\d{4}-\d{2}-\d{2}',v)),None))
+            # Distinguish dated news/document events from the validity of a specific design.
+            scoped_body=norm(' '.join(doc.parts))
+            for ev in source_events:
+                if ev['page']==url:
+                    matched=all(norm(term) in scoped_body for term in ev['required_terms'])
+                    chronology.append({k:v for k,v in ev.items() if k!='required_terms'}|{'source_text_confirmed':matched,'source_status':status,'image_validity_inferred':False})
+                    if matched and ev.get('document_published'):rec['document_published']=ev['document_published']
+
             # Image location is a discovery clue only; labels do not establish visual identity.
             for src,alt in doc.images+doc.links:
                 if not SYMBOL.search(alt) or not contains_alias(alt,aliases):continue
@@ -169,7 +178,11 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
         if not d['passages'] and not d.get('territory_in_title'):continue
         for known in known_images:
             if known.get('page')==d['url'] and public_url(known.get('url','')):
-                d['image_references'].append({'url':known['url'],'label':known.get('label',''),'state':'documentary_link_only'})
+                old=next((v for v in d['image_references'] if v['url']==known['url']),None)
+                if old is None:
+                    old={'url':known['url'],'label':known.get('label',''),'state':'documentary_link_only'};d['image_references'].append(old)
+                # This records the documented snapshot, not the adoption/expiry of current artwork.
+                old.update({k:known[k] for k in ('documentary_version','document_published','valid_from','valid_to') if known.get(k)})
         d['image_references']=list({x['url']:x for x in reversed(d['image_references'])}.values())[::-1]
         for ref in d['image_references'][:2]:
             try:
@@ -180,7 +193,7 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
                 engine.visual_pixels(bb)
                 ref.update(status=st,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest(),state='retrieved_decoded_reference',reuse_rights='unassessed',publication_eligible=False)
                 if d['passages'] and not target.get('historical_probe'):
-                    reference_bytes.append({'source':d['url'],'url':u,'bytes':bb})
+                    reference_bytes.append({'source':d['url'],'url':u,'bytes':bb,'documentary_version':ref.get('documentary_version') or ('source_publication_'+d['document_published'] if d.get('document_published') else 'undated'),'document_published':ref.get('document_published') or d.get('document_published'),'valid_from':ref.get('valid_from'),'valid_to':ref.get('valid_to')})
 
             except Exception as exc:ref['error']=str(exc)
     useful=[d for d in evidence if d['passages']]
@@ -220,17 +233,17 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
     latest=max(dated,key=lambda d:(d['documented_period'][1],d['documented_period'][0]),default=None)
     rank=ranking.rank(engine,target['id'],reference_bytes,pool) if not target.get('historical_probe') else None
     if rank is not None:print('ATLAS_REVERSE_RANK',json.dumps({'id':target['id'],**rank},ensure_ascii=False),flush=True)
-    return {'image_evidence_rank':rank,'context_references':contexts,'latest_dated_image_reference':latest,'id':target['id'],'historical_probe':bool(target.get('historical_probe')),'coordinates':target.get('coordinates'),'source_attempts':attempts,'documents':evidence,'documentary_hosts':sorted(hosts),'meaning_passages':meanings,'matched_visible_observations':observed,'dates':dates,'motifs':sorted(motifs),'state':'documentary_evidence_found' if useful else 'continue_alternate_sources','meaning_automatically_proven':False,'publication_eligible':False}
+    return {'chronology':chronology,'image_evidence_rank':rank,'context_references':contexts,'latest_dated_image_reference':latest,'id':target['id'],'historical_probe':bool(target.get('historical_probe')),'coordinates':target.get('coordinates'),'source_attempts':attempts,'documents':evidence,'documentary_hosts':sorted(hosts),'meaning_passages':meanings,'matched_visible_observations':observed,'dates':dates,'motifs':sorted(motifs),'state':'documentary_evidence_found' if useful else 'continue_alternate_sources','meaning_automatically_proven':False,'publication_eligible':False}
 def run(engine,targets,records,config):
     by_id=config.get('sources',{});obs=config.get('observations',[])
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        futures={pool.submit(research,engine,t,by_id.get(t['id'],[]),records.get(t['id'],{}).get('assets',[]),obs,config.get('image_references',{}).get(t['id'],[]),config.get('context_sources',{}).get(t['id'],[]),ranking.load_pool(records,t['id'])):t['id'] for t in targets}
+        futures={pool.submit(research,engine,t,by_id.get(t['id'],[]),records.get(t['id'],{}).get('assets',[]),obs,config.get('image_references',{}).get(t['id'],[]),config.get('context_sources',{}).get(t['id'],[]),ranking.load_pool(records,t['id']),config.get('source_events',{}).get(t['id'],[])):t['id'] for t in targets}
         result={}
         for f in concurrent.futures.as_completed(futures):
             ident=futures[f]
             try:r=f.result()
             except Exception as e:r={'id':ident,'error':str(e),'state':'continue_alternate_sources'}
             result[ident]=r
-            print('ATLAS_DOCUMENTARY',json.dumps({'id':ident,'state':r['state'],'hosts':r.get('documentary_hosts',[]),'meaning_passages':r.get('meaning_passages',0),'dates':r.get('dates',[]),'motifs':r.get('motifs',[]),'contexts':r.get('context_references',[]),'latest_dated_image_reference':r.get('latest_dated_image_reference'),'visual_observations':r.get('matched_visible_observations',[]),'source_attempts':[{'url':d['url'],'status':d['status'],'error':d.get('error'),'passages':len(d['passages']),'image_references':len(d['image_references']),'decoded_references':sum(x.get('state')=='retrieved_decoded_reference' for x in d['image_references']),'image_errors':[x.get('error') for x in d['image_references'] if x.get('error')]} for d in r.get('documents',[])]},ensure_ascii=False),flush=True)
+            print('ATLAS_DOCUMENTARY',json.dumps({'id':ident,'state':r['state'],'hosts':r.get('documentary_hosts',[]),'meaning_passages':r.get('meaning_passages',0),'dates':r.get('dates',[]),'chronology':r.get('chronology',[]),'motifs':r.get('motifs',[]),'contexts':r.get('context_references',[]),'latest_dated_image_reference':r.get('latest_dated_image_reference'),'visual_observations':r.get('matched_visible_observations',[]),'source_attempts':[{'url':d['url'],'status':d['status'],'error':d.get('error'),'passages':len(d['passages']),'image_references':len(d['image_references']),'decoded_references':sum(x.get('state')=='retrieved_decoded_reference' for x in d['image_references']),'image_errors':[x.get('error') for x in d['image_references'] if x.get('error')]} for d in r.get('documents',[])]},ensure_ascii=False),flush=True)
     return result
 

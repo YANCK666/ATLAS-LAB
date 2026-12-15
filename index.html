@@ -2115,14 +2115,16 @@ sunMoveCheckbox.addEventListener("change", () => {
       const regional=atlasRegionalSymbols.get(code+'|'+date);
       const own=typeof localFlags[code]==='string'?localFlags[code]:regional?.src;
       const parent=typeof localFlags[countryCode]==='string'?localFlags[countryCode]:/^[a-z]{2}$/.test(countryCode)?'flags/national/flags/'+countryCode+'.svg':null;
-      const src=own||'flags/desconhecida.svg';
+      const regionalText=({"q34800":"新","q17269":"藏","q41079":"蒙","q42392":"甘","q43194":"滇","q19206":"黑","q45208":"吉","q43934":"辽","q15176":"桂","q15175":"粤","q42200":"琼","q41705":"闽","q16967":"浙","q8686":"沪","q16963":"苏","q43407":"鲁","q21208":"冀","q11736":"津","q956":"京","q19770":"川","q11725":"渝","q47097":"黔","q45761":"湘","q57448":"宁","q47974":"陕","q45833":"青","q46913":"晋","q57052":"赣","q43684":"豫","q46862":"鄂","q40956":"皖"})[String(r.feature?.properties?.wikidataid||'').toLowerCase()];
+      const alternative=regionalText?'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><rect width="300" height="200" fill="#f3e7ce"/><rect x="12" y="12" width="276" height="176" rx="8" fill="none" stroke="#8b342e" stroke-width="5"/><text x="150" y="120" text-anchor="middle" font-family="sans-serif" font-size="100" fill="#8b342e">'+regionalText+'</text></svg>'):null;
+      const src=own||alternative||'flags/desconhecida.svg';
       if(!own&&!r.baseOnly&&r.name)atlasRegionalRequest(r,code,countryCode,date);
       if(!own&&!r.baseOnly)missing++;
       const f=r.feature,d=path(f); if(!d)continue;
       const color='#c4a1f0';
       const group=visualGroup.append('g').attr('opacity',opacity);
       group.append('path').attr('d',d).attr('fill',color).attr('fill-rule','evenodd');
-      if(!r.baseOnly)group.append('title').text(own?'Símbolo territorial: '+(regional?.source||'catálogo local'):'Símbolo em investigação');
+      if(!r.baseOnly)group.append('title').text(own?'Símbolo territorial: '+(regional?.source||'catálogo local'):alternative?'Representação gráfica Atlas · abreviação regional chinesa · não oficial':'Símbolo em investigação');
       if(!r.baseOnly&&src){
         const parts=f.geometry?.type==='MultiPolygon'?f.geometry.coordinates.map(coordinates=>normalizeGeo({...f,geometry:{type:'Polygon',coordinates}})):[f];
         for(const part of parts){

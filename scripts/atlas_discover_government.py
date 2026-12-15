@@ -367,6 +367,13 @@ def normalized_asset_url(base,src):
     p=urllib.parse.urlsplit(u)
     if p.scheme!='https' or not p.hostname:return None
     return urllib.parse.urlunsplit(p._replace(fragment=''))
+def documented_symbol_date(text):
+    m=re.search(r'(\d{4})\)?\s*年?\s*(\d{1,2})月(\d{1,2})日\s*(?:制定|採用|公布)',text)
+    if m:
+        y,mo,d=map(int,m.groups())
+        try:return datetime(y,mo,d).date().isoformat()
+        except ValueError:return None
+    return None
 def image_candidate(url,context,method,allowed,territorial_target=None,territorial_source=None,territorial_basis='exact title or caption in official heraldic registry',**kwargs):
     a={'url':url,'context':context[:500],'method':method,'classification':'candidate_unverified','license':'unknown','valid_from':None,**kwargs}
     try:
@@ -376,6 +383,8 @@ def image_candidate(url,context,method,allowed,territorial_target=None,territori
         if not mt.startswith('image/'):raise ValueError('resposta não gráfica: '+mt)
         a.update(status=st,mime=mt,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest())
         if territorial_target:
+            explicit_date=documented_symbol_date(context)
+            if explicit_date:a['documented_adoption_date']=explicit_date
             try:
                 target=territorial_target
                 if target.get('existing'):
@@ -383,7 +392,7 @@ def image_candidate(url,context,method,allowed,territorial_target=None,territori
                     a['visual_comparison']=compare_atlas_reference(bb,target,manifest)
                 else:
                     a['staged_candidate']=stage_territorial_image(bb,target['id'],territorial_source or url)
-                    a['staged_candidate'].update({'asset_url':url,'territorial_basis':territorial_basis,'source_label':context,'coordinates':target.get('coordinates')})
+                    a['staged_candidate'].update({'asset_url':url,'territorial_basis':territorial_basis,'source_label':context,'coordinates':target.get('coordinates'),'documented_adoption_date':explicit_date})
                     print('ATLAS_STAGED',json.dumps(a['staged_candidate'],ensure_ascii=False),flush=True)
             except Exception as e:a['candidate_processing_error']=str(e)
     except Exception as e:a['error']=str(e)
@@ -544,6 +553,8 @@ def stage_territorial_image(raw,ident,source,mime='image/png',root=None):
     import pymupdf as mu
     if raw.startswith(b'\x89PNG\r\n\x1a\n'):extension='png'
     elif raw.startswith(b'\xff\xd8'):extension='jpeg'
+    elif raw.startswith((b'GIF87a',b'GIF89a')):extension='gif'
+    elif raw.startswith(b'RIFF') and raw[8:12]==b'WEBP':extension='webp'
     elif b'<svg' in raw[:4096].lower():extension='svg'
     else:raise ValueError('unsupported staging format')
     with mu.open(stream=raw,filetype=extension) as doc:
@@ -1198,7 +1209,7 @@ def write_evidence_index(path,portal_results,registries,pdfs,secondary=None):
                 add(r['id'],a,p.get('final') or p['url'],a.get('classification','candidate_unverified'),a.get('method','html_img'))
                 if a.get('sha256'):
                     entry=grouped[r['id']][a['sha256']]
-                    for key in ('staged_candidate','visual_comparison'):
+                    for key in ('staged_candidate','visual_comparison','documented_adoption_date'):
                         if a.get(key):entry[key]=a[key]
     for reg in registries:
         for m in reg['matched']:

@@ -1977,7 +1977,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   let atlasRegionalWorkers=0;
   function atlasVisualCountryCode(row){
     const p=row.feature?.properties||{};
-    const raw=String(p.iso_a2||p.ISO_A2||(row.name?'':row.code)||'').toLowerCase();
+    const raw=String(p.iso_a2||p.ISO_A2||row.code||'').toLowerCase();
     if(/^[a-z]{2}$/.test(raw))return raw;
     return selectedCountryFeature?String(countryIso(selectedCountryFeature)||'').toLowerCase():'';
   }
@@ -1987,7 +1987,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     return candidates.find(v=>localFlags[v])||candidates.find(v=>/^[a-z]{2}-[a-z0-9-]+$/.test(v))||candidates[0]||String(row.name||'').toLowerCase();
   }
   function atlasRegionalRequest(row,code,countryCode,date){
-    if(!row.name||!code||code===countryCode||atlasRegionalSymbols.has(code+'|'+date))return;
+    if(!row.name||!code||atlasRegionalSymbols.has(code+'|'+date))return;
     const key=code+'|'+date;
     if(atlasRegionalQueued.has(key)||(atlasRegionalAttempts.get(key)||0)>Date.now())return;
     atlasRegionalQueued.add(key);
@@ -2005,12 +2005,23 @@ sunMoveCheckbox.addEventListener("change", () => {
           const record=/^Q\d+$/.test(id)?{id}:{};
           const rows=await atlasTerritoryFlags(job.row.name,job.date,[p.name,p.name_pt,p.name_en,p.name_local].filter(Boolean),record);
           const eligible=rows.filter(x=>!/fora da época consultada/i.test(String(x[4]||'')));
-          const recovered=eligible.length?await atlasRecoverFlag(eligible.slice(0,8).map(x=>x[1]),atlasLoadFlagImage,atlasCommonsImageURL):null;
+          const licensed=[];
+          for(const x of eligible.slice(0,12)){
+            if(String(x[1]).startsWith('atlas-asset:'))continue;
+            try{
+              const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',titles:'File:'+x[1],redirects:'1',prop:'imageinfo',iiprop:'url|extmetadata',format:'json',origin:'*'}));
+              const im=Object.values(j.query?.pages||{})[0]?.imageinfo?.[0],m=im?.extmetadata||{},lic=m.LicenseShortName?.value||'';
+              if(!/^(CC0|CC BY(?:-SA)?(?: [0-9.]+)?|Public domain|PDM)$/i.test(lic))continue;
+              if(/identidade e autenticidade não verificadas/i.test(String(x[4])))continue;
+              atlasResolvedFlagURLs.set(x[1],im.url);licensed.push(x);
+            }catch(e){}
+          }
+          const recovered=licensed.length?await atlasRecoverFlag(licensed.map(x=>x[1]),atlasLoadFlagImage,atlasCommonsImageURL):null;
           if(recovered){
             const selected=eligible.find(x=>x[1]===recovered.file);
             atlasRegionalSymbols.set(job.key,{src:recovered.url,file:recovered.file,source:selected?.[4]||'Motor de aquisição'});
             atlasResolvedFlagURLs.set(recovered.file,recovered.url);
-            if(['state','all'].includes(vq('atlasFlags').value))renderVisual();
+            if(vq('atlasFlags').value!=='none')renderVisual();
           }else atlasRegionalAttempts.set(job.key,Date.now()+5*60*1000);
         }catch(e){
           atlasRegionalAttempts.set(job.key,Date.now()+2*60*1000);
@@ -2096,7 +2107,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     const stateMode=flags==='state'||flags==='all';
     const activeRows=vq('atlasAll').checked?adminRows:selectedCountryFeature?adminRows.filter(r=>String(r.feature.properties.iso_a2||'').toLowerCase()===countryIso(selectedCountryFeature)):adminRows;
     const covered=new Set(stateMode?activeRows.map(r=>String(r.feature.properties.iso_a2||'').toLowerCase()):[]);
-    let rows=countryFeatures.map(f=>({feature:f,code:countryIso(f),baseOnly:stateMode&&(covered.has(String(countryIso(f)).toLowerCase())||(selectedCountryFeature===f))}));if(stateMode)rows.push(...activeRows);let count=0,missing=0;
+    let rows=countryFeatures.map(f=>({feature:f,name:countryName(f),code:countryIso(f)||'territory:'+String(f.properties?.name||f.id),baseOnly:stateMode&&(covered.has(String(countryIso(f)).toLowerCase())||(selectedCountryFeature===f))}));if(stateMode)rows.push(...activeRows);let count=0,missing=0;
     // Teste 22: fundo e contorno territorial comuns, sem duplicar opacidade.
     if(flags!=='none')for(const r of rows){
       const code=atlasVisualRegionCode(r),countryCode=atlasVisualCountryCode(r);

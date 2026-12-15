@@ -5,6 +5,9 @@ on:
     paths: ['.github/workflows/atlas-prova-rede.yml','scripts/atlas_discover_government.py']
   workflow_dispatch:
     inputs:
+      countries:
+        description: Filtro ISO opcional separado por vírgulas
+        default: ''
       offset:
         description: Offset da fila global
         default: '0'
@@ -31,7 +34,6 @@ jobs:
           sparse-checkout-cone-mode: false
           persist-credentials: false
       - name: Preparar extrator PDF experimental
-        if: github.event_name == 'push' || inputs.mode == 'full' || inputs.mode == 'pdf'
         run: |
           if python3 -m pip install --disable-pip-version-check --only-binary=:all: --target "$RUNNER_TEMP/atlas-pdf" pymupdf==1.27.1; then
             echo "PYTHONPATH=$RUNNER_TEMP/atlas-pdf${PYTHONPATH:+:$PYTHONPATH}" >> "$GITHUB_ENV"
@@ -42,22 +44,28 @@ jobs:
         env:
           OFFSET: ${{ inputs.offset || '0' }}
           LIMIT: ${{ inputs.limit || '20' }}
+          COUNTRIES: ${{ inputs.countries || '' }}
+          NORMAL_ROUTE: ${{ contains(github.event.head_commit.message || '', '[normal-route]') }}
           MODE: ${{ inputs.mode || 'batch' }}
           PDF_RETRY: ${{ contains(github.event.head_commit.message || '', '[pdf-retry]') }}
           PDF_ONLY: ${{ contains(github.event.head_commit.message || '', '[pdf-only]') }}
         run: |
           python3 -m py_compile scripts/atlas_discover_government.py
-          if [ "$PDF_RETRY" = true ]; then
+          if [ "$NORMAL_ROUTE" = true ]; then
+            python3 scripts/atlas_discover_government.py --countries ZA --limit 3
+          elif [ "$PDF_RETRY" = true ]; then
             python3 scripts/atlas_discover_government.py --test-pdf --pdf-country ZA
           elif [ "$MODE" = pdf ] || [ "$PDF_ONLY" = true ]; then
             python3 scripts/atlas_discover_government.py --test-pdf
           elif [ "$GITHUB_EVENT_NAME" = push ] || [ "$MODE" = full ]; then
             python3 scripts/atlas_discover_government.py --test
           else
-            python3 scripts/atlas_discover_government.py --offset "$OFFSET" --limit "$LIMIT"
+            python3 scripts/atlas_discover_government.py --offset "$OFFSET" --limit "$LIMIT" --countries "$COUNTRIES"
           fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: atlas-discovery
           path: atlas-discovery/
+          retention-days: 7
+          if-no-files-found: error

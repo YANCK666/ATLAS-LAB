@@ -344,7 +344,7 @@ def normalized_asset_url(base,src):
     p=urllib.parse.urlsplit(u)
     if p.scheme!='https' or not p.hostname:return None
     return urllib.parse.urlunsplit(p._replace(fragment=''))
-def image_candidate(url,context,method,allowed,**kwargs):
+def image_candidate(url,context,method,allowed,territorial_target=None,territorial_source=None,**kwargs):
     a={'url':url,'context':context[:500],'method':method,'classification':'candidate_unverified','license':'unknown','valid_from':None,**kwargs}
     try:
         if not allowed(url):raise ValueError('host fora do escopo')
@@ -352,6 +352,17 @@ def image_candidate(url,context,method,allowed,**kwargs):
         st,mt,bb,_,_=get(url,3000000,allowed,timeout=9)
         if not mt.startswith('image/'):raise ValueError('resposta não gráfica: '+mt)
         a.update(status=st,mime=mt,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest())
+        if territorial_target:
+            try:
+                target=territorial_target
+                if target.get('existing'):
+                    manifest=json.loads(Path('flags/regional-public.json').read_text())
+                    a['visual_comparison']=compare_atlas_reference(bb,target,manifest)
+                else:
+                    a['staged_candidate']=stage_territorial_image(bb,target['id'],territorial_source or url)
+                    a['staged_candidate'].update({'asset_url':url,'territorial_basis':'exact title or caption in official heraldic registry','source_label':context,'coordinates':target.get('coordinates')})
+                    print('ATLAS_STAGED',json.dumps(a['staged_candidate'],ensure_ascii=False),flush=True)
+            except Exception as e:a['candidate_processing_error']=str(e)
     except Exception as e:a['error']=str(e)
     return a
 def registry_aliases(r):
@@ -380,7 +391,7 @@ def registry_lookup(rows):
                         if not alias_matches(label,r):continue
                         u=normalized_asset_url(final,src)
                         if not u or not allowed(u):continue
-                        asset=image_candidate(u,label,'national_heraldic_registry',allowed)
+                        asset=image_candidate(u,label,'national_heraldic_registry',allowed,territorial_target=r,territorial_source=url)
                         result['matched'].append({'id':r['id'],'name':label,'source':url,'asset':asset,'existing':r['existing']})
             else:
                 for href,label in p.anchor_links:
@@ -399,7 +410,7 @@ def registry_lookup(rows):
                                 if re.search(r'canada[-_ ]?(wordmark|flag|symbol)|government of canada|symbol of the government|sig-blk',alt+' '+src,re.I):continue
                                 u=normalized_asset_url(final2,src)
                                 if not u or not allowed(u):continue
-                                a=image_candidate(u,alt,'national_heraldic_registry',allowed)
+                                a=image_candidate(u,alt,'national_heraldic_registry',allowed,territorial_target=r,territorial_source=dest)
                                 result['matched'].append({'id':r['id'],'name':label.strip(),'source':url,'page':dest,'asset':a,'existing':r['existing']})
                                 if a.get('sha256'):break
                         except Exception as e:result['errors'].append({'id':r['id'],'page':dest,'error':str(e)})
@@ -502,7 +513,34 @@ def compare_atlas_reference(raw,target,manifest,official_refs=None):
         return {**result,**compared}
     except Exception as e:return {**result,'match_code':None,'state':'visual_comparison_error','error':str(e)}
 
-def mupdf_extract(path,page,targets,compare_atlas=False):
+def stage_territorial_image(raw,ident,source,mime='image/png',root=None):
+    """Write candidate bytes to the LAB evidence artifact, never to flags/regional-public.json."""
+    if not re.fullmatch(r'[A-Za-z0-9_-]{1,80}',ident):raise ValueError('invalid territorial ID')
+    if not raw or len(raw)>5000000:raise ValueError('candidate byte limit')
+    # Validate decodable image bytes instead of accepting a file extension or HTTP MIME alone.
+    import pymupdf as mu
+    if raw.startswith(b'\x89PNG\r\n\x1a\n'):extension='png'
+    elif raw.startswith(b'\xff\xd8'):extension='jpeg'
+    elif b'<svg' in raw[:4096].lower():extension='svg'
+    else:raise ValueError('unsupported staging format')
+    with mu.open(stream=raw,filetype=extension) as doc:
+        rect=doc[0].rect
+        if rect.width<=0 or rect.height<=0:raise ValueError('empty visual')
+        width,height=round(rect.width),round(rect.height)
+    sha=hashlib.sha256(raw).hexdigest()
+    base=Path(root or 'atlas-discovery/candidate-assets')
+    dest=base/ident/(sha+'.'+extension);dest.parent.mkdir(parents=True,exist_ok=True)
+    if not dest.exists():
+        # Atomic replacement prevents a partially written file being counted.
+        with tempfile.NamedTemporaryFile(dir=dest.parent,delete=False) as tmp:
+            tmp.write(raw);temp_path=Path(tmp.name)
+        temp_path.replace(dest)
+    stored=dest.read_bytes()
+    if hashlib.sha256(stored).hexdigest()!=sha or len(stored)!=len(raw):raise ValueError('candidate readback integrity mismatch')
+    return {'territory_id':ident,'path':str(dest),'sha256':sha,'bytes':len(stored),'width_points':width,'height_points':height,
+            'source':source,'integrity':'verified_readback','state':'candidate_staged_not_published','publication_eligible':False,'rights':'not_assessed'}
+
+def mupdf_extract(path,page,targets,compare_atlas=False,stage_source=None):
     import pymupdf as mu
     with mu.open(str(path)) as pdf:
         if page<1 or page>len(pdf):raise ValueError('página fora do PDF')
@@ -573,14 +611,22 @@ def mupdf_extract(path,page,targets,compare_atlas=False):
             for m in associated:
                 m['visual_comparison']=compare_atlas_reference(raw_by_index[m['asset']['index']],by_id[m['id']],manifest,official_refs)
                 print('ATLAS_VISUAL',json.dumps(m['visual_comparison'],ensure_ascii=False),flush=True)
+                # Missing image is not a failed comparison: acquire the official reference itself.
+                if not m['existing'] and stage_source:
+                    try:
+                        rect=mu.Rect(m['asset']['bbox']);preview=p.get_pixmap(matrix=mu.Matrix(3,3),clip=rect,alpha=False)
+                        m['staged_candidate']=stage_territorial_image(preview.tobytes('png'),m['id'],stage_source+'#page='+str(page))
+                        m['staged_candidate'].update({'pixel_width':preview.width,'pixel_height':preview.height,'bbox':m['asset']['bbox'],'source_image_sha256':m['asset']['sha256'],'source_label':m['label'],'source_page':page,'territorial_basis':'official document caption uniquely linked to catalog ID','coordinates':by_id[m['id']].get('coordinates')})
+                        print('ATLAS_STAGED',json.dumps(m['staged_candidate'],ensure_ascii=False),flush=True)
+                    except Exception as e:m['stage_error']=str(e);print('ATLAS_STAGE_ERROR',m['id'],str(e),flush=True)
         return {'engine':'PyMuPDF','text_excerpt':text[:2500],'rendered_bytes':len(render),'rendered_sha256':hashlib.sha256(render).hexdigest(),'embedded_images':len(assets),'embedded_distinct':len({a['sha256'] for a in assets}),'embedded':assets,'label_boxes':list(unique_labels.values()),'associated':associated}
 
-def pdf_extract(path,page,targets=None,compare_atlas=False):
+def pdf_extract(path,page,targets=None,compare_atlas=False,stage_source=None):
     targets=targets or []
     try:
         import pymupdf
     except ImportError:pass
-    else:return mupdf_extract(path,page,targets,compare_atlas)
+    else:return mupdf_extract(path,page,targets,compare_atlas,stage_source)
     # Poppler is a local parser; only process the downloaded public PDF, no external resources.
     if not all(shutil.which(n) for n in ('pdftotext','pdfimages','pdftoppm')):raise RuntimeError('Poppler indisponível')
     with tempfile.TemporaryDirectory(prefix='atlas-pdf-render-') as wd:
@@ -607,7 +653,7 @@ def pdf_lookup(rows,countries=None):
             result.update(status=st,bytes=len(b))
             with tempfile.TemporaryDirectory(prefix='atlas-pdf-') as wd:
                 p=Path(wd)/'document.pdf';p.write_bytes(b)
-                result.update(pdf_extract(p,doc['page'],[r for r in rows if r['country']==doc['country']],compare_atlas=True))
+                result.update(pdf_extract(p,doc['page'],[r for r in rows if r['country']==doc['country']],compare_atlas=True,stage_source=url))
             result['caption_associations']=len(result.get('associated',[]))
             if doc['country']=='ZA':
                 content=normal(result['text_excerpt'])
@@ -825,7 +871,7 @@ def discover_pdf_documents(rows,portal_results,known):
                             candidates.append((len(matched),pg+1))
                     doc['scanned_pages']=min(len(pdf),12);doc['candidate_pages']=len(candidates)
                 for _,page in sorted(candidates,reverse=True)[:3]:
-                    data=mupdf_extract(path,page,targets,compare_atlas=True)
+                    data=mupdf_extract(path,page,targets,compare_atlas=True,stage_source=url)
                     result={**doc,**data,'page':page,'caption_associations':len(data['associated'])}
                     output.append(result)
                     print('ATLAS_AUTO_PDF',json.dumps(result,ensure_ascii=False),flush=True)
@@ -847,12 +893,29 @@ def write_evidence_index(path,portal_results,registries,pdfs):
         for p in r['sources']:
             for a in p['images']:add(r['id'],a,p.get('final') or p['url'],a.get('classification','candidate_unverified'),a.get('method','html_img'))
     for reg in registries:
-        for m in reg['matched']:add(m['id'],m['asset'],m.get('page') or m['source'],'national heraldic registry; territorial label matched','national_heraldic_registry')
+        for m in reg['matched']:
+            asset=m['asset']
+            add(m['id'],asset,m.get('page') or m['source'],'national heraldic registry; territorial label matched','national_heraldic_registry')
+            if asset.get('sha256'):
+                entry=grouped[m['id']][asset['sha256']]
+                for key in ('staged_candidate','visual_comparison'):
+                    if asset.get(key):entry[key]=asset[key]
     for doc in pdfs:
-        for m in doc.get('associated',[]):add(m['id'],m['asset'],doc['url']+'#page='+str(doc['page']),m['label'],'pdf_visible_caption')
+        for m in doc.get('associated',[]):
+            source=doc['url']+'#page='+str(doc['page'])
+            add(m['id'],m['asset'],source,m['label'],'pdf_visible_caption')
+            staged=m.get('staged_candidate')
+            if staged:
+                evidence=grouped[m['id']][m['asset']['sha256']]
+                evidence['staged_candidate']=staged
+                evidence['visual_comparison']=m.get('visual_comparison')
+            elif m.get('visual_comparison'):
+                grouped[m['id']][m['asset']['sha256']]['visual_comparison']=m['visual_comparison']
     data={ident:list(values.values()) for ident,values in grouped.items()}
     Path(path).write_text(json.dumps(data,ensure_ascii=False,indent=2))
-    print('ATLAS_EVIDENCE_INDEX',json.dumps({'territories':len(data),'territory_asset_pairs':sum(len(v) for v in data.values()),'publishable':0}),flush=True)
+    staged=[e['staged_candidate'] for values in data.values() for e in values if e.get('staged_candidate')]
+    Path('atlas-discovery/candidate-assets-manifest.json').write_text(json.dumps(staged,ensure_ascii=False,indent=2))
+    print('ATLAS_EVIDENCE_INDEX',json.dumps({'territories':len(data),'territory_asset_pairs':sum(len(v) for v in data.values()),'staged_missing_territories':len({a['territory_id'] for a in staged}),'staged_files':len({a['path'] for a in staged}),'staged_bytes':sum(a['bytes'] for a in staged),'publishable':0}),flush=True)
     return data
 
 def main():
@@ -889,7 +952,7 @@ def main():
             groups={c:[r for r in queue if r['country']==c] for c in sorted(codes)}
             queue=[group[i] for i in range(max((len(g) for g in groups.values()),default=0)) for group in groups.values() if i<len(group)]
         selected=queue[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
-    cldr_enrich(rows)
+    cldr_enrich(rows if args.test else selected)
     print('ATLAS_NAMES_ENRICHED',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     import_document_evidence(rows)
     directory_lookup(selected)

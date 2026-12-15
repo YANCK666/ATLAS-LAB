@@ -638,9 +638,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19790101,
+        "to": 19800729,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19790101,
+        "to": 19800729,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Iran"
@@ -794,9 +818,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 10460101,
+        "to": 11720101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 10460101,
+        "to": 11720101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -830,9 +878,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 13010101,
+        "to": 13820101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 13010101,
+        "to": 13820101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -866,9 +938,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 11960101,
+        "to": 13010101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 11960101,
+        "to": 13010101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -914,9 +1010,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18480411,
+        "to": 18490419,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18670728,
+        "to": 18690101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18480411,
+        "to": 18490419,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18670728,
+        "to": 18690101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -962,9 +1106,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18690101,
+        "to": 18740208,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18690101,
+        "to": 18740208,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -998,9 +1166,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18740209,
+        "to": 18960111,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18740209,
+        "to": 18960111,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1034,9 +1226,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18960112,
+        "to": 19151105,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18960112,
+        "to": 19151105,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1082,9 +1298,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19151106,
+        "to": 19181128,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19190806,
+        "to": 19460604,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19151106,
+        "to": 19181128,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19190806,
+        "to": 19460604,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1130,9 +1394,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19190321,
+        "to": 19190801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19190321,
+        "to": 19190801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1178,9 +1466,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19460605,
+        "to": 19490819,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19561112,
+        "to": 19570522,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19460605,
+        "to": 19490819,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19561112,
+        "to": 19570522,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1226,9 +1562,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19490820,
+        "to": 19561111,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19490820,
+        "to": 19561111,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1262,9 +1622,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19891001,
+        "to": 20031001,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19891001,
+        "to": 20031001,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1298,9 +1682,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 8950101,
+        "to": 10000101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 8950101,
+        "to": 10000101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1334,9 +1742,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 11720101,
+        "to": 11960101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 11720101,
+        "to": 11960101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1380,9 +1812,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 18610101,
+        "to": 19460619,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 18610101,
+        "to": 19460619,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Italy"
@@ -1416,9 +1872,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 19460619,
+        "to": 20030117,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 19460619,
+        "to": 20030117,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Italy"
@@ -1452,9 +1932,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20030117,
+        "to": 20060728,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20030117,
+        "to": 20060728,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Italy"
@@ -1488,9 +1992,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 18700227,
+        "to": 19990812,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 18700227,
+        "to": 19990812,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Japan"
@@ -1534,9 +2062,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19690101,
+        "to": 19720101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19690101,
+        "to": 19720101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Libya"
@@ -1570,9 +2122,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19720101,
+        "to": 19770101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19720101,
+        "to": 19770101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Libya"
@@ -1606,9 +2182,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19770101,
+        "to": 20110101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19770101,
+        "to": 20110101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Libya"
@@ -1654,9 +2254,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19510101,
+        "to": 19690101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19510101,
+        "to": 19690101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Libya"
@@ -1702,9 +2350,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 15160101,
+        "to": 15260101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 15160101,
+        "to": 15260101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1750,9 +2422,57 @@
         "source": "https://www.wikidata.org/wiki/Q833",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19500526,
+        "to": 19630916,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19500526,
+        "to": 19630916,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19500526,
+        "to": 19630916,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19500526,
+        "to": 19630916,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Malaysia"
@@ -1818,9 +2538,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14580101,
+        "to": 14900101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14580101,
+        "to": 14900101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -1866,9 +2610,57 @@
         "source": "https://www.wikidata.org/wiki/Q711",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19920101,
+        "to": 20110101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19920101,
+        "to": 20110101,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19920101,
+        "to": 20110101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19920101,
+        "to": 20110101,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Mongolia"
@@ -1926,9 +2718,57 @@
         "source": "https://www.wikidata.org/wiki/Q1037",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19611001,
+        "to": 20011024,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19611001,
+        "to": 20011024,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19611001,
+        "to": 20011024,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19611001,
+        "to": 20011024,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Rwanda"
@@ -1986,9 +2826,57 @@
         "source": "https://www.wikidata.org/wiki/Q1037",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19610128,
+        "to": 19610901,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19610128,
+        "to": 19610901,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19610128,
+        "to": 19610901,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 19610128,
+        "to": 19610901,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Rwanda"
@@ -2034,9 +2922,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 13870101,
+        "to": 14370101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 13870101,
+        "to": 14370101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -2070,9 +2982,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 17010101,
+        "to": 17600101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 17010101,
+        "to": 17600101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2106,9 +3042,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 17600101,
+        "to": 18431013,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 17600101,
+        "to": 18431013,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2154,9 +3114,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18431013,
+        "to": 18730101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18740101,
+        "to": 19310413,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18431013,
+        "to": 18730101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18740101,
+        "to": 19310413,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2202,9 +3210,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19390101,
+        "to": 19451011,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19390101,
+        "to": 19451011,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2238,9 +3270,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19451011,
+        "to": 19770121,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19451011,
+        "to": 19770121,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2274,9 +3330,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19770121,
+        "to": 19811206,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19770121,
+        "to": 19811206,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2310,9 +3390,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 10000101,
+        "to": 10380101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 10000101,
+        "to": 10380101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -2384,6 +3488,26 @@
         "source": "https://www.wikidata.org/wiki/Q945",
         "identity_exact": false,
         "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19570101,
+        "to": 19580101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": false,
+        "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19570101,
+        "to": 19580101,
+        "source": "https://www.wikidata.org/wiki/Q945",
+        "identity_exact": false,
+        "status": "unverified"
       }
     ],
     "exact_candidates": []
@@ -2396,6 +3520,26 @@
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "temporal_status": "review_identity",
     "historical_records": [
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19580101,
+        "to": 19600427,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": false,
+        "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19580101,
+        "to": 19600427,
+        "source": "https://www.wikidata.org/wiki/Q945",
+        "identity_exact": false,
+        "status": "unverified"
+      },
       {
         "names": [],
         "entity": "Q945",
@@ -2438,9 +3582,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": null,
+        "to": 19990703,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": null,
+        "to": 19990703,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Tunisia"
@@ -2474,9 +3642,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14400101,
+        "to": 14440101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14400101,
+        "to": 14440101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -2510,9 +3702,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14900101,
+        "to": 15160101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14900101,
+        "to": 15160101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -2556,9 +3772,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18730101,
+        "to": 18740101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18730101,
+        "to": 18740101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -2614,9 +3854,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 17200101,
+        "to": 18480410,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18490813,
+        "to": 18670728,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 17200101,
+        "to": 18480410,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18490813,
+        "to": 18670728,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -2704,9 +3992,67 @@
         "source": "https://www.wikidata.org/wiki/Q212056",
         "identity_exact": false,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19450101,
+        "to": 19920101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19450101,
+        "to": 19920101,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q212056",
+        "kind": "flag",
+        "from": 19400101,
+        "to": 19920212,
+        "source": "https://www.wikidata.org/wiki/Q212056",
+        "identity_exact": false,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19450101,
+        "to": 19920101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 19450101,
+        "to": 19920101,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Mongolia"
@@ -2772,9 +4118,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19310414,
+        "to": 19390101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19310414,
+        "to": 19390101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -3196,6 +4566,16 @@
         "source": "https://www.wikidata.org/wiki/Q212056",
         "identity_exact": false,
         "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q212056",
+        "kind": "coat_of_arms",
+        "from": 19241126,
+        "to": 19390101,
+        "source": "https://www.wikidata.org/wiki/Q212056",
+        "identity_exact": false,
+        "status": "unverified"
       }
     ],
     "exact_candidates": []
@@ -3208,6 +4588,16 @@
     "license_url": null,
     "temporal_status": "review_identity",
     "historical_records": [
+      {
+        "names": [],
+        "entity": "Q212056",
+        "kind": "coat_of_arms",
+        "from": 19390101,
+        "to": 19400101,
+        "source": "https://www.wikidata.org/wiki/Q212056",
+        "identity_exact": false,
+        "status": "unverified"
+      },
       {
         "names": [],
         "entity": "Q212056",
@@ -3238,6 +4628,16 @@
         "source": "https://www.wikidata.org/wiki/Q212056",
         "identity_exact": false,
         "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q212056",
+        "kind": "coat_of_arms",
+        "from": 19400101,
+        "to": 19410101,
+        "source": "https://www.wikidata.org/wiki/Q212056",
+        "identity_exact": false,
+        "status": "unverified"
       }
     ],
     "exact_candidates": []
@@ -3259,6 +4659,16 @@
         "source": "https://www.wikidata.org/wiki/Q212056",
         "identity_exact": false,
         "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q212056",
+        "kind": "coat_of_arms",
+        "from": 19410101,
+        "to": 19600704,
+        "source": "https://www.wikidata.org/wiki/Q212056",
+        "identity_exact": false,
+        "status": "unverified"
       }
     ],
     "exact_candidates": []
@@ -3271,6 +4681,16 @@
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "temporal_status": "review_identity",
     "historical_records": [
+      {
+        "names": [],
+        "entity": "Q212056",
+        "kind": "coat_of_arms",
+        "from": 19600704,
+        "to": 19920212,
+        "source": "https://www.wikidata.org/wiki/Q212056",
+        "identity_exact": false,
+        "status": "unverified"
+      },
       {
         "names": [],
         "entity": "Q212056",
@@ -6736,9 +8156,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Argentina"
+        ],
+        "entity": "Q414",
+        "kind": "flag",
+        "from": 19850725,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Argentina"
+        ],
+        "entity": "Q414",
+        "kind": "flag",
+        "from": 19850725,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Argentina"
@@ -6782,9 +8226,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19120110,
+        "to": 19281228,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19120110,
+        "to": 19281228,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Taiwan"
@@ -6858,9 +8326,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19570523,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19570523,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Hungary"
@@ -6894,9 +8386,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19800729,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19800729,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Iran"
@@ -6930,9 +8446,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Ireland"
+        ],
+        "entity": "Q27",
+        "kind": "flag",
+        "from": 19371229,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Ireland"
+        ],
+        "entity": "Q27",
+        "kind": "flag",
+        "from": 19371229,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Ireland"
@@ -6966,9 +8506,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20060728,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20060728,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Italy"
@@ -7002,9 +8566,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 19990813,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 19990813,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Japan"
@@ -7050,9 +8638,57 @@
         "source": "https://www.wikidata.org/wiki/Q833",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Malaysia"
@@ -7108,9 +8744,33 @@
         "source": "https://www.wikidata.org/wiki/Q711",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Mongolia"
@@ -7154,9 +8814,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19320901,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19320901,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Saudi Arabia"
@@ -7212,9 +8896,57 @@
         "source": "https://www.wikidata.org/wiki/Q1037",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Rwanda"
@@ -7280,9 +9012,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19730301,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19730301,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Saudi Arabia"
@@ -7316,9 +9072,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": 19730315,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": 19730315,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Saudi Arabia"
@@ -7362,9 +9142,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19280531,
+        "to": 19940420,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19280531,
+        "to": 19940420,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "South Africa"
@@ -7398,9 +9202,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19940427,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19940427,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "South Africa"
@@ -7434,9 +9262,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19811206,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19811206,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Spain"
@@ -7469,6 +9321,26 @@
     "license_url": null,
     "temporal_status": "review_identity",
     "historical_records": [
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19600428,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": false,
+        "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19600428,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q945",
+        "identity_exact": false,
+        "status": "unverified"
+      },
       {
         "names": [],
         "entity": "Q945",
@@ -7531,9 +9403,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": 19990703,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": 19990703,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Tunisia"
@@ -7577,9 +9473,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Zambia"
+        ],
+        "entity": "Q953",
+        "kind": "flag",
+        "from": 19960101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Zambia"
+        ],
+        "entity": "Q953",
+        "kind": "flag",
+        "from": 19960101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Zambia"
@@ -7633,9 +9553,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19281217,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19281217,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Taiwan"
@@ -7681,9 +9625,57 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 18180801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19211101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 18180801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19211101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "Saudi Arabia"
@@ -7759,9 +9751,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19100101,
+        "to": 19120101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19100101,
+        "to": 19120101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "South Africa"
@@ -7795,9 +9811,33 @@
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
         "identity_exact": true,
         "status": "unverified"
+      },
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19120101,
+        "to": 19280531,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
       }
     ],
     "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19120101,
+        "to": 19280531,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
       {
         "names": [
           "South Africa"
@@ -7847,6 +9887,66 @@
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:State_emblem_of_Mongolia.svg",
     "author": "Tseveendorjiin Oidov (Honored Artist of Mongolia)",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Bandeira Guamiranga.png": {
+    "file": "8806c24475582028c0d828611044f880ecf19ef7241e6ede533300fbd3330f8c.png",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandeira_Guamiranga.png",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:HugoHenriqueCAP&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:HugoHenriqueCAP (page does not exist)\">HugoHenriqueCAP</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Bandeira de Guamaré (RN).png": {
+    "file": "eae50bc0c4c97fcd8304337c1cb90684bd108b718c1a7f31d2e24478d507f92b.png",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Guamar%C3%A9_(RN).png",
+    "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://simbolosmunicipais.blogspot.com.br/\">Símbolos Municipais Brasileiros</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Brasaosaba.jpg": {
+    "file": "f6f6472c094ebe020829b87e79d3e415b674342116c6e5c79bf5032b43e6657f.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Brasaosaba.jpg",
+    "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/pt:User:Brunoscg\" class=\"extiw\" title=\"w:pt:User:Brunoscg\">Brunoscg</a> at <a href=\"https://en.wikipedia.org/wiki/pt:\" class=\"extiw\" title=\"w:pt:\">Portuguese Wikipedia</a>.",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Brasão de Guamiranga - PR.jpg": {
+    "file": "a0688b36a30ed5d864d54e205980d96894577308c19cbb9ae6ce65e95214943a.jpg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bras%C3%A3o_de_Guamiranga_-_PR.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Heitor100YT\" title=\"User:Heitor100YT\">Heitor100YT</a>",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Buyid Dynasty Banner.png": {
+    "file": "64827bdff200c2c3bc817c268605e12e8babda4bdad7c53ad095d297cae3550c.png",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Buyid_Dynasty_Banner.png",
+    "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of Kizhinginsky District.png": {
+    "file": "c81164b9d9c9b2f235a8bd50ca866e22bc5ad94751de2b3193477446463a703e.png",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Kizhinginsky_District.png",
+    "author": "Авторы: Гомбоев Г.Г., Аюржанаев А.А.",
     "license_url": null,
     "temporal_status": "missing_date",
     "historical_records": [],

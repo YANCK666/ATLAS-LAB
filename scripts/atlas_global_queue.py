@@ -6,10 +6,11 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 import atlas_discover_government as engine
+import atlas_open_documents as documents
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
-ROUTE_GENERATION='official-archive-and-administrative-reference-v3'
+ROUTE_GENERATION='independent-documentary-routes-v4'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):
@@ -32,7 +33,9 @@ def pending_order(plan,records,phase='all',retry=False,priorities=()):
         if phase=='missing' and p['has_catalog_image']:continue
         if phase=='existing' and not p['has_catalog_image']:continue
         prev=records.get(p['id'])
-        if phase=='validation':
+        if phase=='documentary':
+            if prev and prev.get('documentary_generation')==ROUTE_GENERATION:continue
+        elif phase=='validation':
             if not prev or prev.get('state') not in ('candidate_acquired','evidence_only') or prev.get('validation_state')=='visual_corroborated':continue
             if prev.get('validation_generation')==ROUTE_GENERATION:continue
         elif prev:
@@ -143,7 +146,10 @@ def summary(plan,records):
     return {'territories':len(plan),'countries':len({r['country'] for r in plan}),'missing_original':len(missing),
             'existing_original':len(plan)-len(missing),'searched':sum(bool(records.get(r['id'],{}).get('attempts')) for r in plan),
             'new_candidates_acquired':sum(records.get(r['id'],{}).get('state')=='candidate_acquired' for r in missing),
-            'missing_without_staged':sum(records.get(r['id'],{}).get('state')!='candidate_acquired' for r in missing),'state_counts':dict(state),'unresolved':len(unresolved),'published':0}
+            'missing_without_staged':sum(records.get(r['id'],{}).get('state')!='candidate_acquired' for r in missing),
+            'documentary_searched':sum(bool(r.get('documentary_generation')) for r in records.values()),
+            'documentary_evidence':sum(r.get('documentary_evidence',{}).get('state')=='documentary_evidence_found' for r in records.values()),
+            'documentary_meaning_passages':sum(r.get('documentary_evidence',{}).get('meaning_passages',0) for r in records.values()),'state_counts':dict(state),'unresolved':len(unresolved),'published':0}
 def save_gaps(plan,records):
     gaps=[]
     for p in plan:
@@ -155,11 +161,11 @@ def save_gaps(plan,records):
         elif state=='pending':action='start_territory_first_discovery'
         elif state=='attempt_failed':action='recover_failed_route_or_retry_after_transient_failure'
         else:action='alternate_independent_source; historical_record_if_inactive; preserve_diagnostic'
-        gaps.append({**p,'state':state,'validation_state':r.get('validation_state'),'attempts':r.get('attempts',0),'next_action':action,'diagnostic':r.get('diagnostic'),'absence_of_symbol_proven':False})
+        gaps.append({**p,'documentary_state':r.get('documentary_evidence',{}).get('state'),'state':state,'validation_state':r.get('validation_state'),'attempts':r.get('attempts',0),'next_action':action,'diagnostic':r.get('diagnostic'),'absence_of_symbol_proven':False})
     atomic_json(ROOT/'gap-report.json',gaps)
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('--phase',choices=['all','missing','existing','validation'],default='all')
+    ap.add_argument('--phase',choices=['all','missing','existing','validation','documentary'],default='all')
     ap.add_argument('--batch-size',type=int,default=8)
     ap.add_argument('--batches',type=int,default=1)
     ap.add_argument('--priority-countries',default='')
@@ -170,7 +176,8 @@ def main():
     ap.add_argument('--batch-timeout',type=int,default=360)
     args=ap.parse_args()
     ROOT.mkdir(exist_ok=True)
-    plan=territory_plan(engine.catalog());by_id={p['id']:p for p in plan}
+    catalog=engine.catalog();full_by_id={r['id']:r for r in catalog};plan=territory_plan(catalog);by_id={p['id']:p for p in plan}
+    document_config=read(Path(__file__).with_name('atlas-documentary-sources.json'),{})
     cp=ROOT/'checkpoint.json';records=read(cp,{})
     if not isinstance(records,dict):raise ValueError('invalid checkpoint')
     # Ignore stale IDs but preserve every prior result for identities still in the catalog.
@@ -195,15 +202,36 @@ def main():
             if RUN_OUTPUT.exists():raise RuntimeError('previous atlas-discovery output must be archived first')
             print('ATLAS_GLOBAL_START',json.dumps({'batch':serial,'ids':[p['id'] for p in batch],'countries':sorted({p['country'] for p in batch})}),flush=True)
             atomic_json(ROOT/'in-progress.json',{'batch':serial,'ids':[p['id'] for p in batch],'started':stamp()})
+            # Independent route never waits for a government server or image import.
+            targets=[{**full_by_id[p['id']],**p} for p in batch]
+            for t in targets:t['extra_aliases']=document_config.get('extra_aliases',{}).get(t['id'],[])
+            if args.phase=='documentary' and i==0:
+                targets.extend(document_config.get('historical_probes',[]))
+            docs=documents.run(engine,targets,records,document_config)
+            for ident,v in docs.items():
+                if ident in by_id:
+                    target_record=records.setdefault(ident,{'attempts':0})
+                    target_record.update(documentary_evidence=v,documentary_generation=ROUTE_GENERATION)
+                else:
+                    atomic_json(ROOT/'historical-documentary'/f'{ident}.json',v)
+            atomic_json(cp,records)
+            if args.phase=='documentary':
+                folder.mkdir()
+                atomic_json(folder/'documentary-evidence.json',docs)
+                atomic_json(ROOT/'summary.json',summary(plan,records));save_gaps(plan,records)
+                (ROOT/'in-progress.json').unlink(missing_ok=True)
+                continue
             try:
                 proc=subprocess.run([sys.executable,str(Path(__file__).with_name('atlas_discover_government.py')),'--ids',','.join(p['id'] for p in batch)],timeout=max(30,min(900,args.batch_timeout)))
                 code=proc.returncode
             except subprocess.TimeoutExpired:code=124;print('ATLAS_GLOBAL_TIMEOUT',serial,flush=True)
             if RUN_OUTPUT.exists():shutil.move(str(RUN_OUTPUT),str(folder))
             else:folder.mkdir()
+            atomic_json(folder/'documentary-evidence.json',docs)
             process_batch(folder,batch,records,by_id,code,args.phase)
             atomic_json(cp,records);atomic_json(ROOT/'summary.json',summary(plan,records));save_gaps(plan,records)
             (ROOT/'in-progress.json').unlink(missing_ok=True)
     atomic_json(ROOT/'summary.json',summary(plan,records));save_gaps(plan,records)
     print('ATLAS_GLOBAL_TOTAL',json.dumps(summary(plan,records)),flush=True)
 if __name__=='__main__':main()
+

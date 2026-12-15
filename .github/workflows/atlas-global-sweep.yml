@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/atlas-global-sweep.yml'
       - 'scripts/atlas_global_queue.py'
+      - 'scripts/atlas_open_documents.py'
+      - 'scripts/atlas_symbol_language.py'
+      - 'scripts/atlas-documentary-sources.json'
       - 'scripts/atlas-global-config.json'
   workflow_dispatch:
 permissions:
@@ -26,6 +29,9 @@ jobs:
             flags/regional-public.json
             scripts/atlas_discover_government.py
             scripts/atlas_global_queue.py
+            scripts/atlas_open_documents.py
+            scripts/atlas_symbol_language.py
+            scripts/atlas-documentary-sources.json
             scripts/atlas-global-config.json
           sparse-checkout-cone-mode: false
           persist-credentials: false
@@ -36,7 +42,7 @@ jobs:
           c=json.load(open('scripts/atlas-global-config.json'))
           phase=c.get('phase','all'); batches=int(c.get('batches',1)); size=int(c.get('batch_size',8))
           countries=c.get('priority_countries',''); focus=c.get('focus_ids','')
-          assert phase in ('all','missing','existing','validation') and 1<=batches<=12 and 1<=size<=24
+          assert phase in ('all','missing','existing','validation','documentary') and 1<=batches<=12 and 1<=size<=24
           assert re.fullmatch(r'(?:[A-Z]{2}(?:,[A-Z]{2})*)?',countries)
           assert re.fullmatch(r'(?:[A-Z0-9_-]+(?:,[A-Z0-9_-]+)*)?',focus)
           values={'ATLAS_PHASE':phase,'ATLAS_BATCHES':batches,'ATLAS_BATCH_SIZE':size,
@@ -71,7 +77,7 @@ jobs:
           fi
       - name: Executar lotes territoriais com checkpoint
         run: |
-          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py
+          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py scripts/atlas_open_documents.py scripts/atlas_symbol_language.py
           args=()
           [ "$ATLAS_RETRY" != true ] || args+=(--retry-unresolved)
           [ ! -d atlas-seed ] || args+=(--seed-dir atlas-seed)
@@ -84,3 +90,4 @@ jobs:
           path: atlas-global/
           retention-days: 30
           if-no-files-found: error
+

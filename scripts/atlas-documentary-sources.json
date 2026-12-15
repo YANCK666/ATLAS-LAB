@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "JPN-1821": [
+      "https://www.crwflags.com/fotw/flags/jp-34.html",
+      "https://park.org/Japan/Public/Hiroshima/htmleng/eintro.htm"
+    ],
+    "IND-20011": [
+      "https://www.deccanchronicle.com/140530/nation-current-affairs/article/kakatiya-arch-charminar-telangana-state-logo",
+      "https://telangana.com/gk/symbols.html",
+      "https://www.indiatoday.in/india/south/story/telangana-to-have-new-logo-194930-2014-05-29"
+    ],
+    "AGO-1874": [
+      "https://commons.wikimedia.org/wiki/Flags_of_provinces_of_Angola",
+      "https://vexillology.fandom.com/wiki/File:Flag_of_Lunda_Norte_Province.jpg"
+    ],
+    "CHN-1150": [],
+    "HIST-PROBE-GDR": [
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-534",
+      "https://www.crwflags.net/FOTW/Flags/de-ddr.html",
+      "https://www.ddr-museum.de/en/blog/2026/a-country-in-a-container-the-disposal-of-east-german-state-symbols"
+    ]
+  },
+  "extra_aliases": {
+    "JPN-1821": [
+      "Hiroshima Prefecture",
+      "Hiroshima",
+      "広島県"
+    ],
+    "IND-20011": [
+      "Telangana"
+    ],
+    "AGO-1874": [
+      "Lunda Norte",
+      "Lunda-Norte"
+    ],
+    "CHN-1150": [
+      "Gansu",
+      "甘肃",
+      "甘肅"
+    ]
+  },
+  "observations": [
+    {
+      "territory_id": "IND-20011",
+      "asset_sha256": "69c80eff1af1b292fa79bcf58b44c1563bbe0830bb010763f914d06b44010bcb",
+      "description": "Gold lion capital (Ashoka emblem), green stone Kakatiya gateway arch, Charminar four-minaret building, circular green and gold bands, three scripts visible",
+      "provenance": "manual inspection of actual retrieved drawing, independent from the filename"
+    },
+    {
+      "territory_id": "JPN-1821",
+      "asset_sha256": "1d96ff1ea24ab0e6ff1f05fbba4e3263a9034202209d31e566e9acfadd18be1a",
+      "description": "Two overlapping red circular curved shapes, white negative space, stylized curved emblem",
+      "provenance": "manual inspection of actual retrieved drawing, no filename inference"
+    }
+  ],
+  "historical_probes": [
+    {
+      "id": "HIST-PROBE-GDR",
+      "name": "German Democratic Republic",
+      "aliases": [
+        "German Democratic Republic",
+        "East Germany",
+        "DDR",
+        "GDR"
+      ],
+      "country": "DE",
+      "historical_probe": true,
+      "coordinates": null
+    }
+  ],
+  "image_references": {
+    "HIST-PROBE-GDR": [
+      {
+        "page": "https://www.rmg.co.uk/collections/objects/rmgc-object-534",
+        "url": "https://collections.rmg.co.uk/media/557/277/l0131.jpg",
+        "label": "Museum collection object: flag of German Democratic Republic, 1959–1990"
+      }
+    ]
+  }
+}

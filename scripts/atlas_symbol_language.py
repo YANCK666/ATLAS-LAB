@@ -6,6 +6,17 @@ import re, unicodedata
 
 # Canonical motif IDs. Extend with a dictionary/translator without changing the matching logic.
 LEXICON={
+'circle':('circle','circular','roundness','round shape','círculo','circular','円'),
+'overlap':('overlap','overlapping','overlaps','sobreposição','sobrepostos','重なり'),
+'katakana_hi':('katakana character of hi','katakana hi','katakana character hi','カタカナのヒ','片仮名のヒ'),
+'kakatiya_gate':('kakatiya arch','kakatiya kala thoranam','kakatiya toranam','kakatiya gateway'),
+'charminar':('charminar','चारमीनार','చార్మినార్'),
+'ashoka_lion_capital':('ashoka symbol','ashoka emblem','ashoka lions','lion capital','ashoka lion capital'),
+'hammer':('hammer','martelo','hammer','молот'),
+'compass':('compass','compasses','compasso','zirkel','циркуль'),
+'grain_wreath':('wreath of wheat','ring of rye','ears of grain','ears of wheat','grain wreath','wheat wreath','wreath of ears','coroa de trigo','ährenkranz'),
+'horizontal_stripes':('horizontal stripes','horizontal bands','horizontal faixas','faixas horizontais'),
+
 'anchor':('anchor','âncora','ancla'),
 'grapes':('bunch of grapes','grapes','uva','uvas','racimo de uvas'),
 'clay_pot':('clay pot','pottery vessel','ceramic vessel','vaso de barro','pote de barro','vasija de barro'),
@@ -57,10 +68,10 @@ def compare_language(observation,description):
     specific=observed-GENERIC;matched=observed&reference
     distinctive=matched-GENERIC
     coverage=len(distinctive)/max(len(specific),1)
-    # The independent official description is evidence about the image; it does not
+    # The independent documentary description is evidence about the image; it does not
     # prove that every visible motif has the same meaning or legal status in all periods.
     decision=1 if len(distinctive)>=3 and coverage>=0.6 else 0 if len(specific)>=3 and len(distinctive)==0 else None
-    return {'language_match':decision,'visible_motifs':sorted(observed),'official_motifs':sorted(reference),
+    return {'language_match':decision,'visible_motifs':sorted(observed),'reference_motifs':sorted(reference), 'official_motifs':sorted(reference),
             'matched_motifs':sorted(matched),'distinctive_matches':sorted(distinctive),
             'unmatched_visible_motifs':sorted(observed-reference),'specific_coverage':round(coverage,4)}
 def tournament(observation,official_descriptions):
@@ -112,7 +123,7 @@ def evaluate_records(observations,references):
 if __name__=='__main__':
     import argparse,json
     from pathlib import Path
-    parser=argparse.ArgumentParser(description='Atlas: compare independently observed motifs and official descriptions')
+    parser=argparse.ArgumentParser(description='Atlas: compare independently observed motifs and documentary descriptions')
     parser.add_argument('--input',required=True,help='JSON: observations[] and references[] with territory_id and independent description')
     parser.add_argument('--output',required=True,help='JSON of evidence keyed by territory ID')
     args=parser.parse_args()
@@ -121,3 +132,4 @@ if __name__=='__main__':
     Path(args.output).write_text(json.dumps(evidence,ensure_ascii=False,indent=2))
     print(json.dumps({'territories':len(evidence),'best_matches':sum(x['matches_territory'] for x in evidence),
                       'structural_discrepancies':sum(r['status']=='review_discrepancy' for x in evidence for r in x['structural_comparison'])}))
+

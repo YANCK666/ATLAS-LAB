@@ -6,6 +6,7 @@
     ],
     "IND-20011": [
       "https://missiontelangana.com/official-emblem-of-telangana-state/",
+      "https://timesofindia.indiatimes.com/india/Has-Telangana-government-got-the-emblem-wrong/articleshow/36023572.cms",
       "https://www.newindianexpress.com/cities/hyderabad/2015/Mar/27/revised-telangana-state-emblem-published-in-gazette-734261.html",
       "https://aptnus.yolasite.com/resources/2015GAD_MS171.PDF",
       "https://nlcbharat.org/emblems/",
@@ -106,6 +107,20 @@
         "label": "Emblem illustration explicitly offered for download in dated report on approved initial design",
         "documentary_version": "initial_design_documented_2014-05-30",
         "document_published": "2014-05-30"
+      },
+      {
+        "page": "https://timesofindia.indiatimes.com/india/Has-Telangana-government-got-the-emblem-wrong/articleshow/36023572.cms",
+        "url": "https://static.toiimg.com/thumb/msid-47529300,imgsize-110164,width-400,resizemode-4/47529300.jpg",
+        "label": "Illustration of 4 June 2014 article about the initial Telangana emblem",
+        "documentary_version": "initial_design_documented_2014-06-04",
+        "document_published": "2014-06-04"
+      },
+      {
+        "page": "https://missiontelangana.com/official-emblem-of-telangana-state/",
+        "url": "https://missiontelangana.com/wp-content/uploads/2014/05/Telangana-Logo_final.jpg",
+        "label": "Publisher origin URL indicated by the broken public resizing link; candidate only",
+        "documentary_version": "initial_design_documented_2014-05-30",
+        "document_published": "2014-05-30"
       }
     ]
   },
@@ -174,6 +189,18 @@
           "Revised State Emblem"
         ],
         "scope": "dated notification located in independent mirror; not an image adoption inference"
+      },
+      {
+        "page": "https://timesofindia.indiatimes.com/india/Has-Telangana-government-got-the-emblem-wrong/articleshow/36023572.cms",
+        "date": "2014-06-04",
+        "event": "initial_emblem_motto_position_reported",
+        "document_published": "2014-06-04",
+        "required_terms": [
+          "Jun 4, 2014",
+          "at the bottom of the emblem",
+          "far away from the Lion Capital"
+        ],
+        "scope": "reported position in initial design; illustration requires separate verification"
       }
     ]
   }

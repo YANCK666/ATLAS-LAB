@@ -62,6 +62,18 @@ def rank_group(engine,target,refs,pool):
         families={m['family'] for m in matched if m['family']};source_family=family(candidate.get('source'))
         independent={f for f in families if f!=source_family}
         entries.append({**base,'documentary_families':sorted(families),'distinct_from_candidate_source':sorted(independent),'supporting_links':matched,'negative_comparisons':rejected,'family_count':len(families|({source_family} if source_family and independent else set())),'best_visual_score':max(m['score'] for m in matched)})
+    # Rank geometric family evidence, without silently treating it as exact temporal equivalence.
+    def geo_order(c):
+        strong=[m for m in c['relationships'] if m.get('geometry',{}).get('related')]
+        pubs={m['family'] for m in strong if m.get('family') and m['family']!=family(c.get('candidate_source'))}
+        highest=max((m['geometry']['consistent_keypoints'] for m in strong),default=0)
+        c.update(independent_documentary_families=sorted(pubs),best_consistent_keypoints=highest)
+        return len(pubs),highest
+    for r in related:geo_order(r)
+    related.sort(key=geo_order,reverse=True)
+    family_best=related[0] if related else None
+    family_conflict=bool(family_best and any(r['territory_id']!=family_best['territory_id'] for r in related))
+    family_positive=bool(family_best and family_best['territory_id']==target and family_best['independent_documentary_families'] and not family_conflict)
     entries.sort(key=lambda c:(c['family_count'],len(c['distinct_from_candidate_source']),c['best_visual_score']),reverse=True)
     best=entries[0] if entries else None
     peers=[x for x in entries if best and x['family_count']==best['family_count'] and x['territory_id']!=best['territory_id']]
@@ -69,7 +81,7 @@ def rank_group(engine,target,refs,pool):
     if best and best['territory_id']==target and best['distinct_from_candidate_source'] and not peers:state='best_supported_territorial_candidate'
     elif best and (best['territory_id']!=target or peers):state='cross_territory_conflict_review'
     elif related:state='geometry_related_variants_require_epoch_review'
-    return {'state':state,'candidate_count':len(pool),'documentary_reference_count':len(refs),'positive_candidates':len(entries),'ranked':entries,'related_candidates':related,'comparison_matrix':matrix,
+    return {'state':state,'candidate_count':len(pool),'documentary_reference_count':len(refs),'positive_candidates':len(entries),'ranked':entries,'related_candidates':related,'geometric_family_match_code':1 if family_positive else None,'preferred_family_candidate_sha256':family_best['sha256'] if family_positive else None,'geometric_cross_territorial_conflict':family_conflict,'comparison_matrix':matrix,
             'preferred_sha256':best['sha256'] if state=='best_supported_territorial_candidate' else None,'territorial_match_code':1 if state=='best_supported_territorial_candidate' else None}
 def rank(engine,target,refs,pool):
     # Explicit dated documentary snapshots remain separate from unknown periods.
@@ -83,6 +95,7 @@ def rank(engine,target,refs,pool):
     # The top-level result is positive only for corroborated groups, not for the
     # newest rendering by default. Related variants remain in their own groups.
     accepted=[v for v in versions if v['territorial_match_code']==1]
+    family_groups=[v for v in versions if v.get('geometric_family_match_code')==1]
     return {'state':'best_supported_territorial_candidate' if accepted else ('geometry_related_variants_require_epoch_review' if any(v['related_candidates'] for v in versions) else 'insufficient_visual_corroboration'),
             'candidate_count':len(pool),'documentary_reference_count':len(refs),'positive_candidates':len({x['sha256'] for v in accepted for x in v['ranked'] if x['territory_id']==target}),
-            'documentary_versions':versions,'preferred_sha256':accepted[0]['preferred_sha256'] if len(accepted)==1 else None,'territorial_match_code':1 if accepted else None,'semantic_recognizer_used':False,'publication_eligible':False}
+            'documentary_versions':versions,'geometric_family_match_code':1 if family_groups else None,'preferred_family_candidate_sha256':family_groups[0]['preferred_family_candidate_sha256'] if len(family_groups)==1 else None,'preferred_sha256':accepted[0]['preferred_sha256'] if len(accepted)==1 else None,'territorial_match_code':1 if accepted else None,'semantic_recognizer_used':False,'publication_eligible':False}

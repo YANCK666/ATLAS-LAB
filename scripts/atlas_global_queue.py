@@ -10,7 +10,7 @@ import atlas_open_documents as documents
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
-ROUTE_GENERATION='documentary-epoch-and-geometric-family-v7'
+ROUTE_GENERATION='ranked-geometric-family-and-dated-versions-v8'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):

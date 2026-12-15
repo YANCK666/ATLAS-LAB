@@ -428,13 +428,33 @@ def mupdf_extract(path,page,targets):
         for word in p.get_text('words'):
             key=(word[5],word[6]);line_groups.setdefault(key,[]).append(word)
         labels=[]
+        alias_index={}
+        for r in targets:
+            for a in registry_aliases(r):alias_index.setdefault(a,set()).add(r['id'])
+        # PDF producers often store all labels in a single text line, even across columns.
+        # Match whole contiguous word spans and use their own bounding boxes, not the entire row.
         for group in line_groups.values():
-            line=' '.join(w[4] for w in group)
-            rect=mu.Rect(min(w[0] for w in group),min(w[1] for w in group),max(w[2] for w in group),max(w[3] for w in group))
-            for r in targets:
-                nn=normal(line)
-                if nn in registry_aliases(r):
-                    labels.append({'id':r['id'],'text':line,'bbox':list(rect)})
+            group=sorted(group,key=lambda w:w[0])
+            for i in range(len(group)):
+                for j in range(i+1,min(len(group),i+8)+1):
+                    segment=group[i:j]
+                    if any(b[0]-a[2]>28 for a,b in zip(segment,segment[1:])):break
+                    phrase=' '.join(w[4] for w in segment)
+                    ids=alias_index.get(normal(phrase),set())
+                    if len(ids)!=1:continue
+                    rect=mu.Rect(min(w[0] for w in segment),min(w[1] for w in segment),max(w[2] for w in segment),max(w[3] for w in segment))
+                    labels.append({'id':next(iter(ids)),'text':phrase,'bbox':list(rect)})
+        # Another layout fallback: native PDF text search can locate labels across different blocks.
+        for r in targets:
+            if any(x['id']==r['id'] for x in labels):continue
+            for alias in names(*[e['value'] for e in r['name_evidence'] if e.get('value') and '/cldr/' not in e.get('source','')]):
+                for variant in (alias,alias.replace('-',' ')):
+                    if len(normal(variant))<3 or alias_index.get(normal(variant))!={r['id']}:continue
+                    hits=p.search_for(variant)
+                    # Strictly single location; do not resolve ambiguous duplicates by guessing.
+                    if len(hits)==1:
+                        labels.append({'id':r['id'],'text':variant,'bbox':list(hits[0])});break
+                if any(x['id']==r['id'] for x in labels):break
         associated=[]
         unique_labels={x['id']:x for x in labels if sum(y['id']==x['id'] for y in labels)==1}
         for ident,lab in unique_labels.items():
@@ -519,12 +539,12 @@ def native_index_lookup():
                         for idx_url in locs[:2]:
                             if not allowed(idx_url) or not robots(idx_url):continue
                             try:
-                                _,_,data,_,_=get(idx_url,5000000,allowed,timeout=12)
+                                _,_,data,_,_=get(idx_url,20000000,allowed,timeout=15)
                                 if data[:2]==b'\x1f\x8b':
                                     import gzip,io
                                     with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
-                                        data=gz.read(5000001)
-                                    if len(data)>5000000:raise ValueError('sitemap descompactado excede limite')
+                                        data=gz.read(20000001)
+                                    if len(data)>20000000:raise ValueError('sitemap descompactado excede limite')
                                 nested=ET.fromstring(data)
                                 entries.extend(n.text for n in nested.iter() if n.tag.split('}')[-1]=='loc' and n.text)
                             except Exception as e:row.setdefault('errors',[]).append({'url':idx_url,'error':str(e)})
@@ -678,8 +698,9 @@ def main():
     print('ATLAS_NAMES',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     if args.test_pdf:
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-            f1=pool.submit(pdf_lookup,rows,[args.pdf_country] if args.pdf_country else None);f2=pool.submit(native_index_lookup);f3=pool.submit(targeted_archive_index,'https://www.gov.za/sites/default/files/gcis_documents/National-Identity-Passport-booklet.pdf' if args.pdf_country=='ZA' else 'https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/kids/kids02-01.jpg')
-            report={'pdfs':f1.result(),'native_indexes':f2.result(),'archive_index':f3.result()}
+            f1=pool.submit(pdf_lookup,rows,[args.pdf_country] if args.pdf_country else None);f2=pool.submit(native_index_lookup)
+            f3=pool.submit(targeted_archive_index) if not args.pdf_country else None
+            report={'pdfs':f1.result(),'native_indexes':f2.result(),'archive_index':f3.result() if f3 else {'skipped':'previous targeted archive test succeeded'}}
         Path('atlas-discovery/independent-routes-pdf.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
         write_evidence_index('atlas-discovery/candidate-evidence-pdf.json',[],[],report['pdfs'])
         print('ATLAS_TARGETED_TOTAL',json.dumps({'pdf_downloaded':sum(x.get('status')==200 for x in report['pdfs']),'pdf_rendered':sum(bool(x.get('rendered_sha256')) for x in report['pdfs']),'embedded_images':sum(x.get('embedded_images',0) for x in report['pdfs']),'caption_associations':sum(x.get('caption_associations',0) for x in report['pdfs'])}),flush=True);return

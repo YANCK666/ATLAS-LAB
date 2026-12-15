@@ -625,23 +625,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:First_Flag_of_I.R.Iran.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:MrInfo2012\" title=\"User:MrInfo2012\">MrInfo2012</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Air",
-          "Air"
+          "Iran"
         ],
         "entity": "Q794",
         "kind": "flag",
         "from": 19790101,
         "to": 19800729,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19790101,
+        "to": 19800729,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag Map of Japanese Empire (1895-1904).png": {
     "file": "6b4a86875a0874e56e5703946b196f93b649b20ed933b67ad6b70604e48919e4.png",
@@ -769,23 +781,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(11th-12th_century).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 10460101,
         "to": 11720101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 10460101,
+        "to": 11720101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1301-1382).svg": {
     "file": "ca70a5a04b32d23bdf1e57b0c21f7a3385545b39d280da57357d06bede47349d.svg",
@@ -793,23 +817,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1301-1382).svg",
     "author": "Sir Iain",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 13010101,
         "to": 13820101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 13010101,
+        "to": 13820101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (13th century).svg": {
     "file": "9b236bd44f7cabbf1dbfeb77362dc57330601e3961d21c3d765252f7c671783a.svg",
@@ -817,23 +853,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(13th_century).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Oppashi\" class=\"mw-redirect\" title=\"User:Oppashi\">Oppashi</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 11960101,
         "to": 13010101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 11960101,
+        "to": 13010101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1848-1849, 1867-1869).svg": {
     "file": "016f69de6a14fc149be9968536c8134c705bdc5d9027b1e856f60abe88c32127.svg",
@@ -841,36 +889,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1848-1849,_1867-1869).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 18480411,
         "to": 18490419,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 18670728,
         "to": 18690101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18480411,
+        "to": 18490419,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18670728,
+        "to": 18690101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1869-1874).svg": {
     "file": "9b86ee2ca7da778578314b447dfd342e12278828df2235f19548dd99489f22eb.svg",
@@ -878,23 +949,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1869-1874).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 18690101,
         "to": 18740208,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18690101,
+        "to": 18740208,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1874-1896).svg": {
     "file": "971f495e8129267728fd7f491c8fd4c84b604d8b9a6bea118da4dea39be6c5f8.svg",
@@ -902,23 +985,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1874-1896).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 18740209,
         "to": 18960111,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18740209,
+        "to": 18960111,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1896-1915).svg": {
     "file": "e19689963174d2738bf0fbc9b6328bda6cdffe4db45eacbe05a2872b26b583e4.svg",
@@ -926,23 +1021,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1896-1915).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 18960112,
         "to": 19151105,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18960112,
+        "to": 19151105,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1915-1918, 1919-1946).svg": {
     "file": "b5dbc19bac108d1c6b3dfc7f9c1e185ce05b91cb629404c08ac13956b8dfb8a6.svg",
@@ -950,36 +1057,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1915-1918,_1919-1946).svg",
     "author": "<a href=\"https://en.wikipedia.org/wiki/User:Zscout370\" class=\"extiw\" title=\"w:User:Zscout370\">User:Zscout370</a>, colour correction: <a href=\"https://en.wikipedia.org/wiki/User:R-41\" class=\"extiw\" title=\"w:User:R-41\">User:R-41</a>, current version: <a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19151106,
         "to": 19181128,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19190806,
         "to": 19460604,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19151106,
+        "to": 19181128,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19190806,
+        "to": 19460604,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1919).svg": {
     "file": "eea8cb0cc830a21c50a2a202841ec5dc317fcc3a3c91d5d2eb3597552f06d137.svg",
@@ -987,23 +1117,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1919).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19190321,
         "to": 19190801,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19190321,
+        "to": 19190801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1946-1949, 1956-1957).svg": {
     "file": "17b4592a49279b9ec844201a87fb855435ea8e0082e6f9e64581d2e727eb40c4.svg",
@@ -1011,36 +1153,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1946-1949,_1956-1957).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19460605,
         "to": 19490819,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19561112,
         "to": 19570522,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19460605,
+        "to": 19490819,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19561112,
+        "to": 19570522,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1949-1956).svg": {
     "file": "81460bed8a1dbace06bc07fd53854039322f6fd66b1e9d8b224f397c7f879bd5.svg",
@@ -1048,23 +1213,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1949-1956).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19490820,
         "to": 19561111,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19490820,
+        "to": 19561111,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (1989-2003).svg": {
     "file": "751ab8c18668c5401437ce6bc14a047d0772aa4f7284f10941f89ba27de62e3c.svg",
@@ -1072,23 +1249,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1989-2003).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 19891001,
         "to": 20031001,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19891001,
+        "to": 20031001,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (895-1000).svg": {
     "file": "4a6d9c1f9359ba3bed3c12b0a80b691fc955b76b0698873ad54dd834390257d7.svg",
@@ -1096,23 +1285,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(895-1000).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Oppashi\" class=\"mw-redirect\" title=\"User:Oppashi\">Oppashi</a>",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 8950101,
         "to": 10000101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 8950101,
+        "to": 10000101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Hungary (late 12th century).svg": {
     "file": "f6db8da2ad473a7b36795f4fb1e841e518520b2e22764858d60aea87736f77d2.svg",
@@ -1120,23 +1321,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(late_12th_century).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 11720101,
         "to": 11960101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 11720101,
+        "to": 11960101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Idrisid dynasty (780 1070) (1258 1659).svg": {
     "file": "d4f04e29662101740e317ac05ae7c0a1011e15818b351dc8a174efeb9929e536.svg",
@@ -1154,23 +1367,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy_(1861%E2%80%931946).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:F_l_a_n_k_e_r\" title=\"User:F l a n k e r\">F l a n k e r</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Shawnee",
-          "Shawnee"
+          "Italy"
         ],
         "entity": "Q38",
         "kind": "flag",
         "from": 18610101,
         "to": 19460619,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 18610101,
+        "to": 19460619,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Italy (1946–2003).svg": {
     "file": "2eac7f382833baf44c7e6973d55fffee853c7608094f9d8ca236fb52a224648c.svg",
@@ -1178,23 +1403,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy_(1946%E2%80%932003).svg",
     "author": "Republica Italiana",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Shawnee",
-          "Shawnee"
+          "Italy"
         ],
         "entity": "Q38",
         "kind": "flag",
         "from": 19460619,
         "to": 20030117,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 19460619,
+        "to": 20030117,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Italy (2003–2006).svg": {
     "file": "8164accb4f1cf9c0b3fbddf3699d00d04339619a0133333fa2a195cf13411cc1.svg",
@@ -1202,23 +1439,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy_(2003%E2%80%932006).svg",
     "author": "Zscout370",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Shawnee",
-          "Shawnee"
+          "Italy"
         ],
         "entity": "Q38",
         "kind": "flag",
         "from": 20030117,
         "to": 20060728,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20030117,
+        "to": 20060728,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Japan (1870–1999).svg": {
     "file": "3bb8a45a5c5456df14ea13394c874d662fa08d8c1c1e55dc55134fb2d2f50973.svg",
@@ -1226,23 +1475,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan_(1870%E2%80%931999).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kahusi\" title=\"User:Kahusi\">kahusi</a> - <a href=\"//commons.wikimedia.org/wiki/User_talk:Kahusi\" title=\"User talk:Kahusi\"><small>(Talk)</small></a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Japan"
         ],
         "entity": "Q17",
         "kind": "flag",
         "from": 18700227,
         "to": 19990812,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 18700227,
+        "to": 19990812,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Korean Empire (1905-1910).png": {
     "file": "3ef34614619ae9c0f63b06a6e22a8f1f6d411b99a3b4bebbc824d844cee768ae.png",
@@ -1260,23 +1521,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya_(1969%E2%80%931972).svg",
     "author": "F l a n k e r",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Morocco",
-          "Morocco"
+          "Libya"
         ],
         "entity": "Q1016",
         "kind": "flag",
         "from": 19690101,
         "to": 19720101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19690101,
+        "to": 19720101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Libya (1972–1977).svg": {
     "file": "b455ba5cf10621131ae70762ce5e5581484e2288c13fe7160e19cdaeb29b1ee5.svg",
@@ -1284,23 +1557,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya_(1972%E2%80%931977).svg",
     "author": "<span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Vexilloid_of_the_Roman_Empire.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vexilloid_of_the_Roman_Empire.svg/40px-Vexilloid_of_the_Roman_Empire.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"35\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vexilloid_of_the_Roman_Empire.svg/60px-Vexilloid_of_the_Roman_Empire.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"245\" data-file-height=\"343\"></a></span> <b><a href=\"//commons.wikimedia.org/wiki/User:TRAJAN_117\" title=\"User:TRAJAN 117\">TRAJAN 117</a></b> <div style=\"display:table;width:;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;background:var(--background-color-error-subtle, #ffe9e5); border:1px solid var(--border-color-destructive, #f54739);\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Inkscape-ws.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Inkscape-ws.svg/40px-Inkscape-ws.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Inkscape-ws.svg/60px-Inkscape-ws.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"390\" data-file-height=\"390\"></a></span> This <i>W3C-unspecified</i> <a href=\"https://en.wikipedia.org/wiki/Vector_images\" class=\"extiw\" title=\"w:Vector images\">vector image</a> was created with <a href=\"https://en.wikipedia.org/wiki/Inkscape\" class=\"extiw\" title=\"w:Inkscape\">Inkscape</a> .</div>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Morocco",
-          "Morocco"
+          "Libya"
         ],
         "entity": "Q1016",
         "kind": "flag",
         "from": 19720101,
         "to": 19770101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19720101,
+        "to": 19770101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Libya (1977–2011).svg": {
     "file": "72235529a9ac0f4d4983ef60c25f9844db05b415ea48069369ded820256938ff.svg",
@@ -1308,23 +1593,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya_(1977%E2%80%932011).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Zscout370\" title=\"User:Zscout370\">Zscout370</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Morocco",
-          "Morocco"
+          "Libya"
         ],
         "entity": "Q1016",
         "kind": "flag",
         "from": 19770101,
         "to": 20110101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19770101,
+        "to": 20110101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Libya.svg": {
     "file": "f2a61cb08640dbdf133f21e02c69b89fe601ec415bb9785e6cdad492ff47987a.svg",
@@ -1332,36 +1629,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
     "author": "Various <div style=\"display:table;width:auto;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;padding:2px 4px 2px 0px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:W3C_grn.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/W3C_grn.svg/40px-W3C_grn.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"15\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/W3C_grn.svg/60px-W3C_grn.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"288\" data-file-height=\"174\"></a></span> The <a href=\"//commons.wikimedia.org/wiki/Help:SVG\" title=\"Help:SVG\">SVG</a> code is <span class=\"plainlinks\" style=\"background:var(--background-color-success-subtle, #dff2eb); color: inherit;\"><a rel=\"nofollow\" class=\"external text\" href=\"https://validator.w3.org/check?uri=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FSpecial%3AFilepath%2FFlag_of_Libya.svg&amp;doctype=Inline\">valid</a></span>.</div><div style=\"display:table;width:;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Notepad_icon_wide.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Notepad_icon_wide.svg/40px-Notepad_icon_wide.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Notepad_icon_wide.svg/60px-Notepad_icon_wide.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"41\" data-file-height=\"41\"></a></span> This  <a href=\"https://en.wikipedia.org/wiki/Vector_graphics\" class=\"extiw\" title=\"w:Vector graphics\">vector image</a> was created with a <a href=\"https://en.wikipedia.org/wiki/Text_editor\" class=\"extiw\" title=\"w:Text editor\">text editor</a>.</div>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Morocco",
-          "Morocco"
+          "Libya"
         ],
         "entity": "Q1016",
         "kind": "flag",
         "from": 19510101,
         "to": 19690101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Morocco",
-          "Morocco"
+          "Libya"
         ],
         "entity": "Q1016",
         "kind": "flag",
         "from": 20110101,
         "to": null,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 19510101,
+        "to": 19690101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Libya"
+        ],
+        "entity": "Q1016",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Louis II of Hungary.svg": {
     "file": "539f2818810696504c3c457df0795f51c72227590819aafbdfde655a9dd529b3.svg",
@@ -1369,23 +1689,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Louis_II_of_Hungary.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 15160101,
         "to": 15260101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 15160101,
+        "to": 15260101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Malaya (1950–1963).svg": {
     "file": "9666f425f72dde775d816cf8318c072f82ef85f70b2e4fb92cf02e8309f69bee.svg",
@@ -1393,36 +1725,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaya_(1950%E2%80%931963).svg",
     "author": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Nightstallion\" title=\"User:Nightstallion\">Nightstallion</a> assumed (based on copyright claims).",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Malay",
-          "Malay"
+          "Malaysia"
         ],
         "entity": "Q833",
         "kind": "flag",
         "from": 19500526,
         "to": 19630916,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Malay",
-          "Malay"
+          "Malaysia"
         ],
         "entity": "Q833",
         "kind": "flag",
         "from": 19500526,
         "to": 19630916,
         "source": "https://www.wikidata.org/wiki/Q833",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19500526,
+        "to": 19630916,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19500526,
+        "to": 19630916,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Map Japan Empire 1945.png": {
     "file": "4be84c2caf0e8c2c41d90661ab590711fe569ec8221dc9a380b7213200221732.png",
@@ -1450,23 +1805,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Matthias_I_of_Hungary.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 14580101,
         "to": 14900101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14580101,
+        "to": 14900101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Mongolia (1992–2011).svg": {
     "file": "203f007c3a94be1c53ebbf4530144185390e314ccd5f3137792bbb59094b6f82.svg",
@@ -1478,7 +1845,6 @@
     "historical_records": [
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -1491,7 +1857,6 @@
       },
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -1506,7 +1871,6 @@
     "exact_candidates": [
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -1519,7 +1883,6 @@
       },
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -1542,7 +1905,6 @@
     "historical_records": [
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1555,7 +1917,6 @@
       },
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1570,7 +1931,6 @@
     "exact_candidates": [
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1583,7 +1943,6 @@
       },
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1606,7 +1965,6 @@
     "historical_records": [
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1619,7 +1977,6 @@
       },
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1634,7 +1991,6 @@
     "exact_candidates": [
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1647,7 +2003,6 @@
       },
       {
         "names": [
-          "Rwanda",
           "Rwanda"
         ],
         "entity": "Q1037",
@@ -1666,23 +2021,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sigismund_of_Hungary.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 13870101,
         "to": 14370101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 13870101,
+        "to": 14370101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Spain (1701–1760).svg": {
     "file": "4552e4aa3141cd68c1ae28255e44ba700e346c1f3e15f8374fa2de60e7f6857e.svg",
@@ -1690,23 +2057,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1701%E2%80%931760).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Durero\" title=\"User:Durero\">Durero</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 17010101,
         "to": 17600101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 17010101,
+        "to": 17600101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Spain (1760–1785).svg": {
     "file": "8844a51fbcfc58524272b01652f2b0328f235031cf861f873d010b1478ba8fac.svg",
@@ -1714,23 +2093,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1760%E2%80%931785).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Durero\" title=\"User:Durero\">Durero</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 17600101,
         "to": 18431013,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 17600101,
+        "to": 18431013,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Spain (1785–1873, 1875–1931).svg": {
     "file": "be501dde6fa7f7a6e22ef6c9c6c0f2d42716d15c2415aa966a6e0f82bdf55afd.svg",
@@ -1738,36 +2129,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1785%E2%80%931873,_1875%E2%80%931931).svg",
     "author": "previous version <a href=\"//commons.wikimedia.org/wiki/User:Ignaciogavira\" title=\"User:Ignaciogavira\">User:Ignaciogavira</a> ; current version <a href=\"//commons.wikimedia.org/wiki/User:HansenBCN\" title=\"User:HansenBCN\">HansenBCN</a>, designs from <a href=\"//commons.wikimedia.org/wiki/User:SanchoPanzaXXI\" title=\"User:SanchoPanzaXXI\">SanchoPanzaXXI</a>",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 18431013,
         "to": 18730101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 18740101,
         "to": 19310413,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18431013,
+        "to": 18730101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18740101,
+        "to": 19310413,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Spain (1938–1945).svg": {
     "file": "e5656a5287146dfcf768e1f211fc2825f91c9e78f134d614d8bbeeab72cc4744.svg",
@@ -1775,23 +2189,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1938%E2%80%931945).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:SanchoPanzaXXI~commonswiki\" title=\"User:SanchoPanzaXXI~commonswiki\">SanchoPanzaXXI</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 19390101,
         "to": 19451011,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19390101,
+        "to": 19451011,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Spain (1945–1977).svg": {
     "file": "5a3af98e29aa93f9aaf80e5bde29fb7096b38897833d03ae598e4c53951a2e66.svg",
@@ -1799,23 +2225,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1945%E2%80%931977).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:SanchoPanzaXXI~commonswiki\" title=\"User:SanchoPanzaXXI~commonswiki\">SanchoPanzaXXI</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 19451011,
         "to": 19770121,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19451011,
+        "to": 19770121,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Spain (1977–1981).svg": {
     "file": "6b6f08d3c93abce26d567e507bc341940f204c8360a5a681ee96eb900e5b0ce1.svg",
@@ -1823,23 +2261,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1977%E2%80%931981).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Miguillen\" title=\"User:Miguillen\">Miguillen</a>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 19770121,
         "to": 19811206,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19770121,
+        "to": 19811206,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Stephen I of Hungary.svg": {
     "file": "c7fcf70b219a7bd403a2a1ac3fb264567bbf4923c4553cbebcbb6a9a264b0ed9.svg",
@@ -1847,23 +2297,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Stephen_I_of_Hungary.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 10000101,
         "to": 10380101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 10000101,
+        "to": 10380101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Tang Dynasty (China).png": {
     "file": "aa88fad77144f8fd31ff6ef77f71921f978b6d381b1fa7cf2cc779c166c09241.png",
@@ -1901,63 +2363,30 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(1957%E2%80%931958).svg",
     "author": "<a href=\"https://en.wikipedia.org/wiki/User:Mysid\" class=\"extiw\" title=\"w:User:Mysid\">Mysid</a>",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "temporal_status": "dated_candidate",
+    "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
+        "names": [],
         "entity": "Q945",
         "kind": "flag",
         "from": 19570101,
         "to": 19580101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": true,
+        "identity_exact": false,
         "status": "unverified"
       },
       {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
+        "names": [],
         "entity": "Q945",
         "kind": "flag",
         "from": 19570101,
         "to": 19580101,
         "source": "https://www.wikidata.org/wiki/Q945",
-        "identity_exact": true,
+        "identity_exact": false,
         "status": "unverified"
       }
     ],
-    "exact_candidates": [
-      {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
-        "entity": "Q945",
-        "kind": "flag",
-        "from": 19570101,
-        "to": 19580101,
-        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": true,
-        "status": "unverified"
-      },
-      {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
-        "entity": "Q945",
-        "kind": "flag",
-        "from": 19570101,
-        "to": 19580101,
-        "source": "https://www.wikidata.org/wiki/Q945",
-        "identity_exact": true,
-        "status": "unverified"
-      }
-    ]
+    "exact_candidates": []
   },
   "Flag of Togo (1958–1960).svg": {
     "file": "cb77f18b515c53f87e370d23f90441f69d23d2a3af977cdee194d5117401af6e.svg",
@@ -1965,63 +2394,30 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(1958%E2%80%931960).svg",
     "author": "<a href=\"https://en.wikipedia.org/wiki/User:Mysid\" class=\"extiw\" title=\"en:User:Mysid\">Mysid</a>",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "temporal_status": "dated_candidate",
+    "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
+        "names": [],
         "entity": "Q945",
         "kind": "flag",
         "from": 19580101,
         "to": 19600427,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": true,
+        "identity_exact": false,
         "status": "unverified"
       },
       {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
+        "names": [],
         "entity": "Q945",
         "kind": "flag",
         "from": 19580101,
         "to": 19600427,
         "source": "https://www.wikidata.org/wiki/Q945",
-        "identity_exact": true,
+        "identity_exact": false,
         "status": "unverified"
       }
     ],
-    "exact_candidates": [
-      {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
-        "entity": "Q945",
-        "kind": "flag",
-        "from": 19580101,
-        "to": 19600427,
-        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": true,
-        "status": "unverified"
-      },
-      {
-        "names": [
-          "Togo",
-          "Togo"
-        ],
-        "entity": "Q945",
-        "kind": "flag",
-        "from": 19580101,
-        "to": 19600427,
-        "source": "https://www.wikidata.org/wiki/Q945",
-        "identity_exact": true,
-        "status": "unverified"
-      }
-    ]
+    "exact_candidates": []
   },
   "Flag of Tunisia (1959–1999).svg": {
     "file": "c78b3e96679f7a46bffe2312333b47759accd3b391787b378cc37f6567910868.svg",
@@ -2029,23 +2425,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia_(1959%E2%80%931999).svg",
     "author": "<a href=\"https://en.wikipedia.org/wiki/User:Orange_Tuesday\" class=\"extiw\" title=\"en:User:Orange Tuesday\">Orange Tuesday</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Morocco",
-          "Morocco"
+          "Tunisia"
         ],
         "entity": "Q948",
         "kind": "flag",
         "from": null,
         "to": 19990703,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": null,
+        "to": 19990703,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Vladislaus I of Hungary.svg": {
     "file": "6a7adad2d6cd4c4494b0acb7c8713fc22fe5b5812e878a13045a3ce08839326a.svg",
@@ -2053,23 +2461,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vladislaus_I_of_Hungary.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 14400101,
         "to": 14440101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14400101,
+        "to": 14440101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of Vladislaus II of Hungary.svg": {
     "file": "fce8b7fd620bd62d86fe1bfe41342cb2425c3d1bb72c67249d53234314d43a9f.svg",
@@ -2077,23 +2497,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vladislaus_II_of_Hungary.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 14900101,
         "to": 15160101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 14900101,
+        "to": 15160101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of the Empire of Vietnam (1945).svg": {
     "file": "afea3352beac3f9a1babd5639377c2d94d144d9394b700d6f32ff99f69a5b79c.svg",
@@ -2111,23 +2543,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1873%E2%80%931874).svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ignaciogavira\" title=\"User:Ignaciogavira\">Ignacio Gavira</a> (original image), <a href=\"//commons.wikimedia.org/wiki/User:B1mbo\" title=\"User:B1mbo\">B1mbo</a> (modifications)",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 18730101,
         "to": 18740101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 18730101,
+        "to": 18740101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of the Frankish Empire.svg": {
     "file": "8c0b13573b708dcbf7fa17ce75cca0d5501542591fb45913ce4debe387bb139a.svg",
@@ -2145,36 +2589,59 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Habsburg_Monarchy.svg",
     "author": "<a href=\"//commons.wikimedia.org/wiki/User:ThrashedParanoid~commonswiki\" title=\"User:ThrashedParanoid~commonswiki\">ThrashedParanoid</a> and <a href=\"//commons.wikimedia.org/wiki/User:Peregrine981\" title=\"User:Peregrine981\">Peregrine981</a>.",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 17200101,
         "to": 18480410,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       },
       {
         "names": [
-          "Mongolia",
-          "Mongolia"
+          "Hungary"
         ],
         "entity": "Q28",
         "kind": "flag",
         "from": 18490813,
         "to": 18670728,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 17200101,
+        "to": 18480410,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 18490813,
+        "to": 18670728,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag of the Kingdom of Spain.svg": {
     "file": "5545d8dde14728d56a147452d2821a608a34354319b1d2562be9c272e95191da.svg",
@@ -2206,7 +2673,6 @@
     "historical_records": [
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -2219,7 +2685,6 @@
       },
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -2231,10 +2696,7 @@
         "status": "unverified"
       },
       {
-        "names": [
-          "Mongolia",
-          "Mongolia"
-        ],
+        "names": [],
         "entity": "Q212056",
         "kind": "flag",
         "from": 19400101,
@@ -2247,7 +2709,6 @@
     "exact_candidates": [
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -2260,7 +2721,6 @@
       },
       {
         "names": [
-          "Mongolia",
           "Mongolia"
         ],
         "entity": "Q711",
@@ -2299,23 +2759,35 @@
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Second_Spanish_Republic.svg",
     "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcos_Felipe&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcos Felipe (page does not exist)\">Marcos Felipe</a> &amp; <a href=\"//commons.wikimedia.org/wiki/User:Valadrem\" title=\"User:Valadrem\">Valadrem</a>; <a href=\"//commons.wikimedia.org/wiki/User:SanchoPanzaXXI\" title=\"User:SanchoPanzaXXI\">SanchoPanzaXXI</a>",
     "license_url": null,
-    "temporal_status": "review_identity",
+    "temporal_status": "dated_candidate",
     "historical_records": [
       {
         "names": [
-          "Imperial Japan",
-          "Imperial Japan"
+          "Spain"
         ],
         "entity": "Q29",
         "kind": "flag",
         "from": 19310414,
         "to": 19390101,
         "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
-        "identity_exact": false,
+        "identity_exact": true,
         "status": "unverified"
       }
     ],
-    "exact_candidates": []
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19310414,
+        "to": 19390101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
   },
   "Flag-map of the Chalukya Dynasty.png": {
     "file": "d8724a32feda8b4ca264468ecdc559379885e387495d47855f87b82c35810f0d.png",
@@ -2716,10 +3188,7 @@
     "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Mongolia",
-          "Mongolia"
-        ],
+        "names": [],
         "entity": "Q212056",
         "kind": "coat_of_arms",
         "from": 19241126,
@@ -2740,10 +3209,7 @@
     "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Mongolia",
-          "Mongolia"
-        ],
+        "names": [],
         "entity": "Q212056",
         "kind": "coat_of_arms",
         "from": 19390101,
@@ -2764,10 +3230,7 @@
     "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Mongolia",
-          "Mongolia"
-        ],
+        "names": [],
         "entity": "Q212056",
         "kind": "coat_of_arms",
         "from": 19400101,
@@ -2788,10 +3251,7 @@
     "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Mongolia",
-          "Mongolia"
-        ],
+        "names": [],
         "entity": "Q212056",
         "kind": "coat_of_arms",
         "from": 19410101,
@@ -2812,10 +3272,7 @@
     "temporal_status": "review_identity",
     "historical_records": [
       {
-        "names": [
-          "Mongolia",
-          "Mongolia"
-        ],
+        "names": [],
         "entity": "Q212056",
         "kind": "coat_of_arms",
         "from": 19600704,
@@ -6157,6 +6614,1241 @@
     "author": "<p><a href=\"//commons.wikimedia.org/w/index.php?title=User:%E0%AE%9A%E0%AF%81%E0%AE%AA._%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AE%9A%E0%AF%87%E0%AE%95%E0%AE%B0%E0%AF%8D&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:சுப. இராஜசேகர் (page does not exist)\">சுப. இராஜசேகர்</a>\n</p>\n<ul><li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:MinisterForBadTimes\" title=\"User:MinisterForBadTimes\">MinisterForBadTimes</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:MinisterForBadTimes\" title=\"User talk:MinisterForBadTimes\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "temporal_status": "unmatched",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Arms of Sydney.svg": {
+    "file": "6770c157538b9c617b7354368346539e122d8f49b48a8781287d3a1bc82edd75.svg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arms_of_Sydney.svg",
+    "author": null,
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Blason Malay en Saone et Loire.svg": {
+    "file": "0cac66df79773f650a30a6a6cefd587b901b9248b52156af565c31e100a51db2.svg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blason_Malay_en_Saone_et_Loire.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bear17\" title=\"User:Bear17\">Bear17</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Blason duché fr Savoie.svg": {
+    "file": "d9ce111a51ce47c51ab8f837b75a8e2690c603fdfc9152515480b1333b5ca50b.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Blason_duch%C3%A9_fr_Savoie.svg",
+    "author": null,
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of arms of Botswana.svg": {
+    "file": "ba86a63cfd2dc4f73fed598b8bdff64febd372a639acbaaf4cb1f95fb526e6d1.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Botswana.svg",
+    "author": null,
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of arms of Malaysia.svg": {
+    "file": "71741ec4a4a66154486d94ec985622b58f0e87ea4caa18458af9f9ce9566ceb5.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Malaysia.svg",
+    "author": "This <a href=\"https://en.wikipedia.org/wiki/vector_image\" class=\"extiw\" title=\"w:vector image\">vector image</a> includes elements that have been taken or adapted from this file:",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of arms of Morocco.svg": {
+    "file": "99d43799989b679a36940861a0d35b7e31ae52fec2983a01a669bbe9e79a2f60.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Morocco.svg",
+    "author": "Government of Morocco",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of arms of Rwanda.svg": {
+    "file": "d617ac2729159a05eaf54ba75f8748182600643147de178b9d784f7b7ecc28d3.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Rwanda.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:FischX\" title=\"User:FischX\">FischX</a> and <a href=\"//commons.wikimedia.org/wiki/User:Zscout370\" title=\"User:Zscout370\">Zscout370</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of arms of Sabah.svg": {
+    "file": "9d6689e9bd3e26963abe1b600d0c63c17d0393f9e9e08480b5825723f5460cd4.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Sabah.svg",
+    "author": null,
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Coat of arms of Tonga.svg": {
+    "file": "3b36dabe774962c08faa207629cb5964c6a34917eedc016cf93a5859584251a6.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Tonga.svg",
+    "author": "Original design attributed to <a href=\"https://en.wikipedia.org/wiki/Shirley_Waldemar_Baker\" class=\"extiw\" title=\"en:Shirley Waldemar Baker\">Reverend Shirley Baker</a> (1836 - 1903). SVG by <a href=\"//commons.wikimedia.org/wiki/User:Tau%CA%BBolunga\" title=\"User:Tauʻolunga\">Tauʻolunga</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Emblem of Togo, Aichi.svg": {
+    "file": "515965552a74de0436d675a322358047cb449576ad56455394c1ad8746341ff3.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Togo,_Aichi.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Xeror\" title=\"User:Xeror\">Xeror</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Argentina.svg": {
+    "file": "dafb5bc6543c59249be9c7dec2298eaeaa1fe7805a62754990315cc6db93b2f3.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+    "author": "Manuel Belgrano",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Argentina"
+        ],
+        "entity": "Q414",
+        "kind": "flag",
+        "from": 19850725,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Argentina"
+        ],
+        "entity": "Q414",
+        "kind": "flag",
+        "from": 19850725,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Botswana.svg": {
+    "file": "c0972de37f5576412afc642138f479c8d843e82ffa8d96024c529bab30ba4676.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:SKopp\" title=\"User:SKopp\">SKopp</a>, <a href=\"//commons.wikimedia.org/wiki/User:Gabbe\" title=\"User:Gabbe\">Gabbe</a>, <a href=\"//commons.wikimedia.org/wiki/User:Madden\" title=\"User:Madden\">Madden</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of China (1912–1928).svg": {
+    "file": "910e67712859a32a742b2edeb3b95647f0b2c985424c9fc1f0bb660013d5cbad.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_China_(1912%E2%80%931928).svg",
+    "author": "<div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Original:</div> <div style=\"display:inline-block;padding:3px 0;\"><a href=\"https://en.wikipedia.org/wiki/en:Provisional_Government_of_the_Republic_of_China_(1912)\" class=\"extiw\" title=\"w:en:Provisional Government of the Republic of China (1912)\">en:Provisional Government of the Republic of China (1912)</a></div> <div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Vector: </div> <div style=\"display:inline-block;\"><a href=\"//commons.wikimedia.org/wiki/User_talk:Kibinsky\" title=\"User talk:Kibinsky\">Kibinsky</a></div>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19120110,
+        "to": 19281228,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19120110,
+        "to": 19281228,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Estonia.svg": {
+    "file": "2ec2c11b0dc6c410a21bb1275930ee5403ffde4084b6733a3847a7027290119d.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg",
+    "author": "<div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Original:</div> <div style=\"display:inline-block;padding:3px 0;\">Unknown author</div> <div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Vector: </div> <div style=\"display:inline-block;\"><a href=\"//commons.wikimedia.org/wiki/User:SKopp\" title=\"User:SKopp\">SKopp</a>, <a href=\"//commons.wikimedia.org/wiki/User:PeepP~commonswiki\" title=\"User:PeepP~commonswiki\">PeepP</a> and ‍others</div>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of France.svg": {
+    "file": "e949902c7677422d88137d385b9edbe91323470c7933824cc968aca3965fc37c.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+    "author": "<div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Original:</div> <div style=\"display:inline-block;padding:3px 0;\">Unknown</div> <div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Vector: </div> <div style=\"display:inline-block;\"><a href=\"//commons.wikimedia.org/wiki/User:SKopp\" title=\"User:SKopp\">SKopp</a></div>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Guam.svg": {
+    "file": "5cbd1b7cf33ae2a1930c686d249a3782f6d733f665e9c3263982b05eff0dadb6.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guam.svg",
+    "author": "Xrmap",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Hungary (1918–1919).svg": {
+    "file": "96e064021e0b468854eb16b8e85a240e85752cfad8cd9449b135e58b049cddf5.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1918%E2%80%931919).svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Thommy9\" title=\"User:Thommy9\">Thommy</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Hungary.svg": {
+    "file": "2e52f26ef457b26f2b9c7716ba3e0b86ddbcd952052e04da38123a2c2ffbd870.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:SKopp\" title=\"User:SKopp\">SKopp</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19570523,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Hungary"
+        ],
+        "entity": "Q28",
+        "kind": "flag",
+        "from": 19570523,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Iran.svg": {
+    "file": "c1d6eb64f7060fb362ad8efd0205cdd37c7443fa1f009b9882feede56022009c.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg",
+    "author": "SVG file: <a href=\"//commons.wikimedia.org/wiki/User:SiBr4\" title=\"User:SiBr4\">SiBr<sub>4</sub></a><br>Designer: <a href=\"https://en.wikipedia.org/wiki/Hamid_Nadimi\" class=\"extiw\" title=\"w:Hamid Nadimi\">Hamid Nadimi</a><br>Construction: <a href=\"https://en.wikipedia.org/wiki/ISIRI\" class=\"extiw\" title=\"w:ISIRI\">ISIRI</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19800729,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Iran"
+        ],
+        "entity": "Q794",
+        "kind": "flag",
+        "from": 19800729,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Ireland.svg": {
+    "file": "96c46e68d8588fd10d30bcb3ff7b9ab4ffb08c41902aa5455c99722bce676e69.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg",
+    "author": "Éire",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Ireland"
+        ],
+        "entity": "Q27",
+        "kind": "flag",
+        "from": 19371229,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Ireland"
+        ],
+        "entity": "Q27",
+        "kind": "flag",
+        "from": 19371229,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Italy.svg": {
+    "file": "c939e50605c5a08df1aaf19818f74d2919a9d3c3b7aa7cd90520b8bfc9c5dddc.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg",
+    "author": "See below.",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20060728,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Italy"
+        ],
+        "entity": "Q38",
+        "kind": "flag",
+        "from": 20060728,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Japan.svg": {
+    "file": "35e785339e19d1ec1987cb9c3d8e66fc97f29a287db0b0b590b8dfdd96d4766b.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+    "author": "Various",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 19990813,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Japan"
+        ],
+        "entity": "Q17",
+        "kind": "flag",
+        "from": 19990813,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Malaysia.svg": {
+    "file": "53b0aa224ba67a2d32be58aab6eb2e4395ac3df66e62692ac83a30bc296ee3a2.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:MapGrid\" title=\"User:MapGrid\">MapGrid</a> <small>(old version <a href=\"//commons.wikimedia.org/wiki/User:SKopp\" title=\"User:SKopp\">SKopp</a>, <a href=\"//commons.wikimedia.org/wiki/User:Zscout370\" title=\"User:Zscout370\">Zscout370</a>  and  <a href=\"//commons.wikimedia.org/wiki/User:Ranking_Update\" class=\"mw-redirect\" title=\"User:Ranking Update\">Ranking Update</a>)</small>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Malaysia"
+        ],
+        "entity": "Q833",
+        "kind": "flag",
+        "from": 19630916,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q833",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Mataram City.png": {
+    "file": "464f4f0d49fd30d4d4e60c2ab54bdbdd9d6cf45f49dde89424bc5a3e9c39d4ca.png",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mataram_City.png",
+    "author": "Mataram City",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Mongolia.svg": {
+    "file": "b7ccaa99a79fe613cb0a8953ef2f49b25f5e56c5c2b05b5725627ff01d60af6f.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg",
+    "author": "See <i><b>File history</b></i> below for details.",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Mongolia"
+        ],
+        "entity": "Q711",
+        "kind": "flag",
+        "from": 20110101,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q711",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Morocco.svg": {
+    "file": "576f97976dfd505c002d39b34eeef0f95f29e6396e26870b0a3887d7bb8e42b4.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Denelson83\" title=\"User:Denelson83\">Denelson83</a>, <a href=\"//commons.wikimedia.org/wiki/User:Zscout370\" title=\"User:Zscout370\">Zscout370</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Nejd (1921).svg": {
+    "file": "73d63f97a3b7e0db24479092d2f5627538838db98db93621dcb8b7f153eef626.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nejd_(1921).svg",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/User:Orange_Tuesday\" class=\"extiw\" title=\"en:User:Orange Tuesday\">Orange Tuesday</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19320901,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19320901,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Pijao (Quindío).svg": {
+    "file": "086ce5cb353c8d8c58c38c6b434bbaa4709d877704b8da79492e353bee84a9ef.svg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Pijao_(Quind%C3%ADo).svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:BrCaLeTo\" title=\"User:BrCaLeTo\">BrCaLeTo</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Rwanda.svg": {
+    "file": "4b2b50d1a73c4889b13721f23bfe597fd61962c14952d062e504acaa734d6792.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg",
+    "author": "<div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Original:</div> <div style=\"display:inline-block;padding:3px 0;\">Unknown</div> <div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Vector: </div> <div style=\"display:inline-block;\"><a href=\"//commons.wikimedia.org/wiki/User:Zscout370\" title=\"User:Zscout370\">Zscout370</a></div>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Rwanda"
+        ],
+        "entity": "Q1037",
+        "kind": "flag",
+        "from": 20011025,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q1037",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Saba.svg": {
+    "file": "44aa575e08fc69a36f578d6667a5c9c6fc17fdbd43e1d981aeb38522c513bccb.svg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saba.svg",
+    "author": null,
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Sabah.svg": {
+    "file": "d933b0c501662d95ab45588a5f79aaaee28f012c2b23249646314195a41aed0e.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sabah.svg",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/User:Mysid\" class=\"extiw\" title=\"en:User:Mysid\">Mysid</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Saudi Arabia (1938–1973).svg": {
+    "file": "6248c6f8df0a2a6f6f4fdb7a8a194a718cc6588eb24eb1a28d2cd34d1868812f.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia_(1938%E2%80%931973).svg",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/User:Orange_Tuesday\" class=\"extiw\" title=\"wikipedia:User:Orange Tuesday\">Orange Tuesday</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19730301,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19730301,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Saudi Arabia.svg": {
+    "file": "b0b36326e3e5b74624ee8b5de8273ea00f7bbe9b5ba0da6250cbe7b3c637505e.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg",
+    "author": "<a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Consultative_Assembly_of_Saudi_Arabia\">The Shura Council</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": 19730315,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": 19730315,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Savoie.svg": {
+    "file": "981b1788f098ec5272e9e37d96dc4c6c956b3e0e7b981a6215181041a6f9b241.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Savoie.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Patricia.fidi\" title=\"User:Patricia.fidi\">Patricia.fidi</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of South Africa (1928-1982).svg": {
+    "file": "6f717ad6e125a61dd5c2e88a8e7e1fa2e8856b5f3b4240d735dc95f3e5491e97.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa_(1928%E2%80%931994,_dark_colors).svg",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/Parliament_of_South_Africa\" class=\"extiw\" title=\"w:Parliament of South Africa\">Parliament of South Africa</a> (Vector graphics image by <a href=\"//commons.wikimedia.org/wiki/User:Denelson83\" title=\"User:Denelson83\">Denelson83</a>)",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19280531,
+        "to": 19940420,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19280531,
+        "to": 19940420,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of South Africa.svg": {
+    "file": "90a3147fd9e2f81d659d247d7aa518b138901f73505bd72c1e6668178f749815.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+    "author": "Flag design by <a href=\"https://en.wikipedia.org/wiki/Frederick_Brownell\" class=\"extiw\" title=\"w:Frederick Brownell\">Frederick Brownell</a>, image by Wikimedia Commons users",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19940427,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19940427,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Spain.svg": {
+    "file": "af0b860424a9bd6af63dce070d7f7cb4c7b490c6269fc1cd4f35c45679a20500.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:RelShot_263\" title=\"User:RelShot 263\">RelShot 263</a>, <a href=\"//commons.wikimedia.org/wiki/User:Echando_una_mano\" title=\"User:Echando una mano\">Echando una mano</a>; earlier version was Pedro A. Gracia Fajardo, escudo de <a rel=\"nofollow\" class=\"external text\" href=\"http://www.060.es/guia_del_estado/programas_de_la_administracion/imagen_institucional/common/1_11.pdf\">Manual de Imagen Institucional de la Administración General del Estado</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19811206,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Spain"
+        ],
+        "entity": "Q29",
+        "kind": "flag",
+        "from": 19811206,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of The Mongol Empire 3.png": {
+    "file": "bb1e2e70b7ae960092e51fac2a06abfaf7ae858ca1c3b58d96c1a1b5649d5dcd.png",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Mongol_Empire_3.png",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:GalacticusBlueman\" title=\"User:GalacticusBlueman\">GalacticusBlueman</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Togo (3-2).svg": {
+    "file": "2a3334bb8ccd83e91c84055f258b86c36b9890a3e707c3f6d507d769c396f169.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Sangjinhwa\" title=\"User:Sangjinhwa\">Sangjinhwa</a>",
+    "license_url": null,
+    "temporal_status": "review_identity",
+    "historical_records": [
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19600428,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": false,
+        "status": "unverified"
+      },
+      {
+        "names": [],
+        "entity": "Q945",
+        "kind": "flag",
+        "from": 19600428,
+        "to": null,
+        "source": "https://www.wikidata.org/wiki/Q945",
+        "identity_exact": false,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": []
+  },
+  "Flag of Togo, Aichi.svg": {
+    "file": "777dfb874f12fd655fe38f939d9d37082beb5d43993c5e448c17b6875c1acf19.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo,_Aichi.svg",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Blibla&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Blibla (page does not exist)\">Blibla</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Tonga.svg": {
+    "file": "2a85421fae36d0a6e29fe93faf97a96087f023887ac033b0cbd2b2073cccd26a.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg",
+    "author": "Uelingatoni Ngu Tupoumalohi",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Tunisia.svg": {
+    "file": "0e8dd5d1b2a821a2669b3e7569db96681d86194e396682953e658ca018eb5e19.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg",
+    "author": "Various Wikimedia Commons' contributors",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": 19990703,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Tunisia"
+        ],
+        "entity": "Q948",
+        "kind": "flag",
+        "from": 19990703,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of Zambia (1964–1996).svg": {
+    "file": "7b6ad7e3cd54268741aec37fdf74587937f1f8f1e88066e3a29025cdff318562.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia_(1964%E2%80%931996).svg",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/User:Orange_Tuesday\" class=\"extiw\" title=\"en:User:Orange Tuesday\">Orange Tuesday</a> on <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of Zambia.svg": {
+    "file": "5a49c51dc87ec82838e3aadd45ac525cb4e0e7b85c4006c221e389a4125e6d56.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg",
+    "author": "Gabriel Ellison",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Zambia"
+        ],
+        "entity": "Q953",
+        "kind": "flag",
+        "from": 19960101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Zambia"
+        ],
+        "entity": "Q953",
+        "kind": "flag",
+        "from": 19960101,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of the Mataram Sultanate.svg": {
+    "file": "ee86a2b5abfcfcd6d1d15cb7f2d199c929ab036564035db5be04f7c226a2254d.svg",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Mataram_Sultanate.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Inayubhagya\" title=\"User:Inayubhagya\">Inayubhagya</a>",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of the Mongol Empire 3.svg": {
+    "file": "34c7573db184514e0ebb26f40162dc41fca80f8afafdc996897a8c335a3cec08.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Mongol_Empire_3.svg",
+    "author": "RblxFunkyGamer",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Flag of the Republic of China.svg": {
+    "file": "11a8acaecfcc6258cfeedc15555fbc4dbe2b1df640497be2d5dcb4f60a5c4167.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
+    "author": "<a href=\"https://en.wikipedia.org/wiki/Sun_Yat-sen\" class=\"extiw\" title=\"w:Sun Yat-sen\">Sun Yat-sen</a>",
+    "license_url": null,
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19281217,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Taiwan"
+        ],
+        "entity": "Q865",
+        "kind": "flag",
+        "from": 19281217,
+        "to": null,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Flag of the Third Saudi State-01.svg": {
+    "file": "f0e13de486461938fe8219e36345bc1ce536268b7ec56f2395a265b7248ab519.svg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Third_Saudi_State-01.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Guilherme_Paula\" title=\"User:Guilherme Paula\">Guilherme Paula</a>",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 18180801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19211101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 18180801,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      },
+      {
+        "names": [
+          "Saudi Arabia"
+        ],
+        "entity": "Q851",
+        "kind": "flag",
+        "from": null,
+        "to": 19211101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Lambang Kota Mataram.png": {
+    "file": "e478f5abf26a0c624ea5afe8373b460fcde80a24aa3d683a1f60fe004e6ddc5c.png",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lambang_Kota_Mataram.png",
+    "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/id:User:Meursault2004\" class=\"extiw\" title=\"w:id:User:Meursault2004\">Meursault2004</a> at <a href=\"https://en.wikipedia.org/wiki/id:\" class=\"extiw\" title=\"w:id:\">Indonesian Wikipedia</a>.",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "POL Gdańsk COA.svg": {
+    "file": "eedf0e772e3ff0418a205f0a3e8e4ecbe23a569ee2da32c0d5fa69256e63abb5.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:POL_Gda%C5%84sk_COA.svg",
+    "author": null,
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "POL Gdańsk flag.svg": {
+    "file": "bcee91f38206dcff4d23f07998670062412c161cedbe881305ccd63e2a93be15.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:POL_Gda%C5%84sk_flag.svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pitert\" title=\"User:Pitert\">User:Pitert</a>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Red Ensign of South Africa (1910–1912).svg": {
+    "file": "06eb30db9b76c3ccb74fb5bdb96b06954a6723b074359be1793580d24e869a69.svg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Ensign_of_South_Africa_(1910%E2%80%931912).svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fornax\" title=\"User:Fornax\">Fornax</a>, <a href=\"//commons.wikimedia.org/wiki/User:Zscout370\" title=\"User:Zscout370\">Zscout370</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19100101,
+        "to": 19120101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19100101,
+        "to": 19120101,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Red Ensign of South Africa (1912–1951).svg": {
+    "file": "9099120bebd04992f2a01f106df32c175b4350c5abb9049def6e5cef7e2e085f.svg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Ensign_of_South_Africa_(1912%E2%80%931951).svg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fornax\" title=\"User:Fornax\">Fornax</a>",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "temporal_status": "dated_candidate",
+    "historical_records": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19120101,
+        "to": 19280531,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ],
+    "exact_candidates": [
+      {
+        "names": [
+          "South Africa"
+        ],
+        "entity": "Q258",
+        "kind": "flag",
+        "from": 19120101,
+        "to": 19280531,
+        "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+        "identity_exact": true,
+        "status": "unverified"
+      }
+    ]
+  },
+  "Saba wapen.svg": {
+    "file": "aafec471aaa0454da18ee65e2f436cc7bace346a729abdf19de177d68ceef1b0.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Saba_wapen.svg",
+    "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Seal of Guam.svg": {
+    "file": "6eff24b73476e9482690dc61cf4d8519b28cf52cc264d5770f8de0fd86dfeec9.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Seal_of_Guam.svg",
+    "author": "Andrew Duhan",
+    "license_url": null,
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "Shawneeksflag.png": {
+    "file": "1258d7f59e7e7b3bb0e785d5e293810064a106349d7d2b1add5d67d414c32795.png",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shawneeksflag.png",
+    "author": "Masao Okazaki",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "temporal_status": "missing_date",
+    "historical_records": [],
+    "exact_candidates": []
+  },
+  "State emblem of Mongolia.svg": {
+    "file": "c43001e4d04337cc75d7358aecc9752f53c60677c1b499b985e958a8326391ef.svg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:State_emblem_of_Mongolia.svg",
+    "author": "Tseveendorjiin Oidov (Honored Artist of Mongolia)",
+    "license_url": null,
+    "temporal_status": "missing_date",
     "historical_records": [],
     "exact_candidates": []
   }

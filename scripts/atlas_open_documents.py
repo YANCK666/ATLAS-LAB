@@ -19,7 +19,7 @@ def contains_alias(text,aliases):
     return any(((' '+norm(a)+' ') in n) or (any(ord(c)>127 for c in a) and len(a)>1 and norm(a) in n) for a in aliases if len(norm(a))>=3 or any(ord(c)>127 for c in a))
 class Document(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.parts=[];self.buf=[];self.title=[];self.head=[];self.images=[];self.links=[];self.skip=0;self.in_title=False;self.in_heading=False;self.anchor=None;self.og_images=[]
+        super().__init__(convert_charrefs=True);self.parts=[];self.buf=[];self.title=[];self.head=[];self.images=[];self.links=[];self.skip=0;self.in_title=False;self.in_heading=False;self.anchor=None;self.og_images=[];self.positioned_images=[]
     def flush(self):
         p=' '.join(' '.join(self.buf).split());self.buf=[]
         if p:self.parts.append(p)
@@ -33,7 +33,8 @@ class Document(HTMLParser):
         if tag=='meta' and a.get('property')=='og:image' and a.get('content'):self.og_images.append(a['content'])
         if tag=='img':
             src=a.get('data-src') or a.get('src')
-            if src:self.images.append((src,a.get('alt','') or a.get('title','')))
+            if src:
+                alt=a.get('alt','') or a.get('title','');self.images.append((src,alt));self.positioned_images.append((src,alt,len(self.parts)))
         if tag=='a' and a.get('href'):self.anchor=[a['href'],[]]
     def handle_endtag(self,tag):
         if tag in ('script','style','nav','footer'):self.skip=max(0,self.skip-1);return
@@ -136,6 +137,17 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
                 if not image_url or (not (src,alt) in doc.images and not re.search(r'\.(?:png|gif|jpe?g|svg|webp)(?:$|\?)',image_url,re.I)):continue
                 if image_url not in [v['url'] for v in rec['image_references']]:
                     rec['image_references'].append({'url':image_url,'label':alt[:180],'state':'documentary_link_only'})
+            # In multi-region illustrated registries, a visible territorial label
+            # and adjoining heraldic description can ground the image even if its
+            # alt text does not itself say 'emblem'. Never inspect filenames for identity.
+            for src,alt,pos in doc.positioned_images:
+                if not contains_alias(alt,aliases):continue
+                nearby=doc.parts[max(0,pos-1):pos+4]
+                matches=[p for p in nearby if contains_alias(p,aliases) and HERALDIC.search(p) and language.concepts(p)]
+                if not matches:continue
+                u=public_url(src,final)
+                if u and u not in [v['url'] for v in rec['image_references']]:
+                    rec['image_references'].append({'url':u,'label':alt[:180],'state':'section_label_and_documented_description'})
             if territory_match and passages and (HERALDIC.search(title) or re.search(r'state logo|provincial logo|prefectural symbol',title,re.I)):
                 for src in doc.og_images[:1]:
                     u=public_url(src,final)

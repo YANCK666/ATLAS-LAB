@@ -5,6 +5,9 @@
       "https://park.org/Japan/Public/Hiroshima/htmleng/eintro.htm"
     ],
     "IND-20011": [
+      "https://nlcbharat.org/emblems/",
+      "https://www.newindianexpress.com/states/andhra-pradesh/2014/May/31/telangana-state-emblem-looks-simple-yet-profound-619441.html",
+      "https://en.wikipedia.org/wiki/Emblem_of_Telangana",
       "https://www.deccanchronicle.com/140530/nation-current-affairs/article/kakatiya-arch-charminar-telangana-state-logo",
       "https://telangana.com/gk/symbols.html",
       "https://www.indiatoday.in/india/south/story/telangana-to-have-new-logo-194930-2014-05-29"
@@ -81,6 +84,18 @@
         "page": "https://park.org/Japan/Public/Hiroshima/htmleng/eintro.htm",
         "url": "https://park.org/Japan/Public/Hiroshima/html/images/others/intro1.gif",
         "label": "Illustration adjacent to the Symbol of the prefecture section; observed on archived Hiroshima introduction"
+      }
+    ],
+    "IND-20011": [
+      {
+        "page": "https://nlcbharat.org/emblems/",
+        "url": "https://nlcbharat.org/wp-content/uploads/2024/02/Telangana.png",
+        "label": "Image adjacent to the Telangana section and its three-element documented emblem description"
+      },
+      {
+        "page": "https://www.newindianexpress.com/states/andhra-pradesh/2014/May/31/telangana-state-emblem-looks-simple-yet-profound-619441.html",
+        "url": "https://cf-images.assettype.com/TNIE%2Fimport%2F2014%2F5%2F31%2F5%2Foriginal%2F31emb.png?auto=format%2Ccompress&fit=max&w=480",
+        "label": "Illustration in dated 31 May 2014 article concerning the Telangana state emblem; may represent earlier version"
       }
     ]
   },

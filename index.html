@@ -1404,6 +1404,10 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
   function findCountryAt(lon, lat) {
     return countryFeatures.find(feature => d3.geoContains(feature, [lon, lat])) || null;
   }
+  function atlasRegionAt(lon,lat){
+    if(!['state','all'].includes(vq('atlasFlags').value)&&!vq('atlasAdmin').checked&&!vq('stateToggle').checked)return null;
+    return adminRows.find(r=>d3.geoContains(r.feature,[lon,lat]))||null;
+  }
   function setupTooltip() {
     mapWrap.addEventListener("mousemove", (e) => {
       if (isRotating || isPanning) { timeTooltip.style.display = "none"; return; }
@@ -1423,9 +1427,11 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
       const t = UI_TEXT[uiLanguage()] || UI_TEXT.en;
       const historical = politicalToggle.checked && !mode3;
       const historicalHit = historical ? historicalLookup(lon,lat) : null;
-      const countryLine = historical ? (historicalHit ? `<div class="tip-country">${historicalHit.emblem?.kind==='localflag' ? '<img class="country-flag" src="flags/national/flags/'+historicalHit.emblem.code+'.svg" alt="">' : historicalHit.emblem?.symbol ? '<span style="padding:2px 5px;background:'+historicalHit.emblem.fill+';color:'+historicalHit.emblem.ink+'">'+historicalHit.emblem.symbol+'</span>' : ''}<span>${historicalHit.name.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}</span></div><div class="tip-meta">${[historicalHit.original,historicalHit.native].filter(Boolean).map(v=>v.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))).join(" · ")}</div><div class="tip-meta">Recorte histórico: ${historicalHit.year}</div><div class="tip-meta">${historicalHit.profile?"Centros: "+historicalHit.profile[0]+"<br>Idiomas: "+historicalHit.profile[1]+"<br>Religião: "+historicalHit.profile[2]+"<br>Administração: "+historicalHit.profile[3]+"<br>Perfil preliminar — validação documental pendente":"Cultura e administração: sem dados incorporados"}</div><div class="tip-meta">População e registros municipais: sem dados incorporados</div><div class="tip-meta">${historicalHit.overlaps?.length?"Sobreposição cartográfica (causa não determinada): "+historicalHit.overlaps.map(v=>v.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))).join(", "):""}</div><div class="tip-meta">${historicalHit.emblem?.file?`<img class="country-flag" src="${atlasFlagURL(historicalHit.emblem.file).replace(/"/g,"&quot;")}" alt="Símbolo histórico"> `:""}${historicalHit.emblem?.label||"Símbolo ainda não validado · consulta pode estar incompleta"}</div>` : '<div class="tip-meta">Sem identificação histórica neste recorte</div>') : country ? `<div class="tip-country">${flagMarkup(country,"country-flag")}<span>${countryName(country)}</span></div>` : "";
+      const region=historical?null:atlasRegionAt(lon,lat);
+      const countryLine = region ? `<div class="tip-country"><span></span></div>` : historical ? (historicalHit ? `<div class="tip-country">${historicalHit.emblem?.kind==='localflag' ? '<img class="country-flag" src="flags/national/flags/'+historicalHit.emblem.code+'.svg" alt="">' : historicalHit.emblem?.symbol ? '<span style="padding:2px 5px;background:'+historicalHit.emblem.fill+';color:'+historicalHit.emblem.ink+'">'+historicalHit.emblem.symbol+'</span>' : ''}<span>${historicalHit.name.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}</span></div><div class="tip-meta">${[historicalHit.original,historicalHit.native].filter(Boolean).map(v=>v.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))).join(" · ")}</div><div class="tip-meta">Recorte histórico: ${historicalHit.year}</div><div class="tip-meta">${historicalHit.profile?"Centros: "+historicalHit.profile[0]+"<br>Idiomas: "+historicalHit.profile[1]+"<br>Religião: "+historicalHit.profile[2]+"<br>Administração: "+historicalHit.profile[3]+"<br>Perfil preliminar — validação documental pendente":"Cultura e administração: sem dados incorporados"}</div><div class="tip-meta">População e registros municipais: sem dados incorporados</div><div class="tip-meta">${historicalHit.overlaps?.length?"Sobreposição cartográfica (causa não determinada): "+historicalHit.overlaps.map(v=>v.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))).join(", "):""}</div><div class="tip-meta">${historicalHit.emblem?.file?`<img class="country-flag" src="${atlasFlagURL(historicalHit.emblem.file).replace(/"/g,"&quot;")}" alt="Símbolo histórico"> `:""}${historicalHit.emblem?.label||"Símbolo ainda não validado · consulta pode estar incompleta"}</div>` : '<div class="tip-meta">Sem identificação histórica neste recorte</div>') : country ? `<div class="tip-country">${flagMarkup(country,"country-flag")}<span>${countryName(country)}</span></div>` : "";
       const solarLabel = (UI_TEXT[uiLanguage()] || UI_TEXT.en).solarTime;
       timeTooltip.innerHTML = `${countryLine}<div><strong>${localSolar}</strong> <span class="tip-meta">${solarLabel}</span></div><div class="tip-meta">${coords}</div>`;
+      if(region){const line=timeTooltip.querySelector(".tip-country span");if(line)line.textContent=region.name+(country?" · "+countryName(country):"");}
       timeTooltip.style.display = "block";
       timeTooltip.style.left = Math.max(0,Math.min(e.clientX-rect.left+15,rect.width-timeTooltip.offsetWidth-8))+"px";
       timeTooltip.style.top = Math.max(0,Math.min(e.clientY-rect.top+15,rect.height-timeTooltip.offsetHeight-8))+"px";
@@ -1815,6 +1821,7 @@ sunMoveCheckbox.addEventListener("change", () => {
       if(!el.getClientRects().length||getComputedStyle(el).display==="none"||el.closest('[style*="display: none"]'))continue;
       if(Math.hypot(x-Number(el.getAttribute("cx")),y-Number(el.getAttribute("cy")))<=Number(el.getAttribute("r"))+5/zoom)hits.push(el.dataset.atlasName||({sun:"Sol",moon:"Lua",atlasPole:"Referência polar"})[el.id]);
     }
+    const region=politicalToggle.checked?null:atlasRegionAt(...geo);if(region){openObject(region);return;}
     const country=control("borders").checked?findCountryAt(...geo):null;
     atlasSelected={geo,hits,country}; if(country&&(!selectedCountryFeature||countryIso(country)!==countryIso(selectedCountryFeature)))showInfo(country);refreshAtlasSelection(getSimulatedDate());
   }
@@ -1976,7 +1983,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   }
   function atlasVisualRegionCode(row){
     const p=row.feature?.properties||{};
-    const candidates=[p.iso_3166_2,p.iso_3166_2_code,row.code,p.adm1_code].filter(Boolean).map(v=>String(v).toLowerCase());
+    const candidates=[row.code,p.wikidataid,p.iso_3166_2,p.iso_3166_2_code,p.adm1_code].filter(Boolean).map(v=>String(v).toLowerCase());
     return candidates.find(v=>localFlags[v])||candidates.find(v=>/^[a-z]{2}-[a-z0-9-]+$/.test(v))||candidates[0]||String(row.name||'').toLowerCase();
   }
   function atlasRegionalRequest(row,code,countryCode,date){
@@ -2097,14 +2104,14 @@ sunMoveCheckbox.addEventListener("change", () => {
       const regional=atlasRegionalSymbols.get(code+'|'+date);
       const own=typeof localFlags[code]==='string'?localFlags[code]:regional?.src;
       const parent=typeof localFlags[countryCode]==='string'?localFlags[countryCode]:/^[a-z]{2}$/.test(countryCode)?'flags/national/flags/'+countryCode+'.svg':null;
-      const src=own||parent||null;
+      const src=own||'flags/desconhecida.svg';
       if(!own&&!r.baseOnly&&r.name)atlasRegionalRequest(r,code,countryCode,date);
-      if(!src&&!r.baseOnly)missing++;
+      if(!own&&!r.baseOnly)missing++;
       const f=r.feature,d=path(f); if(!d)continue;
       const color='#c4a1f0';
       const group=visualGroup.append('g').attr('opacity',opacity);
       group.append('path').attr('d',d).attr('fill',color).attr('fill-rule','evenodd');
-      if(!r.baseOnly)group.append('title').text(own?'Símbolo territorial: '+(regional?.source||'catálogo local'):parent?'Representação provisória nacional · '+countryCode.toUpperCase():'Símbolo em investigação');
+      if(!r.baseOnly)group.append('title').text(own?'Símbolo territorial: '+(regional?.source||'catálogo local'):'Símbolo em investigação');
       if(!r.baseOnly&&src){
         const parts=f.geometry?.type==='MultiPolygon'?f.geometry.coordinates.map(coordinates=>normalizeGeo({...f,geometry:{type:'Polygon',coordinates}})):[f];
         for(const part of parts){
@@ -2112,13 +2119,13 @@ sunMoveCheckbox.addEventListener("change", () => {
           const w=pb[1][0]-pb[0][0],h=pb[1][1]-pb[0][1];if(w<=0||h<=0)continue;
           const id='atlasFlagClip'+count++;
           visualDefs.append('clipPath').attr('id',id).attr('clipPathUnits','userSpaceOnUse').append('path').attr('d',pd).attr('clip-rule','evenodd');
-          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(parent&&this.getAttribute('href')!==parent)this.setAttribute('href',parent);else this.remove();});
+          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(r.name)atlasRegionalRequest(r,code,countryCode,date);if(this.getAttribute('href')!=='flags/desconhecida.svg')this.setAttribute('href','flags/desconhecida.svg');else this.remove();});
         }
       }
       group.append('path').attr('d',d).attr('fill','none').attr('stroke',color).attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').attr('stroke-linejoin','round');
     }
-    if(flags!=='none')notes.push(count+' bandeiras solicitadas · catálogo local prioritário; fallback nacional e aquisição regional ativados.'+(missing?' · '+missing+' sem imagem':'')+(flags==='state'&&!selectedAdmin?'':''));
-    if(vq('atlasAdmin').checked||vq('stateToggle').checked){visualGroup.selectAll('path.admin12').data(adminRows).join('path').attr('class','admin12').attr('d',r=>path(r.feature)).attr('fill','none').attr('stroke','#c4a1f0').attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').style('pointer-events','all').style('fill','transparent').on('click',(e,r)=>{e.stopPropagation();selectResult(r);});notes.push(adminRows.length+' divisões no catálogo local.');}
+    if(flags!=='none')notes.push(count+' bandeiras solicitadas · catálogo local prioritário; símbolos ausentes marcados com ?; aquisição regional ativada.'+(missing?' · '+missing+' sem imagem':'')+(flags==='state'&&!selectedAdmin?'':''));
+    if(stateMode||vq('atlasAdmin').checked||vq('stateToggle').checked){visualGroup.selectAll('path.admin12').data(adminRows).join('path').attr('class','admin12').attr('d',r=>path(r.feature)).attr('fill','none').attr('stroke','#c4a1f0').attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').style('pointer-events','all').style('fill','transparent').on('click',(e,r)=>{e.stopPropagation();selectResult(r);});notes.push(adminRows.length+' divisões no catálogo local.');}
     if(vq('stateNameToggle').checked)visualGroup.selectAll('text.adminName21').data(adminRows).join('text').attr('class','adminName21 state-name').attr('x',r=>path.centroid(r.feature)[0]).attr('y',r=>path.centroid(r.feature)[1]).text(r=>r.name);if(vq('atlasClimate').checked)notes.push('Clima histórico: pacote temporal ainda não instalado.');vq('atlasVisualStatus').textContent=notes.join(' · ')||'Base original ativa.';}
   visualPanel.addEventListener('change',e=>{if(e.target.id==='atlasCountry')regionOptions();if(e.target.id==='atlasRegion'&&e.target.value){const r=regionIndex.find(r=>r.id===e.target.value&&r.key===vq('atlasCountry').value);if(r)selectResult({...r,kind:'admin',type:'Estado / província'});}regionSignature='';renderVisual();scheduleRegions();});vq('atlasOpacity').addEventListener('input',renderVisual);
   let oldVisualZoom=-1;setInterval(()=>{if(countryFeatures.length&&oldVisualZoom===-1){oldVisualZoom=Math.floor(zoom);renderVisual();scheduleRegions();}},700);

@@ -128,7 +128,9 @@
   "Arawaks": [],
   "Archaic Amerindian hunter-gatherers": [],
   "Arctic marine mammal hunters": [],
-  "Argentina": [],
+  "Argentina": [
+    "Flag of Argentina.svg"
+  ],
   "Arikapú": [],
   "Arikara": [],
   "Arma": [],
@@ -302,7 +304,10 @@
   "Bosporan Kingdom": [],
   "Bosporian Kingdom": [],
   "Bostos": [],
-  "Botswana": [],
+  "Botswana": [
+    "Coat of arms of Botswana.svg",
+    "Flag of Botswana.svg"
+  ],
   "Brandenburg": [],
   "Brazil": [],
   "Bremen": [],
@@ -575,7 +580,10 @@
   "Dangbon": [],
   "Danggali": [],
   "Danube Bulgars": [],
-  "Danzig": [],
+  "Danzig": [
+    "POL Gdańsk COA.svg",
+    "POL Gdańsk flag.svg"
+  ],
   "Dapenkeng culture": [],
   "Dardania": [],
   "Darfur": [],
@@ -690,7 +698,9 @@
   "Entiat": [],
   "Envuga (Kawahib)": [],
   "Enxet": [],
-  "Eora": [],
+  "Eora": [
+    "Arms of Sydney.svg"
+  ],
   "Eperara Siapidara": [],
   "Equatorial Guinea": [],
   "Erie": [],
@@ -701,7 +711,9 @@
   "Esselen": [],
   "Essequibo": [],
   "Essex": [],
-  "Estonia": [],
+  "Estonia": [
+    "Flag of Estonia.svg"
+  ],
   "Ests": [],
   "Ethiopia": [],
   "Ethiopia (Italy)": [],
@@ -737,7 +749,9 @@
   "French Guiana": [],
   "French Indo-China": [],
   "French Indochina": [],
-  "French Somaliland": [],
+  "French Somaliland": [
+    "Flag of France.svg"
+  ],
   "French West Africa": [],
   "Frisians": [],
   "Fulani Empire": [],
@@ -831,7 +845,10 @@
   "Guadeloupe": [],
   "Guahibo/Hiwi": [],
   "Guajajara": [],
-  "Guam": [],
+  "Guam": [
+    "Flag of Guam.svg",
+    "Seal of Guam.svg"
+  ],
   "Guamar / Pecchichitane": [],
   "Guamares": [],
   "Guanaca": [],
@@ -960,7 +977,31 @@
   "Huetar": [],
   "Hul Kuhk’u": [],
   "Hul'qumi'num Treaty Group": [],
-  "Hungary": [],
+  "Hungary": [
+    "Flag of Hungary (11th-12th century).svg",
+    "Flag of Hungary (1301-1382).svg",
+    "Flag of Hungary (13th century).svg",
+    "Flag of Hungary (1848-1849, 1867-1869).svg",
+    "Flag of Hungary (1869-1874).svg",
+    "Flag of Hungary (1874-1896).svg",
+    "Flag of Hungary (1896-1915).svg",
+    "Flag of Hungary (1915-1918, 1919-1946).svg",
+    "Flag of Hungary (1918–1919).svg",
+    "Flag of Hungary (1919).svg",
+    "Flag of Hungary (1946-1949, 1956-1957).svg",
+    "Flag of Hungary (1949-1956).svg",
+    "Flag of Hungary (1989-2003).svg",
+    "Flag of Hungary (895-1000).svg",
+    "Flag of Hungary (late 12th century).svg",
+    "Flag of Hungary.svg",
+    "Flag of Louis II of Hungary.svg",
+    "Flag of Matthias I of Hungary.svg",
+    "Flag of Sigismund of Hungary.svg",
+    "Flag of Stephen I of Hungary.svg",
+    "Flag of Vladislaus I of Hungary.svg",
+    "Flag of Vladislaus II of Hungary.svg",
+    "Flag of the Habsburg Monarchy.svg"
+  ],
   "Huni Kuin": [],
   "Hunkpapa": [],
   "Hunnic Empire": [],
@@ -1012,10 +1053,15 @@
   "Iogys": [],
   "Iowa": [],
   "Iowa (Oklahoma)": [],
-  "Iran": [],
+  "Iran": [
+    "First Flag of I.R.Iran.svg",
+    "Flag of Iran.svg"
+  ],
   "Iranian pastoralists": [],
   "Iraq": [],
-  "Ireland": [],
+  "Ireland": [
+    "Flag of Ireland.svg"
+  ],
   "Irlanda": [],
   "Iron Age chieftainships": [],
   "Iron Age megalith cultures": [],
@@ -1031,7 +1077,12 @@
   "Isle de Jean Charles Biloxi-Chitimacha-Choctaw": [],
   "Israel": [],
   "Italian Somaliland": [],
-  "Italy": [],
+  "Italy": [
+    "Flag of Italy (1861–1946).svg",
+    "Flag of Italy (1946–2003).svg",
+    "Flag of Italy (2003–2006).svg",
+    "Flag of Italy.svg"
+  ],
   "Itazipco": [],
   "Itelmen": [],
   "Itonama": [],
@@ -1048,7 +1099,10 @@
   "Jaminjung": [],
   "Janabres": [],
   "Janos": [],
-  "Japan": [],
+  "Japan": [
+    "Flag of Japan (1870–1999).svg",
+    "Flag of Japan.svg"
+  ],
   "Japan (USA)": [],
   "Japan (Warring States)": [],
   "Jaqaru": [],
@@ -1364,7 +1418,12 @@
   "Lheidli T'enneh": [],
   "Liao": [],
   "Liberia": [],
-  "Libya": [],
+  "Libya": [
+    "Flag of Libya (1969–1972).svg",
+    "Flag of Libya (1972–1977).svg",
+    "Flag of Libya (1977–2011).svg",
+    "Flag of Libya.svg"
+  ],
   "Libya (IT)": [],
   "Lickanantay": [],
   "Liechtenstein": [],
@@ -1432,10 +1491,16 @@
   "Malagasy": [],
   "Malak malak": [],
   "Malawi": [],
-  "Malay": [],
+  "Malay": [
+    "Blason Malay en Saone et Loire.svg"
+  ],
   "Malaya": [],
   "Malays": [],
-  "Malaysia": [],
+  "Malaysia": [
+    "Coat of arms of Malaysia.svg",
+    "Flag of Malaya (1950–1963).svg",
+    "Flag of Malaysia.svg"
+  ],
   "Malaysian Islamic states": [],
   "Mali": [],
   "Malkana": [],
@@ -1488,7 +1553,11 @@
   "Massacoes": [],
   "Massawomeck": [],
   "Matagalpa/Cacaopera": [],
-  "Mataram": [],
+  "Mataram": [
+    "Flag of Mataram City.png",
+    "Flag of the Mataram Sultanate.svg",
+    "Lambang Kota Mataram.png"
+  ],
   "Matawai": [],
   "Matecumbe": [],
   "Matetamãe/Cinta Larga": [],
@@ -1611,12 +1680,19 @@
   "Mon-Khmer": [],
   "Monacan": [],
   "Moneton": [],
-  "Mongol Empire": [],
+  "Mongol Empire": [
+    "Flag of The Mongol Empire 3.png",
+    "Flag of the Mongol Empire 3.svg"
+  ],
   "Mongolia": [
     "Flag of Mongolia (1992–2011).svg",
-    "Flag of the Mongolian People's Republic (1945–1992).svg"
+    "Flag of Mongolia.svg",
+    "Flag of the Mongolian People's Republic (1945–1992).svg",
+    "State emblem of Mongolia.svg"
   ],
-  "Mongols": [],
+  "Mongols": [
+    "Flag of Mongolia.svg"
+  ],
   "Monqui": [],
   "Montagnais Innu": [],
   "Montana": [],
@@ -1631,7 +1707,10 @@
   "Moravians": [],
   "Mordvinians": [],
   "Moregena": [],
-  "Morocco": [],
+  "Morocco": [
+    "Coat of arms of Morocco.svg",
+    "Flag of Morocco.svg"
+  ],
   "Morocco (France)": [],
   "Moses/Columbia": [],
   "Mosetén": [],
@@ -2003,7 +2082,9 @@
   "Phrygians": [],
   "Picts": [],
   "Piipaash (Maricopa)": [],
-  "Pijao": [],
+  "Pijao": [
+    "Flag of Pijao (Quindío).svg"
+  ],
   "Pilagal'ek": [],
   "Pima": [],
   "Pinikura": [],
@@ -2162,15 +2243,22 @@
   "Russia": [],
   "Russian Empire": [],
   "Rwanda": [
+    "Coat of arms of Rwanda.svg",
     "Flag of Rwanda (1961–2001).svg",
-    "Flag of Rwanda (January – September 1961).svg"
+    "Flag of Rwanda (January – September 1961).svg",
+    "Flag of Rwanda.svg"
   ],
   "Rwanda (Belgium)": [],
   "Ryazan": [],
   "S'Klallam": [],
   "Saami": [],
   "Saar Protectorate": [],
-  "Saba": [],
+  "Saba": [
+    "Coat of arms of Sabah.svg",
+    "Flag of Saba.svg",
+    "Flag of Sabah.svg",
+    "Saba wapen.svg"
+  ],
   "Sabines": [],
   "Sabini": [],
   "Sabirs": [],
@@ -2227,14 +2315,22 @@
   "Sasanian dependencies": [],
   "Sataré-Mawé": [],
   "Satavahanihara": [],
-  "Saudi Arabia": [],
+  "Saudi Arabia": [
+    "Flag of Nejd (1921).svg",
+    "Flag of Saudi Arabia (1938–1973).svg",
+    "Flag of Saudi Arabia.svg",
+    "Flag of the Third Saudi State-01.svg"
+  ],
   "Saugeen Complex": [],
   "Sauk Suiattle": [],
   "Sauk and Meskwaki": [],
   "Saunan": [],
   "Saura": [],
   "Savanna hunter-gatherers": [],
-  "Savoy": [],
+  "Savoy": [
+    "Blason duché fr Savoie.svg",
+    "Flag of Savoie.svg"
+  ],
   "Saxons": [],
   "Saxony": [],
   "Saylan": [],
@@ -2280,7 +2376,9 @@
   "Shawanaua": [],
   "Shawandasse Tula (Shawanwaki/Shawnee)": [],
   "Shawi": [],
-  "Shawnee": [],
+  "Shawnee": [
+    "Shawneeksflag.png"
+  ],
   "Shellfish gatherers": [],
   "Shigom": [],
   "Shipibo-Konibo": [],
@@ -2353,7 +2451,12 @@
   "Songhai": [],
   "Soomra Emirate": [],
   "Sotho": [],
-  "South Africa": [],
+  "South Africa": [
+    "Flag of South Africa (1928-1982).svg",
+    "Flag of South Africa.svg",
+    "Red Ensign of South Africa (1910–1912).svg",
+    "Red Ensign of South Africa (1912–1951).svg"
+  ],
   "South Australia (UK)": [],
   "South Carolina": [],
   "South Russia": [],
@@ -2363,7 +2466,17 @@
   "Southern Pomo": [],
   "Southern Rhodesia": [],
   "Southern Xiongnu": [],
-  "Spain": [],
+  "Spain": [
+    "Flag of Spain (1701–1760).svg",
+    "Flag of Spain (1760–1785).svg",
+    "Flag of Spain (1785–1873, 1875–1931).svg",
+    "Flag of Spain (1938–1945).svg",
+    "Flag of Spain (1945–1977).svg",
+    "Flag of Spain (1977–1981).svg",
+    "Flag of Spain.svg",
+    "Flag of the First Spanish Republic.svg",
+    "Flag of the Second Spanish Republic.svg"
+  ],
   "Spanish Guinea": [],
   "Spanish Morocco": [],
   "Spanish Sahara": [],
@@ -2428,7 +2541,10 @@
   "Tagé Cho Hudän (Little Salmon/Carmacks)": [],
   "Tahues": [],
   "Taino": [],
-  "Taiwan": [],
+  "Taiwan": [
+    "Flag of China (1912–1928).svg",
+    "Flag of the Republic of China.svg"
+  ],
   "Taiwanese Tribes": [],
   "Tajikistan": [],
   "Takalak": [],
@@ -2444,7 +2560,9 @@
   "Tanacross": [],
   "Tanana": [],
   "Tancalba": [],
-  "Tang Empire": [],
+  "Tang Empire": [
+    "Flag of Tang Dynasty (China).svg"
+  ],
   "Tanimuka": [],
   "Tano": [],
   "Tanzania, United Republic of": [],
@@ -2519,8 +2637,9 @@
   "Tobosos": [],
   "Tocobaga": [],
   "Togo": [
-    "Flag of Togo (1957–1958).svg",
-    "Flag of Togo (1958–1960).svg"
+    "Emblem of Togo, Aichi.svg",
+    "Flag of Togo (3-2).svg",
+    "Flag of Togo, Aichi.svg"
   ],
   "Togoland": [],
   "Tohono O'odham": [],
@@ -2530,7 +2649,10 @@
   "Toltec Empire": [],
   "Tolupan": [],
   "Tomabela": [],
-  "Tonga": [],
+  "Tonga": [
+    "Coat of arms of Tonga.svg",
+    "Flag of Tonga.svg"
+  ],
   "Tongva": [],
   "Tonkawa": [],
   "Tonkawa (Oklahoma)": [],
@@ -2575,7 +2697,10 @@
   "Tungusic Tribes": [],
   "Tunica": [],
   "Tunis": [],
-  "Tunisia": [],
+  "Tunisia": [
+    "Flag of Tunisia (1959–1999).svg",
+    "Flag of Tunisia.svg"
+  ],
   "Tunxis": [],
   "Tupari": [],
   "Tupinambá": [],
@@ -2946,7 +3071,10 @@
   "Zacatecs": [],
   "Zaire": [],
   "Zaire (Belgium)": [],
-  "Zambia": [],
+  "Zambia": [
+    "Flag of Zambia (1964–1996).svg",
+    "Flag of Zambia.svg"
+  ],
   "Zanzibar": [],
   "Zapotec": [],
   "Zapotec Empire": [],

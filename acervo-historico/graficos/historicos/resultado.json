@@ -1,8 +1,8 @@
 {
-  "candidates": 6,
-  "downloaded_references": 503,
-  "unique_files": 503,
+  "candidates": 102,
+  "downloaded_references": 560,
+  "unique_files": 560,
   "errors": [],
-  "dated_eligible": 6,
-  "policy": "identity and bounded dates before download"
+  "acquisition_eligible": 102,
+  "policy": "preserve candidates before identity and date validation"
 }

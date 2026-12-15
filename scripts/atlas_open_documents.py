@@ -6,6 +6,8 @@ from pathlib import Path
 from html.parser import HTMLParser
 import atlas_symbol_language as language
 SYMBOL=re.compile(r'coat.of.arms|emblem|symbol|flag|seal|herald|blason|bras[aã]o|bandeira|emblema|escudo|wappen|flagge|герб|флаг|県章|旗章|省徽|徽章|国徽|문장|lambang|चिह्न|शासन',re.I)
+HERALDIC=re.compile(r'\b(?:coat[ -]of[ -]arms|emblems?|flags?|state seal|provincial seal|heraldry|blason|bras[aã]o|bandeira|emblema|escudo|wappen|flagge|герб|флаг)\b|県章|旗章|省徽|徽章|国徽|문장|lambang|चिह्न',re.I)
+NONHERALDIC=re.compile(r'phonetic symbols?|romanization|romanisation|pinyin|symbolic notation|prefectural (?:bird|flower|tree|fish|animal)|state (?:bird|flower|tree|fish|animal)|símbolos? fonéticos?',re.I)
 MEANING=re.compile(r'represent|symboli[sz]|symbolis|meaning|signif|express|stands for|signifie|bedeut|steht für|символиз|обознач|象徴|表現|寓意|象征|상징|प्रतिनिधि',re.I)
 DATE=re.compile(r'\b(?:1[0-9]{3}|20[0-9]{2})\s*[-–—]\s*(?:1[0-9]{3}|20[0-9]{2})\b|\b(?:adopted|abolished|in use|until|selected|decided|dated|approved)\b[^.;\n]{0,55}\b(?:1[0-9]{3}|20[0-9]{2})\b|\b(?:1[0-9]{3}|20[0-9]{2})-\d{2}-\d{2}\b',re.I)
 NATIVE={'JP':'ja','CN':'zh','AO':'pt','BR':'pt','IN':'hi','RU':'ru','DE':'de','FR':'fr','IT':'it','ES':'es','MX':'es','IR':'fa','IQ':'ar','SA':'ar','AE':'ar','KR':'ko','ID':'id','TR':'tr','PL':'pl','UA':'uk','TH':'th','VN':'vi'}
@@ -55,11 +57,15 @@ def scoped_passages(doc,aliases):
     for p in doc.parts:
         if len(p)<35 or len(p)>4500:continue
         if not (title_match or contains_alias(p,aliases)):continue
-        if not SYMBOL.search(p) and not (MEANING.search(p) and language.concepts(p)):continue
+        strong=bool(HERALDIC.search(p))
+        if not strong:
+            if NONHERALDIC.search(p):continue
+            if not (re.search(r'\b(?:symbol of the prefecture|prefectural symbol|state symbol|territorial symbol|regional symbol)\b',p,re.I) or (MEANING.search(p) and language.concepts(p) and HERALDIC.search(title))):continue
+        if NONHERALDIC.search(p) and not strong:continue
         motifs=sorted(language.concepts(p))
         meaning=bool(MEANING.search(p))
         dates=DATE.findall(p)
-        if not (motifs or meaning or dates):continue
+        if not (motifs or meaning or (dates and strong)):continue
         # Retain derived tokens and a digest, not a scraped article. The URL is the audit reference.
         result.append({'motifs':motifs,'meaning_statement':meaning,'date_mentions':list(dict.fromkeys(dates))[:8],
                        'text_sha256':hashlib.sha256(p.encode()).hexdigest(),'scope':'page_title_or_exact_territory_in_passage',
@@ -98,7 +104,7 @@ def discover(engine,target,seeds):
             attempts.append({'provider':'linked_public_encyclopedia','found':len(ent.get('sitelinks',{}))})
         except Exception as exc:attempts.append({'provider':'linked_public_encyclopedia','error':str(exc)})
     return list(dict.fromkeys(urls))[:7],attempts
-def research(engine,target,seeds,assets,observations,known_images):
+def research(engine,target,seeds,assets,observations,known_images,context_sources):
     aliases=list(dict.fromkeys(target.get('aliases',[])+[target.get('name','')]+target.get('extra_aliases',[])))
     aliases=[a for a in aliases if a]
     urls,attempts=discover(engine,target,seeds)
@@ -144,6 +150,7 @@ def research(engine,target,seeds,assets,observations,known_images):
         for known in known_images:
             if known.get('page')==d['url'] and public_url(known.get('url','')):
                 d['image_references'].append({'url':known['url'],'label':known.get('label',''),'state':'documentary_link_only'})
+        d['image_references']=list({x['url']:x for x in reversed(d['image_references'])}.values())[::-1]
         for ref in d['image_references'][:2]:
             try:
                 u=ref['url']
@@ -170,16 +177,34 @@ def research(engine,target,seeds,assets,observations,known_images):
         observed.append({'asset_sha256':obs['asset_sha256'],'provenance':obs['provenance'],'comparison':comparisons})
     meanings=sum(p['meaning_statement'] for d in useful for p in d['passages'])
     dates=list(dict.fromkeys(v for d in useful for p in d['passages'] for v in p['date_mentions']))
-    return {'id':target['id'],'historical_probe':bool(target.get('historical_probe')),'coordinates':target.get('coordinates'),'source_attempts':attempts,'documents':evidence,'documentary_hosts':sorted(hosts),'meaning_passages':meanings,'matched_visible_observations':observed,'dates':dates,'motifs':sorted(motifs),'state':'documentary_evidence_found' if useful else 'continue_alternate_sources','meaning_automatically_proven':False,'publication_eligible':False}
+    contexts=[]
+    for entry in context_sources[:3]:
+        url=entry['url'];record={'url':url,'scope':'broader_jurisdiction_not_territorial_identity','claim':entry['claim'],'matched':False}
+        try:
+            if not engine.robots(url):raise ValueError('public crawler rules unavailable or disallow')
+            status,_,raw,_,charset=engine.get(url,5000000,lambda u:engine.equivalent_host(host(u),host(url)),timeout=12)
+            d=Document();d.feed(raw.decode(charset,'replace'));d.flush();body=norm(' '.join(d.parts))
+            record.update(status=status,matched=all(norm(x) in body for x in entry['required_terms']))
+        except Exception as exc:record['error']=str(exc)
+        contexts.append(record)
+    dated=[]
+    if target.get('historical_probe'):
+        for d in useful:
+            for v in d['image_references']:
+                yr=re.search(r'\b(1[0-9]{3}|20[0-9]{2})\s*[-–—]\s*(1[0-9]{3}|20[0-9]{2})\b',v['label'])
+                if yr and v.get('state')=='retrieved_decoded_reference':
+                    dated.append({**v,'document':d['url'],'documented_period':[int(yr[1]),int(yr[2])],'current_territory_mapping':False})
+    latest=max(dated,key=lambda d:(d['documented_period'][1],d['documented_period'][0]),default=None)
+    return {'context_references':contexts,'latest_dated_image_reference':latest,'id':target['id'],'historical_probe':bool(target.get('historical_probe')),'coordinates':target.get('coordinates'),'source_attempts':attempts,'documents':evidence,'documentary_hosts':sorted(hosts),'meaning_passages':meanings,'matched_visible_observations':observed,'dates':dates,'motifs':sorted(motifs),'state':'documentary_evidence_found' if useful else 'continue_alternate_sources','meaning_automatically_proven':False,'publication_eligible':False}
 def run(engine,targets,records,config):
     by_id=config.get('sources',{});obs=config.get('observations',[])
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        futures={pool.submit(research,engine,t,by_id.get(t['id'],[]),records.get(t['id'],{}).get('assets',[]),obs,config.get('image_references',{}).get(t['id'],[])):t['id'] for t in targets}
+        futures={pool.submit(research,engine,t,by_id.get(t['id'],[]),records.get(t['id'],{}).get('assets',[]),obs,config.get('image_references',{}).get(t['id'],[]),config.get('context_sources',{}).get(t['id'],[])):t['id'] for t in targets}
         result={}
         for f in concurrent.futures.as_completed(futures):
             ident=futures[f]
             try:r=f.result()
             except Exception as e:r={'id':ident,'error':str(e),'state':'continue_alternate_sources'}
             result[ident]=r
-            print('ATLAS_DOCUMENTARY',json.dumps({'id':ident,'state':r['state'],'hosts':r.get('documentary_hosts',[]),'meaning_passages':r.get('meaning_passages',0),'dates':r.get('dates',[]),'motifs':r.get('motifs',[]),'visual_observations':r.get('matched_visible_observations',[]),'source_attempts':[{'url':d['url'],'status':d['status'],'error':d.get('error'),'passages':len(d['passages']),'image_references':len(d['image_references']),'decoded_references':sum(x.get('state')=='retrieved_decoded_reference' for x in d['image_references']),'image_errors':[x.get('error') for x in d['image_references'] if x.get('error')]} for d in r.get('documents',[])]},ensure_ascii=False),flush=True)
+            print('ATLAS_DOCUMENTARY',json.dumps({'id':ident,'state':r['state'],'hosts':r.get('documentary_hosts',[]),'meaning_passages':r.get('meaning_passages',0),'dates':r.get('dates',[]),'motifs':r.get('motifs',[]),'contexts':r.get('context_references',[]),'latest_dated_image_reference':r.get('latest_dated_image_reference'),'visual_observations':r.get('matched_visible_observations',[]),'source_attempts':[{'url':d['url'],'status':d['status'],'error':d.get('error'),'passages':len(d['passages']),'image_references':len(d['image_references']),'decoded_references':sum(x.get('state')=='retrieved_decoded_reference' for x in d['image_references']),'image_errors':[x.get('error') for x in d['image_references'] if x.get('error')]} for d in r.get('documents',[])]},ensure_ascii=False),flush=True)
     return result

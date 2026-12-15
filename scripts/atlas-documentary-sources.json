@@ -76,5 +76,34 @@
         "label": "Museum collection object: flag of German Democratic Republic, 1959–1990"
       }
     ]
+  },
+  "context_sources": {
+    "CHN-1150": [
+      {
+        "url": "https://en.wikipedia.org/wiki/List_of_Chinese_flags",
+        "required_terms": [
+          "mainland does not have provincial flags"
+        ],
+        "claim": "independent source reports lack of distinct provincial flags in mainland China; not proof of absence of a provincial emblem"
+      }
+    ],
+    "AGO-1874": [
+      {
+        "url": "https://groups.io/g/flags/topics?after=1752309190371666995&page=420",
+        "required_terms": [
+          "Angola Provincial emblems",
+          "Provinces have no flags",
+          "generic logos"
+        ],
+        "claim": "vexillology discussion reports shared provincial administrative logos, not proof of absence of a distinct Lunda Norte symbol"
+      },
+      {
+        "url": "https://www.crwflags.net/FOTW/Flags/ao_index.html",
+        "required_terms": [
+          "Provincial flags of Angola"
+        ],
+        "claim": "national subdivision index, not an assertion about the individual province"
+      }
+    ]
   }
 }

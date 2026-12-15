@@ -10,7 +10,7 @@ import atlas_open_documents as documents
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
-ROUTE_GENERATION='independent-documentary-routes-v4'
+ROUTE_GENERATION='independent-documentary-scoped-references-v5'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):

@@ -80,17 +80,38 @@ def osm_lookup(rows):
             except Exception as e:print('ATLAS_OSM_ERROR',host,str(e),flush=True)
         if i+20<len(codes):time.sleep(2)
     return out
+def names(*values):
+    return list(dict.fromkeys(x.strip() for v in values if isinstance(v,str) for x in re.split(r'[|;]',v) if x.strip()))
+def presentation_names():
+    # Read the existing Atlas labels directly, never retype or discard them.
+    html=Path('index.html').read_text()
+    m=re.search(r'const label=regionalText\|\|\((\{[^{}]+\})\)\[p\.adm1_code\]',html)
+    if not m:raise ValueError('acervo de nomes da apresentação não encontrado; revisar adaptador')
+    return json.loads(m.group(1))
 def catalog():
     index=json.loads((ROOT/'index.json').read_text())
     existing=json.loads(Path('flags/regional-public.json').read_text())
+    labels=presentation_names()
+    by_id={}
+    for row in index:
+        by_id.setdefault(row.get('id'),[]).append(row)
     out={}
     for key in sorted({r['key'] for r in index}):
         for f in json.loads((ROOT/(key+'.json')).read_text())['features']:
             p=f['properties']; ident=p.get('adm1_code')
             if not ident:continue
-            aliases=list(dict.fromkeys(x.strip() for v in (p.get('name_local'),p.get('name'),p.get('name_en'),p.get('name_pt')) if v for x in v.split('|') if x.strip()))
-            iso=p.get('iso_a2') or ''
-            out[ident]={'id':ident,'iso':p.get('iso_3166_2'),'country':iso,'admin':p.get('admin'),'aliases':aliases,'native_available':bool(p.get('name_local')),'qid':p.get('wikidataid'),'existing':p.get('wikidataid') in existing}
+            linked=by_id.get(ident,[])
+            local=names(p.get('name_local'),labels.get(ident))
+            aliases=names(*local,p.get('name'),p.get('name_en'),p.get('name_pt'),*(r.get('name') for r in linked))
+            iso=p.get('iso_a2') or next((r.get('iso') for r in linked if r.get('iso')),'')
+            evidence=[]
+            for field in ('name_local','name','name_en','name_pt'):
+                if p.get(field):evidence.append({'value':p[field],'source':str(ROOT/(key+'.json')),'field':field})
+            if ident in labels:evidence.append({'value':labels[ident],'source':'index.html','field':'existing presentation label','verification':'existing Atlas label; provenance not independently confirmed'})
+            for row in linked:
+                if row.get('name'):evidence.append({'value':row['name'],'source':str(ROOT/'index.json'),'field':'name'})
+            state='local_field' if p.get('name_local') else 'reused_presentation' if local else 'other_names_available' if aliases else 'identifiers_only'
+            out[ident]={'id':ident,'iso':p.get('iso_3166_2'),'country':iso,'admin':p.get('admin') or next((r.get('alias') for r in linked if r.get('alias')),None),'aliases':aliases,'native_names':local,'native_available':bool(local),'native_field_present':bool(p.get('name_local')),'name_state':state,'name_evidence':evidence,'qid':p.get('wikidataid'),'existing':p.get('wikidataid') in existing,'coordinates':[p.get('latitude'),p.get('longitude')],'geometry_source':str(ROOT/(key+'.json')),'geometry_properties':p,'index_records':linked}
     return list(out.values())
 def inspect(url):
     row={'url':url,'images':[]}
@@ -133,7 +154,14 @@ def main():
     print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
     Path('atlas-discovery').mkdir(exist_ok=True)
     Path('atlas-discovery/queue.json').write_text(json.dumps(missing,ensure_ascii=False))
+    Path('atlas-discovery/identities.json').write_text(json.dumps(rows,ensure_ascii=False))
+    print('ATLAS_NAMES',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     if args.test:
+        assert all(r['aliases'] or r['name_state']=='identifiers_only' for r in rows)
+        for code in ('IRN-3237','SAU-1098','IRQ-3046'):
+            rr=next(r for r in rows if r['id']==code)
+            assert rr['native_names'] and rr['aliases'][0] in rr['native_names']
+            print('ATLAS_REUSE',json.dumps({'id':code,'names':rr['native_names'],'state':rr['name_state'],'evidence':rr['name_evidence']},ensure_ascii=False),flush=True)
         selected=[r for r in rows if r['iso'] in ('CN-AH','AO-BGU')]
         for iso in ('IR','JP','IN','SA','BR','RU','CN','AO'):
             match=next((r for r in missing if r['country']==iso and r not in selected),None)
@@ -144,8 +172,13 @@ def main():
         if r['iso'] in osm:
             r['osm']=osm[r['iso']]
             native=osm[r['iso']].get('name')
-            if native and not r['native_available']:r['aliases']=list(dict.fromkeys([native]+r['aliases']))
+            if native:
+                r['aliases']=names(*r['native_names'],native,*r['aliases'])
+                r['name_evidence'].append({'value':native,'source':'OpenStreetMap relation '+str(r['osm'].get('osm_relation')),'field':'name','verification':'local name candidate'})
+                if not r['native_available']:r['name_state']='osm_candidate'
     print('ATLAS_OSM',json.dumps({'matches':len(osm),'websites':sum(bool(x.get('website')) for x in osm.values())}),flush=True)
+    Path('atlas-discovery/queue.json').write_text(json.dumps(missing,ensure_ascii=False))
+    Path('atlas-discovery/identities.json').write_text(json.dumps(rows,ensure_ascii=False))
     results=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for r in pool.map(probe,selected):

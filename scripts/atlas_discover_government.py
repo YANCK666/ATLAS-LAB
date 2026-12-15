@@ -402,7 +402,58 @@ def registry_lookup(rows):
         result['distinct_assets']=len({m['asset']['sha256'] for m in result['matched'] if m['asset'].get('sha256')})
         print('ATLAS_REGISTRY',json.dumps(result,ensure_ascii=False),flush=True);results.append(result)
     return results
-def pdf_extract(path,page):
+
+def mupdf_extract(path,page,targets):
+    import pymupdf as mu
+    with mu.open(str(path)) as pdf:
+        if page<1 or page>len(pdf):raise ValueError('página fora do PDF')
+        p=pdf[page-1]
+        text=p.get_text('text')
+        render=p.get_pixmap(matrix=mu.Matrix(1.6,1.6),alpha=False).tobytes('png')
+        infos=p.get_image_info(xrefs=True)
+        assets=[]
+        for k,info in enumerate(infos[:60]):
+            rect=mu.Rect(info['bbox']) & p.rect
+            if rect.is_empty or rect.width<15 or rect.height<15:continue
+            raw=p.get_pixmap(matrix=mu.Matrix(1.5,1.5),clip=rect,alpha=False).tobytes('png')
+            assets.append({'index':k,'bbox':list(rect),'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'xref':info.get('xref',0)})
+        # Use labels that are visible in the actual PDF, not merely page order or guessed coordinates.
+        line_groups={}
+        for word in p.get_text('words'):
+            key=(word[5],word[6]);line_groups.setdefault(key,[]).append(word)
+        labels=[]
+        for group in line_groups.values():
+            line=' '.join(w[4] for w in group)
+            rect=mu.Rect(min(w[0] for w in group),min(w[1] for w in group),max(w[2] for w in group),max(w[3] for w in group))
+            for r in targets:
+                nn=normal(line)
+                if nn in registry_aliases(r):
+                    labels.append({'id':r['id'],'text':line,'bbox':list(rect)})
+        associated=[]
+        unique_labels={x['id']:x for x in labels if sum(y['id']==x['id'] for y in labels)==1}
+        for ident,lab in unique_labels.items():
+            x0,y0,x1,y1=lab['bbox'];cx=(x0+x1)/2
+            choices=[]
+            for a in assets:
+                ax0,ay0,ax1,ay1=a['bbox'];acx=(ax0+ax1)/2
+                gap=y0-ay1
+                # Emblem must be spatially near and above its own visible caption.
+                if -5<=gap<=80 and ax0-8<=cx<=ax1+8 and (ax1-ax0)<p.rect.width*0.65 and (ay1-ay0)<p.rect.height*0.65:
+                    choices.append((abs(gap)+abs(acx-cx)*0.5,a))
+            if not choices:continue
+            choices.sort(key=lambda q:q[0]);best=choices[0][1]
+            if len(choices)>1 and choices[1][0]-choices[0][0]<5:continue
+            associated.append({'id':ident,'label':lab['text'],'asset':best,'method':'visible_pdf_caption_and_nearby_image','verification':'association candidate; verify visual scope and rights'})
+        # Do not let one image be matched to several regions.
+        associated=[x for x in associated if sum(z['asset']['index']==x['asset']['index'] for z in associated)==1]
+        return {'engine':'PyMuPDF','text_excerpt':text[:2500],'rendered_bytes':len(render),'rendered_sha256':hashlib.sha256(render).hexdigest(),'embedded_images':len(assets),'embedded_distinct':len({a['sha256'] for a in assets}),'embedded':assets,'label_boxes':list(unique_labels.values()),'associated':associated}
+
+def pdf_extract(path,page,targets=None):
+    targets=targets or []
+    try:
+        import pymupdf
+    except ImportError:pass
+    else:return mupdf_extract(path,page,targets)
     # Poppler is a local parser; only process the downloaded public PDF, no external resources.
     if not all(shutil.which(n) for n in ('pdftotext','pdfimages','pdftoppm')):raise RuntimeError('Poppler indisponível')
     with tempfile.TemporaryDirectory(prefix='atlas-pdf-render-') as wd:
@@ -428,15 +479,50 @@ def pdf_lookup(rows):
             result.update(status=st,bytes=len(b))
             with tempfile.TemporaryDirectory(prefix='atlas-pdf-') as wd:
                 p=Path(wd)/'document.pdf';p.write_bytes(b)
-                result.update(pdf_extract(p,doc['page']))
+                result.update(pdf_extract(p,doc['page'],[r for r in rows if r['country']==doc['country']]))
             if doc['country']=='ZA':
                 content=normal(result['text_excerpt'])
                 result['label_matches']=[r['id'] for r in rows if r['country']=='ZA' and any(a in content for a in registry_aliases(r))]
+                result['caption_associations']=len(result.get('associated',[]))
             else:
                 result['label_matches']=[r['id'] for r in rows if r['country']==doc['country'] and registry_aliases(r).intersection(normal(x) for x in doc.get('names',[]))]
         except Exception as e:result['error']=str(e)
         print('ATLAS_PDF',json.dumps(result,ensure_ascii=False),flush=True);results.append(result)
     return results
+
+def native_index_lookup():
+    # Sitemap is a direct publisher-provided index, independent of external search services.
+    results=[]
+    for base in ('https://www.pref.hiroshima.lg.jp','https://ahca.miit.gov.cn'):
+        host=urllib.parse.urlsplit(base).hostname;allowed=lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,host)
+        row={'host':host,'provider':'official_sitemap','matches':[]}
+        try:
+            rp=robots_rules(base)
+            mapped=(rp.site_maps() or []) if not isinstance(rp,bool) else []
+            urls=list(dict.fromkeys(mapped+[base+'/sitemap.xml']))[:2]
+            for url in urls:
+                if not allowed(url) or not robots(url):continue
+                try:
+                    st,mt,bb,_,_=get(url,3000000,allowed,timeout=10)
+                    root=ET.fromstring(bb)
+                    locs=[n.text for n in root.iter() if n.tag.split('}')[-1]=='loc' and n.text]
+                    row['status']=st;row['indexed']=len(locs);row['matches']=[u for u in locs if SYMBOL_TERM.search(urllib.parse.unquote(u))][:20]
+                    break
+                except Exception as e:row.setdefault('errors',[]).append({'url':url,'error':str(e)})
+        except Exception as e:row['error']=str(e)
+        print('ATLAS_NATIVE_INDEX',json.dumps(row,ensure_ascii=False),flush=True);results.append(row)
+    return results
+def targeted_archive_index():
+    # Exact URL metadata, low-cost alternative to broad Common Crawl wildcard request.
+    exact='https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/kids/kids02-01.jpg'
+    row={'provider':'Internet Archive CDX public index','target':exact}
+    url='https://web.archive.org/cdx/search/cdx?'+urllib.parse.urlencode({'url':exact,'output':'json','filter':'statuscode:200','limit':'5'})
+    try:
+        _,_,bb,_,_=get(url,200000,lambda u:urllib.parse.urlsplit(u).hostname=='web.archive.org',timeout=12)
+        output=json.loads(bb);row['count']=max(0,len(output)-1);row['metadata']=output
+    except Exception as e:row['error']=str(e)
+    print('ATLAS_ARCHIVE_INDEX',json.dumps(row,ensure_ascii=False),flush=True);return row
+
 def public_index_lookup():
     # Query public archival metadata only, in a bounded test; do not fetch archived pages
     # to bypass live-host access restrictions. Large jobs must use the offline columnar index.
@@ -538,13 +624,19 @@ def probe(r):
         child=inspect(u);child['discovery_method']='symbol_page_link';out['sources'].append(child)
     return out
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');args=ap.parse_args()
     rows=catalog();missing=[r for r in rows if not r['existing']]
     print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'with_identifier':sum(bool(re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')) for r in rows),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
     Path('atlas-discovery').mkdir(exist_ok=True)
     Path('atlas-discovery/queue.json').write_text(json.dumps(missing,ensure_ascii=False))
     Path('atlas-discovery/identities.json').write_text(json.dumps(rows,ensure_ascii=False))
     print('ATLAS_NAMES',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
+    if args.test_pdf:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            f1=pool.submit(pdf_lookup,rows);f2=pool.submit(native_index_lookup);f3=pool.submit(targeted_archive_index)
+            report={'pdfs':f1.result(),'native_indexes':f2.result(),'archive_index':f3.result()}
+        Path('atlas-discovery/independent-routes-pdf.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+        print('ATLAS_TARGETED_TOTAL',json.dumps({'pdf_downloaded':sum(x.get('status')==200 for x in report['pdfs']),'pdf_rendered':sum(bool(x.get('rendered_sha256')) for x in report['pdfs']),'embedded_images':sum(x.get('embedded_images',0) for x in report['pdfs']),'caption_associations':sum(x.get('caption_associations',0) for x in report['pdfs'])}),flush=True);return
     if args.test:
         assert all(r['aliases'] or r['name_state']=='identifiers_only' for r in rows)
         for code in ('IRN-3237','SAU-1098','IRQ-3046'):

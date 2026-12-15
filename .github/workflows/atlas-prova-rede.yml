@@ -8,6 +8,9 @@ on:
       offset:
         description: Offset da fila global
         default: '0'
+      mode:
+        description: Tipo de teste (batch, full, pdf)
+        default: 'batch'
       limit:
         description: Quantidade de territórios
         default: '20'
@@ -27,13 +30,25 @@ jobs:
             scripts/atlas_discover_government.py
           sparse-checkout-cone-mode: false
           persist-credentials: false
+      - name: Preparar extrator PDF experimental
+        if: github.event_name == 'push' || inputs.mode == 'full' || inputs.mode == 'pdf'
+        run: |
+          if python3 -m pip install --disable-pip-version-check --only-binary=:all: --target "$RUNNER_TEMP/atlas-pdf" pymupdf==1.27.1; then
+            echo "PYTHONPATH=$RUNNER_TEMP/atlas-pdf${PYTHONPATH:+:$PYTHONPATH}" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Instalação do extrator PDF não concluída; o teste registrará o impedimento."
+          fi
       - name: Descoberta de fontes
         env:
           OFFSET: ${{ inputs.offset || '0' }}
           LIMIT: ${{ inputs.limit || '20' }}
+          MODE: ${{ inputs.mode || 'batch' }}
+          PDF_ONLY: ${{ contains(github.event.head_commit.message || '', '[pdf-only]') }}
         run: |
           python3 -m py_compile scripts/atlas_discover_government.py
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
+          if [ "$MODE" = pdf ] || [ "$PDF_ONLY" = true ]; then
+            python3 scripts/atlas_discover_government.py --test-pdf
+          elif [ "$GITHUB_EVENT_NAME" = push ] || [ "$MODE" = full ]; then
             python3 scripts/atlas_discover_government.py --test
           else
             python3 scripts/atlas_discover_government.py --offset "$OFFSET" --limit "$LIMIT"

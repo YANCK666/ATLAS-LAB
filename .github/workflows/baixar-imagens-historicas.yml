@@ -44,11 +44,18 @@ jobs:
           (dest/'descobertas-antiguidade.json').write_text(json.dumps(discovery,ensure_ascii=False,indent=2))
           priority=set(names)
           errors=[]
+          evidence_path=dest/'evidencias-graficas.json'
+          evidence=json.loads(evidence_path.read_text()) if evidence_path.exists() else {}
+          def translate_svg(data):
+              root=ET.fromstring(data)
+              if root.tag.split('}')[-1]!='svg': raise ValueError('not SVG')
+              return {'format':'svg','viewport':{k:root.get(k) for k in ('viewBox','width','height')},'elements':[{'shape':e.tag.split('}')[-1],'attributes':{k:v for k,v in e.attrib.items() if k.split('}')[-1] in ('fill','stroke','style','class','transform','x','y','width','height','cx','cy','r','rx','ry','points','d','x1','x2','y1','y2','opacity') }} for e in root.iter()]}
+          assert translate_svg(b'<svg><circle fill="red" r="2"/></svg>')['elements'][1]['attributes']['fill']=='red'
           start=time.monotonic()
           for f in sorted(names,key=lambda f:(f not in priority,f)):
               if time.monotonic()-start>2100: break
               if norm(f) not in dated: continue
-              if f in assets: continue
+              if f in evidence: continue
               try:
                   q=urllib.parse.urlencode({'action':'query','titles':'File:'+f,'prop':'imageinfo','iiprop':'url|extmetadata|mime','format':'json','redirects':1})
                   pages=json.loads(get('https://commons.wikimedia.org/w/api.php?'+q))['query']['pages']
@@ -60,7 +67,10 @@ jobs:
                   if not ext: continue
                   data=get(info['url'])
                   if len(data)>12000000: continue
-                  if ext=='.svg': assert ET.fromstring(data).tag.endswith('svg')
+                  if ext=='.svg':
+                      evidence[f]=translate_svg(data)
+                      evidence_path.write_text(json.dumps(evidence,ensure_ascii=False))
+                      continue
                   elif ext=='.png': assert data.startswith(bytes.fromhex('89504e470d0a1a0a'))
                   else: assert data.startswith(bytes.fromhex('ffd8ff'))
                   name=hashlib.sha256(data).hexdigest()+ext

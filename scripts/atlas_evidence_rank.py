@@ -91,7 +91,7 @@ def rank(engine,target,refs,pool):
     versions=[]
     for k,group in groups.items():
         ranked=rank_group(engine,target,group,pool)
-        versions.append({'documentary_version':k,'reference_images':[{'source':r['source'],'url':r['url'],'sha256':hashlib.sha256(r['bytes']).hexdigest(),'document_published':r.get('document_published'),'valid_from':r.get('valid_from'),'valid_to':r.get('valid_to')} for r in group],**ranked})
+        versions.append({'documentary_version':k,'reference_images':[{'source':r['source'],'url':r['url'],'sha256':hashlib.sha256(r['bytes']).hexdigest(),'document_published':r.get('document_published'),'archive_capture':r.get('archive_capture'),'valid_from':r.get('valid_from'),'valid_to':r.get('valid_to')} for r in group],**ranked})
     # The top-level result is positive only for corroborated groups, not for the
     # newest rendering by default. Related variants remain in their own groups.
     accepted=[v for v in versions if v['territorial_match_code']==1]

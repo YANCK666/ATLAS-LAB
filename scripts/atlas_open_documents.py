@@ -2,6 +2,7 @@
 Public text evidence, visual observations and historical validity remain distinct.
 """
 import re,json,urllib.parse,unicodedata,hashlib,concurrent.futures
+from datetime import datetime
 from pathlib import Path
 from html.parser import HTMLParser
 import atlas_symbol_language as language
@@ -55,6 +56,15 @@ def host(url):return urllib.parse.urlsplit(url).hostname or ''
 def public_url(url,base=''):
     u=urllib.parse.urljoin(base,url);p=urllib.parse.urlsplit(u)
     return urllib.parse.urlunsplit(p._replace(fragment='')) if p.scheme=='https' and p.hostname and not p.username and not p.password and p.port in (None,443) else None
+def archive_capture_date(url):
+    # Archive routing metadata is not a filename, creation date or adoption date.
+    # Use the actual final response URL, never a requested timestamp alone.
+    p=urllib.parse.urlsplit(url or '')
+    if p.hostname!='web.archive.org':return None
+    m=re.match(r'^/web/(\d{14})(?:[a-z_]+)?/',p.path)
+    if not m:return None
+    try:return datetime.strptime(m[1],'%Y%m%d%H%M%S').date().isoformat()
+    except ValueError:return None
 def scoped_passages(doc,aliases):
     title=' '.join(doc.title+doc.head);title_match=contains_alias(title,aliases)
     result=[]
@@ -188,12 +198,12 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
             try:
                 u=ref['url']
                 if not engine.robots(u):raise ValueError('public crawler rules unavailable or disallow')
-                st,mt,bb,_,_=engine.get(u,5000000,lambda v:engine.equivalent_host(host(v),host(u)),timeout=10)
+                st,mt,bb,actual_url,_=engine.get(u,5000000,lambda v:engine.equivalent_host(host(v),host(u)),timeout=10)
                 if not mt.startswith('image/'):raise ValueError('not an image')
                 engine.visual_pixels(bb)
-                ref.update(status=st,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest(),state='retrieved_decoded_reference',reuse_rights='unassessed',publication_eligible=False)
+                ref.update(status=st,actual_url=actual_url,archive_capture=archive_capture_date(actual_url),bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest(),state='retrieved_decoded_reference',reuse_rights='unassessed',publication_eligible=False)
                 if d['passages'] and not target.get('historical_probe'):
-                    reference_bytes.append({'source':d['url'],'url':u,'bytes':bb,'documentary_version':ref.get('documentary_version') or ('source_publication_'+d['document_published'] if d.get('document_published') else 'undated'),'document_published':ref.get('document_published') or d.get('document_published'),'valid_from':ref.get('valid_from'),'valid_to':ref.get('valid_to')})
+                    reference_bytes.append({'source':d['url'],'url':u,'bytes':bb,'documentary_version':('archive_capture_'+ref['archive_capture'] if ref.get('archive_capture') else None) or ref.get('documentary_version') or ('source_publication_'+d['document_published'] if d.get('document_published') else 'undated'),'archive_capture':ref.get('archive_capture'),'document_published':ref.get('document_published') or d.get('document_published'),'valid_from':ref.get('valid_from'),'valid_to':ref.get('valid_to')})
 
             except Exception as exc:ref['error']=str(exc)
     useful=[d for d in evidence if d['passages']]

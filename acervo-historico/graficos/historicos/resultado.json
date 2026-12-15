@@ -1,8 +1,334 @@
 {
-  "candidates": 102,
-  "downloaded_references": 560,
-  "unique_files": 560,
-  "errors": [],
-  "acquisition_eligible": 102,
+  "graphic_delivered": 184,
+  "candidates": 172,
+  "downloaded_references": 566,
+  "unique_files": 566,
+  "errors": [
+    {
+      "file": "Emblem of Mongolia (1911–24).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Syria (1945–1958).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Syria (1961–1963).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Syria (1963–1972) based on Emblem of Syria (1945–1958, 1961–1963).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Syria (1980–2024).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Syria (2024–2025).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Syria (2025–present).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Emblem of Togo, Aichi.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Escudo de Guamal (Magdalena).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Escudo de Guamal (Meta).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Escut de Sabadell.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "First Flag of I.R.Iran.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag Sabará.jpg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Bogd Khaanate Mongolia.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of China (1912–1928).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (11th-12th century).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1301-1382).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (13th century).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1848-1849, 1867-1869).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1869-1874).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1874-1896).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1896-1915).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1915-1918, 1919-1946).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1918–1919).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1949-1956).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (1989-2003).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (895-1000).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Hungary (late 12th century).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Italy (1946–2003).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Kingdom of Syria (1920-03-08 to 1920-07-24).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Libya (1969–1972).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Malaya (1950–1963).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Mataram City.png",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Matthias I of Hungary.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Mongolia (1911—1921).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Mongolia (1924–1940).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Mongolia (1992–2011).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Nejd (1921).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Pijao (Quindío).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Sindh.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Sindhudesh.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Spain (1760–1785).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Spain (1938–1945).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Spain (1977–1981).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Stephen I of Hungary.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Syria (1930–1958, 1961–1963).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Tang Dynasty (China).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Togo (1957–1958).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Togo (1958–1960).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Togo (3-2).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Togo, Aichi.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Vladislaus I of Hungary.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of Vladislaus II of Hungary.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the First Spanish Republic.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the French Mandate of Syria (1920).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the Maratha Empire.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the Mataram Sultanate.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the Mayan People.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the Mongol Empire 3.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the Mongolian People's Republic (1945–1992).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the Second Spanish Republic.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Flag of the United Arab Republic (1958–1971), Flag of Syria (1980–2024) (stars variant 1).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Lambang Kota Mataram.png",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Malay tricolour.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Mandanici-Gonfalone.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Mandanici-Stemma.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Mbya Guarani Flag.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Muwekma Ohlone Tribe flag.png",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Naval Ensign of Japan.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Red Ensign of South Africa (1910–1912).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Reichskolonialflagge.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Saba wapen.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Seal of Guam.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Shawneeksflag.png",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Soyombo yellow.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Soyombo yellow1939.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "State emblem of Mongolia.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "State emblem of the People's republic of Mongolia (1960–1992).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "Wappen Deutsches Reich - Reichsadler 1889.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "War flag of the Imperial Japanese Army (1868–1945).svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    },
+    {
+      "file": "War flag of the Imperial Japanese Army.svg",
+      "error": "HTTP Error 429: Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)"
+    }
+  ],
+  "acquisition_eligible": 172,
   "policy": "preserve candidates before identity and date validation"
 }

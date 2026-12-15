@@ -2116,15 +2116,22 @@ sunMoveCheckbox.addEventListener("change", () => {
       const own=typeof localFlags[code]==='string'?localFlags[code]:regional?.src;
       const parent=typeof localFlags[countryCode]==='string'?localFlags[countryCode]:/^[a-z]{2}$/.test(countryCode)?'flags/national/flags/'+countryCode+'.svg':null;
       const regionalText=({"q34800":"新","q17269":"藏","q41079":"蒙","q42392":"甘","q43194":"滇","q19206":"黑","q45208":"吉","q43934":"辽","q15176":"桂","q15175":"粤","q42200":"琼","q41705":"闽","q16967":"浙","q8686":"沪","q16963":"苏","q43407":"鲁","q21208":"冀","q11736":"津","q956":"京","q19770":"川","q11725":"渝","q47097":"黔","q45761":"湘","q57448":"宁","q47974":"陕","q45833":"青","q46913":"晋","q57052":"赣","q43684":"豫","q46862":"鄂","q40956":"皖"})[String(r.feature?.properties?.wikidataid||'').toLowerCase()];
-      const alternative=regionalText?'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><rect width="300" height="200" fill="#f3e7ce"/><rect x="12" y="12" width="276" height="176" rx="8" fill="none" stroke="#8b342e" stroke-width="5"/><text x="150" y="120" text-anchor="middle" font-family="sans-serif" font-size="100" fill="#8b342e">'+regionalText+'</text></svg>'):null;
-      const src=own||alternative||'flags/desconhecida.svg';
+      const p=r.feature?.properties||{};
+      const disputed=p.adm1_code==='PFA+00?'||p.iso_3166_2==='CN-X01~'||p.name==='Paracel Islands';
+      const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+      const svgData=v=>'data:image/svg+xml,'+encodeURIComponent(v);
+      const star=(x,y,r)=>Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,k=i%2?r*.382:r;return (x+Math.cos(a)*k)+','+(y+Math.sin(a)*k)}).join(' ');
+      const conflict=disputed?svgData('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><defs><clipPath id="a"><path d="M150 150 L20.096 75 A150 150 0 0 1 279.904 75 Z"/></clipPath><clipPath id="b"><path d="M150 150 L279.904 75 A150 150 0 0 1 150 300 Z"/></clipPath><clipPath id="c"><path d="M150 150 L150 300 A150 150 0 0 1 20.096 75 Z"/></clipPath></defs><g clip-path="url(#a)"><rect width="300" height="300" fill="#de2910"/><polygon points="'+star(125,48,24)+'" fill="#ffde00"/>'+[[160,23],[173,40],[173,59],[160,76]].map(([x,y])=>'<polygon points="'+star(x,y,7)+'" fill="#ffde00"/>').join('')+'</g><g clip-path="url(#b)"><rect width="300" height="300" fill="#da251d"/><polygon points="'+star(232,199,35)+'" fill="#ffff00"/></g><g clip-path="url(#c)"><rect width="300" height="300" fill="#fe0000"/><rect x="0" y="100" width="108" height="100" fill="#000095"/><g fill="white">'+Array.from({length:12},(_,i)=>'<path d="M54 118 L48 139 L60 139 Z" transform="rotate('+(i*30)+' 54 150)"/>').join('')+'<circle cx="54" cy="150" r="17"/></g></g><circle cx="150" cy="150" r="37" fill="#fff" stroke="#b91c1c" stroke-width="5"/><path d="M130 130 L170 170 M170 130 L130 170 M126 155 L145 174 M155 174 L174 155" stroke="#d00000" stroke-width="7" stroke-linecap="round"/></svg>'):null;
+      const label=regionalText||((r.kind==='admin'||p.adm1_code)&&r.name?String(p.name_local||p.name_pt||r.name).trim():null);
+      const alternative=label?svgData('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><rect width="300" height="200" fill="#f3e7ce"/><rect x="12" y="12" width="276" height="176" rx="8" fill="none" stroke="#8b342e" stroke-width="5"/><text x="150" y="108" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="'+Math.min(100,440/Math.max(1,Array.from(label).length))+'" fill="#8b342e">'+esc(label)+'</text></svg>'):null;
+      const src=conflict||own||alternative||'flags/desconhecida.svg';
       if(!own&&!r.baseOnly&&r.name)atlasRegionalRequest(r,code,countryCode,date);
-      if(!own&&!r.baseOnly)missing++;
+      if(!own&&!alternative&&!conflict&&!r.baseOnly)missing++;
       const f=r.feature,d=path(f); if(!d)continue;
       const color='#c4a1f0';
       const group=visualGroup.append('g').attr('opacity',opacity);
       group.append('path').attr('d',d).attr('fill',color).attr('fill-rule','evenodd');
-      if(!r.baseOnly)group.append('title').text(own?'Símbolo territorial: '+(regional?.source||'catálogo local'):alternative?'Representação gráfica Atlas · abreviação regional chinesa · não oficial':'Símbolo em investigação');
+      if(!r.baseOnly)group.append('title').text(conflict?'Disputa territorial · China, Taiwan e Vietnã · não indica conflito armado ativo':own?'Símbolo territorial: '+(regional?.source||'catálogo local'):alternative?'Representação gráfica Atlas · identificação regional · não oficial':'Símbolo em investigação');
       if(!r.baseOnly&&src){
         const parts=f.geometry?.type==='MultiPolygon'?f.geometry.coordinates.map(coordinates=>normalizeGeo({...f,geometry:{type:'Polygon',coordinates}})):[f];
         for(const part of parts){
@@ -2132,7 +2139,7 @@ sunMoveCheckbox.addEventListener("change", () => {
           const w=pb[1][0]-pb[0][0],h=pb[1][1]-pb[0][1];if(w<=0||h<=0)continue;
           const id='atlasFlagClip'+count++;
           visualDefs.append('clipPath').attr('id',id).attr('clipPathUnits','userSpaceOnUse').append('path').attr('d',pd).attr('clip-rule','evenodd');
-          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(r.name)atlasRegionalRequest(r,code,countryCode,date);if(this.getAttribute('href')!=='flags/desconhecida.svg')this.setAttribute('href','flags/desconhecida.svg');else this.remove();});
+          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(r.name)atlasRegionalRequest(r,code,countryCode,date);if(this.getAttribute('href')!=='flags/desconhecida.svg')this.setAttribute('href',alternative&&this.getAttribute('href')!==alternative?alternative:'flags/desconhecida.svg');else this.remove();});
         }
       }
       group.append('path').attr('d',d).attr('fill','none').attr('stroke',color).attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').attr('stroke-linejoin','round');

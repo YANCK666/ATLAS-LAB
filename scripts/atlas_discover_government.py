@@ -3,7 +3,7 @@ import argparse, concurrent.futures, json, re, time, socket, ipaddress, urllib.r
 from pathlib import Path
 from html.parser import HTMLParser
 from collections import Counter
-import unicodedata
+import unicodedata, hashlib
 from datetime import datetime, timezone
 UA='ATLAS-LAB/1.0 (public government source research)'
 ROOT=Path('geography/regions')
@@ -40,9 +40,14 @@ def robots(url):
     p=urllib.parse.urlsplit(url); base=p.scheme+'://'+p.netloc
     try:
         _,_,b,_,_=get(base+'/robots.txt',200000,lambda u:urllib.parse.urlsplit(u).hostname==p.hostname)
-        rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());return rp.can_fetch(UA,url)
-    except urllib.error.HTTPError as e: return e.code in (404,410)
-    except Exception: return False
+        rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());allowed=rp.can_fetch(UA,url)
+        if not allowed:print('ATLAS_ROBOTS_DENIED',url,flush=True)
+        return allowed
+    except urllib.error.HTTPError as e:
+        if e.code not in (404,410):print('ATLAS_ROBOTS_HTTP',url,e.code,flush=True)
+        return e.code in (404,410)
+    except Exception as e:
+        print('ATLAS_ROBOTS_ERROR',url,str(e),flush=True);return False
 class Page(HTMLParser):
     def __init__(self): super().__init__();self.images=[];self.links=[];self.header=0;self.title=False;self.t=[]
     def handle_starttag(self,tag,attrs):
@@ -86,7 +91,10 @@ def osm_lookup(rows):
 DIRECTORIES={
     'JP':['https://www.nga.gr.jp/pref_info/','https://www.e-gov.go.jp/government-directory/local-governments.html'],
     'AO':['https://www.governo.gov.ao/angola/provincias','https://aapc.co.ao/links-uteis/'],
-    'IN':['https://igod.gov.in/sg/states'],
+    'IN':['https://igod.gov.in/sg/states','https://www.indianembassynetherlands.gov.in/page/indian-states-and-union-territories/'],
+    'CN':['https://www.gov.cn/home/2023-03/29/content_5748954.htm','https://www.xsbn.gov.cn/new_global_nav'],
+    'SA':['https://my.gov.sa/en/content/govmechanism','https://mot.gov.sa/en/government-agencies'],
+    'BR':['https://bvsms.saude.gov.br/bvs/svs/links_gov_estaduais.php'],
 }
 class DirectoryPage(HTMLParser):
     def __init__(self):
@@ -120,7 +128,8 @@ def directory_lookup(rows):
                     for href,label in p.links:
                         dest=https_candidate(urllib.parse.urljoin(final,href))
                         if not dest or not gov(dest):continue
-                        if not any(a in normal(label) for a in aliases):continue
+                        label_norm=normal(label)
+                        if not any(a in label_norm or (2<=len(label_norm)<=4 and all('\u3400'<=ch<='\u9fff' for ch in label_norm) and a.startswith(label_norm)) for a in aliases):continue
                         candidate={'url':dest,'source':directory,'method':'national_directory','anchor':label.strip(),'verification':'candidate; territorial association requires corroboration'}
                         if dest not in [v['url'] for v in r.setdefault('directory_candidates',[])]:r['directory_candidates'].append(candidate);count+=1
                 print('ATLAS_DIRECTORY',json.dumps({'country':cc,'url':directory,'links':len(p.links),'matches':count}),flush=True)
@@ -145,7 +154,13 @@ def identifier_lookup(rows):
                     v=claim.get('mainsnak',{}).get('datavalue',{}).get('value')
                     if not isinstance(v,str):continue
                     u=https_candidate(v)
-                    if u and gov(u):candidates.append({'url':u,'source':'https://www.wikidata.org/wiki/'+qid,'method':'identifier_P856','original_url':v,'verification':'address candidate only'})
+                    if u and gov(u):
+                        candidates.append({'url':u,'source':'https://www.wikidata.org/wiki/'+qid,'method':'identifier_P856','original_url':v,'verification':'address candidate only'})
+                        # Standard Indian government namespace alternative; independently verify HTTPS and robots.
+                        h=urllib.parse.urlsplit(u).hostname or ''
+                        if h.endswith('.nic.in'):
+                            p=urllib.parse.urlsplit(u); alt=urllib.parse.urlunsplit(p._replace(netloc=h[:-7]+'.gov.in'))
+                            candidates.append({'url':alt,'source':u,'method':'government_namespace_candidate','verification':'candidate only; different official public domain if verified'})
                 lookup[qid]=candidates
         except Exception as e:print('ATLAS_IDENTIFIER_ERROR',str(e),flush=True)
         if i+15<len(ids):time.sleep(1)
@@ -241,7 +256,7 @@ def inspect(url):
             a={'url':u,'context':label,'header':header,'classification':'candidate_unverified','license':'unknown','valid_from':None}
             try:
                 if not robots(u):raise ValueError('robots não permite ou indisponível')
-                st,mt,bb,_,_=get(u,2000000,gov);a.update(status=st,mime=mt,bytes=len(bb))
+                st,mt,bb,_,_=get(u,2000000,gov);a.update(status=st,mime=mt,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest())
             except Exception as e:a['error']=str(e)
             row['images'].append(a)
             if len(row['images'])>=3:break
@@ -259,12 +274,12 @@ def probe(r):
     for url in list(dict.fromkeys(u for u in urls if u and gov(u)))[:5]:
         row=inspect(url);out['sources'].append(row)
         # Never treat a successful HTML page or a logo as verified territorial identity.
-        if any(a.get('mime','').startswith('image/') for a in row['images']):break
+        # An unverified logo cannot stop the examination of the remaining official sources.
     return out
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');args=ap.parse_args()
     rows=catalog();missing=[r for r in rows if not r['existing']]
-    print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
+    print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'with_identifier':sum(bool(re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')) for r in rows),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
     Path('atlas-discovery').mkdir(exist_ok=True)
     Path('atlas-discovery/queue.json').write_text(json.dumps(missing,ensure_ascii=False))
     Path('atlas-discovery/identities.json').write_text(json.dumps(rows,ensure_ascii=False))
@@ -302,6 +317,17 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for r in pool.map(probe,selected):
             results.append(r);print('ATLAS_DISCOVERY',json.dumps(r,ensure_ascii=False),flush=True)
+    assets={}
+    for r in results:
+        for p in r['sources']:
+            for a in p['images']:
+                if a.get('sha256'):assets.setdefault(a['sha256'],set()).add(r['id'])
+    for r in results:
+        for p in r['sources']:
+            for a in p['images']:
+                peers=assets.get(a.get('sha256'),set())
+                if len(peers)>1:a['classification']='shared_image_requires_scope_validation';a['territories_sharing_asset']=sorted(peers)
+    print('ATLAS_SHARED_ASSETS',json.dumps({'shared':sum(len(v)>1 for v in assets.values()),'distinct':len(assets)}),flush=True)
     Path('atlas-discovery/results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
     print('ATLAS_ALTERNATIVES',json.dumps({'territories_with_directory':sum(bool(r.get('directory_candidates')) for r in results),'territories_with_identifier':sum(bool(r.get('identifier_candidates')) for r in results),'territories_with_page':sum(any(p.get('status')==200 for p in r['sources']) for r in results),'territories_with_image_candidate':sum(any(a.get('mime','').startswith('image/') for p in r['sources'] for a in p['images']) for r in results)}),flush=True)
     print('ATLAS_TOTAL',json.dumps({'attempted':len(results),'source_pages':sum(s.get('status')==200 for r in results for s in r['sources']),'images':sum(a.get('mime','').startswith('image/') for r in results for s in r['sources'] for a in s['images']),'search_errors':sum('search_error' in r for r in results)}),flush=True)

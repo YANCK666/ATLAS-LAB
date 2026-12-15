@@ -43,10 +43,13 @@ jobs:
           OFFSET: ${{ inputs.offset || '0' }}
           LIMIT: ${{ inputs.limit || '20' }}
           MODE: ${{ inputs.mode || 'batch' }}
+          PDF_RETRY: ${{ contains(github.event.head_commit.message || '', '[pdf-retry]') }}
           PDF_ONLY: ${{ contains(github.event.head_commit.message || '', '[pdf-only]') }}
         run: |
           python3 -m py_compile scripts/atlas_discover_government.py
-          if [ "$MODE" = pdf ] || [ "$PDF_ONLY" = true ]; then
+          if [ "$PDF_RETRY" = true ]; then
+            python3 scripts/atlas_discover_government.py --test-pdf --pdf-country ZA
+          elif [ "$MODE" = pdf ] || [ "$PDF_ONLY" = true ]; then
             python3 scripts/atlas_discover_government.py --test-pdf
           elif [ "$GITHUB_EVENT_NAME" = push ] || [ "$MODE" = full ]; then
             python3 scripts/atlas_discover_government.py --test

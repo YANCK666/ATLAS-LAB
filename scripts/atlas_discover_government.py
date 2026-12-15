@@ -41,14 +41,20 @@ def equivalent_host(a,b):
 @functools.lru_cache(maxsize=128)
 def robots_rules(base):
     p=urllib.parse.urlsplit(base)
-    try:
-        _,_,b,_,_=get(base+'/robots.txt',200000,lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,p.hostname))
-        rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());return rp
-    except urllib.error.HTTPError as e:
-        if e.code not in (404,410):print('ATLAS_ROBOTS_HTTP',base,e.code,flush=True)
-        return e.code in (404,410)
-    except Exception as e:
-        print('ATLAS_ROBOTS_ERROR',base,str(e),flush=True);return False
+    for attempt in range(2):
+        try:
+            _,_,b,_,_=get(base+'/robots.txt',200000,lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,p.hostname),timeout=12)
+            rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());return rp
+        except urllib.error.HTTPError as e:
+            if e.code not in (404,410):print('ATLAS_ROBOTS_HTTP',base,e.code,flush=True)
+            # Respect explicit denial. Retry once only for temporary upstream errors.
+            if attempt==0 and e.code in (502,503,504):time.sleep(2);continue
+            return e.code in (404,410)
+        except Exception as e:
+            print('ATLAS_ROBOTS_ERROR',base,str(e),flush=True)
+            if attempt==0 and ('timed out' in str(e) or 'temporarily unavailable' in str(e).lower()):time.sleep(2);continue
+            return False
+    return False
 def robots(url):
     p=urllib.parse.urlsplit(url); rules=robots_rules(p.scheme+'://'+p.netloc)
     if isinstance(rules,bool):return rules
@@ -466,9 +472,10 @@ def pdf_extract(path,page,targets=None):
         files=[p for p in Path(wd).glob('asset-*.png') if p.is_file()]
         assets=[{'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size} for p in files]
         return {'text_excerpt':text[:2500],'rendered_bytes':len(rendered),'rendered_sha256':hashlib.sha256(rendered).hexdigest(),'embedded_images':len(assets),'embedded_distinct':len({a['sha256'] for a in assets}),'embedded':assets,'listing':listing[:3000]}
-def pdf_lookup(rows):
+def pdf_lookup(rows,countries=None):
     results=[]
     for doc in PDF_SOURCES:
+        if countries and doc['country'] not in countries:continue
         url=doc['url'];host=urllib.parse.urlsplit(url).hostname
         result=dict(doc)
         allowed=lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,host)
@@ -506,15 +513,30 @@ def native_index_lookup():
                     st,mt,bb,_,_=get(url,3000000,allowed,timeout=10)
                     root=ET.fromstring(bb)
                     locs=[n.text for n in root.iter() if n.tag.split('}')[-1]=='loc' and n.text]
-                    row['status']=st;row['indexed']=len(locs);row['matches']=[u for u in locs if SYMBOL_TERM.search(urllib.parse.unquote(u))][:20]
+                    row['status']=st;row['root_kind']=root.tag.split('}')[-1]
+                    if row['root_kind']=='sitemapindex':
+                        row['child_sitemaps']=len(locs);entries=[]
+                        for idx_url in locs[:2]:
+                            if not allowed(idx_url) or not robots(idx_url):continue
+                            try:
+                                _,_,data,_,_=get(idx_url,5000000,allowed,timeout=12)
+                                if data[:2]==b'\x1f\x8b':
+                                    import gzip,io
+                                    with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
+                                        data=gz.read(5000001)
+                                    if len(data)>5000000:raise ValueError('sitemap descompactado excede limite')
+                                nested=ET.fromstring(data)
+                                entries.extend(n.text for n in nested.iter() if n.tag.split('}')[-1]=='loc' and n.text)
+                            except Exception as e:row.setdefault('errors',[]).append({'url':idx_url,'error':str(e)})
+                        locs=entries
+                    row['indexed']=len(locs);row['matches']=[u for u in locs if SYMBOL_TERM.search(urllib.parse.unquote(u))][:20]
                     break
                 except Exception as e:row.setdefault('errors',[]).append({'url':url,'error':str(e)})
         except Exception as e:row['error']=str(e)
         print('ATLAS_NATIVE_INDEX',json.dumps(row,ensure_ascii=False),flush=True);results.append(row)
     return results
-def targeted_archive_index():
+def targeted_archive_index(exact='https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/kids/kids02-01.jpg'):
     # Exact URL metadata, low-cost alternative to broad Common Crawl wildcard request.
-    exact='https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/kids/kids02-01.jpg'
     row={'provider':'Internet Archive CDX public index','target':exact}
     url='https://web.archive.org/cdx/search/cdx?'+urllib.parse.urlencode({'url':exact,'output':'json','filter':'statuscode:200','limit':'5'})
     try:
@@ -623,8 +645,31 @@ def probe(r):
     for u in [x for x in child_urls if x not in already][:1]:
         child=inspect(u);child['discovery_method']='symbol_page_link';out['sources'].append(child)
     return out
+
+def write_evidence_index(path,portal_results,registries,pdfs):
+    # All routes return their successful evidence under the same Atlas ID.
+    # Keep scope and origin; publication requires a separate approval/rights assessment.
+    grouped={}
+    def add(ident,asset,source,scope,method):
+        sha=asset.get('sha256')
+        if not sha:return
+        evidence=grouped.setdefault(ident,{}).setdefault(sha,{'sha256':sha,'publication_eligible':False,'sources':[]})
+        record={'source':source,'asset_url':asset.get('url'),'context':asset.get('context') or scope,'scope':scope,'method':method,'license':'unknown','state':'candidate_unverified'}
+        if record not in evidence['sources']:evidence['sources'].append(record)
+    for r in portal_results:
+        for p in r['sources']:
+            for a in p['images']:add(r['id'],a,p.get('final') or p['url'],a.get('classification','candidate_unverified'),a.get('method','html_img'))
+    for reg in registries:
+        for m in reg['matched']:add(m['id'],m['asset'],m.get('page') or m['source'],'national heraldic registry; territorial label matched','national_heraldic_registry')
+    for doc in pdfs:
+        for m in doc.get('associated',[]):add(m['id'],m['asset'],doc['url']+'#page='+str(doc['page']),m['label'],'pdf_visible_caption')
+    data={ident:list(values.values()) for ident,values in grouped.items()}
+    Path(path).write_text(json.dumps(data,ensure_ascii=False,indent=2))
+    print('ATLAS_EVIDENCE_INDEX',json.dumps({'territories':len(data),'territory_asset_pairs':sum(len(v) for v in data.values()),'publishable':0}),flush=True)
+    return data
+
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');ap.add_argument('--pdf-country',default='',help='limit targeted PDF run to one country');args=ap.parse_args()
     rows=catalog();missing=[r for r in rows if not r['existing']]
     print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'with_identifier':sum(bool(re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')) for r in rows),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
     Path('atlas-discovery').mkdir(exist_ok=True)
@@ -633,9 +678,10 @@ def main():
     print('ATLAS_NAMES',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     if args.test_pdf:
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-            f1=pool.submit(pdf_lookup,rows);f2=pool.submit(native_index_lookup);f3=pool.submit(targeted_archive_index)
+            f1=pool.submit(pdf_lookup,rows,[args.pdf_country] if args.pdf_country else None);f2=pool.submit(native_index_lookup);f3=pool.submit(targeted_archive_index,'https://www.gov.za/sites/default/files/gcis_documents/National-Identity-Passport-booklet.pdf' if args.pdf_country=='ZA' else 'https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/kids/kids02-01.jpg')
             report={'pdfs':f1.result(),'native_indexes':f2.result(),'archive_index':f3.result()}
         Path('atlas-discovery/independent-routes-pdf.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+        write_evidence_index('atlas-discovery/candidate-evidence-pdf.json',[],[],report['pdfs'])
         print('ATLAS_TARGETED_TOTAL',json.dumps({'pdf_downloaded':sum(x.get('status')==200 for x in report['pdfs']),'pdf_rendered':sum(bool(x.get('rendered_sha256')) for x in report['pdfs']),'embedded_images':sum(x.get('embedded_images',0) for x in report['pdfs']),'caption_associations':sum(x.get('caption_associations',0) for x in report['pdfs'])}),flush=True);return
     if args.test:
         assert all(r['aliases'] or r['name_state']=='identifiers_only' for r in rows)
@@ -678,6 +724,7 @@ def main():
             results.append(r);print('ATLAS_DISCOVERY',json.dumps(r,ensure_ascii=False),flush=True)
     registries=registry_future.result(); pdfs=pdf_future.result() if pdf_future else []; index_result=index_future.result() if index_future else {}; extra_pool.shutdown()
     Path('atlas-discovery/independent-routes.json').write_text(json.dumps({'registries':registries,'pdfs':pdfs,'public_index':index_result},ensure_ascii=False,indent=2))
+    write_evidence_index('atlas-discovery/candidate-evidence.json',results,registries,pdfs)
     assets={}
     for r in results:
         for p in r['sources']:

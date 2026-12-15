@@ -21,12 +21,12 @@ def safe(url):
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args): return None
 opener=urllib.request.build_opener(NoRedirect())
-def get(url,limit=1500000,allowed=None):
+def get(url,limit=1500000,allowed=None,timeout=9):
     for _ in range(4):
         safe(url)
         if allowed and not allowed(url): raise ValueError('host fora do escopo')
         try:
-            with opener.open(urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'*/*'}),timeout=9) as r:
+            with opener.open(urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'*/*'}),timeout=timeout) as r:
                 data=r.read(limit+1)
                 if len(data)>limit: raise ValueError('arquivo excede limite')
                 return r.status,r.headers.get_content_type(),data,r.geturl(),r.headers.get_content_charset() or 'utf-8'
@@ -68,15 +68,16 @@ def osm_lookup(rows):
     codes=[r['iso'] for r in rows if r['iso'] and re.fullmatch(r'[A-Z]{2}-[A-Z0-9-]+',r['iso'])]
     out={}
     for i in range(0,len(codes),20):
-        pattern='^('+'|'.join(re.escape(x) for x in codes[i:i+20])+')$'
-        query='[out:json][timeout:25];relation["boundary"="administrative"]["ISO3166-2"~"'+pattern+'"];out tags;'
-        url='https://overpass-api.de/api/interpreter?'+urllib.parse.urlencode({'data':query})
-        try:
-            _,_,b,_,_=get(url,2000000,lambda u:urllib.parse.urlsplit(u).hostname=='overpass-api.de')
-            for e in json.loads(b).get('elements',[]):
-                t=e.get('tags',{});code=t.get('ISO3166-2')
-                if code:out[code]={'name':t.get('name'),'website':t.get('website') or t.get('official_website') or t.get('contact:website'),'osm_relation':e.get('id')}
-        except Exception as e:print('ATLAS_OSM_ERROR',str(e),flush=True)
+        query='[out:json][timeout:20];('+''.join('relation["ISO3166-2"="'+x+'"];' for x in codes[i:i+20])+');out tags;'
+        for host in ('overpass-api.de','overpass.private.coffee'):
+            url='https://'+host+'/api/interpreter?'+urllib.parse.urlencode({'data':query})
+            try:
+                _,_,b,_,_=get(url,2000000,lambda u:urllib.parse.urlsplit(u).hostname==host,timeout=30)
+                for e in json.loads(b).get('elements',[]):
+                    t=e.get('tags',{});code=t.get('ISO3166-2')
+                    if code:out[code]={'name':t.get('name'),'website':t.get('website') or t.get('official_website') or t.get('contact:website'),'osm_relation':e.get('id')}
+                break
+            except Exception as e:print('ATLAS_OSM_ERROR',host,str(e),flush=True)
         if i+20<len(codes):time.sleep(2)
     return out
 def catalog():

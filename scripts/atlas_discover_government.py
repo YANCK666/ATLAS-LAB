@@ -65,11 +65,21 @@ def search(query):
     root=ET.fromstring(b)
     return [x.findtext('link') for x in root.findall('.//item') if x.findtext('link')]
 def osm_lookup(rows):
-    # Public OpenStreetMap data API: lookup by existing ISO code, not by translated text.
     codes=[r['iso'] for r in rows if r['iso'] and re.fullmatch(r'[A-Z]{2}-[A-Z0-9-]+',r['iso'])]
     out={}
     for i in range(0,len(codes),20):
-        pattern='^('+'|'.join(re.escape(x) for x in codes[i:i+20])+')
+        pattern='^('+'|'.join(re.escape(x) for x in codes[i:i+20])+')$'
+        query='[out:json][timeout:25];relation["boundary"="administrative"]["ISO3166-2"~"'+pattern+'"];out tags;'
+        url='https://overpass-api.de/api/interpreter?'+urllib.parse.urlencode({'data':query})
+        try:
+            _,_,b,_,_=get(url,2000000,lambda u:urllib.parse.urlsplit(u).hostname=='overpass-api.de')
+            for e in json.loads(b).get('elements',[]):
+                t=e.get('tags',{});code=t.get('ISO3166-2')
+                if code:out[code]={'name':t.get('name'),'website':t.get('website') or t.get('official_website') or t.get('contact:website'),'osm_relation':e.get('id')}
+        except Exception as e:print('ATLAS_OSM_ERROR',str(e),flush=True)
+        if i+20<len(codes):time.sleep(2)
+    return out
+def catalog():
     index=json.loads((ROOT/'index.json').read_text())
     existing=json.loads(Path('flags/regional-public.json').read_text())
     out={}

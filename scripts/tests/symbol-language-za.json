@@ -1,0 +1,44 @@
+{
+  "observations": [
+    {
+      "territory_id": "ZAF-1189",
+      "description": "escudo, âncora vermelha, uvas roxas, vaso de barro dourado, cuaga e bontebok, coroa com anéis e proteas, base montanhosa, faixa, lema",
+      "asset_sha256": "b2a260e6afff4766c7a30a22d44e587273ceb1ff5e576eb1196c0d2509b9baaa",
+      "provenance": "Independent visual inspection of image stored in Atlas; assisted review"
+    },
+    {
+      "territory_id": "ZAF-1201",
+      "description": "dois antílopes negros, chifres, girassol, cabaça, escudo vermelho verde azul, coroa, faixa, lema",
+      "asset_sha256": "cad1b82ae177c0b36291ff20774cabc4a520b6f61d17109fa0c099290ecfbe2a",
+      "properties": {
+        "ordinary_border_tincture": "gold"
+      },
+      "provenance": "Independent visual inspection of image stored in Atlas; apparent gold-yellow diagonal cross edge"
+    }
+  ],
+  "references": [
+    {
+      "territory_id": "ZAF-1189",
+      "description": "anchor, grapes, clay pot, quagga, bontebok, Table Mountain, coronet, beaded headring, protea, rings, motto, ostrich feathers",
+      "source": "https://www.westerncape.gov.za/provincial-coat-arms",
+      "meanings": {
+        "anchor": "hope, stability and maritime heritage",
+        "grapes": "viticulture",
+        "clay_pot": "craft production and Khoi heritage",
+        "protea": "local fynbos"
+      }
+    },
+    {
+      "territory_id": "ZAF-1201",
+      "description": "sable antelope, calabash, crown, horns, sunflower, shield, motto",
+      "source": "https://www.education.gov.za/Portals/0/Documents/Publications/My%20Country%20SA.pdf",
+      "blazon": "Per saltire Gules and Azure; saltire quadrate Vert fimbriated Argent; central calabash Or; upper horns Argent; sunflower proper; sable antelopes.",
+      "blazon_source": "https://www.nationalarchives.gov.za/search-the-collections/repository/2660/repository/2855?field_end_date_date=&field_start_date_date=&items_per_page=10&page=108&search_api_views_fulltext=&search_api_views_fulltext_op=AND",
+      "meanings": {
+        "calabash": "water and sustaining the population during drought",
+        "sunflower": "sunlight and agriculture",
+        "horn": "tribute to African cattle"
+      }
+    }
+  ]
+}

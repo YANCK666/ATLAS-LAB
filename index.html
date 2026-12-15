@@ -2045,6 +2045,27 @@ async function atlasAssociativeDiscovery(job,p,id,native){
  }));
  return candidates;
 }
+function atlasCulturalSVG(job,evidence){
+ const motifs=[
+ {re:/saffron|زعفران|açafrão/i,name:'açafrão',art:'<g stroke="#674188" stroke-width="3" fill="#b48bd2"><ellipse cx="150" cy="65" rx="23" ry="42"/><ellipse cx="120" cy="91" rx="23" ry="42" transform="rotate(-55 120 91)"/><ellipse cx="180" cy="91" rx="23" ry="42" transform="rotate(55 180 91)"/></g><path d="M150 165V94 M150 105L137 78 M150 105L163 78" stroke="#a63a28" stroke-width="6" fill="none"/>'},
+ {re:/elephant|elefante|فیل/i,name:'elefante',art:'<g fill="#68676b"><ellipse cx="140" cy="98" rx="65" ry="43"/><circle cx="199" cy="96" r="32"/><ellipse cx="178" cy="94" rx="25" ry="33"/><path d="M220 99 Q247 144 219 158 L208 148 Q226 142 207 116Z"/><rect x="93" y="117" width="23" height="43" rx="5"/><rect x="159" y="117" width="23" height="43" rx="5"/></g><circle cx="210" cy="88" r="3" fill="#fff"/>'},
+ {re:/palm tree|date palm|palmeira|نخل/i,name:'palmeira',art:'<path d="M150 165Q158 120 150 70" stroke="#875a35" stroke-width="12" fill="none"/><g fill="#39734d"><path d="M150 72Q90 10 55 80Q105 53 150 72M150 72Q210 10 245 80Q195 53 150 72M150 72Q95 63 85 125Q120 85 150 72M150 72Q205 63 215 125Q180 85 150 72"/></g>'}
+ ];
+ const identity=atlasIdentityKey(job.row.name);
+ if(job.date<20200101||identity.length<3)return null;
+ for(const e of evidence){
+ if(e.type!=='contexto territorial'||!atlasIdentityKey(e.title).includes(identity))continue;
+ const desc=String(e.description||'');
+ for(const motif of motifs){
+ if(!motif.re.test(desc)||!/(symbol|emblem|coat of arms|known for|famous for|símbolo|brasão|conhecid|مشهور|نماد)/i.test(desc))continue;
+ const sentence=desc.split(/[.!?\n]/).find(t=>motif.re.test(t)&&/(symbol|emblem|coat of arms|known for|famous for|símbolo|brasão|conhecid|مشهور|نماد)/i.test(t));
+ if(!sentence)continue;
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><rect width="300" height="200" fill="#f3e7ce"/><rect x="12" y="12" width="276" height="176" rx="8" fill="none" stroke="#8b342e" stroke-width="5"/>'+motif.art+'</svg>';
+ return {src:'data:image/svg+xml,'+encodeURIComponent(svg),file:'atlas-cultural-'+motif.name+'.svg',source:'SVG original Atlas · referência cultural candidata: '+motif.name+' · não oficial · '+e.url,rank:0.5};
+ }
+ }
+ return null;
+}
 const atlasRegionalStatus=new Map();
 function atlasRegionalPump(){
  while(atlasRegionalWorkers<8&&atlasRegionalPending.length){
@@ -2099,6 +2120,10 @@ function atlasRegionalPump(){
  nativePromise.then(async native=>process(await atlasAssociativeDiscovery(job,p,id,native),native,true)).catch(()=>{failed=true;}),
  atlasTerritoryFlags(job.row.name,job.date,[p.name_local,p.name,p.name_pt,p.name_en].filter(Boolean),record).then(rows=>process(rows,{native:[]})).catch(()=>{failed=true;})
  ]);
+ if(!found&&active()){
+ const generated=atlasCulturalSVG(job,atlasRegionalEvidence.get(job.key)||[]);
+ if(generated){found=true;atlasRegionalSymbols.set(job.key,generated);try{localStorage.setItem('atlas-symbol-v2:'+job.key,JSON.stringify(generated));}catch(e){}status(generated.source);if(vq('atlasFlags').value!=='none')renderVisual();}
+ }
  if(!found&&active()){status(failed?'Pesquisa incompleta · falha de consulta ou validação':'Nenhum símbolo válido recuperado nesta tentativa');atlasRegionalAttempts.set(job.key,Date.now()+60000);}
  }catch(e){status('Falha na pesquisa · nova tentativa disponível');atlasRegionalAttempts.set(job.key,Date.now()+60000);}
  finally{atlasRegionalQueued.delete(job.key);atlasRegionalWorkers--;atlasRegionalPump();}

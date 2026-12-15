@@ -1,1 +1,368 @@
-{"name": "Omaha", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Omaha", "status": "manual_review"}}], "discovery": {"hits": {"Q43199": {"labels": {"en": "Omaha", "pt": "Omaha", "es": "Omaha", "fr": "Omaha", "de": "Omaha", "ru": "Омаха", "ar": "أوماها", "zh": "奥马哈", "ja": "オマハ"}, "descriptions": {"en": "seat of Douglas County, and largest city in State of Nebraska, United States", "pt": "cidade mais populosa do Nebraska, Estados Unidos", "es": "sede del condado de Douglas, y ciudad más poblada del estado de Nebraska, Estados Unidos", "fr": "ville du Nebraska, aux États-Unis", "de": "größte Stadt des US-Bundesstaats Nebraska", "ru": "город в США, Небраска, Дуглас", "ar": "مدينة في مقاطعة دوغلاس، الولايات المتحدة", "zh": "美國內布拉斯加州最大城市", "ja": "アメリカ合衆国ネブラスカ州の都市"}, "exact": true}, "Q10609474": {"labels": {"en": "Omaha", "pt": "Omaha", "es": "Omaha", "fr": "Omaha", "de": "Omaha", "ru": "Omaha", "ar": "Omaha", "zh": "Omaha", "ja": "Omaha"}, "descriptions": {"en": "2008 studio album by Ulf Lundell", "pt": "2008 studio album by Ulf Lundell", "es": "álbum de Ulf Lundell", "fr": "album d'Ulf Lundell", "de": "Studioalbum aus dem Jahr 2008 von Ulf Lundell", "ru": "2008 studio album by Ulf Lundell", "ar": "ألبوم صدر عام 2008", "zh": "2008 studio album by Ulf Lundell", "ja": "2008 studio album by Ulf Lundell"}, "exact": true}, "Q2495890": {"labels": {"en": "University of Nebraska Omaha", "pt": "University of Nebraska Omaha", "es": "Universidad de Nebraska Omaha", "fr": "Université du Nebraska à Omaha", "de": "University of Nebraska Omaha", "ru": "Небрасский университет в Омахе", "ar": "جامعة نبراسكا أوماها", "zh": "內布拉斯加奧馬哈大學", "ja": "ネブラスカ大学オマハ校"}, "descriptions": {"en": "public university", "pt": "public university", "es": "universidad pública estadounidense", "fr": "université américaine", "de": "Universität in den Vereinigten Staaten", "ru": "public university", "ar": "جامعة رسمية أمريكية", "zh": "public university", "ja": "public university"}, "exact": true}, "Q131506100": {"labels": {"en": "Omaha", "pt": "Omaha", "de": "Omaha", "ru": "Omaha", "ar": "Omaha", "zh": "Omaha", "ja": "OMAHA/オマハ"}, "descriptions": {"en": "2025 film directed by Cole Webley", "pt": "filme de 2025 dirigido por Cole Webley", "de": "Film von Cole Webley (2025)", "ru": "2025 film directed by Cole Webley", "ar": "2025 film directed by Cole Webley", "zh": "2025 film directed by Cole Webley", "ja": "2025 film directed by Cole Webley"}, "exact": true}, "Q130750132": {"labels": {"en": "Omaha", "pt": "Omaha", "ru": "Omaha", "ar": "Omaha", "ja": "Omaha"}, "descriptions": {"en": "science fiction fanzine", "pt": "science fiction fanzine", "ru": "science fiction fanzine", "ar": "science fiction fanzine", "ja": "science fiction fanzine"}, "exact": true}, "Q464257": {"labels": {"en": "Omaha Beach", "pt": "Praia de Omaha", "es": "Playa de Omaha", "fr": "Omaha Beach", "de": "Omaha Beach", "ru": "Омаха-бич", "ar": "شاطئ أوماها", "zh": "奥马哈海滩", "ja": "オマハ・ビーチ"}, "descriptions": {"en": "1944 one of the five sectors of the Allied invasion of German-occupied France", "pt": "um dos cinco setores de desembarque na Normandia em 6 de junho de 1944", "es": "nombre clave de desembarco aliado", "fr": "plage du débarquement allié en 1944", "de": "nordfranzösischer Küstenabschnitt bei der Landung der Alliierten im Zweiten Weltkrieg", "ru": "участок высадки союзников в Нормандии в 1944 году, Франция", "ar": "شاطئ في نورماندي، فرنسا", "zh": "1944 one of the five sectors of the Allied invasion of German-occupied France", "ja": "1944 one of the five sectors of the Allied invasion of German-occupied France"}, "exact": false}, "Q982013": {"labels": {"en": "Omaha", "pt": "Omaha", "es": "Omaha", "fr": "Omaha", "de": "Omaha", "ru": "Omaha", "ar": "أوماها", "zh": "Omaha", "ja": "Omaha"}, "descriptions": {"en": "city in Morris County, Texas, United States", "pt": "city in Morris County, Texas, United States", "es": "city in Morris County, Texas, United States", "fr": "ville américaine de l'État du Texas", "de": "Stadt im US-Bundesstaat Texas", "ru": "city in Morris County, Texas, United States", "ar": "مدينة في مقاطعة موريس، تكساس، الولايات المتحدة", "zh": "city in Morris County, Texas, United States", "ja": "city in Morris County, Texas, United States"}, "exact": true}, "Q2233593": {"labels": {"en": "Omaha", "pt": "Omaha", "es": "Omaha", "fr": "Omaha", "de": "Omaha", "ru": "Омаха", "ar": "أوماها", "zh": "奧馬哈", "ja": "Omaha"}, "descriptions": {"en": "town in Arkansas, USA", "pt": "town in Arkansas, USA", "es": "pueblo ubicado en el condado de Boone en el estado estadounidense de Arkansas", "fr": "bourgade du comté de Boone, Arkansas, États-Unis", "de": "Ort im US-Bundesstaat Arkansas", "ru": "town in Arkansas, USA", "ar": "بلدة في أركنساس", "zh": "town in Arkansas, USA", "ja": "town in Arkansas, USA"}, "exact": true}, "Q7089400": {"labels": {"en": "Omaha", "es": "Omaha", "fr": "Omaha"}, "descriptions": {"en": "racehorse: won the Triple Crown", "es": "racehorse: won the Triple Crown", "fr": "cheval de course américain"}, "exact": true}, "Q7089396": {"labels": {"en": "Ōmaha"}, "descriptions": {"en": "locality in Auckland Region, New Zealand"}, "exact": false}, "Q120601": {"labels": {"pt": "Omaha", "de": "Omaha"}, "descriptions": {"pt": "tribo nativa americana do meio-oeste", "de": "nordamerikanisches indigenes Volk"}, "exact": true}, "Q2227978": {"labels": {"pt": "Omaha", "es": "Omaha", "de": "Omaha", "ru": "Omaha", "ar": "أوماها", "zh": "奧馬哈", "ja": "Omaha"}, "descriptions": {"pt": "village in Gallatin County, Illinois, USA", "es": "village in Gallatin County, Illinois, USA", "de": "Ort im US-Bundesstaat Illinois", "ru": "village in Gallatin County, Illinois, USA", "ar": "مستوطنة أمريكية في إلينوي", "zh": "village in Gallatin County, Illinois, USA", "ja": "village in Gallatin County, Illinois, USA"}, "exact": true}, "Q3882055": {"labels": {"es": "Omaha Racers"}, "descriptions": {"es": "American minor league basketball team"}, "exact": false}, "Q649282": {"labels": {"es": "Omaha hold 'em"}, "descriptions": {"es": "card game"}, "exact": false}, "Q2917968": {"labels": {"fr": "omaha-ponca"}, "descriptions": {"fr": "langue siouane parlée dans le Nebraska et le Oklahoma"}, "exact": false}, "Q7089398": {"labels": {"fr": "Omaha"}, "descriptions": {"fr": "gare ferroviaire américaine"}, "exact": true}, "Q7089392": {"labels": {"fr": "Omaha"}, "descriptions": {"fr": "établissement humain des États-Unis d'Amérique"}, "exact": true}, "Q111905469": {"labels": {"de": "Omaha"}, "descriptions": {"de": "Folge von Veep – Die Vizepräsidentin"}, "exact": true}, "Q1789356": {"labels": {"ru": "USS Omaha", "ar": "USS Omaha", "zh": "奧馬哈號攻擊核潛艇", "ja": "オマハ"}, "descriptions": {"ru": "1976 Los Angeles-class submarine", "ar": "1976 Los Angeles-class submarine", "zh": "1976 Los Angeles-class submarine", "ja": "1976 Los Angeles-class submarine"}, "exact": true}, "Q166105": {"labels": {"zh": "沙加緬度國王"}, "descriptions": {"zh": "美國職業籃球隊"}, "exact": false}}, "claims": {}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [], "expanded_done": [], "commons_queries_done": [], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Omaha", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {},
+    "commons": [],
+    "commons_queries_done": [],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Omaha",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {
+      "Q10609474": {
+        "descriptions": {
+          "ar": "ألبوم صدر عام 2008",
+          "de": "Studioalbum aus dem Jahr 2008 von Ulf Lundell",
+          "en": "2008 studio album by Ulf Lundell",
+          "es": "álbum de Ulf Lundell",
+          "fr": "album d'Ulf Lundell",
+          "ja": "2008 studio album by Ulf Lundell",
+          "pt": "2008 studio album by Ulf Lundell",
+          "ru": "2008 studio album by Ulf Lundell",
+          "zh": "2008 studio album by Ulf Lundell"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Omaha",
+          "de": "Omaha",
+          "en": "Omaha",
+          "es": "Omaha",
+          "fr": "Omaha",
+          "ja": "Omaha",
+          "pt": "Omaha",
+          "ru": "Omaha",
+          "zh": "Omaha"
+        }
+      },
+      "Q111905469": {
+        "descriptions": {
+          "de": "Folge von Veep – Die Vizepräsidentin"
+        },
+        "exact": true,
+        "labels": {
+          "de": "Omaha"
+        }
+      },
+      "Q120601": {
+        "descriptions": {
+          "de": "nordamerikanisches indigenes Volk",
+          "pt": "tribo nativa americana do meio-oeste"
+        },
+        "exact": true,
+        "labels": {
+          "de": "Omaha",
+          "pt": "Omaha"
+        }
+      },
+      "Q130750132": {
+        "descriptions": {
+          "ar": "science fiction fanzine",
+          "en": "science fiction fanzine",
+          "ja": "science fiction fanzine",
+          "pt": "science fiction fanzine",
+          "ru": "science fiction fanzine"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Omaha",
+          "en": "Omaha",
+          "ja": "Omaha",
+          "pt": "Omaha",
+          "ru": "Omaha"
+        }
+      },
+      "Q131506100": {
+        "descriptions": {
+          "ar": "2025 film directed by Cole Webley",
+          "de": "Film von Cole Webley (2025)",
+          "en": "2025 film directed by Cole Webley",
+          "ja": "2025 film directed by Cole Webley",
+          "pt": "filme de 2025 dirigido por Cole Webley",
+          "ru": "2025 film directed by Cole Webley",
+          "zh": "2025 film directed by Cole Webley"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Omaha",
+          "de": "Omaha",
+          "en": "Omaha",
+          "ja": "OMAHA/オマハ",
+          "pt": "Omaha",
+          "ru": "Omaha",
+          "zh": "Omaha"
+        }
+      },
+      "Q166105": {
+        "descriptions": {
+          "zh": "美國職業籃球隊"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "沙加緬度國王"
+        }
+      },
+      "Q1789356": {
+        "descriptions": {
+          "ar": "1976 Los Angeles-class submarine",
+          "ja": "1976 Los Angeles-class submarine",
+          "ru": "1976 Los Angeles-class submarine",
+          "zh": "1976 Los Angeles-class submarine"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "USS Omaha",
+          "ja": "オマハ",
+          "ru": "USS Omaha",
+          "zh": "奧馬哈號攻擊核潛艇"
+        }
+      },
+      "Q2227978": {
+        "descriptions": {
+          "ar": "مستوطنة أمريكية في إلينوي",
+          "de": "Ort im US-Bundesstaat Illinois",
+          "es": "village in Gallatin County, Illinois, USA",
+          "ja": "village in Gallatin County, Illinois, USA",
+          "pt": "village in Gallatin County, Illinois, USA",
+          "ru": "village in Gallatin County, Illinois, USA",
+          "zh": "village in Gallatin County, Illinois, USA"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "أوماها",
+          "de": "Omaha",
+          "es": "Omaha",
+          "ja": "Omaha",
+          "pt": "Omaha",
+          "ru": "Omaha",
+          "zh": "奧馬哈"
+        }
+      },
+      "Q2233593": {
+        "descriptions": {
+          "ar": "بلدة في أركنساس",
+          "de": "Ort im US-Bundesstaat Arkansas",
+          "en": "town in Arkansas, USA",
+          "es": "pueblo ubicado en el condado de Boone en el estado estadounidense de Arkansas",
+          "fr": "bourgade du comté de Boone, Arkansas, États-Unis",
+          "ja": "town in Arkansas, USA",
+          "pt": "town in Arkansas, USA",
+          "ru": "town in Arkansas, USA",
+          "zh": "town in Arkansas, USA"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "أوماها",
+          "de": "Omaha",
+          "en": "Omaha",
+          "es": "Omaha",
+          "fr": "Omaha",
+          "ja": "Omaha",
+          "pt": "Omaha",
+          "ru": "Омаха",
+          "zh": "奧馬哈"
+        }
+      },
+      "Q2495890": {
+        "descriptions": {
+          "ar": "جامعة رسمية أمريكية",
+          "de": "Universität in den Vereinigten Staaten",
+          "en": "public university",
+          "es": "universidad pública estadounidense",
+          "fr": "université américaine",
+          "ja": "public university",
+          "pt": "public university",
+          "ru": "public university",
+          "zh": "public university"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "جامعة نبراسكا أوماها",
+          "de": "University of Nebraska Omaha",
+          "en": "University of Nebraska Omaha",
+          "es": "Universidad de Nebraska Omaha",
+          "fr": "Université du Nebraska à Omaha",
+          "ja": "ネブラスカ大学オマハ校",
+          "pt": "University of Nebraska Omaha",
+          "ru": "Небрасский университет в Омахе",
+          "zh": "內布拉斯加奧馬哈大學"
+        }
+      },
+      "Q2917968": {
+        "descriptions": {
+          "fr": "langue siouane parlée dans le Nebraska et le Oklahoma"
+        },
+        "exact": false,
+        "labels": {
+          "fr": "omaha-ponca"
+        }
+      },
+      "Q3882055": {
+        "descriptions": {
+          "es": "American minor league basketball team"
+        },
+        "exact": false,
+        "labels": {
+          "es": "Omaha Racers"
+        }
+      },
+      "Q43199": {
+        "descriptions": {
+          "ar": "مدينة في مقاطعة دوغلاس، الولايات المتحدة",
+          "de": "größte Stadt des US-Bundesstaats Nebraska",
+          "en": "seat of Douglas County, and largest city in State of Nebraska, United States",
+          "es": "sede del condado de Douglas, y ciudad más poblada del estado de Nebraska, Estados Unidos",
+          "fr": "ville du Nebraska, aux États-Unis",
+          "ja": "アメリカ合衆国ネブラスカ州の都市",
+          "pt": "cidade mais populosa do Nebraska, Estados Unidos",
+          "ru": "город в США, Небраска, Дуглас",
+          "zh": "美國內布拉斯加州最大城市"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "أوماها",
+          "de": "Omaha",
+          "en": "Omaha",
+          "es": "Omaha",
+          "fr": "Omaha",
+          "ja": "オマハ",
+          "pt": "Omaha",
+          "ru": "Омаха",
+          "zh": "奥马哈"
+        }
+      },
+      "Q464257": {
+        "descriptions": {
+          "ar": "شاطئ في نورماندي، فرنسا",
+          "de": "nordfranzösischer Küstenabschnitt bei der Landung der Alliierten im Zweiten Weltkrieg",
+          "en": "1944 one of the five sectors of the Allied invasion of German-occupied France",
+          "es": "nombre clave de desembarco aliado",
+          "fr": "plage du débarquement allié en 1944",
+          "ja": "1944 one of the five sectors of the Allied invasion of German-occupied France",
+          "pt": "um dos cinco setores de desembarque na Normandia em 6 de junho de 1944",
+          "ru": "участок высадки союзников в Нормандии в 1944 году, Франция",
+          "zh": "1944 one of the five sectors of the Allied invasion of German-occupied France"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "شاطئ أوماها",
+          "de": "Omaha Beach",
+          "en": "Omaha Beach",
+          "es": "Playa de Omaha",
+          "fr": "Omaha Beach",
+          "ja": "オマハ・ビーチ",
+          "pt": "Praia de Omaha",
+          "ru": "Омаха-бич",
+          "zh": "奥马哈海滩"
+        }
+      },
+      "Q649282": {
+        "descriptions": {
+          "es": "card game"
+        },
+        "exact": false,
+        "labels": {
+          "es": "Omaha hold 'em"
+        }
+      },
+      "Q7089392": {
+        "descriptions": {
+          "fr": "établissement humain des États-Unis d'Amérique"
+        },
+        "exact": true,
+        "labels": {
+          "fr": "Omaha"
+        }
+      },
+      "Q7089396": {
+        "descriptions": {
+          "en": "locality in Auckland Region, New Zealand"
+        },
+        "exact": false,
+        "labels": {
+          "en": "Ōmaha"
+        }
+      },
+      "Q7089398": {
+        "descriptions": {
+          "fr": "gare ferroviaire américaine"
+        },
+        "exact": true,
+        "labels": {
+          "fr": "Omaha"
+        }
+      },
+      "Q7089400": {
+        "descriptions": {
+          "en": "racehorse: won the Triple Crown",
+          "es": "racehorse: won the Triple Crown",
+          "fr": "cheval de course américain"
+        },
+        "exact": true,
+        "labels": {
+          "en": "Omaha",
+          "es": "Omaha",
+          "fr": "Omaha"
+        }
+      },
+      "Q982013": {
+        "descriptions": {
+          "ar": "مدينة في مقاطعة موريس، تكساس، الولايات المتحدة",
+          "de": "Stadt im US-Bundesstaat Texas",
+          "en": "city in Morris County, Texas, United States",
+          "es": "city in Morris County, Texas, United States",
+          "fr": "ville américaine de l'État du Texas",
+          "ja": "city in Morris County, Texas, United States",
+          "pt": "city in Morris County, Texas, United States",
+          "ru": "city in Morris County, Texas, United States",
+          "zh": "city in Morris County, Texas, United States"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "أوماها",
+          "de": "Omaha",
+          "en": "Omaha",
+          "es": "Omaha",
+          "fr": "Omaha",
+          "ja": "Omaha",
+          "pt": "Omaha",
+          "ru": "Omaha",
+          "zh": "Omaha"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Omaha",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Omaha"
+}

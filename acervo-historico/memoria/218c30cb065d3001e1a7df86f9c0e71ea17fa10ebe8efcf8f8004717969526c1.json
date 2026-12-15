@@ -1,157 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q690837": {
-        "labels": {
-          "en": "Southern Sporades",
-          "pt": "Southern Sporades",
-          "es": "Southern Sporades",
-          "fr": "Southern Sporades",
-          "de": "Southern Sporades",
-          "ru": "Southern Sporades",
-          "ar": "Southern Sporades",
-          "zh": "Southern Sporades",
-          "ja": "Southern Sporades",
-          "ko": "Southern Sporades",
-          "it": "Southern Sporades",
-          "fa": "Southern Sporades",
-          "tr": "Southern Sporades",
-          "nl": "Southern Sporades",
-          "pl": "Southern Sporades",
-          "hi": "Southern Sporades"
-        },
-        "descriptions": {
-          "en": "island group in the Aegean sea",
-          "pt": "island group in the Aegean sea",
-          "es": "island group in the Aegean sea",
-          "fr": "groupe d'îles",
-          "de": "Inselgruppe in Griechenland",
-          "ru": "island group in the Aegean sea",
-          "ar": "island group in the Aegean sea",
-          "zh": "island group in the Aegean sea",
-          "ja": "island group in the Aegean sea",
-          "ko": "island group in the Aegean sea",
-          "it": "island group in the Aegean sea",
-          "fa": "island group in the Aegean sea",
-          "tr": "island group in the Aegean sea",
-          "nl": "eilandengroep van Griekenland",
-          "pl": "grupa wysp na Morzu Egejskim, administracyjnie należąca do Grecji",
-          "hi": "island group in the Aegean sea"
-        },
-        "exact": true
-      },
-      "Q131555": {
-        "labels": {
-          "ru": "Dodecanese"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q690837": {
-        "labels": {
-          "it": {
-            "language": "it",
-            "value": "Sporadi meridionali"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Espòrades Meridionals"
-          },
-          "de": {
-            "language": "de",
-            "value": "Südliche Sporaden"
-          },
-          "en": {
-            "language": "en",
-            "value": "Southern Sporades"
-          },
-          "et": {
-            "language": "et",
-            "value": "Lõuna-Sporaadid"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Zuidelijke Sporaden"
-          },
-          "nn": {
-            "language": "nn",
-            "value": "Dei sørlege Sporadane"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Espórades do Sul"
-          },
-          "sk": {
-            "language": "sk",
-            "value": "Južné Sporady"
-          },
-          "sr": {
-            "language": "sr",
-            "value": "Јужни Споради"
-          },
-          "eu": {
-            "language": "eu",
-            "value": "Hego Esporadak"
-          },
-          "lv": {
-            "language": "lv",
-            "value": "Dienvidsporādu salas"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Dodecanese Islands"
-          },
-          "ceb": {
-            "language": "ceb",
-            "value": "Dodecanese Islands"
-          },
-          "az": {
-            "language": "az",
-            "value": "Cənubi Sporad adaları"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Южные Спорады"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Eteläiset Sporadit"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Sporades méridionales"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Južni Sporadi"
-          },
-          "frr": {
-            "language": "frr",
-            "value": "Süüdelk Sporaaden"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "南斯波拉泽斯群岛"
-          },
-          "el": {
-            "language": "el",
-            "value": "Νότιες Σποράδες"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Sporady Południowe"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Güney Sporadlar"
-          },
-          "cs": {
-            "language": "cs",
-            "value": "Jižní Sporady"
-          }
-        },
         "aliases": {
           "fr": [
             {
@@ -161,27 +11,6 @@
           ]
         },
         "claims": {
-          "P17": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P17",
-                "hash": "8b8452751998a8896933d5e4d7fb18338e3a5421",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 41,
-                    "id": "Q41"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q690837$FC826288-DD6B-4D9E-8CD2-F5A16B94CF70",
-              "rank": "normal"
-            }
-          ],
           "P131": [
             {
               "mainsnak": {
@@ -219,6 +48,27 @@
               },
               "type": "statement",
               "id": "Q690837$27382d58-42e1-7dcf-667b-d3eb5f9ba900",
+              "rank": "normal"
+            }
+          ],
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "8b8452751998a8896933d5e4d7fb18338e3a5421",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41,
+                    "id": "Q41"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q690837$FC826288-DD6B-4D9E-8CD2-F5A16B94CF70",
               "rank": "normal"
             }
           ],
@@ -292,6 +142,108 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "az": {
+            "language": "az",
+            "value": "Cənubi Sporad adaları"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Espòrades Meridionals"
+          },
+          "ceb": {
+            "language": "ceb",
+            "value": "Dodecanese Islands"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Jižní Sporady"
+          },
+          "de": {
+            "language": "de",
+            "value": "Südliche Sporaden"
+          },
+          "el": {
+            "language": "el",
+            "value": "Νότιες Σποράδες"
+          },
+          "en": {
+            "language": "en",
+            "value": "Southern Sporades"
+          },
+          "et": {
+            "language": "et",
+            "value": "Lõuna-Sporaadid"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Hego Esporadak"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Eteläiset Sporadit"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Sporades méridionales"
+          },
+          "frr": {
+            "language": "frr",
+            "value": "Süüdelk Sporaaden"
+          },
+          "it": {
+            "language": "it",
+            "value": "Sporadi meridionali"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "Dienvidsporādu salas"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Zuidelijke Sporaden"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Dei sørlege Sporadane"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Sporady Południowe"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Espórades do Sul"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Южные Спорады"
+          },
+          "sk": {
+            "language": "sk",
+            "value": "Južné Sporady"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Južni Sporadi"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Јужни Споради"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Dodecanese Islands"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Güney Sporadlar"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "南斯波拉泽斯群岛"
+          }
         }
       }
     },
@@ -2067,29 +2019,56 @@
         "query": "Sporady Południowe standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Dodecanese Islands flag",
+      "Dodecanese Islands banner",
+      "Dodecanese Islands coat of arms",
+      "Dodecanese Islands standard",
+      "Southern Sporades flag",
+      "Southern Sporades banner",
+      "Southern Sporades coat of arms",
+      "Southern Sporades standard",
+      "Espórades do Sul flag",
+      "Espórades do Sul banner",
+      "Espórades do Sul coat of arms",
+      "Espórades do Sul standard",
+      "Sporades méridionales flag",
+      "Sporades méridionales banner",
+      "Sporades méridionales coat of arms",
+      "Sporades méridionales standard",
+      "Sporades du Sud flag",
+      "Sporades du Sud banner",
+      "Sporades du Sud coat of arms",
+      "Sporades du Sud standard",
+      "Südliche Sporaden flag",
+      "Südliche Sporaden banner",
+      "Südliche Sporaden coat of arms",
+      "Südliche Sporaden standard",
+      "Южные Спорады flag",
+      "Южные Спорады banner",
+      "Южные Спорады coat of arms",
+      "Южные Спорады standard",
+      "南斯波拉泽斯群岛 flag",
+      "南斯波拉泽斯群岛 banner",
+      "南斯波拉泽斯群岛 coat of arms",
+      "南斯波拉泽斯群岛 standard",
+      "Sporadi meridionali flag",
+      "Sporadi meridionali banner",
+      "Sporadi meridionali coat of arms",
+      "Sporadi meridionali standard",
+      "Güney Sporadlar flag",
+      "Güney Sporadlar banner",
+      "Güney Sporadlar coat of arms",
+      "Güney Sporadlar standard",
+      "Zuidelijke Sporaden flag",
+      "Zuidelijke Sporaden banner",
+      "Zuidelijke Sporaden coat of arms",
+      "Zuidelijke Sporaden standard",
+      "Sporady Południowe flag",
+      "Sporady Południowe banner",
+      "Sporady Południowe coat of arms",
+      "Sporady Południowe standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Southern Sporades",
@@ -2182,56 +2161,6 @@
       "nl|Zuidelijke Sporaden",
       "pl|Sporady Południowe"
     ],
-    "commons_queries_done": [
-      "Dodecanese Islands flag",
-      "Dodecanese Islands banner",
-      "Dodecanese Islands coat of arms",
-      "Dodecanese Islands standard",
-      "Southern Sporades flag",
-      "Southern Sporades banner",
-      "Southern Sporades coat of arms",
-      "Southern Sporades standard",
-      "Espórades do Sul flag",
-      "Espórades do Sul banner",
-      "Espórades do Sul coat of arms",
-      "Espórades do Sul standard",
-      "Sporades méridionales flag",
-      "Sporades méridionales banner",
-      "Sporades méridionales coat of arms",
-      "Sporades méridionales standard",
-      "Sporades du Sud flag",
-      "Sporades du Sud banner",
-      "Sporades du Sud coat of arms",
-      "Sporades du Sud standard",
-      "Südliche Sporaden flag",
-      "Südliche Sporaden banner",
-      "Südliche Sporaden coat of arms",
-      "Südliche Sporaden standard",
-      "Южные Спорады flag",
-      "Южные Спорады banner",
-      "Южные Спорады coat of arms",
-      "Южные Спорады standard",
-      "南斯波拉泽斯群岛 flag",
-      "南斯波拉泽斯群岛 banner",
-      "南斯波拉泽斯群岛 coat of arms",
-      "南斯波拉泽斯群岛 standard",
-      "Sporadi meridionali flag",
-      "Sporadi meridionali banner",
-      "Sporadi meridionali coat of arms",
-      "Sporadi meridionali standard",
-      "Güney Sporadlar flag",
-      "Güney Sporadlar banner",
-      "Güney Sporadlar coat of arms",
-      "Güney Sporadlar standard",
-      "Zuidelijke Sporaden flag",
-      "Zuidelijke Sporaden banner",
-      "Zuidelijke Sporaden coat of arms",
-      "Zuidelijke Sporaden standard",
-      "Sporady Południowe flag",
-      "Sporady Południowe banner",
-      "Sporady Południowe coat of arms",
-      "Sporady Południowe standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -2305,7 +2234,78 @@
         "query": "Sporady Południowe",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q131555": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Dodecanese"
+        }
+      },
+      "Q690837": {
+        "descriptions": {
+          "ar": "island group in the Aegean sea",
+          "de": "Inselgruppe in Griechenland",
+          "en": "island group in the Aegean sea",
+          "es": "island group in the Aegean sea",
+          "fa": "island group in the Aegean sea",
+          "fr": "groupe d'îles",
+          "hi": "island group in the Aegean sea",
+          "it": "island group in the Aegean sea",
+          "ja": "island group in the Aegean sea",
+          "ko": "island group in the Aegean sea",
+          "nl": "eilandengroep van Griekenland",
+          "pl": "grupa wysp na Morzu Egejskim, administracyjnie należąca do Grecji",
+          "pt": "island group in the Aegean sea",
+          "ru": "island group in the Aegean sea",
+          "tr": "island group in the Aegean sea",
+          "zh": "island group in the Aegean sea"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Southern Sporades",
+          "de": "Southern Sporades",
+          "en": "Southern Sporades",
+          "es": "Southern Sporades",
+          "fa": "Southern Sporades",
+          "fr": "Southern Sporades",
+          "hi": "Southern Sporades",
+          "it": "Southern Sporades",
+          "ja": "Southern Sporades",
+          "ko": "Southern Sporades",
+          "nl": "Southern Sporades",
+          "pl": "Southern Sporades",
+          "pt": "Southern Sporades",
+          "ru": "Southern Sporades",
+          "tr": "Southern Sporades",
+          "zh": "Southern Sporades"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,1 +1,289 @@
-{"name": "Ngaliwuru", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Ngaliwuru", "status": "manual_review"}}, {"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Ngaliwurru dialect", "status": "manual_review"}}, {"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "ngaliwurru", "status": "manual_review"}}], "discovery": {"hits": {"Q30304266": {"labels": {"en": "Ngaliwuru", "pt": "Ngaliwuru", "es": "Ngaliwuru", "fr": "Ngaliwuru", "de": "Ngaliwuru", "ru": "Ngaliwuru", "ar": "Ngaliwuru", "zh": "Ngaliwuru", "ja": "Ngaliwuru", "ko": "Ngaliwuru", "it": "Ngaliwuru", "fa": "Ngaliwuru", "tr": "Ngaliwuru", "nl": "Ngaliwuru", "pl": "Ngaliwuru", "hi": "Ngaliwuru"}, "descriptions": {"en": "dialect of the Jaminjung language of Australia", "pt": "dialect of the Jaminjung language of Australia", "es": "lengua", "fr": "langue", "de": "Sprache", "ru": "dialect of the Jaminjung language of Australia", "ar": "dialect of the Jaminjung language of Australia", "zh": "dialect of the Jaminjung language of Australia", "ja": "dialect of the Jaminjung language of Australia", "ko": "dialect of the Jaminjung language of Australia", "it": "lingua", "fa": "dialect of the Jaminjung language of Australia", "tr": "dialect of the Jaminjung language of Australia", "nl": "taal", "pl": "dialect of the Jaminjung language of Australia", "hi": "dialect of the Jaminjung language of Australia"}, "exact": true}, "Q48796938": {"labels": {"fr": "Ngaliwurru people"}, "descriptions": {}, "exact": false}, "Q61458230": {"labels": {"fr": "Ngaliwurru"}, "descriptions": {}, "exact": false}}, "claims": {"Q30304266": {"labels": {"en": {"language": "en", "value": "Ngaliwuru"}, "fr": {"language": "fr", "value": "ngaliwurru"}}, "aliases": {"en": [{"language": "en", "value": "Ngaliwurru dialect"}]}, "claims": {"P17": [{"mainsnak": {"snaktype": "value", "property": "P17", "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e", "datavalue": {"value": {"entity-type": "item", "numeric-id": 408, "id": "Q408"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}, "type": "statement", "id": "Q30304266$5830f83e-4510-fbb3-e8ae-ac8b8e1b1ea5", "rank": "normal"}], "P31": [{"mainsnak": {"snaktype": "value", "property": "P31", "hash": "ac8ce0eb2aee500f93443c85f173bdbfece859a4", "datavalue": {"value": {"entity-type": "item", "numeric-id": 34770, "id": "Q34770"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}, "type": "statement", "id": "Q30304266$BF789A1F-4672-4B06-A1F3-F0494659FE71", "rank": "normal", "references": [{"hash": "3738d0421a40f8312d7ed847515aacee383f5715", "snaks": {"P248": [{"snaktype": "value", "property": "P248", "hash": "3ecf210681e4b56705758ccec14ec597d74204f3", "datavalue": {"value": {"entity-type": "item", "numeric-id": 925553, "id": "Q925553"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}]}, "snaks-order": ["P248"]}]}, {"mainsnak": {"snaktype": "value", "property": "P31", "hash": "b0e46d00702a2d52bc5af776bdecb3b08f0e5370", "datavalue": {"value": {"entity-type": "item", "numeric-id": 33384, "id": "Q33384"}, "type": "wikibase-entityid"}, "datatype": "wikibase-item"}, "type": "statement", "id": "Q30304266$093833F2-516C-4110-B3C0-99234809F2C8", "rank": "normal"}]}}}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it", "fa", "tr", "nl", "pl", "hi"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [{"text": "Ngaliwuru", "language": "en", "entity": "Q30304266", "source": "https://www.wikidata.org/wiki/Q30304266", "status": "candidate"}, {"text": "Ngaliwurru dialect", "language": "en", "entity": "Q30304266", "source": "https://www.wikidata.org/wiki/Q30304266", "status": "candidate"}, {"text": "ngaliwurru", "language": "fr", "entity": "Q30304266", "source": "https://www.wikidata.org/wiki/Q30304266", "status": "candidate"}], "expanded_done": ["en|Ngaliwuru", "en|Ngaliwurru dialect", "fr|ngaliwurru"], "commons_queries_done": ["Ngaliwuru flag", "Ngaliwuru banner", "Ngaliwuru coat of arms", "Ngaliwuru standard", "Ngaliwurru dialect flag", "Ngaliwurru dialect banner", "Ngaliwurru dialect coat of arms", "Ngaliwurru dialect standard", "ngaliwurru flag", "ngaliwurru banner", "ngaliwurru coat of arms", "ngaliwurru standard"], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Ngaliwuru", "status": "manual_review"}, {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Ngaliwurru dialect", "status": "manual_review"}, {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "ngaliwurru", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {
+      "Q30304266": {
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Ngaliwurru dialect"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "47a4df2f191b139665df3bd52a8081d3e7303b3e",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 408,
+                    "id": "Q408"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q30304266$5830f83e-4510-fbb3-e8ae-ac8b8e1b1ea5",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "ac8ce0eb2aee500f93443c85f173bdbfece859a4",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 34770,
+                    "id": "Q34770"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q30304266$BF789A1F-4672-4B06-A1F3-F0494659FE71",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "3738d0421a40f8312d7ed847515aacee383f5715",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "3ecf210681e4b56705758ccec14ec597d74204f3",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 925553,
+                            "id": "Q925553"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248"
+                  ]
+                }
+              ]
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "b0e46d00702a2d52bc5af776bdecb3b08f0e5370",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 33384,
+                    "id": "Q33384"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q30304266$093833F2-516C-4110-B3C0-99234809F2C8",
+              "rank": "normal"
+            }
+          ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Ngaliwuru"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "ngaliwurru"
+          }
+        }
+      }
+    },
+    "commons": [],
+    "commons_queries_done": [
+      "Ngaliwuru flag",
+      "Ngaliwuru banner",
+      "Ngaliwuru coat of arms",
+      "Ngaliwuru standard",
+      "Ngaliwurru dialect flag",
+      "Ngaliwurru dialect banner",
+      "Ngaliwurru dialect coat of arms",
+      "Ngaliwurru dialect standard",
+      "ngaliwurru flag",
+      "ngaliwurru banner",
+      "ngaliwurru coat of arms",
+      "ngaliwurru standard"
+    ],
+    "equivalences": [
+      {
+        "text": "Ngaliwuru",
+        "language": "en",
+        "entity": "Q30304266",
+        "source": "https://www.wikidata.org/wiki/Q30304266",
+        "status": "candidate"
+      },
+      {
+        "text": "Ngaliwurru dialect",
+        "language": "en",
+        "entity": "Q30304266",
+        "source": "https://www.wikidata.org/wiki/Q30304266",
+        "status": "candidate"
+      },
+      {
+        "text": "ngaliwurru",
+        "language": "fr",
+        "entity": "Q30304266",
+        "source": "https://www.wikidata.org/wiki/Q30304266",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Ngaliwuru",
+      "en|Ngaliwurru dialect",
+      "fr|ngaliwurru"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ngaliwuru",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ngaliwurru dialect",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "ngaliwurru",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {
+      "Q30304266": {
+        "descriptions": {
+          "ar": "dialect of the Jaminjung language of Australia",
+          "de": "Sprache",
+          "en": "dialect of the Jaminjung language of Australia",
+          "es": "lengua",
+          "fa": "dialect of the Jaminjung language of Australia",
+          "fr": "langue",
+          "hi": "dialect of the Jaminjung language of Australia",
+          "it": "lingua",
+          "ja": "dialect of the Jaminjung language of Australia",
+          "ko": "dialect of the Jaminjung language of Australia",
+          "nl": "taal",
+          "pl": "dialect of the Jaminjung language of Australia",
+          "pt": "dialect of the Jaminjung language of Australia",
+          "ru": "dialect of the Jaminjung language of Australia",
+          "tr": "dialect of the Jaminjung language of Australia",
+          "zh": "dialect of the Jaminjung language of Australia"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Ngaliwuru",
+          "de": "Ngaliwuru",
+          "en": "Ngaliwuru",
+          "es": "Ngaliwuru",
+          "fa": "Ngaliwuru",
+          "fr": "Ngaliwuru",
+          "hi": "Ngaliwuru",
+          "it": "Ngaliwuru",
+          "ja": "Ngaliwuru",
+          "ko": "Ngaliwuru",
+          "nl": "Ngaliwuru",
+          "pl": "Ngaliwuru",
+          "pt": "Ngaliwuru",
+          "ru": "Ngaliwuru",
+          "tr": "Ngaliwuru",
+          "zh": "Ngaliwuru"
+        }
+      },
+      "Q48796938": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Ngaliwurru people"
+        }
+      },
+      "Q61458230": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Ngaliwurru"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ngaliwuru",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ngaliwurru dialect",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "ngaliwurru",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Ngaliwuru"
+}

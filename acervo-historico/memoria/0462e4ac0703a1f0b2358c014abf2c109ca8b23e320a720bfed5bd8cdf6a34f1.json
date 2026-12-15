@@ -1,1 +1,49 @@
-{"name": "Me-Wuk (Coast Miwok)", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Me-Wuk (Coast Miwok)", "status": "manual_review"}}], "discovery": {"hits": {}, "claims": {}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [], "expanded_done": [], "commons_queries_done": [], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Me-Wuk (Coast Miwok)", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {},
+    "commons": [],
+    "commons_queries_done": [],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Me-Wuk (Coast Miwok)",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Me-Wuk (Coast Miwok)",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Me-Wuk (Coast Miwok)"
+}

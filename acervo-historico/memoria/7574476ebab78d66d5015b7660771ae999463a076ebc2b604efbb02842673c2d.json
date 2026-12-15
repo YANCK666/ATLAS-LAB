@@ -1,176 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q17051429": {
-        "labels": {
-          "en": "Gulidjan",
-          "pt": "Gulidjan",
-          "es": "Gulidjan",
-          "fr": "Gulidjan",
-          "de": "Gulidjan",
-          "ru": "Gulidjan",
-          "ar": "Gulidjan",
-          "zh": "Gulidjan",
-          "ja": "Gulidjan",
-          "ko": "Gulidjan",
-          "it": "Gulidjan",
-          "fa": "Gulidjan",
-          "tr": "Gulidjan",
-          "nl": "Gulidjan",
-          "pl": "Gulidjan",
-          "hi": "Gulidjan"
-        },
-        "descriptions": {
-          "en": "Aboriginal Australian language of the Gulidjan people",
-          "pt": "Aboriginal Australian language of the Gulidjan people",
-          "es": "lengua",
-          "fr": "langue pama-nyungan",
-          "de": "Sprache",
-          "ru": "Aboriginal Australian language of the Gulidjan people",
-          "ar": "Aboriginal Australian language of the Gulidjan people",
-          "zh": "Aboriginal Australian language of the Gulidjan people",
-          "ja": "Aboriginal Australian language of the Gulidjan people",
-          "ko": "Aboriginal Australian language of the Gulidjan people",
-          "it": "lingua",
-          "fa": "Aboriginal Australian language of the Gulidjan people",
-          "tr": "Aboriginal Australian language of the Gulidjan people",
-          "nl": "taal",
-          "pl": "Aboriginal Australian language of the Gulidjan people",
-          "hi": "Aboriginal Australian language of the Gulidjan people"
-        },
-        "exact": true
-      },
-      "Q5617663": {
-        "labels": {
-          "en": "Gulidjan people",
-          "pt": "Gulidjan people",
-          "es": "Gulidjan people",
-          "fr": "Gulidjan people",
-          "de": "Gulidjan people",
-          "ru": "Gulidjan people",
-          "ar": "Gulidjan people",
-          "zh": "Gulidjan people",
-          "ja": "Gulidjan people",
-          "ko": "Gulidjan people",
-          "it": "Gulidjan people",
-          "fa": "Gulidjan people",
-          "tr": "Gulidjan people",
-          "nl": "Gulidjan people",
-          "pl": "Gulidjan people",
-          "hi": "Gulidjan people"
-        },
-        "descriptions": {
-          "en": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "pt": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "es": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "fr": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "de": "Ethnie",
-          "ru": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "ar": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "zh": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "ja": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "ko": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "it": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "fa": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "tr": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "nl": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "pl": "aboriginal Australian people of the Lake Colac region in Victoria",
-          "hi": "aboriginal Australian people of the Lake Colac region in Victoria"
-        },
-        "exact": false
-      },
-      "Q1009509": {
-        "labels": {
-          "en": "Colac",
-          "fr": "Colac"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q17401488": {
-        "labels": {
-          "en": "Colaconema",
-          "fr": "Colaconema"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q10456650": {
-        "labels": {
-          "en": "Colacogloea",
-          "fr": "Colacogloea"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q289498": {
-        "labels": {
-          "en": "Colacium",
-          "fr": "Colacium"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q2258441": {
-        "labels": {
-          "en": "Colac"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q4304754": {
-        "labels": {
-          "en": "Colactis",
-          "fr": "Colactis"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5141862": {
-        "labels": {
-          "en": "Colac Bay / Ōraka"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q99944586": {
-        "labels": {
-          "en": "Colacicchi"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q5141865": {
-        "labels": {
-          "fr": "Colac"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q8103680": {
-        "labels": {
-          "fr": "kalach"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q17051429": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Gulidjan"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "colac"
-          },
-          "es": {
-            "language": "es",
-            "value": "Idioma gulidjan"
-          }
-        },
         "aliases": {
           "en": [
             {
@@ -230,15 +61,23 @@
               "rank": "normal"
             }
           ]
-        }
-      },
-      "Q5617663": {
+        },
         "labels": {
           "en": {
             "language": "en",
-            "value": "Gulidjan people"
+            "value": "Gulidjan"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma gulidjan"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "colac"
           }
-        },
+        }
+      },
+      "Q5617663": {
         "aliases": {},
         "claims": {
           "P31": [
@@ -262,6 +101,12 @@
               "rank": "normal"
             }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Gulidjan people"
+          }
         }
       }
     },
@@ -1057,29 +902,32 @@
         "query": "colac flag"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Gulidjan flag",
+      "Gulidjan banner",
+      "Gulidjan coat of arms",
+      "Gulidjan standard",
+      "Colac flag",
+      "Colac banner",
+      "Colac coat of arms",
+      "Colac standard",
+      "Kolakngat language flag",
+      "Kolakngat language banner",
+      "Kolakngat language coat of arms",
+      "Kolakngat language standard",
+      "Gulidjan language flag",
+      "Gulidjan language banner",
+      "Gulidjan language coat of arms",
+      "Gulidjan language standard",
+      "Idioma gulidjan flag",
+      "Idioma gulidjan banner",
+      "Idioma gulidjan coat of arms",
+      "Idioma gulidjan standard",
+      "colac flag",
+      "colac banner",
+      "colac coat of arms",
+      "colac standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Gulidjan",
@@ -1140,32 +988,6 @@
       "fr|colac",
       "en|Gulidjan people"
     ],
-    "commons_queries_done": [
-      "Gulidjan flag",
-      "Gulidjan banner",
-      "Gulidjan coat of arms",
-      "Gulidjan standard",
-      "Colac flag",
-      "Colac banner",
-      "Colac coat of arms",
-      "Colac standard",
-      "Kolakngat language flag",
-      "Kolakngat language banner",
-      "Kolakngat language coat of arms",
-      "Kolakngat language standard",
-      "Gulidjan language flag",
-      "Gulidjan language banner",
-      "Gulidjan language coat of arms",
-      "Gulidjan language standard",
-      "Idioma gulidjan flag",
-      "Idioma gulidjan banner",
-      "Idioma gulidjan coat of arms",
-      "Idioma gulidjan standard",
-      "colac flag",
-      "colac banner",
-      "colac coat of arms",
-      "colac standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -1203,7 +1025,185 @@
         "query": "colac",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q1009509": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colac",
+          "fr": "Colac"
+        }
+      },
+      "Q10456650": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colacogloea",
+          "fr": "Colacogloea"
+        }
+      },
+      "Q17051429": {
+        "descriptions": {
+          "ar": "Aboriginal Australian language of the Gulidjan people",
+          "de": "Sprache",
+          "en": "Aboriginal Australian language of the Gulidjan people",
+          "es": "lengua",
+          "fa": "Aboriginal Australian language of the Gulidjan people",
+          "fr": "langue pama-nyungan",
+          "hi": "Aboriginal Australian language of the Gulidjan people",
+          "it": "lingua",
+          "ja": "Aboriginal Australian language of the Gulidjan people",
+          "ko": "Aboriginal Australian language of the Gulidjan people",
+          "nl": "taal",
+          "pl": "Aboriginal Australian language of the Gulidjan people",
+          "pt": "Aboriginal Australian language of the Gulidjan people",
+          "ru": "Aboriginal Australian language of the Gulidjan people",
+          "tr": "Aboriginal Australian language of the Gulidjan people",
+          "zh": "Aboriginal Australian language of the Gulidjan people"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Gulidjan",
+          "de": "Gulidjan",
+          "en": "Gulidjan",
+          "es": "Gulidjan",
+          "fa": "Gulidjan",
+          "fr": "Gulidjan",
+          "hi": "Gulidjan",
+          "it": "Gulidjan",
+          "ja": "Gulidjan",
+          "ko": "Gulidjan",
+          "nl": "Gulidjan",
+          "pl": "Gulidjan",
+          "pt": "Gulidjan",
+          "ru": "Gulidjan",
+          "tr": "Gulidjan",
+          "zh": "Gulidjan"
+        }
+      },
+      "Q17401488": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colaconema",
+          "fr": "Colaconema"
+        }
+      },
+      "Q2258441": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colac"
+        }
+      },
+      "Q289498": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colacium",
+          "fr": "Colacium"
+        }
+      },
+      "Q4304754": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colactis",
+          "fr": "Colactis"
+        }
+      },
+      "Q5141862": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colac Bay / Ōraka"
+        }
+      },
+      "Q5141865": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "Colac"
+        }
+      },
+      "Q5617663": {
+        "descriptions": {
+          "ar": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "de": "Ethnie",
+          "en": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "es": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "fa": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "fr": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "hi": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "it": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "ja": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "ko": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "nl": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "pl": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "pt": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "ru": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "tr": "aboriginal Australian people of the Lake Colac region in Victoria",
+          "zh": "aboriginal Australian people of the Lake Colac region in Victoria"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Gulidjan people",
+          "de": "Gulidjan people",
+          "en": "Gulidjan people",
+          "es": "Gulidjan people",
+          "fa": "Gulidjan people",
+          "fr": "Gulidjan people",
+          "hi": "Gulidjan people",
+          "it": "Gulidjan people",
+          "ja": "Gulidjan people",
+          "ko": "Gulidjan people",
+          "nl": "Gulidjan people",
+          "pl": "Gulidjan people",
+          "pt": "Gulidjan people",
+          "ru": "Gulidjan people",
+          "tr": "Gulidjan people",
+          "zh": "Gulidjan people"
+        }
+      },
+      "Q8103680": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "fr": "kalach"
+        }
+      },
+      "Q99944586": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Colacicchi"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,6 +1,5 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [
       {
@@ -44,6 +43,23 @@
         "query": "Nacotchtank (Anacostan) standard"
       }
     ],
+    "commons_queries_done": [
+      "Nacotchtank (Anacostan) flag",
+      "Nacotchtank (Anacostan) banner",
+      "Nacotchtank (Anacostan) coat of arms",
+      "Nacotchtank (Anacostan) standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nacotchtank (Anacostan)",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -63,26 +79,10 @@
       "hi"
     ],
     "local": {
-      "status": "provider_not_configured",
+      "errors": [],
       "records": [],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_queries_done": [
-      "Nacotchtank (Anacostan) flag",
-      "Nacotchtank (Anacostan) banner",
-      "Nacotchtank (Anacostan) coat of arms",
-      "Nacotchtank (Anacostan) standard"
-    ],
-    "external_references": [
-      {
-        "source": "Flags of the World",
-        "url": "https://www.crwflags.com/fotw/flags/",
-        "query": "Nacotchtank (Anacostan)",
-        "status": "manual_review"
-      }
-    ]
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

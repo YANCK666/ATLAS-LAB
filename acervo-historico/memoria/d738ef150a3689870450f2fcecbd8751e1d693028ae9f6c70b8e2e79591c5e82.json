@@ -1,179 +1,8 @@
 {
   "discovery": {
-    "hits": {
-      "Q2530880": {
-        "labels": {
-          "en": "Mehinako people",
-          "pt": "Mehinako people",
-          "es": "Mehinako people",
-          "fr": "Mehinako people",
-          "de": "Mehinako people",
-          "ru": "Mehinako people",
-          "ar": "Mehinako people",
-          "zh": "Mehinako people",
-          "ja": "Mehinako people",
-          "ko": "Mehinako people",
-          "it": "Mehinako people",
-          "fa": "Mehinako people",
-          "tr": "Mehinako people",
-          "nl": "Mehinako people",
-          "pl": "Mehinako people",
-          "hi": "Mehinako people"
-        },
-        "descriptions": {
-          "en": "ethnic group",
-          "pt": "povo indígena Mehinako",
-          "es": "ethnic group",
-          "fr": "ethnic group",
-          "de": "indigenes Volk in Brasilien",
-          "ru": "ethnic group",
-          "ar": "ethnic group",
-          "zh": "ethnic group",
-          "ja": "ethnic group",
-          "ko": "ethnic group",
-          "it": "ethnic group",
-          "fa": "ethnic group",
-          "tr": "ethnic group",
-          "nl": "volk",
-          "pl": "ethnic group",
-          "hi": "ethnic group"
-        },
-        "exact": true
-      },
-      "Q3501838": {
-        "labels": {
-          "es": "Mehinaku",
-          "de": "Mehinaku",
-          "it": "Mehinaku"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q139712451": {
-        "labels": {
-          "es": "Mehinaku",
-          "de": "Mehinaku",
-          "it": "Mehinaku"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q139949873": {
-        "labels": {
-          "es": "Mehinaku",
-          "de": "Mehinaku",
-          "it": "Mehinaku"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q140232545": {
-        "labels": {
-          "es": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village",
-          "de": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village",
-          "it": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q140730810": {
-        "labels": {
-          "es": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village.",
-          "de": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village.",
-          "it": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village."
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q137482874": {
-        "labels": {
-          "es": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR.",
-          "de": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR.",
-          "it": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR."
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q2530880": {
-        "labels": {
-          "nl": {
-            "language": "nl",
-            "value": "Mehinako"
-          },
-          "en": {
-            "language": "en",
-            "value": "Mehinako people"
-          },
-          "hr": {
-            "language": "hr",
-            "value": "Mehináku"
-          },
-          "it": {
-            "language": "it",
-            "value": "Mehinaku"
-          },
-          "pnb": {
-            "language": "pnb",
-            "value": "میہیناکو"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Meinacos"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Мехінаку"
-          },
-          "es": {
-            "language": "es",
-            "value": "Mehináku"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Mehináku"
-          },
-          "de": {
-            "language": "de",
-            "value": "Mehinako"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "Mehinako"
-          },
-          "avk": {
-            "language": "avk",
-            "value": "Mehináku mikrasane"
-          },
-          "arz": {
-            "language": "arz",
-            "value": "شعب مهيناكو"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Mehinakus"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "mehinaku"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Mehinako"
-          },
-          "tr": {
-            "language": "tr",
-            "value": "Mehinakular"
-          }
-        },
         "aliases": {
-          "es": [
-            {
-              "language": "es",
-              "value": "Mehinaku"
-            }
-          ],
           "de": [
             {
               "language": "de",
@@ -182,6 +11,12 @@
             {
               "language": "de",
               "value": "Meinacos"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Mehinaku"
             }
           ],
           "pt-br": [
@@ -200,20 +35,24 @@
           ]
         },
         "claims": {
-          "P18": [
+          "P17": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P18",
-                "hash": "78c418b23321d5fb4f222a26fe622872b500743b",
+                "property": "P17",
+                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
                 "datavalue": {
-                  "value": "Indios para 1894 00.jpg",
-                  "type": "string"
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 155,
+                    "id": "Q155"
+                  },
+                  "type": "wikibase-entityid"
                 },
-                "datatype": "commonsMedia"
+                "datatype": "wikibase-item"
               },
               "type": "statement",
-              "id": "Q2530880$eb1b78c8-4d01-63da-1002-9179540f1f51",
+              "id": "Q2530880$3af30fc9-4b00-c5f8-c8b8-ee54a9ee827d",
               "rank": "normal"
             }
           ],
@@ -300,24 +139,20 @@
               ]
             }
           ],
-          "P17": [
+          "P18": [
             {
               "mainsnak": {
                 "snaktype": "value",
-                "property": "P17",
-                "hash": "90114304161d20f1934075ea47b8a33a76e95138",
+                "property": "P18",
+                "hash": "78c418b23321d5fb4f222a26fe622872b500743b",
                 "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 155,
-                    "id": "Q155"
-                  },
-                  "type": "wikibase-entityid"
+                  "value": "Indios para 1894 00.jpg",
+                  "type": "string"
                 },
-                "datatype": "wikibase-item"
+                "datatype": "commonsMedia"
               },
               "type": "statement",
-              "id": "Q2530880$3af30fc9-4b00-c5f8-c8b8-ee54a9ee827d",
+              "id": "Q2530880$eb1b78c8-4d01-63da-1002-9179540f1f51",
               "rank": "normal"
             }
           ],
@@ -408,6 +243,76 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "arz": {
+            "language": "arz",
+            "value": "شعب مهيناكو"
+          },
+          "avk": {
+            "language": "avk",
+            "value": "Mehináku mikrasane"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Mehinakus"
+          },
+          "de": {
+            "language": "de",
+            "value": "Mehinako"
+          },
+          "en": {
+            "language": "en",
+            "value": "Mehinako people"
+          },
+          "es": {
+            "language": "es",
+            "value": "Mehináku"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Mehinako"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Mehináku"
+          },
+          "it": {
+            "language": "it",
+            "value": "Mehinaku"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Mehinako"
+          },
+          "pnb": {
+            "language": "pnb",
+            "value": "میہیناکو"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Meinacos"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Mehinako"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Mehináku"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "Mehinakular"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Мехінаку"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "mehinaku"
+          }
         }
       }
     },
@@ -473,29 +378,32 @@
         "query": "Mehinaku standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Mehinako flag",
+      "Mehinako banner",
+      "Mehinako coat of arms",
+      "Mehinako standard",
+      "Mehinako people flag",
+      "Mehinako people banner",
+      "Mehinako people coat of arms",
+      "Mehinako people standard",
+      "Meinacos flag",
+      "Meinacos banner",
+      "Meinacos coat of arms",
+      "Meinacos standard",
+      "Mehináku flag",
+      "Mehináku banner",
+      "Mehináku coat of arms",
+      "Mehináku standard",
+      "Mehinaku flag",
+      "Mehinaku banner",
+      "Mehinaku coat of arms",
+      "Mehinaku standard",
+      "Mehinakular flag",
+      "Mehinakular banner",
+      "Mehinakular coat of arms",
+      "Mehinakular standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Mehinako people",
@@ -588,32 +496,6 @@
       "tr|Mehinakular",
       "nl|Mehinako"
     ],
-    "commons_queries_done": [
-      "Mehinako flag",
-      "Mehinako banner",
-      "Mehinako coat of arms",
-      "Mehinako standard",
-      "Mehinako people flag",
-      "Mehinako people banner",
-      "Mehinako people coat of arms",
-      "Mehinako people standard",
-      "Meinacos flag",
-      "Meinacos banner",
-      "Meinacos coat of arms",
-      "Meinacos standard",
-      "Mehináku flag",
-      "Mehináku banner",
-      "Mehináku coat of arms",
-      "Mehináku standard",
-      "Mehinaku flag",
-      "Mehinaku banner",
-      "Mehinaku coat of arms",
-      "Mehinaku standard",
-      "Mehinakular flag",
-      "Mehinakular banner",
-      "Mehinakular coat of arms",
-      "Mehinakular standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -651,7 +533,125 @@
         "query": "Mehinakular",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q137482874": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR.",
+          "es": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR.",
+          "it": "Mehinaku: The Drama of Daily Life In a Brazilian Indian Village. THOMAS GREGOR."
+        }
+      },
+      "Q139712451": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Mehinaku",
+          "es": "Mehinaku",
+          "it": "Mehinaku"
+        }
+      },
+      "Q139949873": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Mehinaku",
+          "es": "Mehinaku",
+          "it": "Mehinaku"
+        }
+      },
+      "Q140232545": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village",
+          "es": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village",
+          "it": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village"
+        }
+      },
+      "Q140730810": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village.",
+          "es": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village.",
+          "it": "Mehinaku: The Drama of Daily Life in a Brazilian Indian Village."
+        }
+      },
+      "Q2530880": {
+        "descriptions": {
+          "ar": "ethnic group",
+          "de": "indigenes Volk in Brasilien",
+          "en": "ethnic group",
+          "es": "ethnic group",
+          "fa": "ethnic group",
+          "fr": "ethnic group",
+          "hi": "ethnic group",
+          "it": "ethnic group",
+          "ja": "ethnic group",
+          "ko": "ethnic group",
+          "nl": "volk",
+          "pl": "ethnic group",
+          "pt": "povo indígena Mehinako",
+          "ru": "ethnic group",
+          "tr": "ethnic group",
+          "zh": "ethnic group"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Mehinako people",
+          "de": "Mehinako people",
+          "en": "Mehinako people",
+          "es": "Mehinako people",
+          "fa": "Mehinako people",
+          "fr": "Mehinako people",
+          "hi": "Mehinako people",
+          "it": "Mehinako people",
+          "ja": "Mehinako people",
+          "ko": "Mehinako people",
+          "nl": "Mehinako people",
+          "pl": "Mehinako people",
+          "pt": "Mehinako people",
+          "ru": "Mehinako people",
+          "tr": "Mehinako people",
+          "zh": "Mehinako people"
+        }
+      },
+      "Q3501838": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "de": "Mehinaku",
+          "es": "Mehinaku",
+          "it": "Mehinaku"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

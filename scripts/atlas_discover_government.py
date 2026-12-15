@@ -151,6 +151,7 @@ def directory_lookup(rows):
 # Additional directory records may be extracted by any independent public search/document provider.
 # These records are a test fixture, with named official documents and evidence retained.
 DOCUMENT_EVIDENCE=[
+    {'country':'JP','names':['広島県','Hiroshima','Hiroshima Prefecture'],'url':'https://www.pref.hiroshima.lg.jp/soshiki/19/1168842433111.html','source':'https://www.pref.hiroshima.lg.jp/soshiki/19/1168842433111.html','scope':'second independently located official prefecture profile and symbol explanation'},
     {'country':'JP','names':['広島県','Hiroshima','Hiroshima Prefecture'],'url':'https://www.pref.hiroshima.lg.jp/soshiki/19/kids-02.html','source':'https://www.pref.hiroshima.lg.jp/soshiki/19/kids-02.html','scope':'official prefectural-symbol page; test control, not global per-territory requirement'},
     {'country':'SA','names':['الشرقية','المنطقة الشرقية','Eastern Province','Ash Sharqiyah'],'url':'https://www.sharqiah.gov.sa/en','source':'https://my.gov.sa/ar/agencies/17219','corroboration':'https://www.moi.gov.sa/wps/wcm/connect/93d643e4-43a1-4a0a-8303-4ad30e059448/MOI.pdf?CVID=nriJ9rL&MOD=AJPERES'},
     {'country':'IR','names':['آذربایجان غربی','استان آذربایجان غربی','West Azerbaijan'],'iso':'IR-04','url':'https://www.ostan-ag.gov.ir/','source':'https://assets.publishing.service.gov.uk/media/6968c9343f43dfed1544b093/Iran_Toponymic_Factfile.pdf'},
@@ -820,17 +821,53 @@ def official_symbol_candidates(html,base,target,page_title):
             if scoped(t):visible=t;block=ancestor;break
         # Explicit accessibility description is evidence, but a file name is not.
         alt=im['alt'].strip()
-        if not visible and not (scoped(alt) and belongs(page_title) and not re.search(r'\.(?:png|jpe?g|svg|gif|eps)$',alt,re.I)):continue
+        explicit_regional_caption=bool(belongs(page_title) and re.search(r'県章|都章|府章|道章|provincial coat of arms|prefectural emblem|brasão provincial|brasão estadual',alt,re.I))
+        if not visible and not ((scoped(alt) or explicit_regional_caption) and belongs(page_title) and not re.search(r'\.(?:png|jpe?g|svg|gif|eps)$',alt,re.I)):continue
         label=(visible or alt)[:500]
         u=normalized_asset_url(base,im['src'])
+        archive_url=None
         if block:
             links=[normalized_asset_url(base,h) for h in block['links']]
             images=[h for h in links if h and re.search(r'\.(png|jpe?g|svg)(?:$|\?)',h,re.I) and equivalent_host(urllib.parse.urlsplit(h).hostname,urllib.parse.urlsplit(base).hostname)]
             if images:u=images[0]
+            archives=[h for h in links if h and re.search(r'\.zip(?:$|\?)',h,re.I) and equivalent_host(urllib.parse.urlsplit(h).hostname,urllib.parse.urlsplit(base).hostname)]
+            if visible and len(archives)==1:archive_url=archives[0]
         if not u or not gov(u) or u in seen:continue
         seen.add(u)
-        out.append({'url':u,'label':label,'basis':'visible local caption identifies territorial emblem' if visible else 'official page title and explicit accessibility description identify territorial emblem'})
+        out.append({'url':u,'archive_url':archive_url,'label':label,'basis':'visible local caption identifies territorial emblem' if visible else 'official page title and explicit accessibility description identify territorial emblem'})
     return out[:3]
+
+def download_symbol_archive(url,source,label,target):
+    # Read bounded archives in memory; never execute or extract arbitrary paths to disk.
+    import zipfile,io
+    host=urllib.parse.urlsplit(url).hostname
+    allow=lambda u:gov(u) and equivalent_host(urllib.parse.urlsplit(u).hostname,host)
+    output=[]
+    try:
+        if not robots(url):raise ValueError('robots não permite ou indisponível')
+        st,mt,raw,_,_=get(url,8000000,allow,timeout=20)
+        if not raw.startswith(b'PK'):raise ValueError('not ZIP')
+        with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+            infos=archive.infolist()
+            if len(infos)>30 or sum(i.file_size for i in infos)>15000000:raise ValueError('archive expansion limit')
+            for item in infos:
+                if item.is_dir() or item.flag_bits&1 or item.file_size>5000000:continue
+                data=archive.read(item)
+                if not (data.startswith(b'\x89PNG\r\n\x1a\n') or data.startswith(b'\xff\xd8')):continue
+                asset={'url':url,'archive_member':Path(item.filename).name,'context':label,'method':'official_caption_download_archive','classification':'official_territorial_caption_candidate','status':st,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+                if target.get('existing'):
+                    manifest=json.loads(Path('flags/regional-public.json').read_text());asset['visual_comparison']=compare_atlas_reference(data,target,manifest)
+                else:
+                    stage=stage_territorial_image(data,target['id'],source)
+                    stage.update({'asset_url':url,'archive_member':Path(item.filename).name,'territorial_basis':'explicit official download card caption; verified image member','source_label':label,'coordinates':target.get('coordinates')})
+                    asset['staged_candidate']=stage
+                    print('ATLAS_STAGED',json.dumps(stage,ensure_ascii=False),flush=True)
+                output.append(asset)
+                if len(output)>=2:break
+        if not output:raise ValueError('archive contains no supported PNG/JPEG; keep official preview')
+    except Exception as e:output.append({'url':url,'method':'official_caption_download_archive','classification':'official_download_attempt','error':str(e)})
+    print('ATLAS_ARCHIVE_DOWNLOAD',json.dumps({'id':target['id'],'url':url,'results':len([x for x in output if x.get('sha256')]),'errors':[a['error'] for a in output if a.get('error')]},ensure_ascii=False),flush=True)
+    return output
 
 def inspect(url,target=None):
     row={'url':url,'images':[]}
@@ -843,6 +880,9 @@ def inspect(url,target=None):
         html=b.decode(charset,'replace');p=ExtendedPage();p.feed(html);row['title']=' '.join(p.t)
         if target:
             for scoped in official_symbol_candidates(html,final,target,row['title']):
+                if scoped.get('archive_url'):
+                    downloaded=download_symbol_archive(scoped['archive_url'],final,scoped['label'],target);row['images'].extend(downloaded)
+                    if any(x.get('sha256') for x in downloaded):continue
                 a=image_candidate(scoped['url'],scoped['label'],'official_territorial_caption',gov,territorial_target=target,territorial_source=final,territorial_basis=scoped['basis'])
                 a['classification']='official_territorial_caption_candidate'
                 row['images'].append(a)
@@ -1069,8 +1109,51 @@ def open_collection_fallback(selected,portal_results,registries,pdfs):
         print('ATLAS_OPEN_FALLBACK',json.dumps(result,ensure_ascii=False),flush=True);output.append(result)
     return output
 
+ADMIN_RULES={'CN':{'sources':['https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f79dc4897ec5425188bf7be71cd77d9a.html','https://www.gov.cn/xinwen/2020-12/24/5572912/files/6879f640a5c742f6bf506783a34f68ec.pdf'],'required_terms':['国徽','各级人民政府'],'role':'national_emblem_in_administrative_use','scope':'government at all levels; not proof of distinct territorial arms'}}
+def administrative_reference(country):
+    rule=ADMIN_RULES.get(country)
+    if not rule:return None
+    record={'country':country,'role':rule['role'],'scope':rule['scope'],'attempts':[],'provincial_symbol_confirmed':False}
+    for url in rule['sources']:
+        try:
+            host=urllib.parse.urlsplit(url).hostname
+            if not robots(url):raise ValueError('robots não permite ou indisponível')
+            st,mime,b,_,cs=get(url,6000000,lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,host),timeout=15)
+            if b.startswith(b'%PDF-'):
+                import pymupdf as mu
+                with mu.open(stream=b,filetype='pdf') as pdf:text=' '.join(pdf[i].get_text() for i in range(min(len(pdf),8)))
+            else:text=plain_metadata(b.decode(cs,'replace'))
+                # Many legal pages exceed the short metadata excerpt limit; use full visible body.
+            if not b.startswith(b'%PDF-'):text=re.sub(r'<[^>]*>',' ',b.decode(cs,'replace'))
+            if all(normal(t) in normal(text) for t in rule['required_terms']):
+                record.update(source=url,status=st,verification='official rule text matched',artwork_reference='https://www.locpg.gov.cn/zggq/2014-01/04/c_125956244.htm');break
+            record['attempts'].append({'url':url,'status':st,'error':'required rule text not found'})
+        except Exception as e:record['attempts'].append({'url':url,'error':str(e)})
+    print('ATLAS_ADMIN_REFERENCE',json.dumps(record,ensure_ascii=False),flush=True);return record
+
+def compare_distinct_official_references(evidence):
+    # Two different official document pages can support visual continuity, but do not
+    # imply two independent authors or prove a historical adoption date.
+    for ident,values in evidence.items():
+        staged=[v.get('staged_candidate') for v in values if v.get('staged_candidate') and v['staged_candidate'].get('source_authority')!='secondary_collection']
+        results=[]
+        for value in values:
+            if not value.get('staged_candidate'):continue
+            official_sources=list(dict.fromkeys(x['source'] for x in value.get('sources',[]) if x.get('source') and x.get('method') in ('official_territorial_caption','official_caption_download_archive','pdf_visible_caption','national_heraldic_registry')))
+            if len(official_sources)>1:
+                results.append({'source_a':official_sources[0],'source_b':official_sources[1],'match_code':1,'state':'identical_image_digest','score':1,'meaning_verified':False})
+        for i,a in enumerate(staged):
+            for b in staged[i+1:]:
+                if a['source']==b['source']:continue
+                try:results.append({'source_a':a['source'],'source_b':b['source'],**visual_compare(Path(a['path']).read_bytes(),Path(b['path']).read_bytes())})
+                except Exception as e:results.append({'source_a':a['source'],'source_b':b['source'],'error':str(e)})
+        if results:
+            for v in values:v['distinct_official_reference_comparisons']=results
+            print('ATLAS_OFFICIAL_CROSSCHECK',json.dumps({'id':ident,'comparisons':results},ensure_ascii=False),flush=True)
+    return evidence
+
 def gap_diagnostics(selected,results,registries,pdfs,secondary,evidence):
-    by_id={r['id']:r for r in results};fallback={r['id']:r for r in secondary};diags={}
+    by_id={r['id']:r for r in results};fallback={r['id']:r for r in secondary};diags={};admin_cache={}
     for r in selected:
         ident=r['id'];portal=by_id.get(ident,{});source_rows=portal.get('sources',[])
         assets=evidence.get(ident,[])
@@ -1083,7 +1166,17 @@ def gap_diagnostics(selected,results,registries,pdfs,secondary,evidence):
         elif not sources:state='no_official_address_identified';reason='no territorial government address found in attempted providers'
         elif not any(p.get('status')==200 for p in sources):state='official_access_failed';reason='official sources returned access/network/availability errors, not proof of absent emblem'
         else:state='no_territorial_image_confirmed';reason='reachable sources lack a matched territorial image in the bounded scan'
-        diag={'id':ident,'state':state,'reason':reason,'existing':r['existing'],'portal_attempts':sources,'registry_attempts':related_registry,'pdf_attempts':related_pdf,'secondary_attempts':fallback.get(ident,{}).get('attempts',[]),'secondary_errors':[x.get('error') for x in fallback.get(ident,{}).get('images',[]) if x.get('error')],'lifecycle_evidence':r.get('lifecycle_evidence'),'no_symbol_proven':False,'all_world_sources_exhausted':False}
+        admin=None
+        if not staged and r['country'] in ADMIN_RULES:
+            if r['country'] not in admin_cache:admin_cache[r['country']]=administrative_reference(r['country'])
+            admin=admin_cache[r['country']]
+            if admin and admin.get('verification')=='official rule text matched':
+                state='national_administrative_reference_known';reason='official national emblem requirement documented; no separate provincial emblem verified'
+        if not staged and assets:
+            labels=[a.get('context','') for p in source_rows for a in p.get('images',[]) if a.get('sha256')]
+            if labels and all(re.search(r'logo|logotipo|entidade|portal|ministério|ministerio',v,re.I) for v in labels):
+                reason='available graphic labels identify generic portal/entity/department logos rather than a confirmed territorial emblem'
+        diag={'id':ident,'administrative_reference':admin,'state':state,'reason':reason,'existing':r['existing'],'portal_attempts':sources,'registry_attempts':related_registry,'pdf_attempts':related_pdf,'secondary_attempts':fallback.get(ident,{}).get('attempts',[]),'secondary_errors':[x.get('error') for x in fallback.get(ident,{}).get('images',[]) if x.get('error')],'lifecycle_evidence':r.get('lifecycle_evidence'),'no_symbol_proven':False,'all_world_sources_exhausted':False}
         diags[ident]=diag
         print('ATLAS_GAP',json.dumps(diag,ensure_ascii=False),flush=True)
     Path('atlas-discovery/gap-diagnostics.json').write_text(json.dumps(diags,ensure_ascii=False,indent=2))
@@ -1217,6 +1310,8 @@ def main():
     Path('atlas-discovery/independent-routes.json').write_text(json.dumps({'registries':registries,'pdfs':pdfs,'public_index':index_result},ensure_ascii=False,indent=2))
     secondary=open_collection_fallback(selected,results,registries,pdfs)
     evidence=write_evidence_index('atlas-discovery/candidate-evidence.json',results,registries,pdfs,secondary)
+    compare_distinct_official_references(evidence)
+    Path('atlas-discovery/candidate-evidence.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2))
     Path('atlas-discovery/open-collection.json').write_text(json.dumps(secondary,ensure_ascii=False,indent=2))
     gap_diagnostics(selected,results,registries,pdfs,secondary,evidence)
     assets={}

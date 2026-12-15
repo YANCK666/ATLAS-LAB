@@ -9,7 +9,7 @@ import atlas_discover_government as engine
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
-ROUTE_GENERATION='official-caption-and-open-collection-v2'
+ROUTE_GENERATION='official-archive-and-administrative-reference-v3'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):
@@ -101,15 +101,20 @@ def process_batch(path,batch,records,plan_by_id,exit_code,phase='all'):
         r=records.setdefault(ident,{'attempts':0})
         # Evidence can arrive for territories outside the batch from an official national catalog.
         evidence=r.setdefault('evidence',[])
-        digests={x.get('sha256') for x in evidence}
+        indexed={x.get('sha256'):x for x in evidence}
         for v in values:
-            if v.get('sha256') in digests:continue
-            evidence.append(v);digests.add(v.get('sha256'))
+            previous=indexed.get(v.get('sha256'))
+            if previous:
+                for src in v.get('sources',[]):
+                    if src not in previous.setdefault('sources',[]):previous['sources'].append(src)
+                for k in ('staged_candidate','visual_comparison','official_visual_comparisons','distinct_official_reference_comparisons','claim','license_reported'):
+                    if v.get(k):previous[k]=v[k]
+            else:evidence.append(v);indexed[v.get('sha256')]=v
         if r.get('state') not in ('candidate_acquired','visual_match'):
             if plan_by_id[ident]['has_catalog_image'] and any((v.get('visual_comparison') or {}).get('match_code')==1 for v in values):
                 r['state']='visual_match'
             elif values:r['state']='evidence_only'
-        if any(any(m.get('match_code')==1 for m in v.get('official_visual_comparisons',[])) for v in values):
+        if any(any(m.get('match_code')==1 for m in v.get('official_visual_comparisons',[])+v.get('distinct_official_reference_comparisons',[])) for v in values):
             r['validation_state']='visual_corroborated'
         r['updated']=stamp()
     for ident,diag in read(path/'gap-diagnostics.json',{}).items():
@@ -158,6 +163,7 @@ def main():
     ap.add_argument('--batch-size',type=int,default=8)
     ap.add_argument('--batches',type=int,default=1)
     ap.add_argument('--priority-countries',default='')
+    ap.add_argument('--focus-ids',default='',help='explicit territorial recheck after a new source route')
     ap.add_argument('--retry-unresolved',action='store_true')
     ap.add_argument('--seed-dir',default='')
     ap.add_argument('--plan-only',action='store_true')
@@ -175,11 +181,14 @@ def main():
     atomic_json(cp,records)
     print('ATLAS_GLOBAL_PLAN',json.dumps(summary(plan,records)),flush=True)
     if not args.plan_only:
+        focus=list(dict.fromkeys(x.strip() for x in args.focus_ids.split(',') if x.strip()))
+        if any(x not in by_id for x in focus):raise ValueError('unknown focus ID')
         for i in range(max(0,min(args.batches,20))):
             priorities=tuple(dict.fromkeys(c.strip().upper() for c in args.priority_countries.split(',') if c.strip()))
-            remaining=pending_order(plan,records,args.phase,args.retry_unresolved,priorities)
+            remaining=[by_id[x] for x in focus] if args.focus_ids else pending_order(plan,records,args.phase,args.retry_unresolved,priorities)
             batch=remaining[:max(1,min(24,args.batch_size))]
             if not batch:break
+            if focus:focus=focus[len(batch):]
             # Preserve each batch separately; do not overwrite earlier results.
             serial=len(list((ROOT/'batches').glob('batch-*')))+1
             folder=ROOT/'batches'/f'batch-{serial:04d}';folder.parent.mkdir(exist_ok=True)

@@ -35,11 +35,12 @@ jobs:
           import json,os,re
           c=json.load(open('scripts/atlas-global-config.json'))
           phase=c.get('phase','all'); batches=int(c.get('batches',1)); size=int(c.get('batch_size',8))
-          countries=c.get('priority_countries','')
+          countries=c.get('priority_countries',''); focus=c.get('focus_ids','')
           assert phase in ('all','missing','existing','validation') and 1<=batches<=12 and 1<=size<=24
           assert re.fullmatch(r'(?:[A-Z]{2}(?:,[A-Z]{2})*)?',countries)
+          assert re.fullmatch(r'(?:[A-Z0-9_-]+(?:,[A-Z0-9_-]+)*)?',focus)
           values={'ATLAS_PHASE':phase,'ATLAS_BATCHES':batches,'ATLAS_BATCH_SIZE':size,
-                  'ATLAS_PRIORITIES':countries,'ATLAS_SEED_RUN':max(0,int(c.get('seed_run_id',0))),
+                  'ATLAS_PRIORITIES':countries,'ATLAS_FOCUS_IDS':focus,'ATLAS_SEED_RUN':max(0,int(c.get('seed_run_id',0))),
                   'ATLAS_RESUME_RUN':max(0,int(c.get('resume_run_id',0))),
                   'ATLAS_RETRY':str(bool(c.get('retry_unresolved',False))).lower()}
           with open(os.environ['GITHUB_ENV'],'a') as f:
@@ -74,7 +75,7 @@ jobs:
           args=()
           [ "$ATLAS_RETRY" != true ] || args+=(--retry-unresolved)
           [ ! -d atlas-seed ] || args+=(--seed-dir atlas-seed)
-          python3 scripts/atlas_global_queue.py --phase "$ATLAS_PHASE" --batches "$ATLAS_BATCHES" --batch-size "$ATLAS_BATCH_SIZE" --priority-countries "$ATLAS_PRIORITIES" "${args[@]}"
+          python3 scripts/atlas_global_queue.py --phase "$ATLAS_PHASE" --batches "$ATLAS_BATCHES" --batch-size "$ATLAS_BATCH_SIZE" --priority-countries "$ATLAS_PRIORITIES" --focus-ids "$ATLAS_FOCUS_IDS" "${args[@]}"
       - name: Preservar evidências e checkpoint experimental
         if: always()
         uses: actions/upload-artifact@v4

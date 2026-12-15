@@ -3,6 +3,7 @@ import argparse, concurrent.futures, json, re, time, socket, ipaddress, urllib.r
 from pathlib import Path
 from html.parser import HTMLParser
 from collections import Counter
+import unicodedata
 from datetime import datetime, timezone
 UA='ATLAS-LAB/1.0 (public government source research)'
 ROOT=Path('geography/regions')
@@ -11,7 +12,7 @@ SEEDS={'CN-AH':['https://www.ah.gov.cn/','https://wh.ahzwfw.gov.cn/bog-bsdt/stat
 TERMS={'CN':'人民政府 官方网站 国徽','TW':'政府 官方網站 徽章','JP':'都道府県 公式サイト 県章','KR':'지방정부 공식 상징','IR':'استانداری نشان رسمی','IQ':'المحافظة الموقع الرسمي الشعار','SA':'إمارة المنطقة الموقع الرسمي الشعار','AE':'الحكومة الموقع الرسمي الشعار','EG':'المحافظة الموقع الرسمي الشعار','BR':'governo estadual brasão site oficial','AO':'governo provincial brasão portal oficial','PT':'governo brasão sítio oficial','MZ':'governo provincial emblema portal oficial','RU':'правительство официальный сайт герб','UA':'обласна адміністрація офіційний сайт герб','FR':'gouvernement site officiel blason','DE':'Landesregierung offizielles Wappen','ES':'gobierno sitio oficial escudo','MX':'gobierno estatal escudo sitio oficial','AR':'gobierno provincial escudo sitio oficial','TR':'valilik resmi sitesi amblem','IN':'राज्य सरकार आधिकारिक प्रतीक','ID':'pemerintah daerah situs resmi lambang','TH':'รัฐบาลจังหวัด เว็บไซต์ ตราประจำจังหวัด','VN':'ủy ban nhân dân cổng thông tin biểu trưng','PL':'urząd oficjalna strona herb','IT':'regione sito ufficiale stemma','NL':'provincie officiële website wapen'}
 def gov(url):
     h=(urllib.parse.urlsplit(url).hostname or '').lower()
-    return bool(re.search(r'(^|\.)(gov|gouv|gob|go|govt|gobierno|mil)(\.|$)',h)) or h.endswith(('.gc.ca','.admin.ch','.bund.de','.gv.at','.overheid.nl'))
+    return bool(re.search(r'(^|\.)(gov|gouv|gob|go|govt|gobierno|mil)(\.|$)',h)) or h.endswith(('.gc.ca','.admin.ch','.bund.de','.gv.at','.overheid.nl','.lg.jp','.nic.in')) or bool(re.fullmatch(r'(?:[a-z0-9-]+\.)?pref\.[a-z0-9-]+\.jp',h))
 def safe(url):
     p=urllib.parse.urlsplit(url)
     if p.scheme!='https' or not p.hostname or p.username or p.password or p.port not in (None,443): raise ValueError('URL não HTTPS pública')
@@ -80,6 +81,78 @@ def osm_lookup(rows):
             except Exception as e:print('ATLAS_OSM_ERROR',host,str(e),flush=True)
         if i+20<len(codes):time.sleep(2)
     return out
+
+# Country-level public directories, not a manual list of individual territories.
+DIRECTORIES={
+    'JP':['https://www.nga.gr.jp/pref_info/','https://www.e-gov.go.jp/government-directory/local-governments.html'],
+    'AO':['https://www.governo.gov.ao/angola/provincias','https://aapc.co.ao/links-uteis/'],
+    'IN':['https://igod.gov.in/sg/states'],
+}
+class DirectoryPage(HTMLParser):
+    def __init__(self):
+        super().__init__();self.links=[];self.current=None
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='a' and a.get('href'):self.current=[a['href'],a.get('title','')]
+    def handle_data(self,data):
+        if self.current:self.current[1]+=' '+data
+    def handle_endtag(self,tag):
+        if tag=='a' and self.current:self.links.append(self.current);self.current=None
+def normal(v):
+    return ''.join(x for x in unicodedata.normalize('NFKD',v.casefold()) if x.isalnum())
+def https_candidate(url):
+    p=urllib.parse.urlsplit(url)
+    if p.scheme=='http':url=urllib.parse.urlunsplit(p._replace(scheme='https'))
+    return url if urllib.parse.urlsplit(url).scheme=='https' else None
+def directory_lookup(rows):
+    for cc in sorted({r['country'] for r in rows}):
+        for directory in DIRECTORIES.get(cc,[]):
+            host=urllib.parse.urlsplit(directory).hostname
+            try:
+                if not robots(directory):raise ValueError('robots não permite ou indisponível')
+                _,mime,b,final,charset=get(directory,3000000,lambda u:urllib.parse.urlsplit(u).hostname in (host,host.removeprefix('www.')),timeout=12)
+                if mime!='text/html':raise ValueError('resposta não HTML: '+mime)
+                p=DirectoryPage();p.feed(b.decode(charset,'replace'))
+                count=0
+                for r in rows:
+                    if r['country']!=cc:continue
+                    aliases={normal(a) for a in r['aliases'] if len(normal(a))>=3 or (len(normal(a))>=2 and any(ord(c)>127 for c in a))}
+                    for href,label in p.links:
+                        dest=https_candidate(urllib.parse.urljoin(final,href))
+                        if not dest or not gov(dest):continue
+                        if not any(a in normal(label) for a in aliases):continue
+                        candidate={'url':dest,'source':directory,'method':'national_directory','anchor':label.strip(),'verification':'candidate; territorial association requires corroboration'}
+                        if dest not in [v['url'] for v in r.setdefault('directory_candidates',[])]:r['directory_candidates'].append(candidate);count+=1
+                print('ATLAS_DIRECTORY',json.dumps({'country':cc,'url':directory,'links':len(p.links),'matches':count}),flush=True)
+            except Exception as e:print('ATLAS_DIRECTORY_ERROR',directory,str(e),flush=True)
+def identifier_lookup(rows):
+    # Fallback only: Wikidata is used as an address book (P856), not as an image source.
+    # Validate all returned links independently at the official host.
+    ids=sorted({r['qid'] for r in rows if re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')})
+    lookup={}
+    for i in range(0,len(ids),15):
+        url='https://www.wikidata.org/w/api.php?'+urllib.parse.urlencode({'action':'wbgetentities','ids':'|'.join(ids[i:i+15]),'props':'claims','format':'json'})
+        try:
+            _,mime,b,_,_=get(url,16000000,lambda u:urllib.parse.urlsplit(u).hostname=='www.wikidata.org',timeout=15)
+            if mime!='application/json':raise ValueError('resposta não JSON: '+mime)
+            data=json.loads(b)
+            if 'error' in data:raise ValueError(str(data['error']))
+            for qid,ent in data.get('entities',{}).items():
+                claims=ent.get('claims',{})
+                candidates=[]
+                for claim in claims.get('P856',[]):
+                    if claim.get('rank')=='deprecated' or claim.get('qualifiers',{}).get('P582'):continue
+                    v=claim.get('mainsnak',{}).get('datavalue',{}).get('value')
+                    if not isinstance(v,str):continue
+                    u=https_candidate(v)
+                    if u and gov(u):candidates.append({'url':u,'source':'https://www.wikidata.org/wiki/'+qid,'method':'identifier_P856','original_url':v,'verification':'address candidate only'})
+                lookup[qid]=candidates
+        except Exception as e:print('ATLAS_IDENTIFIER_ERROR',str(e),flush=True)
+        if i+15<len(ids):time.sleep(1)
+    for r in rows:
+        if r['qid'] in lookup:r['identifier_candidates']=lookup[r['qid']]
+    print('ATLAS_IDENTIFIER',json.dumps({'queried':len(ids),'returned':len(lookup),'with_address':sum(bool(v) for v in lookup.values())}),flush=True)
+
 def names(*values):
     return list(dict.fromkeys(x.strip() for v in values if isinstance(v,str) for x in re.split(r'[|;]',v) if x.strip()))
 def presentation_names():
@@ -178,10 +251,11 @@ def inspect(url):
 def probe(r):
     query=' '.join([r['aliases'][0] if r['aliases'] else r['id'],r['admin'] or '',TERMS.get(r['country'],'official regional government emblem')])
     out=dict(r,query=query,observed_at=datetime.now(timezone.utc).isoformat(),sources=[])
-    urls=list(SEEDS.get(r['iso'],[]))
+    urls=[c['url'] for c in r.get('directory_candidates',[])]
+    urls += list(SEEDS.get(r['iso'],[]))
+    urls += [c['url'] for c in r.get('identifier_candidates',[])]
     if r.get('osm',{}).get('website'):urls.append(r['osm']['website'])
-    try:urls+=search(query)
-    except Exception as e:out['search_error']=str(e)
+    if not urls:out['search_error']='sem endereço confirmado nos provedores alternativos; investigação permanece pendente'
     for url in list(dict.fromkeys(u for u in urls if u and gov(u)))[:5]:
         row=inspect(url);out['sources'].append(row)
         # Never treat a successful HTML page or a logo as verified territorial identity.
@@ -208,7 +282,10 @@ def main():
     else:selected=missing[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
     cldr_enrich(rows)
     print('ATLAS_NAMES_ENRICHED',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
-    osm=osm_lookup(selected)
+    directory_lookup(selected)
+    identifier_lookup(selected)
+    # Overpass is optional while the public endpoints are unreliable; no retries against blocked services.
+    osm={}
     for r in selected:
         if r['iso'] in osm:
             r['osm']=osm[r['iso']]
@@ -226,5 +303,6 @@ def main():
         for r in pool.map(probe,selected):
             results.append(r);print('ATLAS_DISCOVERY',json.dumps(r,ensure_ascii=False),flush=True)
     Path('atlas-discovery/results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+    print('ATLAS_ALTERNATIVES',json.dumps({'territories_with_directory':sum(bool(r.get('directory_candidates')) for r in results),'territories_with_identifier':sum(bool(r.get('identifier_candidates')) for r in results),'territories_with_page':sum(any(p.get('status')==200 for p in r['sources']) for r in results),'territories_with_image_candidate':sum(any(a.get('mime','').startswith('image/') for p in r['sources'] for a in p['images']) for r in results)}),flush=True)
     print('ATLAS_TOTAL',json.dumps({'attempted':len(results),'source_pages':sum(s.get('status')==200 for r in results for s in r['sources']),'images':sum(a.get('mime','').startswith('image/') for r in results for s in r['sources'] for a in s['images']),'search_errors':sum('search_error' in r for r in results)}),flush=True)
 if __name__=='__main__':main()

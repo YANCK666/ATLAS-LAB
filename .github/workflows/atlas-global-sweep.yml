@@ -36,7 +36,7 @@ jobs:
           c=json.load(open('scripts/atlas-global-config.json'))
           phase=c.get('phase','all'); batches=int(c.get('batches',1)); size=int(c.get('batch_size',8))
           countries=c.get('priority_countries','')
-          assert phase in ('all','missing','existing') and 1<=batches<=12 and 1<=size<=24
+          assert phase in ('all','missing','existing','validation') and 1<=batches<=12 and 1<=size<=24
           assert re.fullmatch(r'(?:[A-Z]{2}(?:,[A-Z]{2})*)?',countries)
           values={'ATLAS_PHASE':phase,'ATLAS_BATCHES':batches,'ATLAS_BATCH_SIZE':size,
                   'ATLAS_PRIORITIES':countries,'ATLAS_SEED_RUN':max(0,int(c.get('seed_run_id',0))),

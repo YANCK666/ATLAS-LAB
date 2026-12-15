@@ -9,6 +9,7 @@ import atlas_discover_government as engine
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
+ROUTE_GENERATION='official-caption-and-open-collection-v2'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):
@@ -31,10 +32,15 @@ def pending_order(plan,records,phase='all',retry=False,priorities=()):
         if phase=='missing' and p['has_catalog_image']:continue
         if phase=='existing' and not p['has_catalog_image']:continue
         prev=records.get(p['id'])
-        if prev:
+        if phase=='validation':
+            if not prev or prev.get('state') not in ('candidate_acquired','evidence_only') or prev.get('validation_state')=='visual_corroborated':continue
+            if prev.get('validation_generation')==ROUTE_GENERATION:continue
+        elif prev:
             if prev.get('state') in ('candidate_acquired','visual_match'):continue
             if prev.get('attempts',0)>0 and not retry:continue
-            if prev.get('attempts',0)>=2:continue
+            # Retry only after a new strategy has been introduced, or explicitly requeue a failed attempt.
+            if prev.get('route_generation')==ROUTE_GENERATION and prev.get('state')!='attempt_failed':continue
+            if prev.get('route_generation')==ROUTE_GENERATION and prev.get('generation_attempts',0)>=2:continue
         eligible.append(p)
     # Prioritize some countries without removing the remaining world from the queue.
     groups={code:[p for p in eligible if p['country']==code] for code in priorities}
@@ -67,7 +73,7 @@ def record_stage(item,records,plan_by_id,base,destination):
     ident=got['territory_id'];r=records.setdefault(ident,{'attempts':0})
     refs=r.setdefault('assets',[])
     if not any(x['sha256']==got['sha256'] for x in refs):refs.append(got)
-    r.update(state='candidate_acquired',updated=stamp())
+    r.update(state='candidate_acquired',updated=stamp());r.setdefault('validation_state','needs_second_reference')
     return True
 
 def import_seed(seed,records,plan_by_id):
@@ -78,14 +84,16 @@ def import_seed(seed,records,plan_by_id):
     print('ATLAS_GLOBAL_SEED',json.dumps({'verified_assets':count}),flush=True)
     return count
 
-def process_batch(path,batch,records,plan_by_id,exit_code):
+def process_batch(path,batch,records,plan_by_id,exit_code,phase='all'):
     selected={p['id'] for p in batch}
     findings=read(path/'candidate-evidence.json',{})
     staged=read(path/'candidate-assets-manifest.json',[])
     for ident in selected:
         r=records.setdefault(ident,{'attempts':0})
         r['attempts']=r.get('attempts',0)+1
-        r.update(last_attempt=stamp(),exit_code=exit_code)
+        r['generation_attempts']=r.get('generation_attempts',0)+1 if r.get('route_generation')==ROUTE_GENERATION else 1
+        r.update(last_attempt=stamp(),exit_code=exit_code,route_generation=ROUTE_GENERATION)
+        if phase=='validation':r['validation_generation']=ROUTE_GENERATION
         if r.get('state') not in ('candidate_acquired','visual_match'):
             r['state']='attempted_no_evidence' if exit_code==0 else 'attempt_failed'
     for ident,values in findings.items():
@@ -101,7 +109,11 @@ def process_batch(path,batch,records,plan_by_id,exit_code):
             if plan_by_id[ident]['has_catalog_image'] and any((v.get('visual_comparison') or {}).get('match_code')==1 for v in values):
                 r['state']='visual_match'
             elif values:r['state']='evidence_only'
+        if any(any(m.get('match_code')==1 for m in v.get('official_visual_comparisons',[])) for v in values):
+            r['validation_state']='visual_corroborated'
         r['updated']=stamp()
+    for ident,diag in read(path/'gap-diagnostics.json',{}).items():
+        if ident in plan_by_id:records.setdefault(ident,{'attempts':0})['diagnostic']=diag
     accepted=sum(record_stage(x,records,plan_by_id,path,ROOT/'assets') for x in staged)
     print('ATLAS_GLOBAL_BATCH',json.dumps({'selected':len(selected),'exit_code':exit_code,'territories_with_evidence':len(findings),'acquired_assets':accepted}),flush=True)
     return accepted
@@ -127,9 +139,22 @@ def summary(plan,records):
             'existing_original':len(plan)-len(missing),'searched':sum(bool(records.get(r['id'],{}).get('attempts')) for r in plan),
             'new_candidates_acquired':sum(records.get(r['id'],{}).get('state')=='candidate_acquired' for r in missing),
             'missing_without_staged':sum(records.get(r['id'],{}).get('state')!='candidate_acquired' for r in missing),'state_counts':dict(state),'unresolved':len(unresolved),'published':0}
+def save_gaps(plan,records):
+    gaps=[]
+    for p in plan:
+        if p['has_catalog_image']:continue
+        r=records.get(p['id'],{})
+        state=r.get('state','pending')
+        if state=='candidate_acquired':
+            action='confirm_visual_and_dated_semantic_reference' if r.get('validation_state')!='visual_corroborated' else 'verify_meaning_period_and_rights'
+        elif state=='pending':action='start_territory_first_discovery'
+        elif state=='attempt_failed':action='recover_failed_route_or_retry_after_transient_failure'
+        else:action='alternate_independent_source; historical_record_if_inactive; preserve_diagnostic'
+        gaps.append({**p,'state':state,'validation_state':r.get('validation_state'),'attempts':r.get('attempts',0),'next_action':action,'diagnostic':r.get('diagnostic'),'absence_of_symbol_proven':False})
+    atomic_json(ROOT/'gap-report.json',gaps)
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('--phase',choices=['all','missing','existing'],default='all')
+    ap.add_argument('--phase',choices=['all','missing','existing','validation'],default='all')
     ap.add_argument('--batch-size',type=int,default=8)
     ap.add_argument('--batches',type=int,default=1)
     ap.add_argument('--priority-countries',default='')
@@ -167,9 +192,9 @@ def main():
             except subprocess.TimeoutExpired:code=124;print('ATLAS_GLOBAL_TIMEOUT',serial,flush=True)
             if RUN_OUTPUT.exists():shutil.move(str(RUN_OUTPUT),str(folder))
             else:folder.mkdir()
-            process_batch(folder,batch,records,by_id,code)
-            atomic_json(cp,records);atomic_json(ROOT/'summary.json',summary(plan,records))
+            process_batch(folder,batch,records,by_id,code,args.phase)
+            atomic_json(cp,records);atomic_json(ROOT/'summary.json',summary(plan,records));save_gaps(plan,records)
             (ROOT/'in-progress.json').unlink(missing_ok=True)
-    atomic_json(ROOT/'summary.json',summary(plan,records))
+    atomic_json(ROOT/'summary.json',summary(plan,records));save_gaps(plan,records)
     print('ATLAS_GLOBAL_TOTAL',json.dumps(summary(plan,records)),flush=True)
 if __name__=='__main__':main()

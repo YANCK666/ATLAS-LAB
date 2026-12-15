@@ -1,9 +1,9 @@
 {
-  "phase": "all",
+  "phase": "missing",
   "batches": 1,
-  "batch_size": 6,
-  "priority_countries": "IN,JP,CN,AO,BR,ZA",
-  "seed_run_id": 49639309461,
-  "resume_run_id": 0,
-  "retry_unresolved": false
+  "batch_size": 4,
+  "priority_countries": "IN,JP,CN,AO",
+  "seed_run_id": 0,
+  "resume_run_id": 49640450955,
+  "retry_unresolved": true
 }

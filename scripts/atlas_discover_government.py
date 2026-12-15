@@ -177,7 +177,7 @@ def identifier_lookup(rows):
     # Fallback only: Wikidata is used as an address book (P856), not as an image source.
     # Validate all returned links independently at the official host.
     ids=sorted({r['qid'] for r in rows if re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')})
-    lookup={}
+    lookup={};symbol_lookup={};lifecycle={};historical_addresses={}
     for i in range(0,len(ids),15):
         url='https://www.wikidata.org/w/api.php?'+urllib.parse.urlencode({'action':'wbgetentities','ids':'|'.join(ids[i:i+15]),'props':'claims','format':'json'})
         try:
@@ -187,12 +187,31 @@ def identifier_lookup(rows):
             if 'error' in data:raise ValueError(str(data['error']))
             for qid,ent in data.get('entities',{}).items():
                 claims=ent.get('claims',{})
-                candidates=[]
+                candidates=[];historic=[];symbols=[]
+                def times(claim,prop):
+                    return [v['datavalue']['value']['time'] for v in claim.get('qualifiers',{}).get(prop,[]) if isinstance(v.get('datavalue',{}).get('value'),dict) and v['datavalue']['value'].get('time')]
+                for prop,kind in [('P94','coat_of_arms'),('P41','flag')]:
+                    for claim in claims.get(prop,[]):
+                        if claim.get('rank')=='deprecated':continue
+                        v=claim.get('mainsnak',{}).get('datavalue',{}).get('value')
+                        if not isinstance(v,str) or not v.strip():continue
+                        refs=[]
+                        for ref in claim.get('references',[]):
+                            for snak in ref.get('snaks',{}).get('P854',[]):
+                                val=snak.get('datavalue',{}).get('value')
+                                if isinstance(val,str):refs.append(val)
+                        symbols.append({'file':v,'kind':kind,'claim_id':claim.get('id'),'rank':claim.get('rank'),'valid_from':times(claim,'P580'),'valid_to':times(claim,'P582'),'reference_urls':list(dict.fromkeys(refs))})
+                symbol_lookup[qid]=symbols
+                ended=[v.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('time') for v in claims.get('P576',[]) if isinstance(v.get('mainsnak',{}).get('datavalue',{}).get('value'),dict)]
+                lifecycle[qid]={'reported_dissolution_dates':[x for x in ended if x],'source':'https://www.wikidata.org/wiki/'+qid,'verification':'secondary claim; absence of date is not proof of active government'}
                 for claim in claims.get('P856',[]):
-                    if claim.get('rank')=='deprecated' or claim.get('qualifiers',{}).get('P582'):continue
+                    if claim.get('rank')=='deprecated':continue
                     v=claim.get('mainsnak',{}).get('datavalue',{}).get('value')
                     if not isinstance(v,str):continue
                     u=https_candidate(v)
+                    if claim.get('qualifiers',{}).get('P582'):
+                        if u and gov(u):historic.append({'url':u,'valid_to':times(claim,'P582')})
+                        continue
                     if u and gov(u):
                         candidates.append({'url':u,'source':'https://www.wikidata.org/wiki/'+qid,'method':'identifier_P856','original_url':v,'verification':'address candidate only'})
                         # Standard Indian government namespace alternative; independently verify HTTPS and robots.
@@ -200,11 +219,14 @@ def identifier_lookup(rows):
                         if h.endswith('.nic.in'):
                             p=urllib.parse.urlsplit(u); alt=urllib.parse.urlunsplit(p._replace(netloc=h[:-7]+'.gov.in'))
                             candidates.append({'url':alt,'source':u,'method':'government_namespace_candidate','verification':'candidate only; different official public domain if verified'})
-                lookup[qid]=candidates
+                lookup[qid]=candidates;historical_addresses[qid]=historic
         except Exception as e:print('ATLAS_IDENTIFIER_ERROR',str(e),flush=True)
         if i+15<len(ids):time.sleep(1)
     for r in rows:
         if r['qid'] in lookup:r['identifier_candidates']=lookup[r['qid']]
+        if r['qid'] in symbol_lookup:r['symbol_claims']=symbol_lookup[r['qid']]
+        if r['qid'] in lifecycle:r['lifecycle_evidence']=lifecycle[r['qid']]
+        if r['qid'] in historical_addresses:r['historical_address_candidates']=historical_addresses[r['qid']]
     print('ATLAS_IDENTIFIER',json.dumps({'queried':len(ids),'returned':len(lookup),'with_address':sum(bool(v) for v in lookup.values())}),flush=True)
 
 def names(*values):
@@ -344,7 +366,7 @@ def normalized_asset_url(base,src):
     p=urllib.parse.urlsplit(u)
     if p.scheme!='https' or not p.hostname:return None
     return urllib.parse.urlunsplit(p._replace(fragment=''))
-def image_candidate(url,context,method,allowed,territorial_target=None,territorial_source=None,**kwargs):
+def image_candidate(url,context,method,allowed,territorial_target=None,territorial_source=None,territorial_basis='exact title or caption in official heraldic registry',**kwargs):
     a={'url':url,'context':context[:500],'method':method,'classification':'candidate_unverified','license':'unknown','valid_from':None,**kwargs}
     try:
         if not allowed(url):raise ValueError('host fora do escopo')
@@ -360,7 +382,7 @@ def image_candidate(url,context,method,allowed,territorial_target=None,territori
                     a['visual_comparison']=compare_atlas_reference(bb,target,manifest)
                 else:
                     a['staged_candidate']=stage_territorial_image(bb,target['id'],territorial_source or url)
-                    a['staged_candidate'].update({'asset_url':url,'territorial_basis':'exact title or caption in official heraldic registry','source_label':context,'coordinates':target.get('coordinates')})
+                    a['staged_candidate'].update({'asset_url':url,'territorial_basis':territorial_basis,'source_label':context,'coordinates':target.get('coordinates')})
                     print('ATLAS_STAGED',json.dumps(a['staged_candidate'],ensure_ascii=False),flush=True)
             except Exception as e:a['candidate_processing_error']=str(e)
     except Exception as e:a['error']=str(e)
@@ -684,7 +706,7 @@ def native_index_lookup(bases=None):
                     row['status']=st;row['root_kind']=root.tag.split('}')[-1]
                     if row['root_kind']=='sitemapindex':
                         row['child_sitemaps']=len(locs);entries=[]
-                        for idx_url in locs[:2]:
+                        for idx_url in sorted(locs,key=lambda u:not bool(re.search(r'page|static|content',urllib.parse.urlsplit(u).path,re.I)))[:3]:
                             if not allowed(idx_url) or not robots(idx_url):continue
                             try:
                                 _,_,data,_,_=get(idx_url,20000000,allowed,timeout=15)
@@ -698,8 +720,11 @@ def native_index_lookup(bases=None):
                             except Exception as e:row.setdefault('errors',[]).append({'url':idx_url,'error':str(e)})
                         locs=entries
                     row['indexed']=len(locs)
-                    hits=[u for u in locs if allowed(u) and SYMBOL_TERM.search(urllib.parse.unquote(u))]
-                    row['matches']=sorted(hits,key=lambda u:not bool(STRONG_TERM.search(urllib.parse.unquote(u))))[:20]
+                    hits=list(dict.fromkeys(u for u in locs if allowed(u) and SYMBOL_TERM.search(urllib.parse.unquote(u)) and not re.search(r'\.(png|jpe?g|gif|svg|webp|mp4)(?:$|\?)',u,re.I)))
+                    def priority(u):
+                        path=urllib.parse.unquote(urllib.parse.urlsplit(u).path)
+                        return (bool(re.search(r'gallery|news|campaign|videos|press|flagged.off|campanha',path,re.I)),not bool(STRONG_TERM.search(path)))
+                    row['matches']=sorted(hits,key=priority)[:20]
                     break
                 except Exception as e:row.setdefault('errors',[]).append({'url':url,'error':str(e)})
         except Exception as e:row['error']=str(e)
@@ -716,6 +741,8 @@ def targeted_archive_index(exact='https://www.pref.hiroshima.lg.jp/soshiki_file/
     try:
         _,_,bb,_,_=get(url,200000,lambda u:urllib.parse.urlsplit(u).hostname=='web.archive.org',timeout=12)
         output=json.loads(bb);row['count']=max(0,len(output)-1);row['metadata']=output
+        if isinstance(output,list) and len(output)>1 and 'timestamp' in output[0]:
+            idx=output[0].index('timestamp');row['latest_documented_capture']=max((x[idx] for x in output[1:] if len(x)>idx),default=None)
     except Exception as e:row['error']=str(e)
     print('ATLAS_ARCHIVE_INDEX',json.dumps(row,ensure_ascii=False),flush=True);return row
 
@@ -742,7 +769,70 @@ def public_index_lookup():
     except Exception as e:result['error']=str(e)
     print('ATLAS_INDEX',json.dumps(result,ensure_ascii=False),flush=True);return result
 
-def inspect(url):
+class SymbolContextParser(HTMLParser):
+    """Associate a visible figure/table/card caption with its own image, not the filename."""
+    VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+    def __init__(self):
+        super().__init__(convert_charrefs=True);self.stack=[];self.images=[];self.blocks=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='img':
+            src=a.get('data-src') or a.get('src')
+            if src:
+                item={'src':src,'alt':a.get('alt') or a.get('title') or '','blocks':list(self.stack)}
+                self.images.append(item)
+                for b in self.stack:b['image_count']+=1
+        if tag=='a' and a.get('href'):
+            for b in self.stack:
+                if len(b['links'])<12:b['links'].append(a['href'])
+        if tag not in self.VOID:
+            self.stack.append({'tag':tag,'text':[],'chars':0,'image_count':0,'links':[]})
+    def handle_startendtag(self,tag,attrs):
+        self.handle_starttag(tag,attrs)
+        if tag not in self.VOID:self.handle_endtag(tag)
+    def handle_data(self,data):
+        if any(b['tag'] in ('script','style','noscript') for b in self.stack):return
+        t=data.strip()
+        if not t:return
+        for b in self.stack:
+            if b['chars']<1000:
+                b['text'].append(t[:1000-b['chars']]);b['chars']+=len(t)
+    def handle_endtag(self,tag):
+        for i in range(len(self.stack)-1,-1,-1):
+            if self.stack[i]['tag']==tag:
+                del self.stack[i:];break
+
+NEGATIVE_SCOPE=re.compile(r'campaign|campanha|department|departamento|secretaria|sports|games|mascot|mascote|ministry|ministério|portal oficial|national portal|brand|branding|prajapalana|キャンペーン|ロゴ画像',re.I)
+def official_symbol_candidates(html,base,target,page_title):
+    parser=SymbolContextParser();parser.feed(html);aliases=registry_aliases(target)
+    def belongs(text):
+        n=normal(text)
+        return any(a in n for a in aliases)
+    def scoped(text):
+        return bool(text and len(text)<600 and belongs(text) and STRONG_TERM.search(text) and not NEGATIVE_SCOPE.search(text))
+    seen=set();out=[]
+    for im in parser.images:
+        visible=None;block=None
+        for ancestor in reversed(im['blocks']):
+            if ancestor['tag'] not in ('figure','table','tr','td','div','section','article','li','p'):continue
+            if ancestor['image_count']!=1 or ancestor['chars']>600:continue
+            t=' '.join(ancestor['text'])
+            if scoped(t):visible=t;block=ancestor;break
+        # Explicit accessibility description is evidence, but a file name is not.
+        alt=im['alt'].strip()
+        if not visible and not (scoped(alt) and belongs(page_title) and not re.search(r'\.(?:png|jpe?g|svg|gif|eps)$',alt,re.I)):continue
+        label=(visible or alt)[:500]
+        u=normalized_asset_url(base,im['src'])
+        if block:
+            links=[normalized_asset_url(base,h) for h in block['links']]
+            images=[h for h in links if h and re.search(r'\.(png|jpe?g|svg)(?:$|\?)',h,re.I) and equivalent_host(urllib.parse.urlsplit(h).hostname,urllib.parse.urlsplit(base).hostname)]
+            if images:u=images[0]
+        if not u or not gov(u) or u in seen:continue
+        seen.add(u)
+        out.append({'url':u,'label':label,'basis':'visible local caption identifies territorial emblem' if visible else 'official page title and explicit accessibility description identify territorial emblem'})
+    return out[:3]
+
+def inspect(url,target=None):
     row={'url':url,'images':[]}
     try:
         if not gov(url):raise ValueError('domínio não reconhecido como governamental; requer verificação')
@@ -751,10 +841,15 @@ def inspect(url):
         row.update(status=status,final=final,mime=mime)
         if mime!='text/html':return row
         html=b.decode(charset,'replace');p=ExtendedPage();p.feed(html);row['title']=' '.join(p.t)
+        if target:
+            for scoped in official_symbol_candidates(html,final,target,row['title']):
+                a=image_candidate(scoped['url'],scoped['label'],'official_territorial_caption',gov,territorial_target=target,territorial_source=final,territorial_basis=scoped['basis'])
+                a['classification']='official_territorial_caption_candidate'
+                row['images'].append(a)
         for src,label,header in sorted(p.images,key=lambda x:not(x[2] or re.search(r'logo|emblem|brasão|escudo|国徽|徽章|герб|نشان|شعار|県章',x[0]+' '+x[1],re.I)))[:12]:
             if not (header or re.search(r'logo|emblem|brasão|escudo|国徽|徽章|герб|نشان|شعار|県章',src+' '+label,re.I)):continue
             u=urllib.parse.urljoin(final,src)
-            if not gov(u):continue
+            if not gov(u) or any(x.get('url')==u for x in row['images']):continue
             a={'url':u,'context':label,'header':header,'method':'html_img','classification':'candidate_unverified','license':'unknown','valid_from':None}
             try:
                 if not robots(u):raise ValueError('robots não permite ou indisponível')
@@ -813,14 +908,21 @@ def probe(r):
     def url_key(u):
         p=urllib.parse.urlsplit(u);return urllib.parse.urlunsplit(p._replace(path=p.path or '/',fragment=''))
     for url in list(dict.fromkeys(url_key(u) for u in urls if u and gov(u)))[:6]:
-        row=inspect(url);out['sources'].append(row)
+        row=inspect(url,r);out['sources'].append(row)
         # Never treat a successful HTML page or a logo as verified territorial identity.
         # An unverified logo cannot stop the examination of the remaining official sources.
     # Follow one public symbol-specific link if present; keep it distinct from baseline pages.
     child_urls=list(dict.fromkeys(x['url'] for page in out['sources'] for x in page.get('symbol_links',[])))
     already={p['url'] for p in out['sources']}
     for u in [x for x in child_urls if x not in already][:1]:
-        child=inspect(u);child['discovery_method']='symbol_page_link';out['sources'].append(child)
+        child=inspect(u,r);child['discovery_method']='symbol_page_link';out['sources'].append(child)
+        # A 404 is a broken path, not a prohibition. Try the same symbol page's slug
+        # at the confirmed publisher root; never do this for 401/403/412 or robots denial.
+        parts=[x for x in urllib.parse.urlsplit(u).path.split('/') if x]
+        if child.get('status')==404 and len(parts)>1 and STRONG_TERM.search(parts[-1]):
+            parsed=urllib.parse.urlsplit(u);recovered=urllib.parse.urlunsplit(parsed._replace(path='/'+parts[-1]+'/',query='',fragment=''))
+            if recovered not in {p['url'] for p in out['sources']}:
+                fixed=inspect(recovered,r);fixed['discovery_method']='broken_symbol_link_root_slug';out['sources'].append(fixed)
     # No provider is mandatory. Reuse each verified government's own index.
     # Bound the number of hosts/pages per territory; other rows continue on errors.
     out['native_indexes']=[]
@@ -837,7 +939,7 @@ def probe(r):
                 indexed_pdf_links.append(dest)
                 continue
             if sum(p.get('discovery_method')=='native_sitemap' for p in out['sources'])>=1:continue
-            child=inspect(dest);child['discovery_method']='native_sitemap';out['sources'].append(child)
+            child=inspect(dest,r);child['discovery_method']='native_sitemap';out['sources'].append(child)
     out['discovered_pdfs']=list(dict.fromkeys(indexed_pdf_links+[x['url'] for p in out['sources'] for x in p.get('pdf_links',[])]))[:4]
     return out
 
@@ -879,7 +981,115 @@ def discover_pdf_documents(rows,portal_results,known):
         print('ATLAS_AUTO_PDF_DOCUMENT',json.dumps(doc,ensure_ascii=False),flush=True)
     return output
 
-def write_evidence_index(path,portal_results,registries,pdfs):
+def plain_metadata(value):
+    from html import unescape
+    return ' '.join(unescape(re.sub(r'<[^>]*>',' ',str(value or ''))).split())[:1000]
+def commons_query(params):
+    endpoint='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','format':'json','prop':'imageinfo','iiprop':'url|size|mime|extmetadata',**params})
+    _,_,b,_,_=get(endpoint,5000000,lambda u:urllib.parse.urlsplit(u).hostname=='commons.wikimedia.org',timeout=12)
+    data=json.loads(b)
+    if data.get('error'):raise ValueError(str(data['error']))
+    return list(data.get('query',{}).get('pages',{}).values())
+def open_collection_fallback(selected,portal_results,registries,pdfs):
+    # Research route independent of municipal server availability. A Commons claim is
+    # a lead, not an authoritative territorial validation. Date of upload is NOT validity.
+    official={}
+    for r in portal_results:
+        for p in r['sources']:
+            for a in p['images']:
+                if a.get('staged_candidate'):official.setdefault(r['id'],[]).append(a['staged_candidate'])
+    for reg in registries:
+        for m in reg['matched']:
+            if m['asset'].get('staged_candidate'):official.setdefault(m['id'],[]).append(m['asset']['staged_candidate'])
+    for doc in pdfs:
+        for m in doc.get('associated',[]):
+            if m.get('staged_candidate'):official.setdefault(m['id'],[]).append(m['staged_candidate'])
+    output=[]
+    for r in selected:
+        if r.get('existing'):continue
+        result={'id':r['id'],'provider':'open_collection_secondary','country':r['country'],'attempts':[],'images':[],'lifecycle_evidence':r.get('lifecycle_evidence')}
+        claims=r.get('symbol_claims',[])
+        # Active/undated claims first, then most recently ended documented version.
+        def date_order(value):
+            m=re.match(r'([+-]?\d+)-(\d+)-(\d+)',value or '')
+            return tuple(map(int,m.groups())) if m else (-999999,0,0)
+        latest=sorted(claims,key=lambda q:(not bool(q.get('valid_to')),max((date_order(v) for v in q.get('valid_to') or q.get('valid_from') or ['']),default=(-999999,0,0)),q.get('rank')=='preferred'),reverse=True)[:2]
+        docs=[]
+        for claim in latest:
+            try:docs.extend((d,claim) for d in commons_query({'titles':'File:'+claim['file']}));result['attempts'].append({'route':'structured_symbol_claim','kind':claim['kind'],'file':claim['file'],'status':'queried'})
+            except Exception as e:result['attempts'].append({'route':'structured_symbol_claim','file':claim['file'],'error':str(e)})
+        docs=[item for item in docs if item[0].get('imageinfo')]
+        if not docs:
+            # Search with native terminology and a second language. Search titles are
+            # discovery only; the image description/structured claim must corroborate the scope.
+            local_term={'CN':'省徽','JP':'県章','AO':'brasão','BR':'brasão','IN':'राज्य चिह्न','IR':'نشان','RU':'герб','SA':'شعار','FR':'blason','DE':'Wappen','ES':'escudo','IT':'stemma','PL':'herb','KR':'문장','TR':'arma'}.get(r['country'],'coat of arms')
+            aliases=list(dict.fromkeys(r.get('aliases',[])[:3]))
+            queries=list(dict.fromkeys(['"'+aliases[0]+'" "'+local_term+'"','"'+aliases[-1]+'" "coat of arms"'])) if aliases else []
+            for query in queries[:2]:
+                try:
+                    pages=commons_query({'generator':'search','gsrnamespace':6,'gsrlimit':4,'gsrsearch':query})
+                    docs.extend((d,None) for d in pages if d.get('imageinfo'));result['attempts'].append({'route':'open_collection_search','query':query,'results':len(pages)})
+                    if any(any(a in normal(plain_metadata((d.get('imageinfo') or [{}])[0].get('extmetadata',{}).get('ImageDescription',{}).get('value'))) for a in registry_aliases(r)) for d in pages):break
+                except Exception as e:result['attempts'].append({'route':'open_collection_search','query':query,'error':str(e)})
+        for doc,claim in docs[:4]:
+            info=(doc.get('imageinfo') or [{}])[0];ext=info.get('extmetadata',{})
+            url=info.get('url');source=info.get('descriptionurl')
+            if not url or not source:continue
+            desc=plain_metadata(ext.get('ImageDescription',{}).get('value'))
+            license_name=plain_metadata(ext.get('LicenseShortName',{}).get('value'))
+            attributed=bool(any(a in normal(desc) for a in registry_aliases(r)) and STRONG_TERM.search(desc) and not NEGATIVE_SCOPE.search(desc))
+            # Accept a structured claim as a lead, never as verified official meaning.
+            if not claim and not attributed:continue
+            asset={'url':url,'context':desc,'method':'open_collection_claim_or_description','classification':'secondary_candidate_needs_independent_validation','license_reported':license_name,'source':source,'claim':claim,'territorial_description_match':attributed}
+            result['images'].append(asset)
+            # Only reuse explicitly open/PD files; not all public uploads are reusable.
+            if not re.search(r'public domain|CC BY|CC0|GFDL|CC BY-SA',license_name,re.I):asset['error']='license not established for secondary staging';continue
+            try:
+                if urllib.parse.urlsplit(url).hostname!='upload.wikimedia.org':raise ValueError('unexpected file host')
+                if info.get('size',0)>5000000:raise ValueError('file size exceeds candidate limit')
+                if not robots(url):raise ValueError('robots não permite ou indisponível')
+                st,mt,raw,_,_=get(url,5000000,lambda u:urllib.parse.urlsplit(u).hostname=='upload.wikimedia.org',timeout=15)
+                asset.update(status=st,mime=mt,bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest())
+                if official.get(r['id']):
+                    compared=[]
+                    for ref in official[r['id']]:
+                        try:compared.append({'official_source':ref['source'],**visual_compare(Path(ref['path']).read_bytes(),raw)})
+                        except Exception as e:compared.append({'error':str(e)})
+                    asset['official_visual_comparisons']=compared
+                else:
+                    stage=stage_territorial_image(raw,r['id'],source)
+                    stage.update({'asset_url':url,'territorial_basis':'secondary structured association or explicit description; independent corroboration required','source_authority':'secondary_collection','license_reported':license_name,'claim':claim,'valid_from':claim.get('valid_from') if claim else None,'valid_to':claim.get('valid_to') if claim else None,'coordinates':r.get('coordinates')})
+                    asset['staged_candidate']=stage
+                    print('ATLAS_STAGED',json.dumps(stage,ensure_ascii=False),flush=True)
+            except Exception as e:asset['error']=str(e)
+        # Inactive government: keep separately dated evidence; never infer dissolution from a broken website.
+        if not result['images'] and r.get('lifecycle_evidence',{}).get('reported_dissolution_dates'):
+            old=sorted(r.get('historical_address_candidates',[]),key=lambda v:max(v.get('valid_to') or ['']),reverse=True)
+            if old:result['archive_metadata']=targeted_archive_index(old[0]['url'])
+        print('ATLAS_OPEN_FALLBACK',json.dumps(result,ensure_ascii=False),flush=True);output.append(result)
+    return output
+
+def gap_diagnostics(selected,results,registries,pdfs,secondary,evidence):
+    by_id={r['id']:r for r in results};fallback={r['id']:r for r in secondary};diags={}
+    for r in selected:
+        ident=r['id'];portal=by_id.get(ident,{});source_rows=portal.get('sources',[])
+        assets=evidence.get(ident,[])
+        staged=[a['staged_candidate'] for a in assets if a.get('staged_candidate')]
+        sources=[{'url':p.get('url'),'status':p.get('status'),'error':p.get('error'),'images':sum(bool(x.get('sha256')) for x in p.get('images',[]))} for p in source_rows]
+        related_pdf=[{'url':d['url'],'status':d.get('status'),'error':d.get('error'),'territory_matches':sum(x['id']==ident for x in d.get('associated',[]))} for d in pdfs if d.get('country')==r['country']]
+        related_registry=[{'url':v['url'],'status':v.get('status'),'errors':v.get('errors'),'territory_matches':sum(x['id']==ident for x in v.get('matched',[]))} for v in registries if v.get('country')==r['country']]
+        if staged:state='candidate_acquired_compare_independent_source';reason='actual file staged; territory and epoch still require corroboration'
+        elif assets:state='candidate_unvalidated';reason='images retrieved but no sufficiently specific territorial caption/claim or usable file'
+        elif not sources:state='no_official_address_identified';reason='no territorial government address found in attempted providers'
+        elif not any(p.get('status')==200 for p in sources):state='official_access_failed';reason='official sources returned access/network/availability errors, not proof of absent emblem'
+        else:state='no_territorial_image_confirmed';reason='reachable sources lack a matched territorial image in the bounded scan'
+        diag={'id':ident,'state':state,'reason':reason,'existing':r['existing'],'portal_attempts':sources,'registry_attempts':related_registry,'pdf_attempts':related_pdf,'secondary_attempts':fallback.get(ident,{}).get('attempts',[]),'secondary_errors':[x.get('error') for x in fallback.get(ident,{}).get('images',[]) if x.get('error')],'lifecycle_evidence':r.get('lifecycle_evidence'),'no_symbol_proven':False,'all_world_sources_exhausted':False}
+        diags[ident]=diag
+        print('ATLAS_GAP',json.dumps(diag,ensure_ascii=False),flush=True)
+    Path('atlas-discovery/gap-diagnostics.json').write_text(json.dumps(diags,ensure_ascii=False,indent=2))
+    return diags
+
+def write_evidence_index(path,portal_results,registries,pdfs,secondary=None):
     # All routes return their successful evidence under the same Atlas ID.
     # Keep scope and origin; publication requires a separate approval/rights assessment.
     grouped={}
@@ -891,7 +1101,12 @@ def write_evidence_index(path,portal_results,registries,pdfs):
         if record not in evidence['sources']:evidence['sources'].append(record)
     for r in portal_results:
         for p in r['sources']:
-            for a in p['images']:add(r['id'],a,p.get('final') or p['url'],a.get('classification','candidate_unverified'),a.get('method','html_img'))
+            for a in p['images']:
+                add(r['id'],a,p.get('final') or p['url'],a.get('classification','candidate_unverified'),a.get('method','html_img'))
+                if a.get('sha256'):
+                    entry=grouped[r['id']][a['sha256']]
+                    for key in ('staged_candidate','visual_comparison'):
+                        if a.get(key):entry[key]=a[key]
     for reg in registries:
         for m in reg['matched']:
             asset=m['asset']
@@ -911,6 +1126,13 @@ def write_evidence_index(path,portal_results,registries,pdfs):
                 evidence['visual_comparison']=m.get('visual_comparison')
             elif m.get('visual_comparison'):
                 grouped[m['id']][m['asset']['sha256']]['visual_comparison']=m['visual_comparison']
+    for result in (secondary or []):
+        for asset in result.get('images',[]):
+            add(result['id'],asset,asset.get('source'),asset.get('classification'),'open_collection_secondary')
+            if asset.get('sha256'):
+                entry=grouped[result['id']][asset['sha256']]
+                for key in ('staged_candidate','official_visual_comparisons','claim','license_reported'):
+                    if asset.get(key):entry[key]=asset[key]
     data={ident:list(values.values()) for ident,values in grouped.items()}
     Path(path).write_text(json.dumps(data,ensure_ascii=False,indent=2))
     staged=[e['staged_candidate'] for values in data.values() for e in values if e.get('staged_candidate')]
@@ -993,7 +1215,10 @@ def main():
     pdfs.extend(discover_pdf_documents(rows,results,pdfs))
     print('ATLAS_NORMAL_ROUTES',json.dumps({'native_indexes':sum(len(r.get('native_indexes',[])) for r in results),'native_index_pages':sum(p.get('discovery_method')=='native_sitemap' and p.get('status')==200 for r in results for p in r['sources']),'discovered_pdf_urls':len({u for r in results for u in r.get('discovered_pdfs',[])}),'pdf_caption_associations':sum(d.get('caption_associations',0) for d in pdfs),'pdf_missing_candidates':len({m['id'] for d in pdfs for m in d.get('associated',[]) if not m.get('existing')})}),flush=True)
     Path('atlas-discovery/independent-routes.json').write_text(json.dumps({'registries':registries,'pdfs':pdfs,'public_index':index_result},ensure_ascii=False,indent=2))
-    write_evidence_index('atlas-discovery/candidate-evidence.json',results,registries,pdfs)
+    secondary=open_collection_fallback(selected,results,registries,pdfs)
+    evidence=write_evidence_index('atlas-discovery/candidate-evidence.json',results,registries,pdfs,secondary)
+    Path('atlas-discovery/open-collection.json').write_text(json.dumps(secondary,ensure_ascii=False,indent=2))
+    gap_diagnostics(selected,results,registries,pdfs,secondary,evidence)
     assets={}
     for r in results:
         for p in r['sources']:

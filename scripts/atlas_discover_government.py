@@ -489,6 +489,50 @@ def visual_pixels(raw):
             out[j:j+3]=src[i:i+3]
     return bytes(out)
 
+def robust_pigment_mask(raw):
+    import pymupdf as mu
+    import math
+    if raw.startswith(b'\x89PNG'):fmt='png'
+    elif raw.startswith(b'\xff\xd8'):fmt='jpeg'
+    elif raw.startswith(b'GIF'):fmt='gif'
+    elif raw.startswith(b'RIFF') and raw[8:12]==b'WEBP':fmt='webp'
+    elif b'<svg' in raw[:4096].lower():fmt='svg'
+    else:raise ValueError('format')
+    with mu.open(stream=raw,filetype=fmt) as doc:
+        p=doc[0];q=p.get_pixmap(matrix=mu.Matrix(240/max(p.rect.width,p.rect.height),240/max(p.rect.width,p.rect.height)),alpha=False,colorspace=mu.csRGB)
+        w,h=q.width,q.height; b=q.samples
+    # Conservative mask for actual pigment, rather than light compression grain.
+    mask=[(min(b[i:i+3])<200 and (max(b[i:i+3])-min(b[i:i+3])>40 or max(b[i:i+3])<190)) for i in range(0,len(b),3)]
+    pts=[(x,y) for y in range(1,h-1) for x in range(1,w-1) if mask[y*w+x] and sum(mask[(y+dy)*w+x+dx] for dx,dy in ((0,1),(0,-1),(1,0),(-1,0)))>=2]
+    if len(pts)<16:raise ValueError('no strong foreground')
+    x0=min(x for x,y in pts);x1=max(x for x,y in pts)+1;y0=min(y for x,y in pts);y1=max(y for x,y in pts)+1
+    pw,ph=x1-x0,y1-y0; step=max(pw,ph)/60; left=(64-pw/step)/2;top=(64-ph/step)/2
+    out=set();color=[]
+    for y in range(64):
+        for x in range(64):
+            ix=math.floor((x-left+0.5)*step+x0);iy=math.floor((y-top+0.5)*step+y0)
+            if x0<=ix<x1 and y0<=iy<y1 and mask[iy*w+ix]:
+                out.add((x,y));color.append(b[(iy*w+ix)*3:(iy*w+ix)*3+3])
+    return out,color,pw/ph
+
+def robust_variant_compare(a,b):
+    A,ca,ra=robust_pigment_mask(a);B,cb,rb=robust_pigment_mask(b)
+    if not A or not B:raise ValueError('empty foreground')
+    C=max(({(x+dx,y+dy) for x,y in B} for dx in range(-2,3) for dy in range(-2,3)),key=lambda C:len(A&C)/len(A|C))
+    shape=len(A&C)/len(A|C)
+    def edges(points):
+        return {p for p in points if any((p[0]+dx,p[1]+dy) not in points for dx,dy in ((0,1),(1,0),(0,-1),(-1,0)))}
+    def expand(points):
+        return {(x+dx,y+dy) for x,y in points for dx in range(-2,3) for dy in range(-2,3) if dx*dx+dy*dy<=4}
+    E,F=edges(A),edges(C)
+    edge=(len(E&expand(F))/max(1,len(E))+len(F&expand(E))/max(1,len(F)))/2
+    def mean(c):return tuple(sum(p[k] for p in c)/len(c) for k in range(3))
+    color=1-sum(abs(x-y) for x,y in zip(mean(ca),mean(cb)))/765
+    aspect=min(ra,rb)/max(ra,rb)
+    # Pilot-tested conservative supplemental criteria, not proof of territorial identity.
+    ok=shape>=.83 and edge>=.87 and color>=.90 and aspect>=.95
+    return {'silhouette':round(shape,4),'tolerant_edge':round(edge,4),'pigment':round(color,4),'aspect':round(aspect,4),'strong_variant_support':ok}
+
 def visual_compare(a,b):
     # Compare identical or visually close renderings, not merely matching filenames.
     aa=visual_pixels(a);bb=visual_pixels(b)
@@ -512,7 +556,14 @@ def visual_compare(a,b):
     elif (color>=.84 and shape>=.82 and edge>=.60) or (color>=.93 and shape>=.93 and edge>=.50):code=1;state='strong_visual_match'
     elif color<.61 or shape<.55:code=0;state='different_visual_render'
     else:code=None;state='review_visual_variant'
-    return {'match_code':code,'state':state,'score':round(score,4),'color':round(color,4),'silhouette':round(shape,4),'edge':round(edge,4),'method':'rasterized_visual_content_v1','meaning_verified':False,'territorial_identity_verified':False}
+    result={'match_code':code,'state':state,'score':round(score,4),'color':round(color,4),'silhouette':round(shape,4),'edge':round(edge,4),'method':'rasterized_visual_content_v1','meaning_verified':False,'territorial_identity_verified':False}
+    if code is None:
+        try:
+            robust=robust_variant_compare(a,b);result['robust_variant']=robust
+            if robust['strong_variant_support']:
+                result.update(match_code=1,state='strong_visual_variant_match',method='rasterized_visual_content_v1+pigment_contour_v2')
+        except Exception as exc:result['robust_variant_error']=str(exc)
+    return result
 
 def read_atlas_reference(path):
     local=Path(path)

@@ -1994,7 +1994,17 @@ sunMoveCheckbox.addEventListener("change", () => {
     atlasRegionalPending.push({row,code,key,date});
     atlasRegionalPump();
   }
-  function atlasRegionalPump(){
+  async function atlasRegionalNative(p,name,id){
+ const langs={CN:['zh','bo','ug','mn'],IR:['fa','ku','az','ar'],IQ:['ar','ku'],SA:['ar'],OM:['ar'],AE:['ar'],QA:['ar'],KW:['ar'],BH:['ar'],JO:['ar'],LB:['ar'],SY:['ar'],YE:['ar'],JP:['ja'],IN:['hi','bn','ta','te','mr','gu','kn','ml','pa','or','as','ur'],RU:['ru','tt','ba'],BR:['pt'],KR:['ko'],TH:['th'],VN:['vi'],ID:['id'],TR:['tr'],GR:['el'],IL:['he','ar'],UA:['uk'],GE:['ka'],AM:['hy'],ET:['am'],PK:['ur'],BD:['bn'],NP:['ne'],LK:['si','ta'],MM:['my'],KH:['km'],LA:['lo'],MN:['mn'],FR:['fr'],DE:['de'],ES:['es','ca','eu','gl'],IT:['it'],PT:['pt'],MX:['es'],AR:['es'],CL:['es'],CO:['es'],PE:['es'],EG:['ar'],MA:['ar','fr'],DZ:['ar','fr'],TN:['ar','fr']};
+ const terms={zh:'旗帜 OR 徽章',fa:'پرچم OR نشان',ar:'علم OR شعار OR ختم',ja:'旗 OR 章',hi:'ध्वज OR प्रतीक',ru:'флаг OR герб',pt:'bandeira OR brasão',es:'bandera OR escudo',fr:'drapeau OR blason',de:'Flagge OR Wappen',ko:'기 OR 문장',tr:'bayrak OR arma',id:'bendera OR lambang',vi:'cờ OR biểu trưng',th:'ธง OR ตรา',bn:'পতাকা OR প্রতীক',ta:'கொடி OR சின்னம்',te:'జెండా OR చిహ్నం',ku:'ala OR nîşan',ur:'پرچم OR نشان'};
+ const ls=langs[String(p.iso_a2||'').toUpperCase()]||[];
+ let labels={};if(/^Q\d+$/.test(id))try{const j=await atlasJSON('https://www.wikidata.org/w/api.php?'+new URLSearchParams({action:'wbgetentities',ids:id,props:'labels',languages:[...ls,'en'].join('|'),format:'json',origin:'*'}));labels=j.entities?.[id]?.labels||{};}catch(e){}
+ const native=[...new Set([p.name_local,...ls.map(l=>labels[l]?.value)].filter(Boolean))];
+ const queries=ls.flatMap(l=>{const n=labels[l]?.value||p.name_local;return n&&terms[l]?[{name:n,query:'"'+n+'" ('+terms[l]+')'}]:[];});
+ const candidates=[];await Promise.allSettled(queries.map(async q=>{const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:q.query,srlimit:'12',format:'json',origin:'*'}));for(const h of j.query?.search||[]){const file=String(h.title||'').replace(/^File:/,'');if(file)candidates.push([id||'local',file,null,null,'Commons · candidato em idioma local; identidade e autenticidade não verificadas']);}}));
+ return {native,candidates};
+}
+function atlasRegionalPump(){
     while(atlasRegionalWorkers<2&&atlasRegionalPending.length){
       const job=atlasRegionalPending.shift();
       atlasRegionalWorkers++;
@@ -2003,7 +2013,10 @@ sunMoveCheckbox.addEventListener("change", () => {
           const p=job.row.feature?.properties||{};
           const id=String(p.wikidataid||job.row.code||'');
           const record=/^Q\d+$/.test(id)?{id}:{};
-          const rows=await atlasTerritoryFlags(job.row.name,job.date,[p.name,p.name_pt,p.name_en,p.name_local].filter(Boolean),record);
+          const native=await atlasRegionalNative(p,job.row.name,id);
+          const rows=await atlasTerritoryFlags(job.row.name,job.date,[...native.native,p.name_local,p.name,p.name_pt,p.name_en].filter(Boolean),record);
+          if(native.candidates.length)console.info('Atlas: candidatos locais para investigação',job.row.name,native.candidates);
+
           const eligible=rows.filter(x=>!/fora da época consultada/i.test(String(x[4]||'')));
           const licensed=[];
           for(const x of eligible.slice(0,12)){
@@ -6283,7 +6296,7 @@ async function atlasTerritoryFlags(name,date,aliases=[],record={}){
  const jobs=[...atlasCatalogStates.values()].map(p=>Promise.resolve(p));
  jobs.push((async()=>{const id=known||await atlasEntity(name,identityAliases);if(id)exactIds.add(id);for(const row of await atlasFlagRows())if(exactIds.has(row[0])||geoIds.has(row[0]))entries.push({exact:exactIds.has(row[0]),row});})());
  jobs.push((async()=>{const id=known||await atlasEntity(name,identityAliases);if(!id)return;exactIds.add(id);const j=await atlasJSON('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&props=claims&ids='+encodeURIComponent(id));for(const [prop,kind] of [['P41','Bandeira'],['P94','Brasão'],['P154','Emblema']])for(const q of j.entities?.[id]?.claims?.[prop]||[]){const file=q.mainsnak?.datavalue?.value;if(q.rank!=='deprecated'&&typeof file==='string')entries.push({exact:true,row:[id,file,q.qualifiers?.P580?.[0]?.datavalue?.value?.time||null,q.qualifiers?.P582?.[0]?.datavalue?.value?.time||null,kind+' · Wikidata '+prop]});}})());
- jobs.push((async()=>{const terms=[...new Set([name,...aliases])].filter(Boolean).slice(0,3);const id=known||await atlasEntity(name,identityAliases);if(id)exactIds.add(id);for(const term of terms){const query=term+' (standard OR banner OR emblem OR "coat of arms" OR flag OR seal)';try{const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:query,srlimit:'12',format:'json',origin:'*'}));for(const hit of j.query?.search||[]){const file=String(hit.title||'').replace(/^File:/,'');if(!file||!atlasIdentityKey(file).includes(atlasIdentityKey(term))||!/\b(standard|banner|emblem|arms|flag|seal)\b/i.test(file))continue;entries.push({exact:false,row:[id||'local',file,null,null,'Commons · candidato nominal da entidade; identidade e autenticidade não verificadas']});}}catch(e){}}})());
+ jobs.push((async()=>{const terms=[...new Set([...aliases,name])].filter(Boolean).slice(0,18);const id=known||await atlasEntity(name,identityAliases);if(id)exactIds.add(id);for(const term of terms){const query=term+' (standard OR banner OR emblem OR "coat of arms" OR flag OR seal)';try{const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:query,srlimit:'12',format:'json',origin:'*'}));for(const hit of j.query?.search||[]){const file=String(hit.title||'').replace(/^File:/,'');if(!file||!atlasIdentityKey(file).includes(atlasIdentityKey(term))||!/\b(standard|banner|emblem|arms|flag|seal)\b/i.test(file))continue;entries.push({exact:false,row:[id||'local',file,null,null,'Commons · candidato nominal da entidade; identidade e autenticidade não verificadas']});}}catch(e){}}})());
  await Promise.allSettled(jobs);
  collect();
  return atlasRankHistoricalSymbols(entries,date);

@@ -471,21 +471,35 @@ def visual_compare(a,b):
     else:code=None;state='review_visual_variant'
     return {'match_code':code,'state':state,'score':round(score,4),'color':round(color,4),'silhouette':round(shape,4),'edge':round(edge,4),'method':'rasterized_visual_content_v1','meaning_verified':False,'territorial_identity_verified':False}
 
-def compare_atlas_reference(raw,target,manifest,all_candidates=False):
+def read_atlas_reference(path):
+    local=Path(path)
+    if not path.startswith('flags/regional/') or '..' in local.parts:raise ValueError('invalid catalog path')
+    if local.is_file():return local.read_bytes()
+    import os
+    ref=os.environ.get('GITHUB_SHA','main')
+    if ref!='main' and not re.fullmatch(r'[0-9a-f]{40}',ref):raise ValueError('invalid repository reference')
+    u='https://raw.githubusercontent.com/YANCK666/ATLAS-LAB/'+ref+'/'+urllib.parse.quote(path,safe='/')
+    _,_,data,_,_=get(u,5000000,lambda u:urllib.parse.urlsplit(u).hostname=='raw.githubusercontent.com',timeout=10)
+    return data
+
+def compare_atlas_reference(raw,target,manifest,official_refs=None):
     path=manifest.get(target.get('qid'))
     result={'territory':target['id'],'candidate_path':path}
     if not path:return {**result,'match_code':None,'state':'no_local_candidate'}
     try:
-        local=Path(path)
-        if not path.startswith('flags/regional/') or '..' in local.parts:raise ValueError('invalid catalog path')
-        if local.is_file():data=local.read_bytes()
-        else:
-            import os
-            ref=os.environ.get('GITHUB_SHA','main')
-            if ref!='main' and not re.fullmatch(r'[0-9a-f]{40}',ref):raise ValueError('invalid repository reference')
-            u='https://raw.githubusercontent.com/YANCK666/ATLAS-LAB/'+ref+'/'+urllib.parse.quote(path,safe='/')
-            _,_,data,_,_=get(u,5000000,lambda u:urllib.parse.urlsplit(u).hostname=='raw.githubusercontent.com',timeout=10)
-        return {**result,**visual_compare(raw,data)}
+        data=read_atlas_reference(path)
+        compared=visual_compare(raw,data)
+        # Blind visual tournament: score all known official symbols, irrespective of filename or territory name.
+        # Only after ranking compare the best image's territorial ID to the known Atlas territory.
+        if official_refs and len(official_refs)>1:
+            ranks=[]
+            for other_id,other_bytes in official_refs.items():
+                metrics=compared if other_id==target['id'] else visual_compare(other_bytes,data)
+                ranks.append({'id':other_id,**{k:metrics[k] for k in ('score','color','silhouette','edge','match_code')}})
+            ranks.sort(key=lambda x:x['score'],reverse=True)
+            best=ranks[0];gap=round(best['score']-ranks[1]['score'],4);top_matches=best['id']==target['id']
+            compared.update({'blind_rank':next(i+1 for i,v in enumerate(ranks) if v['id']==target['id']),'blind_top_id':best['id'],'blind_margin':gap,'blind_scores':ranks,'relative_visual_support':bool(top_matches and gap>=.05 and best['score']>=.60 and best['silhouette']>=.60)})
+        return {**result,**compared}
     except Exception as e:return {**result,'match_code':None,'state':'visual_comparison_error','error':str(e)}
 
 def mupdf_extract(path,page,targets,compare_atlas=False):
@@ -555,8 +569,9 @@ def mupdf_extract(path,page,targets,compare_atlas=False):
         if compare_atlas:
             manifest=json.loads(Path('flags/regional-public.json').read_text())
             by_id={r['id']:r for r in targets}
+            official_refs={m['id']:raw_by_index[m['asset']['index']] for m in associated}
             for m in associated:
-                m['visual_comparison']=compare_atlas_reference(raw_by_index[m['asset']['index']],by_id[m['id']],manifest)
+                m['visual_comparison']=compare_atlas_reference(raw_by_index[m['asset']['index']],by_id[m['id']],manifest,official_refs)
                 print('ATLAS_VISUAL',json.dumps(m['visual_comparison'],ensure_ascii=False),flush=True)
         return {'engine':'PyMuPDF','text_excerpt':text[:2500],'rendered_bytes':len(render),'rendered_sha256':hashlib.sha256(render).hexdigest(),'embedded_images':len(assets),'embedded_distinct':len({a['sha256'] for a in assets}),'embedded':assets,'label_boxes':list(unique_labels.values()),'associated':associated}
 

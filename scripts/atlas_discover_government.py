@@ -282,8 +282,8 @@ def cldr_enrich(rows):
 
 # Discovery is separate from confirmation. A URL, logo, or raster is never a verified
 # territorial emblem merely because a public government site supplied its bytes.
-SYMBOL_TERM=re.compile(r'logo|emblem|coat.?of.?arms|wappen|blason|bras[aã]o|escudo|herb|herald|crest|国徽|國徽|徽章|県章|都章|府章|道章|герб|نشان|شعار|s[eí]mbolo|symbole|symbol|flag|bandeira|bandera',re.I)
-STRONG_TERM=re.compile(r'coat.?of.?arms|wappen|blason|bras[aã]o|escudo|herb|herald|県章|都章|府章|道章|герб|国徽|國徽|徽章|شعار|نشان|emblem',re.I)
+SYMBOL_TERM=re.compile(r'logo|emblem|coats?[\s_-]*of[\s_-]*arms|wappen|blason|bras[aã]o|escudo|herb|herald|crest|国徽|國徽|徽章|県章|都章|府章|道章|герб|نشان|شعار|s[eí]mbolo|symbole|symbol|flag|bandeira|bandera',re.I)
+STRONG_TERM=re.compile(r'coats?[\s_-]*of[\s_-]*arms|wappen|blason|bras[aã]o|escudo|herb|herald|県章|都章|府章|道章|герб|国徽|國徽|徽章|شعار|نشان|emblem',re.I)
 CSS_URL=re.compile(r"""url\(\s*['"]?([^'")\s]+)['"]?\s*\)""",re.I)
 CSS_RULE=re.compile(r'([^{}]+)\{([^{}]*)\}')
 REGISTRY_SOURCES={
@@ -409,7 +409,86 @@ def registry_lookup(rows):
         print('ATLAS_REGISTRY',json.dumps(result,ensure_ascii=False),flush=True);results.append(result)
     return results
 
-def mupdf_extract(path,page,targets):
+def visual_pixels(raw):
+    """Visual fingerprint from pixels only, independent of labels and filenames."""
+    import pymupdf as mu
+    if raw.startswith(b'\x89PNG\r\n\x1a\n'):fmt='png'
+    elif raw.startswith(b'\xff\xd8'):fmt='jpeg'
+    elif raw.startswith(b'GIF'):fmt='gif'
+    elif raw.startswith(b'RIFF') and raw[8:12]==b'WEBP':fmt='webp'
+    elif b'<svg' in raw[:4096].lower():fmt='svg'
+    else:raise ValueError('unsupported graphical format')
+    with mu.open(stream=raw,filetype=fmt) as doc:
+        page=doc[0];rect=page.rect
+        if rect.width<=0 or rect.height<=0:raise ValueError('empty image')
+        scale=240/max(rect.width,rect.height)
+        pix=page.get_pixmap(matrix=mu.Matrix(scale,scale),colorspace=mu.csRGB,alpha=False)
+        w,h=pix.width,pix.height;src=pix.samples
+    # Remove external white canvas only; the emblem's own white details remain.
+    pts=[]
+    for y in range(h):
+        for x in range(w):
+            k=(y*w+x)*3;r,g,b=src[k:k+3]
+            if min(r,g,b)<224:pts.append((x,y))
+    if len(pts)<16:raise ValueError('image has insufficient visible detail')
+    x0=min(x for x,y in pts);x1=max(x for x,y in pts)+1
+    y0=min(y for x,y in pts);y1=max(y for x,y in pts)+1
+    pw,ph=x1-x0,y1-y0
+    # Fit shape to a common canvas while keeping the aspect ratio.
+    step=max(pw,ph)/60
+    left=(64-pw/step)/2;top=(64-ph/step)/2
+    out=bytearray([255])*(64*64*3)
+    for y in range(64):
+        for x in range(64):
+            ix=int((x-left)*step+x0);iy=int((y-top)*step+y0)
+            if not (x0<=ix<x1 and y0<=iy<y1) or x<left or y<top:continue
+            i=(iy*w+ix)*3;j=(y*64+x)*3
+            out[j:j+3]=src[i:i+3]
+    return bytes(out)
+
+def visual_compare(a,b):
+    # Compare identical or visually close renderings, not merely matching filenames.
+    aa=visual_pixels(a);bb=visual_pixels(b)
+    n=len(aa)//3;union=inter=dist=0;edge_a=edge_b=edge_both=0
+    luma_a=[];luma_b=[]
+    for i in range(n):
+        j=i*3;pa=aa[j:j+3];pb=bb[j:j+3]
+        fa=min(pa)<225;fb=min(pb)<225
+        if fa or fb:
+            union+=1;inter+=fa and fb
+            dist+=sum(abs(x-y) for x,y in zip(pa,pb))/765
+        luma_a.append(sum(pa)/3);luma_b.append(sum(pb)/3)
+    for i in range(n):
+        if i%64==63 or i>=n-64:continue
+        ea=max(abs(luma_a[i]-luma_a[i+1]),abs(luma_a[i]-luma_a[i+64]))>45
+        eb=max(abs(luma_b[i]-luma_b[i+1]),abs(luma_b[i]-luma_b[i+64]))>45
+        edge_a+=ea;edge_b+=eb;edge_both+=ea and eb
+    shape=inter/max(1,union);color=1-dist/max(1,union);edge=2*edge_both/max(1,edge_a+edge_b)
+    score=.45*color+.35*shape+.20*edge
+    if a==b or aa==bb:code=1;state='identical_render'
+    elif (color>=.84 and shape>=.82 and edge>=.60) or (color>=.93 and shape>=.93 and edge>=.50):code=1;state='strong_visual_match'
+    elif color<.61 or shape<.55:code=0;state='different_visual_render'
+    else:code=None;state='review_visual_variant'
+    return {'match_code':code,'state':state,'score':round(score,4),'color':round(color,4),'silhouette':round(shape,4),'edge':round(edge,4),'method':'rasterized_visual_content_v1','meaning_verified':False,'territorial_identity_verified':False}
+
+def compare_atlas_reference(raw,target,manifest,all_candidates=False):
+    path=manifest.get(target.get('qid'))
+    result={'territory':target['id'],'candidate_path':path}
+    if not path:return {**result,'match_code':None,'state':'no_local_candidate'}
+    try:
+        local=Path(path)
+        if not path.startswith('flags/regional/') or '..' in local.parts:raise ValueError('invalid catalog path')
+        if local.is_file():data=local.read_bytes()
+        else:
+            import os
+            ref=os.environ.get('GITHUB_SHA','main')
+            if ref!='main' and not re.fullmatch(r'[0-9a-f]{40}',ref):raise ValueError('invalid repository reference')
+            u='https://raw.githubusercontent.com/YANCK666/ATLAS-LAB/'+ref+'/'+urllib.parse.quote(path,safe='/')
+            _,_,data,_,_=get(u,5000000,lambda u:urllib.parse.urlsplit(u).hostname=='raw.githubusercontent.com',timeout=10)
+        return {**result,**visual_compare(raw,data)}
+    except Exception as e:return {**result,'match_code':None,'state':'visual_comparison_error','error':str(e)}
+
+def mupdf_extract(path,page,targets,compare_atlas=False):
     import pymupdf as mu
     with mu.open(str(path)) as pdf:
         if page<1 or page>len(pdf):raise ValueError('página fora do PDF')
@@ -417,11 +496,12 @@ def mupdf_extract(path,page,targets):
         text=p.get_text('text')
         render=p.get_pixmap(matrix=mu.Matrix(1.6,1.6),alpha=False).tobytes('png')
         infos=p.get_image_info(xrefs=True)
-        assets=[]
+        assets=[];raw_by_index={}
         for k,info in enumerate(infos[:60]):
             rect=mu.Rect(info['bbox']) & p.rect
             if rect.is_empty or rect.width<15 or rect.height<15:continue
             raw=p.get_pixmap(matrix=mu.Matrix(1.5,1.5),clip=rect,alpha=False).tobytes('png')
+            raw_by_index[k]=raw
             assets.append({'index':k,'bbox':list(rect),'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'xref':info.get('xref',0)})
         # Use labels that are visible in the actual PDF, not merely page order or guessed coordinates.
         line_groups={}
@@ -469,17 +549,23 @@ def mupdf_extract(path,page,targets):
             if not choices:continue
             choices.sort(key=lambda q:q[0]);best=choices[0][1]
             if len(choices)>1 and choices[1][0]-choices[0][0]<5:continue
-            associated.append({'id':ident,'label':lab['text'],'asset':best,'method':'visible_pdf_caption_and_nearby_image','verification':'association candidate; verify visual scope and rights'})
+            associated.append({'id':ident,'label':lab['text'],'asset':best,'existing':next((r.get('existing',False) for r in targets if r['id']==ident),False),'method':'visible_pdf_caption_and_nearby_image','verification':'association candidate; verify visual scope and rights'})
         # Do not let one image be matched to several regions.
         associated=[x for x in associated if sum(z['asset']['index']==x['asset']['index'] for z in associated)==1]
+        if compare_atlas:
+            manifest=json.loads(Path('flags/regional-public.json').read_text())
+            by_id={r['id']:r for r in targets}
+            for m in associated:
+                m['visual_comparison']=compare_atlas_reference(raw_by_index[m['asset']['index']],by_id[m['id']],manifest)
+                print('ATLAS_VISUAL',json.dumps(m['visual_comparison'],ensure_ascii=False),flush=True)
         return {'engine':'PyMuPDF','text_excerpt':text[:2500],'rendered_bytes':len(render),'rendered_sha256':hashlib.sha256(render).hexdigest(),'embedded_images':len(assets),'embedded_distinct':len({a['sha256'] for a in assets}),'embedded':assets,'label_boxes':list(unique_labels.values()),'associated':associated}
 
-def pdf_extract(path,page,targets=None):
+def pdf_extract(path,page,targets=None,compare_atlas=False):
     targets=targets or []
     try:
         import pymupdf
     except ImportError:pass
-    else:return mupdf_extract(path,page,targets)
+    else:return mupdf_extract(path,page,targets,compare_atlas)
     # Poppler is a local parser; only process the downloaded public PDF, no external resources.
     if not all(shutil.which(n) for n in ('pdftotext','pdfimages','pdftoppm')):raise RuntimeError('Poppler indisponível')
     with tempfile.TemporaryDirectory(prefix='atlas-pdf-render-') as wd:
@@ -506,7 +592,8 @@ def pdf_lookup(rows,countries=None):
             result.update(status=st,bytes=len(b))
             with tempfile.TemporaryDirectory(prefix='atlas-pdf-') as wd:
                 p=Path(wd)/'document.pdf';p.write_bytes(b)
-                result.update(pdf_extract(p,doc['page'],[r for r in rows if r['country']==doc['country']]))
+                result.update(pdf_extract(p,doc['page'],[r for r in rows if r['country']==doc['country']],compare_atlas=True))
+            result['caption_associations']=len(result.get('associated',[]))
             if doc['country']=='ZA':
                 content=normal(result['text_excerpt'])
                 result['label_matches']=[r['id'] for r in rows if r['country']=='ZA' and any(a in content for a in registry_aliases(r))]
@@ -517,10 +604,10 @@ def pdf_lookup(rows,countries=None):
         print('ATLAS_PDF',json.dumps(result,ensure_ascii=False),flush=True);results.append(result)
     return results
 
-def native_index_lookup():
+def native_index_lookup(bases=None):
     # Sitemap is a direct publisher-provided index, independent of external search services.
     results=[]
-    for base in ('https://www.pref.hiroshima.lg.jp','https://ahca.miit.gov.cn'):
+    for base in (bases if bases is not None else ('https://www.pref.hiroshima.lg.jp','https://ahca.miit.gov.cn')):
         host=urllib.parse.urlsplit(base).hostname;allowed=lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,host)
         row={'host':host,'provider':'official_sitemap','matches':[]}
         try:
@@ -549,12 +636,18 @@ def native_index_lookup():
                                 entries.extend(n.text for n in nested.iter() if n.tag.split('}')[-1]=='loc' and n.text)
                             except Exception as e:row.setdefault('errors',[]).append({'url':idx_url,'error':str(e)})
                         locs=entries
-                    row['indexed']=len(locs);row['matches']=[u for u in locs if SYMBOL_TERM.search(urllib.parse.unquote(u))][:20]
+                    row['indexed']=len(locs)
+                    hits=[u for u in locs if allowed(u) and SYMBOL_TERM.search(urllib.parse.unquote(u))]
+                    row['matches']=sorted(hits,key=lambda u:not bool(STRONG_TERM.search(urllib.parse.unquote(u))))[:20]
                     break
                 except Exception as e:row.setdefault('errors',[]).append({'url':url,'error':str(e)})
         except Exception as e:row['error']=str(e)
         print('ATLAS_NATIVE_INDEX',json.dumps(row,ensure_ascii=False),flush=True);results.append(row)
     return results
+@functools.lru_cache(maxsize=128)
+def native_index_for_host(base):
+    return native_index_lookup([base])[0]
+
 def targeted_archive_index(exact='https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/kids/kids02-01.jpg'):
     # Exact URL metadata, low-cost alternative to broad Common Crawl wildcard request.
     row={'provider':'Internet Archive CDX public index','target':exact}
@@ -634,13 +727,16 @@ def inspect(url):
             seen.add(u);n+=1
             row['images'].append(image_candidate(u,label,method,gov))
         row['images'].extend(list(inline_svg_assets(html))[:3])
-        row['symbol_links']=[]
+        row['symbol_links']=[];row['pdf_links']=[]
         for href,label in p.anchor_links:
             if STRONG_TERM.search(label+' '+href):
                 dest=normalized_asset_url(final,href)
                 if dest and gov(dest) and dest!=final:
-                    row['symbol_links'].append({'url':dest,'label':label.strip()[:200]})
-        row['symbol_links']=row['symbol_links'][:3]
+                    dest_record={'url':dest,'label':label.strip()[:200]}
+                    if urllib.parse.urlsplit(dest).path.lower().endswith('.pdf'):
+                        row['pdf_links'].append(dest_record)
+                    else:row['symbol_links'].append(dest_record)
+        row['symbol_links']=row['symbol_links'][:3];row['pdf_links']=row['pdf_links'][:4]
     except urllib.error.HTTPError as e:row.update(status=e.code,error=str(e))
     except Exception as e:row['error']=str(e)
     return row
@@ -664,7 +760,63 @@ def probe(r):
     already={p['url'] for p in out['sources']}
     for u in [x for x in child_urls if x not in already][:1]:
         child=inspect(u);child['discovery_method']='symbol_page_link';out['sources'].append(child)
+    # No provider is mandatory. Reuse each verified government's own index.
+    # Bound the number of hosts/pages per territory; other rows continue on errors.
+    out['native_indexes']=[]
+    indexed_pdf_links=[]
+    successful=[p for p in out['sources'] if p.get('status')==200 and p.get('mime')=='text/html']
+    if successful:
+        host_candidates=list(dict.fromkeys('https://'+urllib.parse.urlsplit(p.get('final') or p['url']).netloc for p in successful))
+        base=host_candidates[0]
+        idx=native_index_for_host(base);out['native_indexes'].append(idx)
+        already={p['url'] for p in out['sources']}
+        for dest in idx.get('matches',[]):
+            if dest in already:continue
+            if urllib.parse.urlsplit(dest).path.lower().endswith('.pdf'):
+                indexed_pdf_links.append(dest)
+                continue
+            if sum(p.get('discovery_method')=='native_sitemap' for p in out['sources'])>=1:continue
+            child=inspect(dest);child['discovery_method']='native_sitemap';out['sources'].append(child)
+    out['discovered_pdfs']=list(dict.fromkeys(indexed_pdf_links+[x['url'] for p in out['sources'] for x in p.get('pdf_links',[])]))[:4]
     return out
+
+def discover_pdf_documents(rows,portal_results,known):
+    known_urls={d['url'] for d in known}
+    docs={}
+    for result in portal_results:
+        for url in result.get('discovered_pdfs',[]):
+            if url not in known_urls:
+                docs.setdefault((result['country'],url),set()).add(result['id'])
+    output=[]
+    for (country,url),origins in list(docs.items())[:4]:
+        host=urllib.parse.urlsplit(url).hostname
+        allowed=lambda u:gov(u) and equivalent_host(urllib.parse.urlsplit(u).hostname,host)
+        doc={'country':country,'url':url,'source_method':'automatic_official_pdf','origin_ids':sorted(origins),'scope':'public official document; scope unverified'}
+        try:
+            import pymupdf as mu
+            if not robots(url):raise ValueError('robots não permite ou indisponível')
+            st,mt,b,_,_=get(url,30000000,allowed,timeout=20)
+            if not b.startswith(b'%PDF-'):raise ValueError('resposta não PDF: '+mt)
+            doc.update(status=st,bytes=len(b))
+            targets=[r for r in rows if r['country']==country]
+            with tempfile.TemporaryDirectory(prefix='atlas-pdf-auto-') as wd:
+                path=Path(wd)/'document.pdf';path.write_bytes(b)
+                with mu.open(str(path)) as pdf:
+                    candidates=[]
+                    for pg in range(min(len(pdf),12)):
+                        txt=normal(pdf[pg].get_text('text'))
+                        matched=[r for r in targets if any(a in txt for a in registry_aliases(r))]
+                        if matched and STRONG_TERM.search(pdf[pg].get_text('text')):
+                            candidates.append((len(matched),pg+1))
+                    doc['scanned_pages']=min(len(pdf),12);doc['candidate_pages']=len(candidates)
+                for _,page in sorted(candidates,reverse=True)[:3]:
+                    data=mupdf_extract(path,page,targets,compare_atlas=True)
+                    result={**doc,**data,'page':page,'caption_associations':len(data['associated'])}
+                    output.append(result)
+                    print('ATLAS_AUTO_PDF',json.dumps(result,ensure_ascii=False),flush=True)
+        except Exception as e:doc['error']=str(e)
+        print('ATLAS_AUTO_PDF_DOCUMENT',json.dumps(doc,ensure_ascii=False),flush=True)
+    return output
 
 def write_evidence_index(path,portal_results,registries,pdfs):
     # All routes return their successful evidence under the same Atlas ID.
@@ -674,7 +826,7 @@ def write_evidence_index(path,portal_results,registries,pdfs):
         sha=asset.get('sha256')
         if not sha:return
         evidence=grouped.setdefault(ident,{}).setdefault(sha,{'sha256':sha,'publication_eligible':False,'sources':[]})
-        record={'source':source,'asset_url':asset.get('url'),'context':asset.get('context') or scope,'scope':scope,'method':method,'license':'unknown','state':'candidate_unverified'}
+        record={'source':source,'asset_url':asset.get('url'),'bbox':asset.get('bbox'),'asset_index':asset.get('index'),'context':asset.get('context') or scope,'scope':scope,'method':method,'license':'unknown','state':'candidate_unverified'}
         if record not in evidence['sources']:evidence['sources'].append(record)
     for r in portal_results:
         for p in r['sources']:
@@ -689,7 +841,7 @@ def write_evidence_index(path,portal_results,registries,pdfs):
     return data
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');ap.add_argument('--pdf-country',default='',help='limit targeted PDF run to one country');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--countries',default='',help='optional comma-separated ISO country filter for normal queue');ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');ap.add_argument('--pdf-country',default='',help='limit targeted PDF run to one country');args=ap.parse_args()
     rows=catalog();missing=[r for r in rows if not r['existing']]
     print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'with_identifier':sum(bool(re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')) for r in rows),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
     Path('atlas-discovery').mkdir(exist_ok=True)
@@ -714,7 +866,14 @@ def main():
         for iso in ('IR','JP','IN','SA','BR','RU','CN','AO'):
             match=next((r for r in missing if r['country']==iso and r not in selected),None)
             if match:selected.append(match)
-    else:selected=missing[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
+    else:
+        queue=missing
+        if args.countries:
+            codes=set(args.countries.upper().split(','));queue=[r for r in missing if r['country'] in codes]
+            # Interleave countries so the first batch is geographically varied.
+            groups={c:[r for r in queue if r['country']==c] for c in sorted(codes)}
+            queue=[group[i] for i in range(max((len(g) for g in groups.values()),default=0)) for group in groups.values() if i<len(group)]
+        selected=queue[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
     cldr_enrich(rows)
     print('ATLAS_NAMES_ENRICHED',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     import_document_evidence(rows)
@@ -737,13 +896,16 @@ def main():
     # Run independent source routes concurrently, without blocking delivery from each other.
     extra_pool=concurrent.futures.ThreadPoolExecutor(max_workers=3)
     registry_future=extra_pool.submit(registry_lookup,rows if args.test else selected)
-    pdf_future=extra_pool.submit(pdf_lookup,rows if args.test else selected) if args.test else None
+    selected_countries={r['country'] for r in selected}
+    pdf_future=extra_pool.submit(pdf_lookup,rows,None if args.test else sorted(selected_countries or {'__none__'}))
     index_future=extra_pool.submit(public_index_lookup) if args.test else None
     results=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for r in pool.map(probe,selected):
             results.append(r);print('ATLAS_DISCOVERY',json.dumps(r,ensure_ascii=False),flush=True)
-    registries=registry_future.result(); pdfs=pdf_future.result() if pdf_future else []; index_result=index_future.result() if index_future else {}; extra_pool.shutdown()
+    registries=registry_future.result(); pdfs=pdf_future.result(); index_result=index_future.result() if index_future else {}; extra_pool.shutdown()
+    pdfs.extend(discover_pdf_documents(rows,results,pdfs))
+    print('ATLAS_NORMAL_ROUTES',json.dumps({'native_indexes':sum(len(r.get('native_indexes',[])) for r in results),'native_index_pages':sum(p.get('discovery_method')=='native_sitemap' and p.get('status')==200 for r in results for p in r['sources']),'discovered_pdf_urls':len({u for r in results for u in r.get('discovered_pdfs',[])}),'pdf_caption_associations':sum(d.get('caption_associations',0) for d in pdfs),'pdf_missing_candidates':len({m['id'] for d in pdfs for m in d.get('associated',[]) if not m.get('existing')})}),flush=True)
     Path('atlas-discovery/independent-routes.json').write_text(json.dumps({'registries':registries,'pdfs':pdfs,'public_index':index_result},ensure_ascii=False,indent=2))
     write_evidence_index('atlas-discovery/candidate-evidence.json',results,registries,pdfs)
     assets={}
@@ -767,3 +929,4 @@ def main():
     print('ATLAS_ALTERNATIVES',json.dumps({'territories_with_directory':sum(bool(r.get('directory_candidates')) for r in results),'territories_with_identifier':sum(bool(r.get('identifier_candidates')) for r in results),'territories_with_page':sum(any(p.get('status')==200 for p in r['sources']) for r in results),'territories_with_image_candidate':sum(any(a.get('mime','').startswith('image/') for p in r['sources'] for a in p['images']) for r in results)}),flush=True)
     print('ATLAS_TOTAL',json.dumps({'attempted':len(results),'source_pages':sum(s.get('status')==200 for r in results for s in r['sources']),'images':sum(a.get('mime','').startswith('image/') for r in results for s in r['sources'] for a in s['images']),'search_errors':sum('search_error' in r for r in results)}),flush=True)
 if __name__=='__main__':main()
+

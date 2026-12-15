@@ -70,7 +70,6 @@ jobs:
                   info=next(iter(pages.values()))['imageinfo'][0]
                   meta=info.get('extmetadata',{})
                   lic=meta.get('LicenseShortName',{}).get('value','')
-                  if not (lic in ('Public domain','CC0','PDM') or lic.startswith(('CC BY ','CC BY-SA '))): continue
                   ext={'image/svg+xml':'.svg','image/png':'.png','image/jpeg':'.jpg'}.get(info.get('mime'))
                   if not ext: continue
                   data=get(info['url'])
@@ -80,7 +79,8 @@ jobs:
                       delivered+=deliver(f,evidence[f])
                       evidence_path.write_text(json.dumps(evidence,ensure_ascii=False))
                       continue
-                  elif ext=='.png': assert data.startswith(bytes.fromhex('89504e470d0a1a0a'))
+                  if not (lic in ('Public domain','CC0','PDM') or lic.startswith(('CC BY ','CC BY-SA '))): continue
+                  if ext=='.png': assert data.startswith(bytes.fromhex('89504e470d0a1a0a'))
                   else: assert data.startswith(bytes.fromhex('ffd8ff'))
                   name=hashlib.sha256(data).hexdigest()+ext
                   (dest/name).write_bytes(data)

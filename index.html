@@ -2005,6 +2005,44 @@ sunMoveCheckbox.addEventListener("change", () => {
  const candidates=[];await Promise.allSettled(queries.map(async q=>{const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:q.query,srlimit:'12',format:'json',origin:'*'}));for(const h of j.query?.search||[]){const file=String(h.title||'').replace(/^File:/,'');if(file)candidates.push([id||'local',file,null,null,'Commons · candidato em idioma local; identidade e autenticidade não verificadas']);}}));
  return {native,candidates};
 }
+
+// Independent discovery evidence; never equate cultural or community material with official flags.
+const atlasRegionalEvidence=new Map();
+function atlasEvidenceSave(key,items){
+ const old=atlasRegionalEvidence.get(key)||[];const merged=[...new Map([...old,...items].map(x=>[x.url,x])).values()].slice(0,80);atlasRegionalEvidence.set(key,merged);
+ try{localStorage.setItem('atlas-evidence:'+key,JSON.stringify(merged));}catch(e){}
+}
+async function atlasAssociativeDiscovery(job,p,id,native){
+ const names=[...new Set([...native.native,p.name_local,p.name,job.row.name].filter(Boolean))].slice(0,5);
+ const country=p.admin||job.countryCode||'';
+ const evidence=[],associations=[];
+ const wiki=async(lang,name)=>{
+ const j=await atlasJSON('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({action:'query',generator:'search',gsrsearch:name+' '+country,gsrlimit:'4',prop:'extracts|info',exintro:'1',explaintext:'1',inprop:'url',format:'json',origin:'*'}));
+ for(const x of Object.values(j.query?.pages||{})){if(!x.fullurl)continue;evidence.push({url:x.fullurl,title:x.title,description:String(x.extract||'').slice(0,1200),type:'contexto territorial',date:null,license:'CC BY-SA (texto; imagens separadas)'});}
+ };
+ const langs={IR:'fa',IQ:'ar',SA:'ar',CN:'zh',IN:'hi',JP:'ja',RU:'ru',BR:'pt',TR:'tr',EG:'ar',FR:'fr',DE:'de',ES:'es',PK:'ur',BD:'bn',KR:'ko'};
+ const lang=langs[String(job.countryCode||'').toUpperCase()]||'en';
+ await Promise.allSettled([wiki(lang,names[0]),wiki('en',p.name||job.row.name),(async()=>{
+ if(!/^Q\d+$/.test(id))return;
+ const j=await atlasJSON('https://www.wikidata.org/w/api.php?'+new URLSearchParams({action:'wbgetentities',ids:id,props:'claims',format:'json',origin:'*'}));
+ const claims=j.entities?.[id]?.claims||{};
+ const ids=[...new Set(['P172','P140','P37','P138','P793'].flatMap(k=>(claims[k]||[]).map(c=>c.mainsnak?.datavalue?.value?.id)).filter(Boolean))].slice(0,12);
+ if(!ids.length)return;
+ const q=await atlasJSON('https://www.wikidata.org/w/api.php?'+new URLSearchParams({action:'wbgetentities',ids:ids.join('|'),props:'labels',languages:lang+'|en',format:'json',origin:'*'}));
+ for(const e of Object.values(q.entities||{})){const label=e.labels?.[lang]?.value||e.labels?.en?.value;if(label)associations.push({label,id:e.id});}
+ })(),(async()=>{
+ const q=names[0]+' '+country+' flag emblem';
+ const j=await atlasJSON('https://www.reddit.com/search.json?'+new URLSearchParams({q,limit:'10',sort:'relevance'}));
+ for(const x of j.data?.children||[]){const d=x.data;if(d?.permalink)evidence.push({url:'https://www.reddit.com'+d.permalink,title:d.title,type:'referência comunitária não verificada',date:d.created_utc?new Date(d.created_utc*1000).toISOString():null,license:'não verificada'});}
+ })()]);
+ for(const a of associations)evidence.push({url:'https://www.wikidata.org/wiki/'+a.id,title:a.label,type:'associação cultural candidata',date:null,license:'CC0 dados'});
+ atlasEvidenceSave(job.key,evidence);
+ // Search cultural associations for references, not automatic administrative substitution.
+ await Promise.allSettled(associations.slice(0,5).map(async a=>{
+ const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:'"'+a.label+'" (flag OR emblem OR symbol)',srlimit:'8',format:'json',origin:'*'}));
+ atlasEvidenceSave(job.key,(j.query?.search||[]).map(h=>({url:'https://commons.wikimedia.org/wiki/'+encodeURIComponent(h.title.replace(/ /g,'_')),title:h.title,type:'símbolo cultural candidato · vínculo territorial não confirmado',date:null,license:'não verificada'})));
+ }));
+}
 const atlasRegionalStatus=new Map();
 function atlasRegionalPump(){
  while(atlasRegionalWorkers<8&&atlasRegionalPending.length){
@@ -2046,6 +2084,7 @@ function atlasRegionalPump(){
  const nativePromise=atlasRegionalNative(p,job.row.name,id,job.countryCode);
  await Promise.allSettled([
  nativePromise.then(native=>process(job.date>=20200101?native.candidates:[],native)).catch(()=>{failed=true;}),
+ nativePromise.then(native=>atlasAssociativeDiscovery(job,p,id,native)).catch(()=>{}),
  atlasTerritoryFlags(job.row.name,job.date,[p.name_local,p.name,p.name_pt,p.name_en].filter(Boolean),record).then(rows=>process(rows,{native:[]})).catch(()=>{failed=true;})
  ]);
  if(!found&&active()){status(failed?'Pesquisa incompleta · falha de consulta ou validação':'Nenhum símbolo válido recuperado nesta tentativa');atlasRegionalAttempts.set(job.key,Date.now()+60000);}

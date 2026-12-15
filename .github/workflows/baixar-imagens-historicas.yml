@@ -51,6 +51,14 @@ jobs:
               if root.tag.split('}')[-1]!='svg': raise ValueError('not SVG')
               return {'format':'svg','viewport':{k:root.get(k) for k in ('viewBox','width','height')},'elements':[{'shape':e.tag.split('}')[-1],'attributes':{k:v for k,v in e.attrib.items() if k.split('}')[-1] in ('fill','stroke','style','class','transform','x','y','width','height','cx','cy','r','rx','ry','points','d','x1','x2','y1','y2','opacity') }} for e in root.iter()]}
           assert translate_svg(b'<svg><circle fill="red" r="2"/></svg>')['elements'][1]['attributes']['fill']=='red'
+          def deliver(file, graphic):
+              records=dated.get(norm(file),[])
+              for record in records:
+                  record['graphic_evidence']=graphic
+              return len(records)
+          delivered=0
+          for file,graphic in evidence.items():
+              delivered+=deliver(file,graphic)
           start=time.monotonic()
           for f in sorted(names,key=lambda f:(f not in priority,f)):
               if time.monotonic()-start>2100: break
@@ -69,6 +77,7 @@ jobs:
                   if len(data)>12000000: continue
                   if ext=='.svg':
                       evidence[f]=translate_svg(data)
+                      delivered+=deliver(f,evidence[f])
                       evidence_path.write_text(json.dumps(evidence,ensure_ascii=False))
                       continue
                   elif ext=='.png': assert data.startswith(bytes.fromhex('89504e470d0a1a0a'))
@@ -79,12 +88,14 @@ jobs:
                   idx.write_text(json.dumps(assets,ensure_ascii=False,indent=2))
               except Exception as e: errors.append({'file':f,'error':str(e)})
               time.sleep(1)
-          (dest/'resultado.json').write_text(json.dumps({'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors,'acquisition_eligible':len(names),'policy':'preserve candidates before identity and date validation'},ensure_ascii=False,indent=2))
+          (root/'adquiridos.json').write_text(json.dumps(state,ensure_ascii=False))
+          print('Evidencias entregues:',delivered)
+          (dest/'resultado.json').write_text(json.dumps({'graphic_delivered':delivered,'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors,'acquisition_eligible':len(names),'policy':'preserve candidates before identity and date validation'},ensure_ascii=False,indent=2))
           print('Candidatos:',len(names),'Arquivos unicos:',len({v['file'] for v in assets.values()}))
           PY
           git config user.name atlas-acervo
           git config user.email atlas-acervo@users.noreply.github.com
-          git add acervo-historico/graficos/historicos
+          git add acervo-historico/graficos/historicos acervo-historico/adquiridos.json
           git diff --cached --quiet || git commit -m "Adquirir originais graficos historicos"
           git pull --rebase
           git push

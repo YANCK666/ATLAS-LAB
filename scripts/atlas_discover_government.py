@@ -919,7 +919,7 @@ def write_evidence_index(path,portal_results,registries,pdfs):
     return data
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--countries',default='',help='optional comma-separated ISO country filter for normal queue');ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');ap.add_argument('--pdf-country',default='',help='limit targeted PDF run to one country');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--countries',default='',help='optional comma-separated ISO country filter for normal queue');ap.add_argument('--ids',default='',help='exact Atlas territorial IDs for a queue batch');ap.add_argument('--test',action='store_true');ap.add_argument('--test-pdf',action='store_true',help='only PDF and alternate indexes, not a repeat of previous full test');ap.add_argument('--pdf-country',default='',help='limit targeted PDF run to one country');args=ap.parse_args()
     rows=catalog();missing=[r for r in rows if not r['existing']]
     print('ATLAS_CATALOG',json.dumps({'total':len(rows),'missing_public_catalog':len(missing),'countries':len({r['country'] for r in rows}),'with_identifier':sum(bool(re.fullmatch(r'Q[1-9][0-9]*',r['qid'] or '')) for r in rows),'native_name_present':sum(r['native_available'] for r in rows)}),flush=True)
     Path('atlas-discovery').mkdir(exist_ok=True)
@@ -946,12 +946,20 @@ def main():
             if match:selected.append(match)
     else:
         queue=missing
-        if args.countries:
+        if args.ids:
+            requested=list(dict.fromkeys(x.strip() for x in args.ids.split(',') if x.strip()))
+            by_id={r['id']:r for r in rows}
+            unknown=[i for i in requested if i not in by_id]
+            if unknown:raise ValueError('IDs territoriais desconhecidos: '+','.join(unknown))
+            if len(requested)>100:raise ValueError('lote excede 100 IDs')
+            queue=[by_id[i] for i in requested]
+        elif args.countries:
             codes=set(args.countries.upper().split(','));queue=[r for r in missing if r['country'] in codes]
             # Interleave countries so the first batch is geographically varied.
             groups={c:[r for r in queue if r['country']==c] for c in sorted(codes)}
             queue=[group[i] for i in range(max((len(g) for g in groups.values()),default=0)) for group in groups.values() if i<len(group)]
-        selected=queue[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
+        selected=queue if args.ids else queue[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
+    print('ATLAS_SELECTED',json.dumps({'count':len(selected),'ids':[r['id'] for r in selected],'existing':sum(r['existing'] for r in selected)}),flush=True)
     cldr_enrich(rows if args.test else selected)
     print('ATLAS_NAMES_ENRICHED',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     import_document_evidence(rows)

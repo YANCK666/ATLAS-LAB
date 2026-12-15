@@ -1,0 +1,175 @@
+"""Atlas LAB: resumable territory-first acquisition and verification queue.
+No writes to the published flags catalog. An attempted search is not a resolved territory.
+"""
+import argparse, hashlib, json, re, shutil, subprocess, sys, time
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+import atlas_discover_government as engine
+
+ROOT=Path('atlas-global')
+RUN_OUTPUT=Path('atlas-discovery')
+
+def stamp():return datetime.now(timezone.utc).isoformat()
+def read(path,default):
+    try:return json.loads(Path(path).read_text())
+    except (FileNotFoundError,json.JSONDecodeError):return default
+def atomic_json(path,value):
+    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True);tmp=path.with_suffix(path.suffix+'.tmp')
+    tmp.write_text(json.dumps(value,ensure_ascii=False,indent=2));tmp.replace(path)
+def territory_plan(rows):
+    plan=[]
+    for r in sorted(rows,key=lambda x:(bool(x.get('existing')),x.get('country') or '',x['id'])):
+        plan.append({'id':r['id'],'country':r.get('country'),'name':next(iter(r.get('aliases') or []),r['id']),
+                     'iso':r.get('iso'),'qid':r.get('qid'),'coordinates':r.get('coordinates'),
+                     'has_catalog_image':bool(r.get('existing'))})
+    return plan
+
+def pending_order(plan,records,phase='all',retry=False,priorities=()):
+    eligible=[]
+    for p in plan:
+        if phase=='missing' and p['has_catalog_image']:continue
+        if phase=='existing' and not p['has_catalog_image']:continue
+        prev=records.get(p['id'])
+        if prev:
+            if prev.get('state') in ('candidate_acquired','visual_match'):continue
+            if prev.get('attempts',0)>0 and not retry:continue
+            if prev.get('attempts',0)>=2:continue
+        eligible.append(p)
+    # Prioritize some countries without removing the remaining world from the queue.
+    groups={code:[p for p in eligible if p['country']==code] for code in priorities}
+    front=[]
+    for i in range(max((len(g) for g in groups.values()),default=0)):
+        for code in priorities:
+            if i<len(groups[code]):front.append(groups[code][i])
+    ids={p['id'] for p in front}
+    return front+[p for p in eligible if p['id'] not in ids]
+
+def verified_staged(item,base,destination):
+    """Verify the actual file, never infer acquisition from a reported digest."""
+    ident=item.get('territory_id');sha=item.get('sha256');rel=Path(item.get('path') or '')
+    if not ident or not re.fullmatch(r'[0-9a-f]{64}',sha or ''):return None
+    if rel.parts and rel.parts[0]=='atlas-discovery':rel=Path(*rel.parts[1:])
+    if rel.is_absolute() or '..' in rel.parts:return None
+    p=base/rel
+    if not p.is_file() or not p.resolve().is_relative_to(base.resolve()):return None
+    data=p.read_bytes()
+    if hashlib.sha256(data).hexdigest()!=sha or len(data)!=item.get('bytes'):return None
+    to=destination/ident/(sha+p.suffix.lower());to.parent.mkdir(parents=True,exist_ok=True)
+    if not to.exists():to.write_bytes(data)
+    if hashlib.sha256(to.read_bytes()).hexdigest()!=sha:return None
+    return {**item,'path':str(to.relative_to(ROOT)),'verified_after_copy':True}
+
+def record_stage(item,records,plan_by_id,base,destination):
+    if item.get('territory_id') not in plan_by_id:return False
+    got=verified_staged(item,base,destination)
+    if not got:return False
+    ident=got['territory_id'];r=records.setdefault(ident,{'attempts':0})
+    refs=r.setdefault('assets',[])
+    if not any(x['sha256']==got['sha256'] for x in refs):refs.append(got)
+    r.update(state='candidate_acquired',updated=stamp())
+    return True
+
+def import_seed(seed,records,plan_by_id):
+    seed=Path(seed)
+    if not seed.exists():return 0
+    staged=read(seed/'candidate-assets-manifest.json',[])
+    count=sum(record_stage(x,records,plan_by_id,seed,ROOT/'assets') for x in staged)
+    print('ATLAS_GLOBAL_SEED',json.dumps({'verified_assets':count}),flush=True)
+    return count
+
+def process_batch(path,batch,records,plan_by_id,exit_code):
+    selected={p['id'] for p in batch}
+    findings=read(path/'candidate-evidence.json',{})
+    staged=read(path/'candidate-assets-manifest.json',[])
+    for ident in selected:
+        r=records.setdefault(ident,{'attempts':0})
+        r['attempts']=r.get('attempts',0)+1
+        r.update(last_attempt=stamp(),exit_code=exit_code)
+        if r.get('state') not in ('candidate_acquired','visual_match'):
+            r['state']='attempted_no_evidence' if exit_code==0 else 'attempt_failed'
+    for ident,values in findings.items():
+        if ident not in plan_by_id:continue
+        r=records.setdefault(ident,{'attempts':0})
+        # Evidence can arrive for territories outside the batch from an official national catalog.
+        evidence=r.setdefault('evidence',[])
+        digests={x.get('sha256') for x in evidence}
+        for v in values:
+            if v.get('sha256') in digests:continue
+            evidence.append(v);digests.add(v.get('sha256'))
+        if r.get('state') not in ('candidate_acquired','visual_match'):
+            if plan_by_id[ident]['has_catalog_image'] and any((v.get('visual_comparison') or {}).get('match_code')==1 for v in values):
+                r['state']='visual_match'
+            elif values:r['state']='evidence_only'
+        r['updated']=stamp()
+    accepted=sum(record_stage(x,records,plan_by_id,path,ROOT/'assets') for x in staged)
+    print('ATLAS_GLOBAL_BATCH',json.dumps({'selected':len(selected),'exit_code':exit_code,'territories_with_evidence':len(findings),'acquired_assets':accepted}),flush=True)
+    return accepted
+
+def validate_checkpoint_assets(records):
+    for r in records.values():
+        if r.get('state')!='candidate_acquired':continue
+        good=[]
+        for a in r.get('assets',[]):
+            rel=Path(a.get('path',''))
+            if rel.is_absolute() or '..' in rel.parts:continue
+            path=ROOT/rel
+            if path.is_file() and path.resolve().is_relative_to(ROOT.resolve()) and hashlib.sha256(path.read_bytes()).hexdigest()==a.get('sha256'):
+                good.append(a)
+        r['assets']=good
+        if not good:
+            r['state']='evidence_only';r['attempts']=0;r['integrity_issue']='staged file missing/corrupt; requeue for reacquisition'
+def summary(plan,records):
+    state=Counter(records.get(r['id'],{}).get('state','pending') for r in plan)
+    missing=[r for r in plan if not r['has_catalog_image']]
+    unresolved=[r['id'] for r in plan if records.get(r['id'],{}).get('state') not in ('candidate_acquired','visual_match')]
+    return {'territories':len(plan),'countries':len({r['country'] for r in plan}),'missing_original':len(missing),
+            'existing_original':len(plan)-len(missing),'searched':sum(bool(records.get(r['id'],{}).get('attempts')) for r in plan),
+            'new_candidates_acquired':sum(records.get(r['id'],{}).get('state')=='candidate_acquired' for r in missing),
+            'missing_without_staged':sum(records.get(r['id'],{}).get('state')!='candidate_acquired' for r in missing),'state_counts':dict(state),'unresolved':len(unresolved),'published':0}
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--phase',choices=['all','missing','existing'],default='all')
+    ap.add_argument('--batch-size',type=int,default=8)
+    ap.add_argument('--batches',type=int,default=1)
+    ap.add_argument('--priority-countries',default='')
+    ap.add_argument('--retry-unresolved',action='store_true')
+    ap.add_argument('--seed-dir',default='')
+    ap.add_argument('--plan-only',action='store_true')
+    ap.add_argument('--batch-timeout',type=int,default=360)
+    args=ap.parse_args()
+    ROOT.mkdir(exist_ok=True)
+    plan=territory_plan(engine.catalog());by_id={p['id']:p for p in plan}
+    cp=ROOT/'checkpoint.json';records=read(cp,{})
+    if not isinstance(records,dict):raise ValueError('invalid checkpoint')
+    # Ignore stale IDs but preserve every prior result for identities still in the catalog.
+    records={k:v for k,v in records.items() if k in by_id}
+    validate_checkpoint_assets(records)
+    atomic_json(ROOT/'plan.json',plan)
+    if args.seed_dir:import_seed(args.seed_dir,records,by_id)
+    atomic_json(cp,records)
+    print('ATLAS_GLOBAL_PLAN',json.dumps(summary(plan,records)),flush=True)
+    if not args.plan_only:
+        for i in range(max(0,min(args.batches,20))):
+            priorities=tuple(dict.fromkeys(c.strip().upper() for c in args.priority_countries.split(',') if c.strip()))
+            remaining=pending_order(plan,records,args.phase,args.retry_unresolved,priorities)
+            batch=remaining[:max(1,min(24,args.batch_size))]
+            if not batch:break
+            # Preserve each batch separately; do not overwrite earlier results.
+            serial=len(list((ROOT/'batches').glob('batch-*')))+1
+            folder=ROOT/'batches'/f'batch-{serial:04d}';folder.parent.mkdir(exist_ok=True)
+            if RUN_OUTPUT.exists():raise RuntimeError('previous atlas-discovery output must be archived first')
+            print('ATLAS_GLOBAL_START',json.dumps({'batch':serial,'ids':[p['id'] for p in batch],'countries':sorted({p['country'] for p in batch})}),flush=True)
+            atomic_json(ROOT/'in-progress.json',{'batch':serial,'ids':[p['id'] for p in batch],'started':stamp()})
+            try:
+                proc=subprocess.run([sys.executable,str(Path(__file__).with_name('atlas_discover_government.py')),'--ids',','.join(p['id'] for p in batch)],timeout=max(30,min(900,args.batch_timeout)))
+                code=proc.returncode
+            except subprocess.TimeoutExpired:code=124;print('ATLAS_GLOBAL_TIMEOUT',serial,flush=True)
+            if RUN_OUTPUT.exists():shutil.move(str(RUN_OUTPUT),str(folder))
+            else:folder.mkdir()
+            process_batch(folder,batch,records,by_id,code)
+            atomic_json(cp,records);atomic_json(ROOT/'summary.json',summary(plan,records))
+            (ROOT/'in-progress.json').unlink(missing_ok=True)
+    atomic_json(ROOT/'summary.json',summary(plan,records))
+    print('ATLAS_GLOBAL_TOTAL',json.dumps(summary(plan,records)),flush=True)
+if __name__=='__main__':main()

@@ -1,0 +1,85 @@
+name: Atlas LAB - fila territorial global
+on:
+  push:
+    branches: [lab-teste-conexao-20261215]
+    paths:
+      - '.github/workflows/atlas-global-sweep.yml'
+      - 'scripts/atlas_global_queue.py'
+      - 'scripts/atlas-global-config.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: atlas-lab-global-queue
+  cancel-in-progress: false
+jobs:
+  territorial-queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            index.html
+            geography/regions
+            flags/regional-public.json
+            scripts/atlas_discover_government.py
+            scripts/atlas_global_queue.py
+            scripts/atlas-global-config.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Ler configuração da fila global
+        run: |
+          python3 - <<'PY'
+          import json,os,re
+          c=json.load(open('scripts/atlas-global-config.json'))
+          phase=c.get('phase','all'); batches=int(c.get('batches',1)); size=int(c.get('batch_size',8))
+          countries=c.get('priority_countries','')
+          assert phase in ('all','missing','existing') and 1<=batches<=12 and 1<=size<=24
+          assert re.fullmatch(r'(?:[A-Z]{2}(?:,[A-Z]{2})*)?',countries)
+          values={'ATLAS_PHASE':phase,'ATLAS_BATCHES':batches,'ATLAS_BATCH_SIZE':size,
+                  'ATLAS_PRIORITIES':countries,'ATLAS_SEED_RUN':max(0,int(c.get('seed_run_id',0))),
+                  'ATLAS_RESUME_RUN':max(0,int(c.get('resume_run_id',0))),
+                  'ATLAS_RETRY':str(bool(c.get('retry_unresolved',False))).lower()}
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              for k,v in values.items():f.write(f'{k}={v}\n')
+          PY
+      - name: Recuperar checkpoint anterior
+        if: env.ATLAS_RESUME_RUN != '0'
+        uses: actions/download-artifact@v4
+        with:
+          name: atlas-global-evidence
+          path: atlas-global
+          run-id: ${{ env.ATLAS_RESUME_RUN }}
+          github-token: ${{ github.token }}
+      - name: Recuperar candidatos já adquiridos no LAB
+        if: env.ATLAS_SEED_RUN != '0' && env.ATLAS_RESUME_RUN == '0'
+        uses: actions/download-artifact@v4
+        with:
+          name: atlas-discovery
+          path: atlas-seed
+          run-id: ${{ env.ATLAS_SEED_RUN }}
+          github-token: ${{ github.token }}
+      - name: Preparar extrator PDF local
+        run: |
+          if python3 -m pip install --disable-pip-version-check --only-binary=:all: --target "$RUNNER_TEMP/atlas-pdf" pymupdf==1.27.1; then
+            echo "PYTHONPATH=$RUNNER_TEMP/atlas-pdf" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Extrator PDF indisponível; as rotas HTML/registro continuam."
+          fi
+      - name: Executar lotes territoriais com checkpoint
+        run: |
+          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py
+          args=()
+          [ "$ATLAS_RETRY" != true ] || args+=(--retry-unresolved)
+          [ ! -d atlas-seed ] || args+=(--seed-dir atlas-seed)
+          python3 scripts/atlas_global_queue.py --phase "$ATLAS_PHASE" --batches "$ATLAS_BATCHES" --batch-size "$ATLAS_BATCH_SIZE" --priority-countries "$ATLAS_PRIORITIES" "${args[@]}"
+      - name: Preservar evidências e checkpoint experimental
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-global-evidence
+          path: atlas-global/
+          retention-days: 30
+          if-no-files-found: error

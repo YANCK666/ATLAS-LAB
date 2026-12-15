@@ -36,10 +36,12 @@ def get(url,limit=1500000,allowed=None,timeout=9):
                 url=urllib.parse.urljoin(url,e.headers['Location']);continue
             raise
     raise ValueError('redirecionamentos excessivos')
+def equivalent_host(a,b):
+    return (a or '').lower().removeprefix('www.')==(b or '').lower().removeprefix('www.')
 def robots(url):
     p=urllib.parse.urlsplit(url); base=p.scheme+'://'+p.netloc
     try:
-        _,_,b,_,_=get(base+'/robots.txt',200000,lambda u:urllib.parse.urlsplit(u).hostname==p.hostname)
+        _,_,b,_,_=get(base+'/robots.txt',200000,lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,p.hostname))
         rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());allowed=rp.can_fetch(UA,url)
         if not allowed:print('ATLAS_ROBOTS_DENIED',url,flush=True)
         return allowed
@@ -124,7 +126,7 @@ def directory_lookup(rows):
                 count=0
                 for r in rows:
                     if r['country']!=cc:continue
-                    aliases={normal(a) for a in r['aliases'] if len(normal(a))>=3 or (len(normal(a))>=2 and any(ord(c)>127 for c in a))}
+                    aliases={normal(a) for a in r['aliases'] if (len(normal(a))>=3 or (len(normal(a))>=2 and any(ord(c)>127 for c in a))) and (not r.get('identity_conflicts') or any(e.get('value')==a and '/cldr/' not in e.get('source','') for e in r['name_evidence']))}
                     for href,label in p.links:
                         dest=https_candidate(urllib.parse.urljoin(final,href))
                         if not dest or not gov(dest):continue
@@ -134,6 +136,31 @@ def directory_lookup(rows):
                         if dest not in [v['url'] for v in r.setdefault('directory_candidates',[])]:r['directory_candidates'].append(candidate);count+=1
                 print('ATLAS_DIRECTORY',json.dumps({'country':cc,'url':directory,'links':len(p.links),'matches':count}),flush=True)
             except Exception as e:print('ATLAS_DIRECTORY_ERROR',directory,str(e),flush=True)
+
+# Additional directory records may be extracted by any independent public search/document provider.
+# These records are a test fixture, with named official documents and evidence retained.
+DOCUMENT_EVIDENCE=[
+    {'country':'SA','names':['الشرقية','المنطقة الشرقية','Eastern Province','Ash Sharqiyah'],'url':'https://www.sharqiah.gov.sa/en','source':'https://my.gov.sa/ar/agencies/17219','corroboration':'https://www.moi.gov.sa/wps/wcm/connect/93d643e4-43a1-4a0a-8303-4ad30e059448/MOI.pdf?CVID=nriJ9rL&MOD=AJPERES'},
+    {'country':'IR','names':['آذربایجان غربی','استان آذربایجان غربی','West Azerbaijan'],'iso':'IR-04','url':'https://www.ostan-ag.gov.ir/','source':'https://assets.publishing.service.gov.uk/media/6968c9343f43dfed1544b093/Iran_Toponymic_Factfile.pdf'},
+    {'country':'IR','names':['مازندران','Mazandaran'],'iso':'IR-02','url':'https://www.ostan-mz.ir/','source':'https://assets.publishing.service.gov.uk/media/6968c9343f43dfed1544b093/Iran_Toponymic_Factfile.pdf'},
+]
+def import_document_evidence(rows):
+    # Identity by country and matching original labels. ISO conflicts are retained for review,
+    # never automatically applied to borders or assigned to another territory.
+    for r in rows:
+        original={normal(v) for v in r['aliases'] if v and any(e.get('value')==v and 'cldr/' not in e.get('source','') for e in r['name_evidence'])}
+        for item in DOCUMENT_EVIDENCE:
+            if item['country']!=r['country']:continue
+            named=bool(original.intersection(normal(v) for v in item['names']))
+            if named:
+                r.setdefault('document_candidates',[]).append(dict(item,method='official_document_evidence',verification='name association; live target and territorial image scope still require validation'))
+                if item.get('iso') and r['iso']!=item['iso']:
+                    conflict={'id':r['id'],'atlas_iso':r['iso'],'source_iso':item['iso'],'names':item['names'],'source':item['source']}
+                    r.setdefault('identity_conflicts',[]).append(conflict)
+                    print('ATLAS_IDENTITY_CONFLICT',json.dumps(conflict,ensure_ascii=False),flush=True)
+            elif item.get('iso') and item['iso']==r['iso']:
+                print('ATLAS_IDENTITY_REJECT',json.dumps({'id':r['id'],'code':r['iso'],'reason':'code matches but original names do not corroborate; keep territorial identity unchanged','source':item['source']},ensure_ascii=False),flush=True)
+
 def identifier_lookup(rows):
     # Fallback only: Wikidata is used as an address book (P856), not as an image source.
     # Validate all returned links independently at the official host.
@@ -238,7 +265,7 @@ def cldr_enrich(rows):
                 r['name_state']='cldr_localized';added+=1
             r['native_names']=names(*r['native_names'],*found)
             r['native_available']=bool(r['native_names'])
-            r['aliases']=names(*r['native_names'],*r['aliases'])
+            r['aliases']=names(*r['aliases'],*r['native_names'])
     print('ATLAS_CLDR',json.dumps({'languages':len(wanted),'loaded':sum(bool(x) for x in dictionaries.values()),'new_name_records':added}),flush=True)
 def inspect(url):
     row={'url':url,'images':[]}
@@ -266,12 +293,15 @@ def inspect(url):
 def probe(r):
     query=' '.join([r['aliases'][0] if r['aliases'] else r['id'],r['admin'] or '',TERMS.get(r['country'],'official regional government emblem')])
     out=dict(r,query=query,observed_at=datetime.now(timezone.utc).isoformat(),sources=[])
-    urls=[c['url'] for c in r.get('directory_candidates',[])]
+    urls=[c['url'] for c in r.get('document_candidates',[])]
+    urls += [c['url'] for c in r.get('directory_candidates',[])]
     urls += list(SEEDS.get(r['iso'],[]))
     urls += [c['url'] for c in r.get('identifier_candidates',[])]
     if r.get('osm',{}).get('website'):urls.append(r['osm']['website'])
     if not urls:out['search_error']='sem endereço confirmado nos provedores alternativos; investigação permanece pendente'
-    for url in list(dict.fromkeys(u for u in urls if u and gov(u)))[:5]:
+    def url_key(u):
+        p=urllib.parse.urlsplit(u);return urllib.parse.urlunsplit(p._replace(path=p.path or '/',fragment=''))
+    for url in list(dict.fromkeys(url_key(u) for u in urls if u and gov(u)))[:6]:
         row=inspect(url);out['sources'].append(row)
         # Never treat a successful HTML page or a logo as verified territorial identity.
         # An unverified logo cannot stop the examination of the remaining official sources.
@@ -297,6 +327,7 @@ def main():
     else:selected=missing[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
     cldr_enrich(rows)
     print('ATLAS_NAMES_ENRICHED',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
+    import_document_evidence(rows)
     directory_lookup(selected)
     identifier_lookup(selected)
     # Overpass is optional while the public endpoints are unreliable; no retries against blocked services.

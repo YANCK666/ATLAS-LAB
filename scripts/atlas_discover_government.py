@@ -3,7 +3,7 @@ import argparse, concurrent.futures, json, re, time, socket, ipaddress, urllib.r
 from pathlib import Path
 from html.parser import HTMLParser
 from collections import Counter
-import unicodedata, hashlib
+import unicodedata, hashlib, tempfile, subprocess, shutil, functools, threading
 from datetime import datetime, timezone
 UA='ATLAS-LAB/1.0 (public government source research)'
 ROOT=Path('geography/regions')
@@ -12,7 +12,7 @@ SEEDS={'CN-AH':['https://www.ah.gov.cn/','https://wh.ahzwfw.gov.cn/bog-bsdt/stat
 TERMS={'CN':'人民政府 官方网站 国徽','TW':'政府 官方網站 徽章','JP':'都道府県 公式サイト 県章','KR':'지방정부 공식 상징','IR':'استانداری نشان رسمی','IQ':'المحافظة الموقع الرسمي الشعار','SA':'إمارة المنطقة الموقع الرسمي الشعار','AE':'الحكومة الموقع الرسمي الشعار','EG':'المحافظة الموقع الرسمي الشعار','BR':'governo estadual brasão site oficial','AO':'governo provincial brasão portal oficial','PT':'governo brasão sítio oficial','MZ':'governo provincial emblema portal oficial','RU':'правительство официальный сайт герб','UA':'обласна адміністрація офіційний сайт герб','FR':'gouvernement site officiel blason','DE':'Landesregierung offizielles Wappen','ES':'gobierno sitio oficial escudo','MX':'gobierno estatal escudo sitio oficial','AR':'gobierno provincial escudo sitio oficial','TR':'valilik resmi sitesi amblem','IN':'राज्य सरकार आधिकारिक प्रतीक','ID':'pemerintah daerah situs resmi lambang','TH':'รัฐบาลจังหวัด เว็บไซต์ ตราประจำจังหวัด','VN':'ủy ban nhân dân cổng thông tin biểu trưng','PL':'urząd oficjalna strona herb','IT':'regione sito ufficiale stemma','NL':'provincie officiële website wapen'}
 def gov(url):
     h=(urllib.parse.urlsplit(url).hostname or '').lower()
-    return bool(re.search(r'(^|\.)(gov|gouv|gob|go|govt|gobierno|mil)(\.|$)',h)) or h.endswith(('.gc.ca','.admin.ch','.bund.de','.gv.at','.overheid.nl','.lg.jp','.nic.in')) or bool(re.fullmatch(r'(?:[a-z0-9-]+\.)?pref\.[a-z0-9-]+\.jp',h))
+    return h=='canada.ca' or bool(re.search(r'(^|\.)(gov|gouv|gob|go|govt|gobierno|mil)(\.|$)',h)) or h.endswith(('.gc.ca','.canada.ca','.admin.ch','.bund.de','.gv.at','.overheid.nl','.lg.jp','.nic.in')) or bool(re.fullmatch(r'(?:[a-z0-9-]+\.)?pref\.[a-z0-9-]+\.jp',h))
 def safe(url):
     p=urllib.parse.urlsplit(url)
     if p.scheme!='https' or not p.hostname or p.username or p.password or p.port not in (None,443): raise ValueError('URL não HTTPS pública')
@@ -38,18 +38,23 @@ def get(url,limit=1500000,allowed=None,timeout=9):
     raise ValueError('redirecionamentos excessivos')
 def equivalent_host(a,b):
     return (a or '').lower().removeprefix('www.')==(b or '').lower().removeprefix('www.')
-def robots(url):
-    p=urllib.parse.urlsplit(url); base=p.scheme+'://'+p.netloc
+@functools.lru_cache(maxsize=128)
+def robots_rules(base):
+    p=urllib.parse.urlsplit(base)
     try:
         _,_,b,_,_=get(base+'/robots.txt',200000,lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,p.hostname))
-        rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());allowed=rp.can_fetch(UA,url)
-        if not allowed:print('ATLAS_ROBOTS_DENIED',url,flush=True)
-        return allowed
+        rp=urllib.robotparser.RobotFileParser();rp.parse(b.decode('utf-8','replace').splitlines());return rp
     except urllib.error.HTTPError as e:
-        if e.code not in (404,410):print('ATLAS_ROBOTS_HTTP',url,e.code,flush=True)
+        if e.code not in (404,410):print('ATLAS_ROBOTS_HTTP',base,e.code,flush=True)
         return e.code in (404,410)
     except Exception as e:
-        print('ATLAS_ROBOTS_ERROR',url,str(e),flush=True);return False
+        print('ATLAS_ROBOTS_ERROR',base,str(e),flush=True);return False
+def robots(url):
+    p=urllib.parse.urlsplit(url); rules=robots_rules(p.scheme+'://'+p.netloc)
+    if isinstance(rules,bool):return rules
+    allowed=rules.can_fetch(UA,url)
+    if not allowed:print('ATLAS_ROBOTS_DENIED',url,flush=True)
+    return allowed
 class Page(HTMLParser):
     def __init__(self): super().__init__();self.images=[];self.links=[];self.header=0;self.title=False;self.t=[]
     def handle_starttag(self,tag,attrs):
@@ -140,6 +145,7 @@ def directory_lookup(rows):
 # Additional directory records may be extracted by any independent public search/document provider.
 # These records are a test fixture, with named official documents and evidence retained.
 DOCUMENT_EVIDENCE=[
+    {'country':'JP','names':['広島県','Hiroshima','Hiroshima Prefecture'],'url':'https://www.pref.hiroshima.lg.jp/soshiki/19/kids-02.html','source':'https://www.pref.hiroshima.lg.jp/soshiki/19/kids-02.html','scope':'official prefectural-symbol page; test control, not global per-territory requirement'},
     {'country':'SA','names':['الشرقية','المنطقة الشرقية','Eastern Province','Ash Sharqiyah'],'url':'https://www.sharqiah.gov.sa/en','source':'https://my.gov.sa/ar/agencies/17219','corroboration':'https://www.moi.gov.sa/wps/wcm/connect/93d643e4-43a1-4a0a-8303-4ad30e059448/MOI.pdf?CVID=nriJ9rL&MOD=AJPERES'},
     {'country':'IR','names':['آذربایجان غربی','استان آذربایجان غربی','West Azerbaijan'],'iso':'IR-04','url':'https://www.ostan-ag.gov.ir/','source':'https://assets.publishing.service.gov.uk/media/6968c9343f43dfed1544b093/Iran_Toponymic_Factfile.pdf'},
     {'country':'IR','names':['مازندران','Mazandaran'],'iso':'IR-02','url':'https://www.ostan-mz.ir/','source':'https://assets.publishing.service.gov.uk/media/6968c9343f43dfed1544b093/Iran_Toponymic_Factfile.pdf'},
@@ -267,6 +273,193 @@ def cldr_enrich(rows):
             r['native_available']=bool(r['native_names'])
             r['aliases']=names(*r['aliases'],*r['native_names'])
     print('ATLAS_CLDR',json.dumps({'languages':len(wanted),'loaded':sum(bool(x) for x in dictionaries.values()),'new_name_records':added}),flush=True)
+
+# Discovery is separate from confirmation. A URL, logo, or raster is never a verified
+# territorial emblem merely because a public government site supplied its bytes.
+SYMBOL_TERM=re.compile(r'logo|emblem|coat.?of.?arms|wappen|blason|bras[aã]o|escudo|herb|herald|crest|国徽|國徽|徽章|県章|都章|府章|道章|герб|نشان|شعار|s[eí]mbolo|symbole|symbol|flag|bandeira|bandera',re.I)
+STRONG_TERM=re.compile(r'coat.?of.?arms|wappen|blason|bras[aã]o|escudo|herb|herald|県章|都章|府章|道章|герб|国徽|國徽|徽章|شعار|نشان|emblem',re.I)
+CSS_URL=re.compile(r"""url\(\s*['"]?([^'")\s]+)['"]?\s*\)""",re.I)
+CSS_RULE=re.compile(r'([^{}]+)\{([^{}]*)\}')
+REGISTRY_SOURCES={
+    'ZA':{'url':'https://www.nationalarchives.gov.za/index.php/provincial-coats-arms','mode':'image_labels','scope':'provincial arms catalogue'},
+    'CA':{'url':'https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada.html','mode':'linked_pages','scope':'provincial and territorial symbols catalogue'},
+}
+PDF_SOURCES=[
+    {'country':'ZA','url':'https://www.gov.za/sites/default/files/gcis_documents/National-Identity-Passport-booklet.pdf','page':13,'scope':'provincial heraldry catalogue'},
+    {'country':'SA','url':'https://www.sharqiah.gov.sa/sites/default/files/2026-11/dlyl_alhwyt_albsryt_lamart_almntqt_alshrqyt.pdf','page':4,'names':['الشرقية','المنطقة الشرقية','Eastern Province'],'scope':'official visual identity manual'},
+    {'country':'IN','url':'https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/08/202608041863839492.pdf','page':1,'names':['Ladakh','लद्दाख़'],'scope':'administrative document; national emblem candidate, not province arms'},
+]
+class ExtendedPage(Page):
+    def __init__(self):
+        super().__init__();self.styles=[];self.css_urls=[];self.style_depth=0;self.extra=[];self.anchor=None;self.anchor_links=[];self.registry_images=[]
+    def handle_starttag(self,tag,attrs):
+        super().handle_starttag(tag,attrs);a=dict(attrs)
+        context=' '.join(a.get(k) or '' for k in ('alt','title','aria-label','id','class'))
+        if a.get('style'):
+            for u in CSS_URL.findall(a['style']):
+                if SYMBOL_TERM.search(context+' '+u):self.extra.append((u,context,'inline_css'))
+        if tag=='img' and (a.get('src') or a.get('data-src')):
+            self.registry_images.append((a.get('src') or a.get('data-src'),a.get('alt') or a.get('title') or '',False))
+        if tag in ('img','source'):
+            for candidate in (a.get('srcset') or a.get('data-srcset') or '').split(',')[:3]:
+                u=candidate.strip().split()
+                if u and SYMBOL_TERM.search(context+' '+u[0]):self.extra.append((u[0],context,'srcset'))
+        if tag=='link':
+            rel=(a.get('rel') or '').lower().split();u=a.get('href')
+            if u and 'stylesheet' in rel:self.css_urls.append(u)
+            # Do not count favicons as territorial evidence.
+        if tag=='style':self.style_depth+=1
+        if tag=='a' and a.get('href'):self.anchor=[a['href'],a.get('title') or '']
+    def handle_data(self,data):
+        super().handle_data(data)
+        if self.style_depth:self.styles.append(data)
+        if self.anchor:self.anchor[1]+=' '+data
+    def handle_endtag(self,tag):
+        super().handle_endtag(tag)
+        if tag=='style':self.style_depth=max(0,self.style_depth-1)
+        if tag=='a' and self.anchor:self.anchor_links.append(self.anchor);self.anchor=None
+def css_assets(css):
+    for selector,body in CSS_RULE.findall(css):
+        for u in CSS_URL.findall(body):
+            if SYMBOL_TERM.search(selector+' '+u):yield u,selector.strip()[:160],'css_background'
+def inline_svg_assets(html):
+    # Store only the digest and metadata; no executable SVG is rendered or published.
+    for m in re.finditer(r'<svg\b[^>]*>.*?</svg\s*>',html,re.I|re.S):
+        raw=m.group(0)
+        if len(raw)>300000:continue
+        opening=raw.split('>',1)[0]
+        title=re.search(r'<title\b[^>]*>(.*?)</title>',raw,re.I|re.S)
+        ctx=opening+' '+(title.group(1) if title else '')
+        if not SYMBOL_TERM.search(ctx):continue
+        b=raw.encode()
+        yield {'url':None,'context':ctx[:300],'method':'inline_svg','classification':'candidate_unverified','license':'unknown','valid_from':None,'status':200,'mime':'image/svg+xml','bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+def normalized_asset_url(base,src):
+    u=urllib.parse.urljoin(base,src)
+    p=urllib.parse.urlsplit(u)
+    if p.scheme!='https' or not p.hostname:return None
+    return urllib.parse.urlunsplit(p._replace(fragment=''))
+def image_candidate(url,context,method,allowed,**kwargs):
+    a={'url':url,'context':context[:500],'method':method,'classification':'candidate_unverified','license':'unknown','valid_from':None,**kwargs}
+    try:
+        if not allowed(url):raise ValueError('host fora do escopo')
+        if not robots(url):raise ValueError('robots não permite ou indisponível')
+        st,mt,bb,_,_=get(url,3000000,allowed,timeout=9)
+        if not mt.startswith('image/'):raise ValueError('resposta não gráfica: '+mt)
+        a.update(status=st,mime=mt,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest())
+    except Exception as e:a['error']=str(e)
+    return a
+def registry_aliases(r):
+    # Only existing (pre-CLDR) names, to avoid association by an outdated ISO alone.
+    return {normal(v) for v in names(*[e['value'] for e in r['name_evidence'] if e.get('value') and '/cldr/' not in e.get('source','')]) if len(normal(v))>=3}
+def alias_matches(label,r):
+    n=normal(label)
+    if not n:return False
+    return n in registry_aliases(r)
+def registry_lookup(rows):
+    results=[]
+    for cc,source in REGISTRY_SOURCES.items():
+        targets=[r for r in rows if r['country']==cc]
+        if not targets:continue
+        url=source['url'];host=urllib.parse.urlsplit(url).hostname
+        allowed=lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,host)
+        result={'country':cc,'url':url,'mode':source['mode'],'examined':len(targets),'matched':[],'errors':[]}
+        try:
+            if not robots(url):raise ValueError('robots não permite ou indisponível')
+            _,mime,b,final,charset=get(url,5000000,allowed,timeout=14)
+            if mime!='text/html':raise ValueError('resposta não HTML')
+            p=ExtendedPage();p.feed(b.decode(charset,'replace'));result['status']=200
+            if source['mode']=='image_labels':
+                for src,label,header in p.registry_images:
+                    for r in targets:
+                        if not alias_matches(label,r):continue
+                        u=normalized_asset_url(final,src)
+                        if not u or not allowed(u):continue
+                        asset=image_candidate(u,label,'national_heraldic_registry',allowed)
+                        result['matched'].append({'id':r['id'],'name':label,'source':url,'asset':asset,'existing':r['existing']})
+            else:
+                for href,label in p.anchor_links:
+                    for r in targets:
+                        if not alias_matches(label,r):continue
+                        dest=normalized_asset_url(final,href)
+                        if not dest or not allowed(dest):continue
+                        if any(x['id']==r['id'] and x.get('page')==dest for x in result['matched']):continue
+                        try:
+                            if not robots(dest):raise ValueError('robots não permite ou indisponível')
+                            _,mime,bb,final2,cs=get(dest,4000000,allowed,timeout=12)
+                            if mime!='text/html':raise ValueError('resposta não HTML')
+                            sub=ExtendedPage();sub.feed(bb.decode(cs,'replace'))
+                            for src,alt,header in sub.images:
+                                if not STRONG_TERM.search(alt+' '+src):continue
+                                if re.search(r'canada[-_ ]?(wordmark|flag|symbol)|government of canada|symbol of the government|sig-blk',alt+' '+src,re.I):continue
+                                u=normalized_asset_url(final2,src)
+                                if not u or not allowed(u):continue
+                                a=image_candidate(u,alt,'national_heraldic_registry',allowed)
+                                result['matched'].append({'id':r['id'],'name':label.strip(),'source':url,'page':dest,'asset':a,'existing':r['existing']})
+                                if a.get('sha256'):break
+                        except Exception as e:result['errors'].append({'id':r['id'],'page':dest,'error':str(e)})
+        except Exception as e:result['errors'].append({'error':str(e)})
+        result['territories_with_assets']=len({m['id'] for m in result['matched'] if m['asset'].get('sha256')})
+        result['distinct_assets']=len({m['asset']['sha256'] for m in result['matched'] if m['asset'].get('sha256')})
+        print('ATLAS_REGISTRY',json.dumps(result,ensure_ascii=False),flush=True);results.append(result)
+    return results
+def pdf_extract(path,page):
+    # Poppler is a local parser; only process the downloaded public PDF, no external resources.
+    if not all(shutil.which(n) for n in ('pdftotext','pdfimages','pdftoppm')):raise RuntimeError('Poppler indisponível')
+    with tempfile.TemporaryDirectory(prefix='atlas-pdf-render-') as wd:
+        args=[str(page),'-l',str(page)]
+        text=subprocess.run(['pdftotext','-f',*args,'-layout',str(path),'-'],capture_output=True,check=True,timeout=25).stdout.decode('utf-8','replace')
+        listing=subprocess.run(['pdfimages','-f',*args,'-list',str(path)],capture_output=True,check=True,timeout=25).stdout.decode('utf-8','replace')
+        subprocess.run(['pdfimages','-f',*args,'-png',str(path),wd+'/asset'],capture_output=True,check=True,timeout=25)
+        subprocess.run(['pdftoppm','-f',*args,'-r','110','-png','-singlefile',str(path),wd+'/page'],capture_output=True,check=True,timeout=30)
+        rendered=Path(wd+'/page.png').read_bytes()
+        files=[p for p in Path(wd).glob('asset-*.png') if p.is_file()]
+        assets=[{'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size} for p in files]
+        return {'text_excerpt':text[:2500],'rendered_bytes':len(rendered),'rendered_sha256':hashlib.sha256(rendered).hexdigest(),'embedded_images':len(assets),'embedded_distinct':len({a['sha256'] for a in assets}),'embedded':assets,'listing':listing[:3000]}
+def pdf_lookup(rows):
+    results=[]
+    for doc in PDF_SOURCES:
+        url=doc['url'];host=urllib.parse.urlsplit(url).hostname
+        result=dict(doc)
+        allowed=lambda u:equivalent_host(urllib.parse.urlsplit(u).hostname,host)
+        try:
+            if not robots(url):raise ValueError('robots não permite ou indisponível')
+            st,mime,b,_,_=get(url,30000000,allowed,timeout=20)
+            if not b.startswith(b'%PDF-'):raise ValueError('resposta não PDF: '+mime)
+            result.update(status=st,bytes=len(b))
+            with tempfile.TemporaryDirectory(prefix='atlas-pdf-') as wd:
+                p=Path(wd)/'document.pdf';p.write_bytes(b)
+                result.update(pdf_extract(p,doc['page']))
+            if doc['country']=='ZA':
+                content=normal(result['text_excerpt'])
+                result['label_matches']=[r['id'] for r in rows if r['country']=='ZA' and any(a in content for a in registry_aliases(r))]
+            else:
+                result['label_matches']=[r['id'] for r in rows if r['country']==doc['country'] and registry_aliases(r).intersection(normal(x) for x in doc.get('names',[]))]
+        except Exception as e:result['error']=str(e)
+        print('ATLAS_PDF',json.dumps(result,ensure_ascii=False),flush=True);results.append(result)
+    return results
+def public_index_lookup():
+    # Query public archival metadata only, in a bounded test; do not fetch archived pages
+    # to bypass live-host access restrictions. Large jobs must use the offline columnar index.
+    host='index.commoncrawl.org';allow=lambda u:urllib.parse.urlsplit(u).hostname==host
+    result={'provider':'Common Crawl CDX index','queries':[]}
+    try:
+        _,_,data,_,_=get('https://index.commoncrawl.org/collinfo.json',3000000,allow,timeout=12)
+        latest=json.loads(data)[0]['cdx-api']
+        if not latest.startswith('https://index.commoncrawl.org/'):raise ValueError('endpoint inesperado')
+        result['index']=latest
+        for domain,path in [('www.pref.hiroshima.lg.jp','img/new/header/*'),('ahca.miit.gov.cn','xxgk/*')]:
+            q=latest+'?'+urllib.parse.urlencode({'url':domain+'/'+path,'output':'json','filter':'status:200','limit':'20'})
+            row={'query':domain+'/'+path}
+            try:
+                _,_,b,_,_=get(q,1000000,allow,timeout=12)
+                hits=[json.loads(line) for line in b.decode().splitlines() if line.strip()]
+                row['count']=len(hits)
+                row['urls']=[{'url':h.get('url'),'timestamp':h.get('timestamp'),'mime':h.get('mime')} for h in hits[:20]]
+            except Exception as e:row['error']=str(e)
+            result['queries'].append(row);time.sleep(2)
+    except Exception as e:result['error']=str(e)
+    print('ATLAS_INDEX',json.dumps(result,ensure_ascii=False),flush=True);return result
+
 def inspect(url):
     row={'url':url,'images':[]}
     try:
@@ -275,18 +468,51 @@ def inspect(url):
         status,mime,b,final,charset=get(url,allowed=gov)
         row.update(status=status,final=final,mime=mime)
         if mime!='text/html':return row
-        p=Page();p.feed(b.decode(charset,'replace'));row['title']=' '.join(p.t)
+        html=b.decode(charset,'replace');p=ExtendedPage();p.feed(html);row['title']=' '.join(p.t)
         for src,label,header in sorted(p.images,key=lambda x:not(x[2] or re.search(r'logo|emblem|brasão|escudo|国徽|徽章|герб|نشان|شعار|県章',x[0]+' '+x[1],re.I)))[:12]:
             if not (header or re.search(r'logo|emblem|brasão|escudo|国徽|徽章|герб|نشان|شعار|県章',src+' '+label,re.I)):continue
             u=urllib.parse.urljoin(final,src)
             if not gov(u):continue
-            a={'url':u,'context':label,'header':header,'classification':'candidate_unverified','license':'unknown','valid_from':None}
+            a={'url':u,'context':label,'header':header,'method':'html_img','classification':'candidate_unverified','license':'unknown','valid_from':None}
             try:
                 if not robots(u):raise ValueError('robots não permite ou indisponível')
-                st,mt,bb,_,_=get(u,2000000,gov);a.update(status=st,mime=mt,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest())
+                st,mt,bb,_,_=get(u,2000000,gov)
+                if not mt.startswith('image/'):raise ValueError('resposta não gráfica: '+mt)
+                a.update(status=st,mime=mt,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest())
             except Exception as e:a['error']=str(e)
             row['images'].append(a)
             if len(row['images'])>=3:break
+
+        # Extend the same portal scan, not a territory-specific extractor.
+        extras=list(p.extra)
+        for css in p.styles:extras.extend(css_assets(css))
+        for raw_css in list(dict.fromkeys(p.css_urls))[:2]:
+            css_url=normalized_asset_url(final,raw_css)
+            if not css_url or not gov(css_url):continue
+            try:
+                if not robots(css_url):continue
+                _,mt,css_data,css_final,cs=get(css_url,1000000,gov,timeout=7)
+                if mt not in ('text/css','text/plain','application/octet-stream'):continue
+                for src,label,method in css_assets(css_data.decode(cs,'replace')):
+                    u=normalized_asset_url(css_final,src)
+                    if u:extras.append((u,label,method))
+            except Exception as e:row.setdefault('extra_errors',[]).append({'stylesheet':css_url,'error':str(e)})
+        seen={a['url'] for a in row['images']}
+        n=0
+        for src,label,method in extras:
+            if n>=3:break
+            u=normalized_asset_url(final,src)
+            if not u or not gov(u) or u in seen:continue
+            seen.add(u);n+=1
+            row['images'].append(image_candidate(u,label,method,gov))
+        row['images'].extend(list(inline_svg_assets(html))[:3])
+        row['symbol_links']=[]
+        for href,label in p.anchor_links:
+            if STRONG_TERM.search(label+' '+href):
+                dest=normalized_asset_url(final,href)
+                if dest and gov(dest) and dest!=final:
+                    row['symbol_links'].append({'url':dest,'label':label.strip()[:200]})
+        row['symbol_links']=row['symbol_links'][:3]
     except urllib.error.HTTPError as e:row.update(status=e.code,error=str(e))
     except Exception as e:row['error']=str(e)
     return row
@@ -305,6 +531,11 @@ def probe(r):
         row=inspect(url);out['sources'].append(row)
         # Never treat a successful HTML page or a logo as verified territorial identity.
         # An unverified logo cannot stop the examination of the remaining official sources.
+    # Follow one public symbol-specific link if present; keep it distinct from baseline pages.
+    child_urls=list(dict.fromkeys(x['url'] for page in out['sources'] for x in page.get('symbol_links',[])))
+    already={p['url'] for p in out['sources']}
+    for u in [x for x in child_urls if x not in already][:1]:
+        child=inspect(u);child['discovery_method']='symbol_page_link';out['sources'].append(child)
     return out
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--limit',type=int,default=12);ap.add_argument('--offset',type=int,default=0);ap.add_argument('--test',action='store_true');args=ap.parse_args()
@@ -344,10 +575,17 @@ def main():
     Path('atlas-discovery/queue.json').write_text(json.dumps(missing,ensure_ascii=False))
     Path('atlas-discovery/identities.json').write_text(json.dumps(rows,ensure_ascii=False))
     Path('atlas-discovery/region-names.json').write_text(json.dumps({r['id']:{'names':r['native_names'],'aliases':r['aliases'],'state':r['name_state'],'evidence':r['name_evidence']} for r in rows},ensure_ascii=False))
+    # Run independent source routes concurrently, without blocking delivery from each other.
+    extra_pool=concurrent.futures.ThreadPoolExecutor(max_workers=3)
+    registry_future=extra_pool.submit(registry_lookup,rows if args.test else selected)
+    pdf_future=extra_pool.submit(pdf_lookup,rows if args.test else selected) if args.test else None
+    index_future=extra_pool.submit(public_index_lookup) if args.test else None
     results=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for r in pool.map(probe,selected):
             results.append(r);print('ATLAS_DISCOVERY',json.dumps(r,ensure_ascii=False),flush=True)
+    registries=registry_future.result(); pdfs=pdf_future.result() if pdf_future else []; index_result=index_future.result() if index_future else {}; extra_pool.shutdown()
+    Path('atlas-discovery/independent-routes.json').write_text(json.dumps({'registries':registries,'pdfs':pdfs,'public_index':index_result},ensure_ascii=False,indent=2))
     assets={}
     for r in results:
         for p in r['sources']:
@@ -358,6 +596,12 @@ def main():
             for a in p['images']:
                 peers=assets.get(a.get('sha256'),set())
                 if len(peers)>1:a['classification']='shared_image_requires_scope_validation';a['territories_sharing_asset']=sorted(peers)
+    methods={}
+    for r in results:
+        for p in r['sources']:
+            for a in p['images']:
+                if a.get('sha256'):methods.setdefault(a.get('method','html_img'),set()).add(a['sha256'])
+    print('ATLAS_METHODS',json.dumps({k:len(v) for k,v in methods.items()}),flush=True)
     print('ATLAS_SHARED_ASSETS',json.dumps({'shared':sum(len(v)>1 for v in assets.values()),'distinct':len(assets)}),flush=True)
     Path('atlas-discovery/results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
     print('ATLAS_ALTERNATIVES',json.dumps({'territories_with_directory':sum(bool(r.get('directory_candidates')) for r in results),'territories_with_identifier':sum(bool(r.get('identifier_candidates')) for r in results),'territories_with_page':sum(any(p.get('status')==200 for p in r['sources']) for r in results),'territories_with_image_candidate':sum(any(a.get('mime','').startswith('image/') for p in r['sources'] for a in p['images']) for r in results)}),flush=True)

@@ -21,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
+            index.html
             geography/regions
             flags/regional-public.json
             scripts/atlas_discover_government.py

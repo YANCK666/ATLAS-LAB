@@ -28,7 +28,7 @@ jobs:
           for r in state.get('records',[]):
               f=r.get('file')
               a,b=r.get('from'),r.get('to')
-              if isinstance(f,str) and isinstance(a,int) and isinstance(b,int) and a<=b and r.get('identity_exact') is True and r.get('entity') and r.get('kind') in ('flag','coat_of_arms','coat','arms','emblem','standard'):
+              if isinstance(f,str) and r.get('kind') in ('flag','coat_of_arms','coat','arms','emblem','standard'):
                   dated.setdefault(norm(f),[]).append(r)
           names={k for k in (r.get('file') for rs in dated.values() for r in rs) if isinstance(k,str)}
           def get(url):
@@ -37,7 +37,7 @@ jobs:
           # Use only the territory inventory already used by the map.
           inventory=json.loads((root/'territorios-mapa.json').read_text())
           territory_names={r['name'] for r in inventory['records']}
-          dated={f:[r for r in rs if territory_names.intersection(r.get('names',[]))] for f,rs in dated.items()}
+          dated={f:[r for r in rs if territory_names.intersection((r.get('names') or [])+(r.get('atlas_origin') or [])+(r.get('investigation_target') or []))] for f,rs in dated.items()}
           dated={f:rs for f,rs in dated.items() if rs}
           names={r['file'] for rs in dated.values() for r in rs}
           discovery={name:sorted({r['file'] for rs in dated.values() for r in rs if name in r.get('names',[])}) for name in sorted(territory_names)}
@@ -69,7 +69,7 @@ jobs:
                   idx.write_text(json.dumps(assets,ensure_ascii=False,indent=2))
               except Exception as e: errors.append({'file':f,'error':str(e)})
               time.sleep(1)
-          (dest/'resultado.json').write_text(json.dumps({'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors,'dated_eligible':len(names),'policy':'identity and bounded dates before download'},ensure_ascii=False,indent=2))
+          (dest/'resultado.json').write_text(json.dumps({'candidates':len(names),'downloaded_references':len(assets),'unique_files':len({v['file'] for v in assets.values()}),'errors':errors,'acquisition_eligible':len(names),'policy':'preserve candidates before identity and date validation'},ensure_ascii=False,indent=2))
           print('Candidatos:',len(names),'Arquivos unicos:',len({v['file'] for v in assets.values()}))
           PY
           git config user.name atlas-acervo

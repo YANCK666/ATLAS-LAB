@@ -64,10 +64,15 @@ def route_records(records):
     for r in records:
         if not r.get('entity'): continue
         r.setdefault('search_origin',r.get('names',[]))
+        origin=[n for n in r['search_origin'] if n in names]
+        r['atlas_origin']=origin
         target=identities.get(r['entity'],[])
+        # Preserve the query origin independently of external identity evidence.
+        # An unverified candidate must not become a confirmed territorial match.
         r['names']=target
         r['identity_exact']=bool(target)
         r['territory_status']='matched' if target else 'unresolved'
+        r['investigation_target']=origin or target
     return records
 route_records(state['records'])
 save()

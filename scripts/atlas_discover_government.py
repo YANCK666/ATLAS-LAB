@@ -113,6 +113,45 @@ def catalog():
             state='local_field' if p.get('name_local') else 'reused_presentation' if local else 'other_names_available' if aliases else 'identifiers_only'
             out[ident]={'id':ident,'iso':p.get('iso_3166_2'),'country':iso,'admin':p.get('admin') or next((r.get('alias') for r in linked if r.get('alias')),None),'aliases':aliases,'native_names':local,'native_available':bool(local),'native_field_present':bool(p.get('name_local')),'name_state':state,'name_evidence':evidence,'qid':p.get('wikidataid'),'existing':p.get('wikidataid') in existing,'coordinates':[p.get('latitude'),p.get('longitude')],'geometry_source':str(ROOT/(key+'.json')),'geometry_properties':p,'index_records':linked}
     return list(out.values())
+def cldr_enrich(rows):
+    # ISO 3166-2 -> local-language names, independent of text matching.
+    base='https://raw.githubusercontent.com/unicode-org/cldr/release-48/common/'
+    allow=lambda u:urllib.parse.urlsplit(u).hostname=='raw.githubusercontent.com'
+    try:
+        _,_,data,_,_=get(base+'supplemental/supplementalData.xml',3000000,allow,timeout=20)
+        root=ET.fromstring(data)
+    except Exception as e:
+        print('ATLAS_CLDR_ERROR',str(e),flush=True);return
+    langs={}
+    for t in root.findall('.//territoryInfo/territory'):
+        official=[x.get('type') for x in t.findall('languagePopulation') if x.get('officialStatus') in ('official','de_facto_official','official_regional') and x.get('type')]
+        if official:langs[t.get('type')]=official
+    # Keep official languages as alternatives, not a prerequisite for acquisition.
+    wanted={l for r in rows if r['iso'] for l in langs.get(r['country'],[]) }
+    def load(lang):
+        try:
+            _,_,b,_,_=get(base+'subdivisions/'+lang+'.xml',2000000,allow,timeout=15)
+            return lang,{x.get('type'):x.text for x in ET.fromstring(b).findall('.//subdivision') if x.text and not x.get('alt')}
+        except Exception as e:
+            print('ATLAS_CLDR_LANGUAGE',lang,str(e),flush=True);return lang,{}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        dictionaries=dict(pool.map(load,sorted(wanted)))
+    added=0
+    for r in rows:
+        code=(r['iso'] or '').lower().replace('-','')
+        found=[]
+        for lang in langs.get(r['country'],[]):
+            v=dictionaries.get(lang,{}).get(code)
+            if not v:continue
+            found.append(v)
+            r['name_evidence'].append({'value':v,'source':base+'subdivisions/'+lang+'.xml','field':code,'language':lang,'verification':'CLDR ISO association; not proof of historical usage'})
+        if found:
+            if not r['native_available']:
+                r['name_state']='cldr_localized';added+=1
+            r['native_names']=names(*r['native_names'],*found)
+            r['native_available']=bool(r['native_names'])
+            r['aliases']=names(*r['native_names'],*r['aliases'])
+    print('ATLAS_CLDR',json.dumps({'languages':len(wanted),'loaded':sum(bool(x) for x in dictionaries.values()),'new_name_records':added}),flush=True)
 def inspect(url):
     row={'url':url,'images':[]}
     try:
@@ -167,6 +206,8 @@ def main():
             match=next((r for r in missing if r['country']==iso and r not in selected),None)
             if match:selected.append(match)
     else:selected=missing[max(0,args.offset):max(0,args.offset)+max(1,min(100,args.limit))]
+    cldr_enrich(rows)
+    print('ATLAS_NAMES_ENRICHED',json.dumps(dict(Counter(r['name_state'] for r in rows))),flush=True)
     osm=osm_lookup(selected)
     for r in selected:
         if r['iso'] in osm:
@@ -179,6 +220,7 @@ def main():
     print('ATLAS_OSM',json.dumps({'matches':len(osm),'websites':sum(bool(x.get('website')) for x in osm.values())}),flush=True)
     Path('atlas-discovery/queue.json').write_text(json.dumps(missing,ensure_ascii=False))
     Path('atlas-discovery/identities.json').write_text(json.dumps(rows,ensure_ascii=False))
+    Path('atlas-discovery/region-names.json').write_text(json.dumps({r['id']:{'names':r['native_names'],'aliases':r['aliases'],'state':r['name_state'],'evidence':r['name_evidence']} for r in rows},ensure_ascii=False))
     results=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for r in pool.map(probe,selected):

@@ -1,0 +1,273 @@
+{
+  "discovery": {
+    "hits": {
+      "Q42303686": {
+        "labels": {
+          "en": "Yaznee Nasheeda",
+          "pt": "Yaznee Nasheeda",
+          "es": "Yaznee Nasheeda",
+          "fr": "Yaznee Nasheeda",
+          "de": "Yaznee Nasheeda",
+          "ru": "Yaznee Nasheeda",
+          "ar": "Yaznee Nasheeda",
+          "zh": "Yaznee Nasheeda",
+          "ja": "Yaznee Nasheeda",
+          "ko": "Yaznee Nasheeda",
+          "it": "Yaznee Nasheeda",
+          "fa": "Yaznee Nasheeda",
+          "tr": "Yaznee Nasheeda",
+          "nl": "Yaznee Nasheeda",
+          "pl": "Yaznee Nasheeda",
+          "hi": "Yaznee Nasheeda"
+        },
+        "descriptions": {
+          "en": "Maldivian middle-distance runner",
+          "pt": "Maldivian middle-distance runner",
+          "es": "Maldivian middle-distance runner",
+          "fr": "Maldivian middle-distance runner",
+          "de": "Maldivian middle-distance runner",
+          "ru": "Maldivian middle-distance runner",
+          "ar": "Maldivian middle-distance runner",
+          "zh": "Maldivian middle-distance runner",
+          "ja": "Maldivian middle-distance runner",
+          "ko": "Maldivian middle-distance runner",
+          "it": "Maldivian middle-distance runner",
+          "fa": "Maldivian middle-distance runner",
+          "tr": "Maldivian middle-distance runner",
+          "nl": "Maldivian middle-distance runner",
+          "pl": "Maldivian middle-distance runner",
+          "hi": "Maldivian middle-distance runner"
+        },
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q42303686": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Yaznee Nasheeda"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Yaznee Nasheeda"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Yaznee Nasheeda"
+          },
+          "es": {
+            "language": "es",
+            "value": "Yaznee Nasheeda"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Yaznee Nasheeda"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Yaznee Nasheeda"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Yaznee Nasheeda"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Yaznee Nasheeda"
+          },
+          "bn": {
+            "language": "bn",
+            "value": "ইয়াজনি নাশিদা"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "ad7d38a03cdd40cdc373de0dc4e7b7fcbccb31d9",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 5,
+                    "id": "Q5"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q42303686$E41D3BFB-6152-4533-9E92-8352152107CD",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:A Collection of the Electrical Expeririments Communicated to the Royal Society by Wm. Watson, F. R. S. Read at Several Meetings between October 29. 1747. and Jan. 21. Following (IA jstor-104518).pdf",
+        "pageid": 100945527,
+        "size": 1939,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-08T15:10:55Z",
+        "query": "Yazne standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Extract of a Letter from Mr. Jos. Nic. Del'Isle, F. R. S. to John Machin, Secr. R. S. & Pr. Astr. Gresh. Dated Petersburg, 6-17 Feb. 1732-3) (IA jstor-104010).pdf",
+        "pageid": 100898947,
+        "size": 2322,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-07-10T18:46:50Z",
+        "query": "Yazne standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Yaznee Nasheeda",
+        "language": "en",
+        "entity": "Q42303686",
+        "source": "https://www.wikidata.org/wiki/Q42303686",
+        "status": "candidate"
+      },
+      {
+        "text": "Yaznee Nasheeda",
+        "language": "pt",
+        "entity": "Q42303686",
+        "source": "https://www.wikidata.org/wiki/Q42303686",
+        "status": "candidate"
+      },
+      {
+        "text": "Yaznee Nasheeda",
+        "language": "es",
+        "entity": "Q42303686",
+        "source": "https://www.wikidata.org/wiki/Q42303686",
+        "status": "candidate"
+      },
+      {
+        "text": "Yaznee Nasheeda",
+        "language": "nl",
+        "entity": "Q42303686",
+        "source": "https://www.wikidata.org/wiki/Q42303686",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Yaznee Nasheeda",
+      "pt|Yaznee Nasheeda",
+      "es|Yaznee Nasheeda",
+      "nl|Yaznee Nasheeda"
+    ],
+    "commons_queries_done": [
+      "Yazne flag",
+      "Yazne banner",
+      "Yazne coat of arms",
+      "Yazne standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Yazne",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Yazne",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A Collection of the Electrical Expeririments Communicated to the Royal Society by Wm. Watson, F. R. S. Read at Several Meetings between October 29. 1747. and Jan. 21. Following (IA jstor-104518).pdf",
+        "pageid": 100945527,
+        "size": 1939,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-08T15:10:55Z",
+        "query": "Yazne standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Extract of a Letter from Mr. Jos. Nic. Del'Isle, F. R. S. to John Machin, Secr. R. S. & Pr. Astr. Gresh. Dated Petersburg, 6-17 Feb. 1732-3) (IA jstor-104010).pdf",
+        "pageid": 100898947,
+        "size": 2322,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-07-10T18:46:50Z",
+        "query": "Yazne standard"
+      }
+    }
+  ],
+  "name": "Yazne"
+}

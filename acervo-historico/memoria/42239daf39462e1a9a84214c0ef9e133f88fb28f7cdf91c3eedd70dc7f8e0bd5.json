@@ -1,6 +1,5 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [
       {
@@ -864,6 +863,23 @@
         "query": "Ming Chinese Empire standard"
       }
     ],
+    "commons_queries_done": [
+      "Ming Chinese Empire flag",
+      "Ming Chinese Empire banner",
+      "Ming Chinese Empire coat of arms",
+      "Ming Chinese Empire standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ming Chinese Empire",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -883,7 +899,7 @@
       "hi"
     ],
     "local": {
-      "status": "queried",
+      "errors": [],
       "records": [
         {
           "title": "github.com-deeplearning-ai-machine-learning-yearning-cn_-_2019-10-16_04-49-10",
@@ -5464,24 +5480,8 @@
           "language": "zh"
         }
       ],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_queries_done": [
-      "Ming Chinese Empire flag",
-      "Ming Chinese Empire banner",
-      "Ming Chinese Empire coat of arms",
-      "Ming Chinese Empire standard"
-    ],
-    "external_references": [
-      {
-        "source": "Flags of the World",
-        "url": "https://www.crwflags.com/fotw/flags/",
-        "query": "Ming Chinese Empire",
-        "status": "manual_review"
-      }
-    ]
+      "status": "queried"
+    }
   },
   "evidence": [
     {

@@ -1,0 +1,332 @@
+{
+  "discovery": {
+    "hits": {
+      "Q28224574": {
+        "labels": {
+          "en": "Ngan'gimerri",
+          "pt": "Ngan'gimerri",
+          "es": "Ngan'gimerri",
+          "fr": "Ngan'gimerri",
+          "de": "Ngan'gimerri",
+          "ru": "Ngan'gimerri",
+          "ar": "Ngan'gimerri",
+          "zh": "Ngan'gimerri",
+          "ja": "Ngan'gimerri",
+          "ko": "Ngan'gimerri",
+          "it": "Ngan'gimerri",
+          "fa": "Ngan'gimerri",
+          "tr": "Ngan'gimerri",
+          "nl": "Ngan'gimerri",
+          "pl": "Ngan'gimerri",
+          "hi": "Ngan'gimerri"
+        },
+        "descriptions": {
+          "en": "Aboriginal Australian people",
+          "pt": "Aboriginal Australian people",
+          "es": "Aboriginal Australian people",
+          "fr": "Aboriginal Australian people",
+          "de": "Aboriginal Australian people",
+          "ru": "Aboriginal Australian people",
+          "ar": "Aboriginal Australian people",
+          "zh": "Aboriginal Australian people",
+          "ja": "Aboriginal Australian people",
+          "ko": "Aboriginal Australian people",
+          "it": "Aboriginal Australian people",
+          "fa": "Aboriginal Australian people",
+          "tr": "Aboriginal Australian people",
+          "nl": "Aboriginal Australian people",
+          "pl": "Aboriginal Australian people",
+          "hi": "Aboriginal Australian people"
+        },
+        "exact": false
+      },
+      "Q39088397": {
+        "labels": {
+          "en": "Nanggikorongo"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q28224574": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Ngan'gimerri"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "Nanggumiri"
+            },
+            {
+              "language": "en",
+              "value": "Nangiomeri"
+            },
+            {
+              "language": "en",
+              "value": "Nanggiomeri"
+            },
+            {
+              "language": "en",
+              "value": "Nangumiri"
+            },
+            {
+              "language": "en",
+              "value": "Nangimera"
+            },
+            {
+              "language": "en",
+              "value": "Nangimeri"
+            },
+            {
+              "language": "en",
+              "value": "Nanggiwumiri"
+            },
+            {
+              "language": "en",
+              "value": "Nangi-wumiri"
+            },
+            {
+              "language": "en",
+              "value": "Ngen-gomeri"
+            },
+            {
+              "language": "en",
+              "value": "Mariwumiri"
+            },
+            {
+              "language": "en",
+              "value": "Murinwumiri"
+            },
+            {
+              "language": "en",
+              "value": "Wumiri"
+            },
+            {
+              "language": "en",
+              "value": "Nanggikorongo"
+            },
+            {
+              "language": "en",
+              "value": "Ngan'giwumirri"
+            },
+            {
+              "language": "en",
+              "value": "Ngangiwumirr"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q28224574$d09a7e0d-4214-38b7-3fbb-a7170d0b4cad",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Ngan'gimerri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nanggumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nangiomeri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nanggiomeri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nangumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nangimera",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nangimeri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nanggiwumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nangi-wumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Ngen-gomeri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Mariwumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Murinwumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Wumiri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Nanggikorongo",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Ngan'giwumirri",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      },
+      {
+        "text": "Ngangiwumirr",
+        "language": "en",
+        "entity": "Q28224574",
+        "source": "https://www.wikidata.org/wiki/Q28224574",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Ngan'gimerri",
+      "en|Nanggumiri",
+      "en|Nangiomeri",
+      "en|Nanggiomeri",
+      "en|Nangumiri",
+      "en|Nangimera",
+      "en|Nangimeri",
+      "en|Nanggiwumiri",
+      "en|Nangi-wumiri",
+      "en|Ngen-gomeri",
+      "en|Mariwumiri",
+      "en|Murinwumiri",
+      "en|Wumiri",
+      "en|Nanggikorongo",
+      "en|Ngan'giwumirri",
+      "en|Ngangiwumirr"
+    ],
+    "commons_queries_done": [
+      "Ngan’giwumirri flag",
+      "Ngan’giwumirri banner",
+      "Ngan’giwumirri coat of arms",
+      "Ngan’giwumirri standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ngan’giwumirri",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Ngan’giwumirri",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Ngan’giwumirri"
+}

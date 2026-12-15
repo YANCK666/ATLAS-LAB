@@ -1,0 +1,4773 @@
+{
+  "discovery": {
+    "hits": {
+      "Q33624": {
+        "labels": {
+          "en": "Itelmen",
+          "pt": "Itelmen",
+          "es": "Itelmen",
+          "fr": "Itelmen",
+          "de": "Itelmen",
+          "ru": "Itelmen",
+          "ar": "Itelmen",
+          "zh": "Itelmen",
+          "ja": "Itelmen",
+          "ko": "Itelmen",
+          "it": "Itelmen",
+          "fa": "Itelmen",
+          "tr": "Itelmen",
+          "nl": "Itelmen",
+          "pl": "Itelmen",
+          "hi": "Itelmen"
+        },
+        "descriptions": {
+          "en": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "pt": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "es": "lengua que pertenece a la familia de las lenguas chucoto-camchatcas",
+          "fr": "langue tchouktche-kamtchadale",
+          "de": "Sprache",
+          "ru": "язык ительменов, принадлежащий к ительменской группе чукотско-камчатской семьи",
+          "ar": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "zh": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "ja": "古シベリア諸語の一つでカムチャツカ半島西部に住むイテリメン族の固有言語",
+          "ko": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "it": "lingua parlata in Russia",
+          "fa": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "tr": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia",
+          "nl": "taal",
+          "pl": "język paleoazjatycki",
+          "hi": "Chukotko-Kamchatkan language spoken in Kamchatka, Russia"
+        },
+        "exact": true
+      },
+      "Q1147405": {
+        "labels": {
+          "en": "Itelmens",
+          "pt": "Itelmens",
+          "es": "Itelmens",
+          "fr": "Itelmens",
+          "de": "Itelmens",
+          "ru": "Itelmens",
+          "ar": "Itelmens",
+          "zh": "Itelmens",
+          "ja": "Itelmens",
+          "ko": "Itelmens",
+          "it": "Itelmens",
+          "fa": "Itelmens",
+          "tr": "Itelmens",
+          "nl": "Itelmens",
+          "pl": "Itelmens",
+          "hi": "Itelmens"
+        },
+        "descriptions": {
+          "en": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "pt": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "es": "grupo étnico de la península de Kamchatka, Rusia",
+          "fr": "habitants de la Sibérie du sud",
+          "de": "indigene Bevölkerungsgruppe der Paläosibirier",
+          "ru": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "ar": "مجموعة عرقية تعيش في شرق روسيا",
+          "zh": "俄羅斯堪察加半島的本土民族",
+          "ja": "カムチャツカ半島の民族",
+          "ko": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "it": "gruppo etnico della Russia",
+          "fa": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "tr": "Rusya'daki Kamçatka Yarımadası'nda ilk yaşayan etnik grup",
+          "nl": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "pl": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia",
+          "hi": "ethnic group who are the original inhabitants living on the Kamchatka Peninsula in Russia"
+        },
+        "exact": false
+      },
+      "Q21682801": {
+        "labels": {
+          "en": "itelmenite",
+          "pt": "itelmenite",
+          "es": "itelmenite",
+          "fr": "itelmenite",
+          "de": "itelmenite",
+          "ru": "itelmenite",
+          "ar": "itelmenite",
+          "zh": "itelmenite",
+          "ja": "itelmenite",
+          "ko": "itelmenite",
+          "it": "itelmenite",
+          "fa": "itelmenite",
+          "tr": "itelmenite",
+          "nl": "itelmenite",
+          "pl": "itelmenite",
+          "hi": "itelmenite"
+        },
+        "descriptions": {
+          "en": "sulfate mineral",
+          "pt": "sulfate mineral",
+          "es": "sulfate mineral",
+          "fr": "sulfate mineral",
+          "de": "Mineral aus der Gruppe der Sulfate",
+          "ru": "sulfate mineral",
+          "ar": "sulfate mineral",
+          "zh": "sulfate mineral",
+          "ja": "sulfate mineral",
+          "ko": "sulfate mineral",
+          "it": "sulfate mineral",
+          "fa": "sulfate mineral",
+          "tr": "sulfate mineral",
+          "nl": "sulfate mineral",
+          "pl": "sulfate mineral",
+          "hi": "sulfate mineral"
+        },
+        "exact": false
+      },
+      "Q4205277": {
+        "labels": {
+          "en": "Itelmen mythology",
+          "pt": "Itelmen mythology",
+          "es": "Itelmen mythology",
+          "fr": "Itelmen mythology",
+          "de": "Itelmen mythology",
+          "ru": "Itelmen mythology",
+          "ar": "Itelmen mythology",
+          "zh": "Itelmen mythology",
+          "ja": "Itelmen mythology",
+          "ko": "Itelmen mythology",
+          "it": "Itelmen mythology",
+          "fa": "Itelmen mythology",
+          "tr": "Itelmen mythology",
+          "nl": "Itelmen mythology",
+          "pl": "Itelmen mythology",
+          "hi": "Itelmen mythology"
+        },
+        "descriptions": {
+          "en": "mythology of the Itelmen people",
+          "pt": "mythology of the Itelmen people",
+          "es": "mythology of the Itelmen people",
+          "fr": "mythology of the Itelmen people",
+          "de": "mythology of the Itelmen people",
+          "ru": "mythology of the Itelmen people",
+          "ar": "mythology of the Itelmen people",
+          "zh": "mythology of the Itelmen people",
+          "ja": "イテリメン族の神話",
+          "ko": "mythology of the Itelmen people",
+          "it": "mythology of the Itelmen people",
+          "fa": "mythology of the Itelmen people",
+          "tr": "mythology of the Itelmen people",
+          "nl": "mythology of the Itelmen people",
+          "pl": "mythology of the Itelmen people",
+          "hi": "mythology of the Itelmen people"
+        },
+        "exact": false
+      },
+      "Q18634991": {
+        "labels": {
+          "en": "Itelmen literature",
+          "pt": "Itelmen literature",
+          "es": "Itelmen literature",
+          "fr": "Itelmen literature",
+          "de": "Itelmen literature",
+          "ru": "Itelmen literature",
+          "ar": "Itelmen literature",
+          "zh": "Itelmen literature",
+          "ja": "Itelmen literature",
+          "ko": "Itelmen literature",
+          "it": "Itelmen literature",
+          "fa": "Itelmen literature",
+          "tr": "Itelmen literature",
+          "nl": "Itelmen literature",
+          "pl": "Itelmen literature",
+          "hi": "Itelmen literature"
+        },
+        "descriptions": {
+          "en": "",
+          "pt": "",
+          "es": "",
+          "fr": "",
+          "de": "",
+          "ru": "",
+          "ar": "",
+          "zh": "",
+          "ja": "",
+          "ko": "",
+          "it": "",
+          "fa": "",
+          "tr": "",
+          "nl": "",
+          "pl": "",
+          "hi": ""
+        },
+        "exact": false
+      },
+      "Q110006524": {
+        "labels": {
+          "en": "Itelmen literature",
+          "pt": "Itelmen literature",
+          "es": "Itelmen literature",
+          "fr": "Itelmen literature",
+          "de": "Itelmen literature",
+          "ru": "Itelmen literature",
+          "ar": "Itelmen literature",
+          "zh": "Itelmen literature",
+          "ja": "Itelmen literature",
+          "ko": "Itelmen literature",
+          "it": "Itelmen literature",
+          "fa": "Itelmen literature",
+          "tr": "Itelmen literature",
+          "nl": "Itelmen literature",
+          "pl": "Itelmen literature",
+          "hi": "Itelmen literature"
+        },
+        "descriptions": {
+          "en": "",
+          "pt": "",
+          "es": "",
+          "fr": "",
+          "de": "Literatur des  kamtschatkischen Volkes der Itelmenen",
+          "ru": "",
+          "ar": "",
+          "zh": "",
+          "ja": "",
+          "ko": "",
+          "it": "",
+          "fa": "",
+          "tr": "",
+          "nl": "",
+          "pl": "",
+          "hi": ""
+        },
+        "exact": false
+      },
+      "Q65777599": {
+        "labels": {
+          "en": "Itelmen writing system",
+          "pt": "Itelmen writing system",
+          "es": "Itelmen writing system",
+          "fr": "Itelmen writing system",
+          "de": "Itelmen writing system",
+          "ru": "Itelmen writing system",
+          "ar": "Itelmen writing system",
+          "zh": "Itelmen writing system",
+          "ja": "Itelmen writing system",
+          "ko": "Itelmen writing system",
+          "it": "Itelmen writing system",
+          "fa": "Itelmen writing system",
+          "tr": "Itelmen writing system",
+          "nl": "Itelmen writing system",
+          "pl": "Itelmen writing system",
+          "hi": "Itelmen writing system"
+        },
+        "descriptions": {
+          "en": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "pt": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "es": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "fr": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "de": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "ru": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "ar": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "zh": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "ja": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "ko": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "it": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "fa": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "tr": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "nl": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "pl": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia",
+          "hi": "a writing system used to write the Itelmen language, an Indigenous language of the Kamchatka Peninsula in Russia"
+        },
+        "exact": false
+      },
+      "Q58494210": {
+        "labels": {
+          "en": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "pt": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "es": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "fr": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "de": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "ru": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "ar": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "zh": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "ja": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "ko": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "it": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "fa": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "tr": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "nl": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "pl": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+          "hi": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano"
+        },
+        "descriptions": {
+          "en": "scientific paper",
+          "pt": "scientific paper",
+          "es": "scientific paper",
+          "fr": "scientific paper",
+          "de": "im Mai 2018 veröffentlichter wissenschaftlicher Artikel",
+          "ru": "scientific paper",
+          "ar": "scientific paper",
+          "zh": "scientific paper",
+          "ja": "scientific paper",
+          "ko": "scientific paper",
+          "it": "scientific paper",
+          "fa": "scientific paper",
+          "tr": "scientific paper",
+          "nl": "wetenschappelijk artikel",
+          "pl": "scientific paper",
+          "hi": "scientific paper"
+        },
+        "exact": false
+      },
+      "Q2606172": {
+        "labels": {
+          "en": "Kamchatkan",
+          "pt": "Kamchatkan",
+          "es": "Kamchatkan",
+          "fr": "Kamchatkan",
+          "de": "Kamchatkan",
+          "ru": "Kamchatkan",
+          "ar": "Kamchatkan",
+          "zh": "Kamchatkan",
+          "ja": "Kamchatkan",
+          "ko": "Kamchatkan",
+          "it": "Kamchatkan",
+          "fa": "Kamchatkan",
+          "tr": "Kamchatkan",
+          "nl": "Kamchatkan",
+          "pl": "Kamchatkan",
+          "hi": "Kamchatkan"
+        },
+        "descriptions": {
+          "en": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "pt": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "es": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "fr": "famille de langues",
+          "de": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "ru": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "ar": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "zh": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "ja": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "ko": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "it": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "fa": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "tr": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "nl": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "pl": "branch of Chukotko-Kamchatkan containing Itelmen",
+          "hi": "साइबेरिया की विलुप्त प्राय: भाषा"
+        },
+        "exact": false
+      },
+      "Q140482460": {
+        "labels": {
+          "en": "Itelmen Stories",
+          "pt": "Itelmen Stories",
+          "es": "Itelmen Stories",
+          "fr": "Itelmen Stories",
+          "de": "Itelmen Stories",
+          "ru": "Itelmen Stories",
+          "ar": "Itelmen Stories",
+          "zh": "Itelmen Stories",
+          "ja": "Itelmen Stories",
+          "ko": "Itelmen Stories",
+          "it": "Itelmen Stories",
+          "fa": "Itelmen Stories",
+          "tr": "Itelmen Stories",
+          "nl": "Itelmen Stories",
+          "pl": "Itelmen Stories",
+          "hi": "Itelmen Stories"
+        },
+        "descriptions": {
+          "en": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "pt": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "es": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "fr": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "de": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "ru": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "ar": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "zh": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "ja": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "ko": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "it": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "fa": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "tr": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "nl": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "pl": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)",
+          "hi": "scholarly article published in Journal of Anthropological Films, vol. 6, no. 1 (2022) (DOI: 10.15845/JAF.V6I1.3456)"
+        },
+        "exact": false
+      },
+      "Q1322825": {
+        "labels": {
+          "en": "Kamchadals",
+          "fr": "Kamchadals",
+          "es": "Kamchadals",
+          "zh": "Kamchadals",
+          "ja": "Kamchadals",
+          "it": "Kamchadals"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q83285435": {
+        "labels": {
+          "en": "Kamchadal and Asiatic Eskimo manuscript collections",
+          "es": "Kamchadal and Asiatic Eskimo manuscript collections",
+          "it": "Kamchadal and Asiatic Eskimo manuscript collections"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q26989": {
+        "labels": {
+          "tr": "Infosys limited"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q130537842": {
+        "labels": {
+          "tr": "Istituto Teologico Leoniano di Anagni"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q4391979": {
+        "labels": {
+          "tr": "International Territorial Level"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5917852": {
+        "labels": {
+          "tr": "Instituto Tecnológico de León"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q97040332": {
+        "labels": {
+          "tr": "Information Technology Laboratory"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q55807333": {
+        "labels": {
+          "tr": "Institute W-6: Technical Logistics"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q55499080": {
+        "labels": {
+          "tr": "Sonalika International Tractors Limited"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q142343293": {
+        "labels": {
+          "ru": "Ительмены"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q5465518": {
+        "labels": {
+          "it": "food rescue"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q43888439": {
+        "labels": {
+          "it": "food saving"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q91000137": {
+        "labels": {
+          "it": "The Big Food Rescue"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q91002635": {
+        "labels": {
+          "it": "Ételmentők"
+        },
+        "descriptions": {},
+        "exact": false
+      },
+      "Q6356461": {
+        "labels": {
+          "en": "Kamchatkan rainbow trout"
+        },
+        "descriptions": {},
+        "exact": false
+      }
+    },
+    "claims": {
+      "Q33624": {
+        "labels": {
+          "zh": {
+            "language": "zh",
+            "value": "伊捷爾緬語"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Língua itelmen"
+          },
+          "pms": {
+            "language": "pms",
+            "value": "Lenga itelmen"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "język itelmeński"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "ительменский язык"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "itelmène"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "이텔멘어"
+          },
+          "es": {
+            "language": "es",
+            "value": "Idioma itelmen"
+          },
+          "en": {
+            "language": "en",
+            "value": "Itelmen"
+          },
+          "cv": {
+            "language": "cv",
+            "value": "Итĕлмен чĕлхи"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "itelmen"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "ітельменська мова"
+          },
+          "de": {
+            "language": "de",
+            "value": "Itelmenisch"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "イテリメン語"
+          },
+          "mhr": {
+            "language": "mhr",
+            "value": "Ительмен йылме"
+          },
+          "sgs": {
+            "language": "sgs",
+            "value": "Itelmenu kalba"
+          },
+          "kv": {
+            "language": "kv",
+            "value": "Ительмен кыв"
+          },
+          "hr": {
+            "language": "hr",
+            "value": "Kamčadalski jezik"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "Itelmenų kalba"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Itelmen"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Ителменски јазик"
+          },
+          "vep": {
+            "language": "vep",
+            "value": "Itel'menan kel'"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Itelmensk"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "itelmeeni"
+          },
+          "az": {
+            "language": "az",
+            "value": "İtelmen dili"
+          },
+          "it": {
+            "language": "it",
+            "value": "lingua Itelmen"
+          },
+          "nn": {
+            "language": "nn",
+            "value": "Itelmensk"
+          },
+          "zh-cn": {
+            "language": "zh-cn",
+            "value": "伊捷尔缅语"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Itelmen"
+          },
+          "uz": {
+            "language": "uz",
+            "value": "Itelmen tili"
+          },
+          "be-tarask": {
+            "language": "be-tarask",
+            "value": "Ітэльмэнская мова"
+          },
+          "ast": {
+            "language": "ast",
+            "value": "Idioma itelmen"
+          },
+          "et": {
+            "language": "et",
+            "value": "Itelmeeni keel"
+          },
+          "la": {
+            "language": "la",
+            "value": "lingua Itelmenensis"
+          },
+          "tt": {
+            "language": "tt",
+            "value": "Камчадал теле"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "İtelmence"
+          },
+          "ar": {
+            "language": "ar",
+            "value": "لغة إيتلمينية"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "itelmen"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "Itelmeņu valoda"
+          },
+          "id": {
+            "language": "id",
+            "value": "Itelmen"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "itelmenščina"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "itelmena lingvo"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "伊捷爾緬語"
+          },
+          "ig": {
+            "language": "ig",
+            "value": "Itelmen"
+          },
+          "th": {
+            "language": "th",
+            "value": "ภาษาอิเทิลเมน"
+          },
+          "kn": {
+            "language": "kn",
+            "value": "ಇಟೆಲ್ಮೆನ್"
+          },
+          "vi": {
+            "language": "vi",
+            "value": "Tiếng Itelmen"
+          }
+        },
+        "aliases": {
+          "ru": [
+            {
+              "language": "ru",
+              "value": "камчадальский язык"
+            },
+            {
+              "language": "ru",
+              "value": "западноительменский язык"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Idioma itelmeno"
+            },
+            {
+              "language": "es",
+              "value": "Idioma kamchadal"
+            }
+          ],
+          "cv": [
+            {
+              "language": "cv",
+              "value": "Ительмен чĕлхи"
+            }
+          ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "カムチャダール語"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Kamchadal"
+            },
+            {
+              "language": "en",
+              "value": "Itelmen language"
+            }
+          ],
+          "nb": [
+            {
+              "language": "nb",
+              "value": "Kamtsjadalsk"
+            }
+          ],
+          "uz": [
+            {
+              "language": "uz",
+              "value": "Itelmen Tili"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "itelmenische Sprache"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Kamtchadale"
+            }
+          ],
+          "id": [
+            {
+              "language": "id",
+              "value": "Kamchadal"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "itelmenski jezik"
+            }
+          ],
+          "fi": [
+            {
+              "language": "fi",
+              "value": "itelmeenin kieli"
+            }
+          ],
+          "tr": [
+            {
+              "language": "tr",
+              "value": "itl"
+            }
+          ],
+          "kn": [
+            {
+              "language": "kn",
+              "value": "ಇಟೆಲ್ಮೆನ್ ಭಾಷೆ"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "4f09cb257b93cfd07b9283d0e0855f03e240f152",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 159,
+                    "id": "Q159"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q33624$6DD3B717-943A-4B95-8189-632399C67EBD",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "2172c805b3e25fe106eb5fd728a9b32a46d0762f",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "04b13e4034535a6d94ae4c4cf11a8a269ef27ed4",
+                        "datavalue": {
+                          "value": "http://www.unesco.org/languages-atlas/en/atlasmap/language-id-476.html",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                },
+                {
+                  "hash": "1a0f053ea246293b6663cff06c50a097d9961d84",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "fc0795361dac58e086b8742750ef35bf132c9d0a",
+                        "datavalue": {
+                          "value": "https://scriptsource.org/country/RU",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ],
+                    "P1476": [
+                      {
+                        "snaktype": "value",
+                        "property": "P1476",
+                        "hash": "4b4816fa5e0eeddc7545dd478c5d150cc24150fe",
+                        "datavalue": {
+                          "value": {
+                            "text": "ScriptSource - Russian Federation",
+                            "language": "en"
+                          },
+                          "type": "monolingualtext"
+                        },
+                        "datatype": "monolingualtext"
+                      }
+                    ],
+                    "P813": [
+                      {
+                        "snaktype": "value",
+                        "property": "P813",
+                        "hash": "327accd187ce84d5bce190a38dfefee3e40eb6e9",
+                        "datavalue": {
+                          "value": {
+                            "time": "+2023-08-21T00:00:00Z",
+                            "timezone": 0,
+                            "before": 0,
+                            "after": 0,
+                            "precision": 11,
+                            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                          },
+                          "type": "time"
+                        },
+                        "datatype": "time"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854",
+                    "P1476",
+                    "P813"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "61edb75e9440807d73635f592270b56ef4b18020",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 1288568,
+                    "id": "Q1288568"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q33624$EB13AC03-CEE4-4890-9A99-2AA89C5224C4",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "2a8252ca2b16c388882f26a74b0f1cc965c0669e",
+                  "snaks": {
+                    "P854": [
+                      {
+                        "snaktype": "value",
+                        "property": "P854",
+                        "hash": "af752befa9d70d8044ebf03cf22203c17030a7c7",
+                        "datavalue": {
+                          "value": "https://iso639-3.sil.org/code/itl",
+                          "type": "string"
+                        },
+                        "datatype": "url"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P854"
+                  ]
+                }
+              ]
+            }
+          ],
+          "P625": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "12a638a1b376d7a189fad6a6b9d91727b6fcb38b",
+                "datavalue": {
+                  "value": {
+                    "latitude": 57,
+                    "longitude": 157.51,
+                    "altitude": null,
+                    "precision": 0.0002777777777777778,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q33624$d8c1ef26-41a5-dda2-6b56-9591c3c6734b",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "1b857b9a30d8f360d8bb4287308c47608e1f29f6",
+                "datavalue": {
+                  "value": {
+                    "latitude": 57.1496,
+                    "longitude": 156.9012,
+                    "altitude": null,
+                    "precision": 0.0001,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q33624$1680880e-4aaa-777e-4451-c1f033f59b22",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P625",
+                "hash": "b1621f4e84689688f00b6402c11e417f0370194c",
+                "datavalue": {
+                  "value": {
+                    "latitude": 56.05,
+                    "longitude": 156.31,
+                    "altitude": null,
+                    "precision": 0.0002777777777777778,
+                    "globe": "http://www.wikidata.org/entity/Q2"
+                  },
+                  "type": "globecoordinate"
+                },
+                "datatype": "globe-coordinate"
+              },
+              "type": "statement",
+              "id": "Q33624$d1b54dcf-4158-96d3-727f-f589fc78a88c",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q1147405": {
+        "labels": {
+          "zh-hans": {
+            "language": "zh-hans",
+            "value": "伊捷尔缅族"
+          },
+          "zh-hant": {
+            "language": "zh-hant",
+            "value": "伊捷爾緬族"
+          },
+          "zh-hk": {
+            "language": "zh-hk",
+            "value": "伊捷爾緬族"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Kamĉadaloj"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Itelmeni"
+          },
+          "be": {
+            "language": "be",
+            "value": "ітэльмены"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "Itelmènes"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "ительмены"
+          },
+          "es": {
+            "language": "es",
+            "value": "Itelmenos"
+          },
+          "en": {
+            "language": "en",
+            "value": "Itelmens"
+          },
+          "cv": {
+            "language": "cv",
+            "value": "Итĕлменсем"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Itelmèns"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "itelmens"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "itelmeenit"
+          },
+          "gag": {
+            "language": "gag",
+            "value": "İtelmenner"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "ітельмени"
+          },
+          "it": {
+            "language": "it",
+            "value": "Itelmeni"
+          },
+          "de": {
+            "language": "de",
+            "value": "Itelmenen"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "イテリメン族"
+          },
+          "lt": {
+            "language": "lt",
+            "value": "itelmenai"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Itelmenen"
+          },
+          "kbd": {
+            "language": "kbd",
+            "value": "Ителменхэр"
+          },
+          "en-ca": {
+            "language": "en-ca",
+            "value": "Itelmens"
+          },
+          "en-gb": {
+            "language": "en-gb",
+            "value": "Itelmens"
+          },
+          "et": {
+            "language": "et",
+            "value": "Itelmeenid"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "伊捷尔缅族"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Itelmeni"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "İtelmenler"
+          },
+          "ky": {
+            "language": "ky",
+            "value": "Ительмендер"
+          },
+          "az": {
+            "language": "az",
+            "value": "İtelmenlər"
+          },
+          "bg": {
+            "language": "bg",
+            "value": "Ителмени"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Ителмени"
+          },
+          "sr": {
+            "language": "sr",
+            "value": "Ителмени"
+          },
+          "uz": {
+            "language": "uz",
+            "value": "Itelmenlar"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Itelmenové"
+          },
+          "kk": {
+            "language": "kk",
+            "value": "Ительмендер"
+          },
+          "ar": {
+            "language": "ar",
+            "value": "إيتلمنس"
+          },
+          "el": {
+            "language": "el",
+            "value": "Ιτελμένοι"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "이텔멘족"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "itelmeni"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "Itelmeņi"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Itelmenak"
+          },
+          "he": {
+            "language": "he",
+            "value": "איטלמנים"
+          }
+        },
+        "aliases": {
+          "zh": [
+            {
+              "language": "zh",
+              "value": "堪察加人"
+            }
+          ],
+          "eo": [
+            {
+              "language": "eo",
+              "value": "Itelmenoj"
+            }
+          ],
+          "be": [
+            {
+              "language": "be",
+              "value": "Іцельмены"
+            }
+          ],
+          "fr": [
+            {
+              "language": "fr",
+              "value": "Itel'menes"
+            },
+            {
+              "language": "fr",
+              "value": "Itel'meny"
+            },
+            {
+              "language": "fr",
+              "value": "Itelmène"
+            },
+            {
+              "language": "fr",
+              "value": "Itelmenes"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "ительмы"
+            },
+            {
+              "language": "ru",
+              "value": "ительмен"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Itelmen"
+            },
+            {
+              "language": "es",
+              "value": "Itelmeno"
+            },
+            {
+              "language": "es",
+              "value": "Kamchadal"
+            },
+            {
+              "language": "es",
+              "value": "Itelmeni"
+            },
+            {
+              "language": "es",
+              "value": "itelmén"
+            }
+          ],
+          "cv": [
+            {
+              "language": "cv",
+              "value": "Итĕлмен"
+            }
+          ],
+          "oc": [
+            {
+              "language": "oc",
+              "value": "Kamchadal"
+            },
+            {
+              "language": "oc",
+              "value": "Itelmèn"
+            }
+          ],
+          "fi": [
+            {
+              "language": "fi",
+              "value": "Kamtshatkalaiset"
+            },
+            {
+              "language": "fi",
+              "value": "Itelmit"
+            },
+            {
+              "language": "fi",
+              "value": "Kamtšatkalaiset"
+            }
+          ],
+          "it": [
+            {
+              "language": "it",
+              "value": "Kamchadal"
+            },
+            {
+              "language": "it",
+              "value": "Itelmen"
+            },
+            {
+              "language": "it",
+              "value": "Etelmen"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "Itälmen"
+            }
+          ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "カムチャダール族"
+            },
+            {
+              "language": "ja",
+              "value": "イテリメン"
+            },
+            {
+              "language": "ja",
+              "value": "カムチャダール"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Itelmeni"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Kamchadal"
+            }
+          ],
+          "el": [
+            {
+              "language": "el",
+              "value": "Ιτελμέν"
+            }
+          ]
+        },
+        "claims": {
+          "P18": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "f27b0f83928842d466c9cc083b94dd958943e9fc",
+                "datavalue": {
+                  "value": "Itelmen winter dwelling.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "q1147405$A1FE5D76-BFD3-41C2-80AC-13A7C1723682",
+              "rank": "normal"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P18",
+                "hash": "5c8f4500b4aa72f5bcec52eba93f5c45fe408b98",
+                "datavalue": {
+                  "value": "Камчадал.jpg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "q1147405$12516396-D4A9-4055-BEFC-5E494AA084EB",
+              "rank": "preferred"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "aafeb487708c837828783185f818c2e267e444de",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 41710,
+                    "id": "Q41710"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q1147405$30c0765d-4f10-dbac-2bea-b071d5e941bd",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q21682801": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "itelmenite"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "itelmenita"
+          },
+          "de": {
+            "language": "de",
+            "value": "Itelmenit"
+          },
+          "eu": {
+            "language": "eu",
+            "value": "Itelmenita"
+          },
+          "ta": {
+            "language": "ta",
+            "value": "ஐடெல்மெணைட்டு"
+          },
+          "tr": {
+            "language": "tr",
+            "value": "İtelmenit"
+          }
+        },
+        "aliases": {
+          "en": [
+            {
+              "language": "en",
+              "value": "IMA2015-047"
+            }
+          ],
+          "de": [
+            {
+              "language": "de",
+              "value": "IMA 2015-047"
+            }
+          ],
+          "ta": [
+            {
+              "language": "ta",
+              "value": "MA2015-047"
+            }
+          ]
+        },
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "7ad6e748e87d89c014f2f9b01de5a8b18ceeca1c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 12089225,
+                    "id": "Q12089225"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q21682801$6669230e-4aa7-dd12-5786-9c7b97d1ce1a",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "6ab428e6e74c25dd0d8288d83ab8a8f660ee20e8",
+                  "snaks": {
+                    "P248": [
+                      {
+                        "snaktype": "value",
+                        "property": "P248",
+                        "hash": "c68ac307a3a1184ae1becb0479e6c5678f37b28f",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 62626817,
+                            "id": "Q62626817"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P248"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Q4205277": {
+        "labels": {
+          "ru": {
+            "language": "ru",
+            "value": "ительменская мифология"
+          },
+          "en": {
+            "language": "en",
+            "value": "Itelmen mythology"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "イテリメン神話"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "5139cedc62b4807cda96280df522fb9dad03ca90",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 19718870,
+                    "id": "Q19718870"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q4205277$4cabd0b9-4505-c26c-06f6-327540652085",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q18634991": {
+        "labels": {
+          "ru": {
+            "language": "ru",
+            "value": "Ительменская литература"
+          },
+          "en": {
+            "language": "en",
+            "value": "Itelmen literature"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "伊捷尔缅文学"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "707d39dba680669e274adb260a4e2c0ef542444b",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 109551565,
+                    "id": "Q109551565"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q18634991$6C0CD61E-B290-4652-9DA3-3C815C9F5424",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q110006524": {
+        "labels": {
+          "de": {
+            "language": "de",
+            "value": "Itelmenische Literatur"
+          },
+          "en": {
+            "language": "en",
+            "value": "Itelmen literature"
+          }
+        },
+        "aliases": {},
+        "claims": {}
+      },
+      "Q65777599": {
+        "labels": {
+          "ru": {
+            "language": "ru",
+            "value": "Ительменская письменность"
+          },
+          "en": {
+            "language": "en",
+            "value": "Itelmen writing system"
+          }
+        },
+        "aliases": {},
+        "claims": {}
+      },
+      "Q58494210": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q58494210$3417be3e-4eda-a416-4d8a-d60ba292888e",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q2606172": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Kamchatkan"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Камчатски јазици"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "堪察加語系"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "ительменские языки"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "カムチャツカ語派"
+          },
+          "hi": {
+            "language": "hi",
+            "value": "कमचातकी भाषाएँ"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "llengües kamtxatkianes"
+          },
+          "es": {
+            "language": "es",
+            "value": "lenguas kamchatka"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "남부 축치캄차카어파"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "kamtšatkalaiset kielet"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "łéngue kamchatka"
+          },
+          "lv": {
+            "language": "lv",
+            "value": "Itelmeņu valodas"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "kamčatski jeziki"
+          },
+          "th": {
+            "language": "th",
+            "value": "กลุ่มภาษาคัมชัตกัน"
+          }
+        },
+        "aliases": {
+          "zh": [
+            {
+              "language": "zh",
+              "value": "堪察加語"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "камчатские языки"
+            }
+          ],
+          "ca": [
+            {
+              "language": "ca",
+              "value": "llengües kamtxatkes"
+            }
+          ],
+          "en": [
+            {
+              "language": "en",
+              "value": "Kamchatkan languages"
+            }
+          ]
+        },
+        "claims": {
+          "P17": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P17",
+                "hash": "4f09cb257b93cfd07b9283d0e0855f03e240f152",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 159,
+                    "id": "Q159"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2606172$c929e750-4689-c45d-dc82-55c9e97c8b47",
+              "rank": "normal"
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "9a249560a96363a23c99b59ae7f63f20a4b64f93",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 25295,
+                    "id": "Q25295"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q2606172$587BC03E-04CE-4B06-ADF2-68BD9ABA01DD",
+              "rank": "normal"
+            }
+          ]
+        }
+      },
+      "Q140482460": {
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Itelmen Stories"
+          }
+        },
+        "aliases": {},
+        "claims": {
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "29465f78f13add11b617f0de4ade56cd1122c19c",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 13442814,
+                    "id": "Q13442814"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q140482460$2756B9DB-0280-4662-9358-2DC71D5EDB5E",
+              "rank": "normal"
+            }
+          ]
+        }
+      }
+    },
+    "commons": [
+      {
+        "ns": 6,
+        "title": "File:Хижины камчадалов гравюра.JPG",
+        "pageid": 22506416,
+        "size": 536,
+        "wordcount": 7,
+        "snippet": "DescriptionХижины камчадалов гравюра.JPG English: <span class=\"searchmatch\">Kamchadals</span> houses in Kamchatka. &quot;Хижины камчадалов&quot; на Камчатке. Гравюра 18 века. Date 18 сentury Source",
+        "timestamp": "2026-12-11T13:40:57Z",
+        "query": "Kamchadal flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Historisch dagverhaal der reize van den heer de Lesseps, - zedert het verlaaten van den Heer Graaf de La Perouse en zijne togtgenooten in de haven van St. Pieter & Paulus (IA historischdagver00less 0).pdf",
+        "pageid": 195368873,
+        "size": 2070,
+        "wordcount": 21,
+        "snippet": "Y8 blank) Includes: &quot;Daria&quot;, brief rhyme with musical notation in the <span class=\"searchmatch\">Kamchadal</span> language, v. 1, p. 88; &quot;Woordenboek der Kamschatsche, Koriaksche, Tchouktchische",
+        "timestamp": "2026-11-12T01:38:21Z",
+        "query": "Kamchadal flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Lloyd's Register of Shipping 1933 Steamers.pdf",
+        "pageid": 123191128,
+        "size": 556,
+        "wordcount": 152,
+        "snippet": "77415\n77403\n774-08\n77416\n77426\n77409\n77419\n77428\n77418\n77420\n77Hl\n\nK\n<span class=\"searchmatch\">Kamchadal</span> ............\nKamerun ...............\nKankyo :Marn.........\nKt1no i\\Iaru",
+        "timestamp": "2025-02-17T18:23:41Z",
+        "query": "Kamchadal flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Half-hour recreations in popular science (IA cu31924012238527).pdf",
+        "pageid": 97538914,
+        "size": 1212,
+        "wordcount": 21,
+        "snippet": "and zo-\n\n92,\n\nage, 347.\n\nJohn Frederick Meckel,\n\n39, 45, 46k\n\n\nINDEX\n<span class=\"searchmatch\">Kamchadals</span> of North-eastern\n\nAsia, 344.\n\nKant, 259.\n\nXI\n\nLuminous hydrogen gas, x",
+        "timestamp": "2026-09-17T17:20:41Z",
+        "query": "Kamchadal banner"
+      },
+      {
+        "ns": 6,
+        "title": "File:Ительмен.gif",
+        "pageid": 49930799,
+        "size": 830,
+        "wordcount": 21,
+        "snippet": "The original description page was here. All following user names refer to mhr.wikipedia. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-26T16:47:17Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Chukotko-Kamchatkan map.svg",
+        "pageid": 87654005,
+        "size": 761,
+        "wordcount": 158,
+        "snippet": "author name string: Noahedits URL: https://commons.wikimedia.org/wiki/user:Noahedits Wikimedia username: Noahedits determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-14T09:40:53Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:ISBN 9789232040961 UNESCO Atlas des langues en danger dans le monde - Seconde édition 2010 - 189451fre.pdf",
+        "pageid": 163434888,
+        "size": 595,
+        "wordcount": 174,
+        "snippet": "3.0 igotruetrue English Atlas of the World&#039;s <span class=\"searchmatch\">Languages</span> in Danger - Second edition 2010 (French-<span class=\"searchmatch\">language</span> translation of the third edition of the English",
+        "timestamp": "2026-11-28T21:52:50Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Histoire et description du Kamtchatka (microforme) (IA cihm 18197).pdf",
+        "pageid": 100036853,
+        "size": 1586,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-30T23:15:39Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Voyage en Siberie; contenant la Description du Kamtchatka; ou, l’on trouve; I. Les Moeurs and les Coutumes des Habitants du Kamtchatka (IA dli.granth.90383).pdf",
+        "pageid": 105053648,
+        "size": 1455,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-01T09:18:10Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:An account of a geographical and astronomical expedition to the northern parts of Russia, - for ascertaining the degrees of latitude and longitude of the mouth of the river Kovima (IA accountofgeograp00saue).pdf",
+        "pageid": 97983445,
+        "size": 2854,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-04T15:53:06Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Epea pteroenta, conveying revelations of the past (IA epeapteroentacon00benmiala).pdf",
+        "pageid": 95160049,
+        "size": 754,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-04T11:34:36Z",
+        "query": "Língua itelmen standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:A new voyage round the world, in the years 1823, 24, 25, and 26 (IA newvoyageworld00kotzrich).pdf",
+        "pageid": 95870255,
+        "size": 942,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-28T04:26:23Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Das Kind in Brauch und Sitte der Volker - anthropologische Studien (IA b21705446 0002).pdf",
+        "pageid": 93129773,
+        "size": 1140,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-14T08:27:52Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:A New Voyage Round the World, in the Year 1823,24,25, and 26 (in Two Volumes, Vol.II) (IA dli.granth.34934).pdf",
+        "pageid": 103968780,
+        "size": 1081,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-09T02:54:21Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:A new voyage round the world, in the years 1823, 24, 25 and 26 (microform) (IA cihm 36176).pdf",
+        "pageid": 99370965,
+        "size": 1311,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-28T04:26:25Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:A new voyage round the world in the years 1823, 24, 25, and 26 (IA newvoyageroundwo02kotz).pdf",
+        "pageid": 91642743,
+        "size": 1088,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-28T04:26:39Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nieuwe ontdekkingsreize rondom de wereld in de jaren 1823, 24, 25 en 26 (microform) (IA cihm 18421).pdf",
+        "pageid": 99281402,
+        "size": 1459,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-09-21T20:24:50Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Navi.pdf",
+        "pageid": 30366394,
+        "size": 430,
+        "wordcount": 157,
+        "snippet": "wikibooks.org//en.wikipedia.org/wiki/<span class=\"searchmatch\">Itelmen</span>_<span class=\"searchmatch\">language</span>\n#unreleased\nhttp://en.wikibooks.org//en.wikipedia.org/wiki/Malay_<span class=\"searchmatch\">language</span>\nhttp://en.wikibooks.org//en.wikipedia",
+        "timestamp": "2020-10-27T20:19:57Z",
+        "query": "Itelmen language standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Map of Russia - Itelmenes(2008-03).png",
+        "pageid": 9676451,
+        "size": 1081,
+        "wordcount": 21,
+        "snippet": "The original description page was here. All following user names refer to fr.wikipedia. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-21T19:36:46Z",
+        "query": "itelmène standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Origin and history of the name of Taylor, with biographies of all the most noted persons of that name. And an account of the origin of surnames and forenames. Together wit (IA originhistoryofn1902amer).pdf",
+        "pageid": 197367454,
+        "size": 1218,
+        "wordcount": 15,
+        "snippet": "warlike tribe\nwho live on the left bank of the river Columbia. The\n\n<span class=\"searchmatch\">Kamtchadales</span>, Koriakes, and Kuriles, have\nthem significant names.\n\nall\n\nof\n\nSURNAMES",
+        "timestamp": "2026-08-16T18:26:43Z",
+        "query": "Kamtchadale flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:History of the names of men, nations, and places, in their connection with the progress of civilization; (IA historyofnamesof01salvuoft).pdf",
+        "pageid": 202787967,
+        "size": 1106,
+        "wordcount": 21,
+        "snippet": "warlike tribe\nriver Columbia.\n\nwho live on the left bank of the\n\nThe <span class=\"searchmatch\">Kamtchadales</span>, Koriakes, and Kuriles,\n\nhave all of them significant names.\n\nA young",
+        "timestamp": "2026-11-12T17:34:18Z",
+        "query": "Kamtchadale flag"
+      },
+      {
+        "ns": 6,
+        "title": "File:Common habit of a Kamtchadale with here child in 1768. Kamtchadale dans son habit ordinaire (NYPL b14140320-1638303).tiff",
+        "pageid": 50994288,
+        "size": 1710,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-14T14:03:59Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Full dress of a Kamtchadale in 1768. Kamtchadale dans sa plus grande Parûre (NYPL b14140320-1638301).tiff",
+        "pageid": 50994251,
+        "size": 1680,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-17T15:54:08Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Full dress of a Kamtchadale in 1768. Kamtchadale dans sa plus grande Parûre (NYPL b14140320-1638301).jpg",
+        "pageid": 51056301,
+        "size": 1704,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-17T15:54:07Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Common habit of a Kamtchadale with here child in 1768. Kamtchadale dans son habit ordinaire (NYPL b14140320-1638303).jpg",
+        "pageid": 51056353,
+        "size": 1789,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-14T14:03:58Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Femme kamtchadale dans son habit de cérémonie. - btv1b100510262.jpg",
+        "pageid": 162008854,
+        "size": 1493,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-09T21:02:46Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Jean-Baptiste Tilliard Femme kamtchadale das son habit de ceremonie.jpg",
+        "pageid": 17767973,
+        "size": 577,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-02T09:07:57Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Femme kamtchadale avec ses enfants, dans son Habit ordinaire. - J.B. Le Prince del. ; J.B. Tilliard sculp. - btv1b10051043j.jpg",
+        "pageid": 161257521,
+        "size": 1572,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-10T20:40:39Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Types de kamtchadales.jpg",
+        "pageid": 30384838,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-27T22:49:12Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Map of Russia - Aléoutes Alioutors Kamtchadales(2008-03).png",
+        "pageid": 9699937,
+        "size": 1146,
+        "wordcount": 21,
+        "snippet": "The original description page was here. All following user names refer to fr.wikipedia. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-14T09:41:27Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Cartes et figures du troisième voyage de Cook, 1785 Traineau des Kamtchadales (19385221230).jpg",
+        "pageid": 51618664,
+        "size": 1835,
+        "wordcount": 144,
+        "snippet": "publication date: 10 July 2015 operator: Flickr described at URL: https://www.flickr.com/photos/fdctsevilla/19385221230/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-27T11:27:31Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Nouvelle géographie universelle - la terre et les hommes (1876) (14593358907).jpg",
+        "pageid": 43185525,
+        "size": 5323,
+        "wordcount": 49,
+        "snippet": "circumstances: circa operator: Flickr described at URL: https://www.flickr.com/photos/internetarchivebookimages/14593358907 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-17T11:01:36Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Homme du peuple indou.jpg",
+        "pageid": 30384777,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-16T05:46:05Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Soldat japonais 3.jpg",
+        "pageid": 30384826,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-14T17:41:47Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Koreck.jpg",
+        "pageid": 30384802,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-08T10:36:21Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Famille tartare katschentzes.jpg",
+        "pageid": 30384754,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-20T13:02:26Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Indou jouant du pennak.jpg",
+        "pageid": 30384784,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-09T13:46:01Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Groom in calcutta.jpg",
+        "pageid": 30384766,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-04-05T18:51:37Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Soldat japonais 2.jpg",
+        "pageid": 30384825,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-19T01:14:58Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Douran.jpg",
+        "pageid": 30384748,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-10T15:59:41Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:General japonais.jpg",
+        "pageid": 30384762,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-01T01:10:18Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Sous officier de cipahys2.jpg",
+        "pageid": 30384832,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-05-05T14:20:14Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Marchand chinois.jpg",
+        "pageid": 30384805,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-02T21:16:46Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Infanterie japonais musicien.jpg",
+        "pageid": 30384788,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-08T15:04:00Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Jeune fille indoue2.jpg",
+        "pageid": 30384799,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-10T10:50:04Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Karian.jpg",
+        "pageid": 30384800,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-22T23:24:50Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Jeune fille des monts imalaya.jpg",
+        "pageid": 30384795,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-16T12:14:32Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Soldat afghan.jpg",
+        "pageid": 30384816,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-04T07:52:00Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Parasol japonais.jpg",
+        "pageid": 30384809,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-27T02:05:16Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Groom in calcutta2.jpg",
+        "pageid": 30384771,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-18T00:23:36Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:Cavalier japonais.jpg",
+        "pageid": 30384747,
+        "size": 1981,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-20T04:15:25Z",
+        "query": "Kamtchadale standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77738 盛京時報 第420卷.pdf",
+        "pageid": 131519107,
+        "size": 109109,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-06T17:38:07Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77737 盛京時報 第419卷.pdf",
+        "pageid": 131519070,
+        "size": 105772,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-10T21:21:45Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77720 盛京時報 第418卷.pdf",
+        "pageid": 131519002,
+        "size": 177231,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-06T13:40:12Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77718 盛京時報 第416卷.pdf",
+        "pageid": 131518753,
+        "size": 159614,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-02T01:44:00Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77771 盛京時報 第430卷.pdf",
+        "pageid": 131519469,
+        "size": 140002,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-16T22:38:24Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77714 盛京時報 第412卷.pdf",
+        "pageid": 131518590,
+        "size": 163635,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-30T04:33:15Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77770 盛京時報 第429卷.pdf",
+        "pageid": 131519421,
+        "size": 112048,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-14T20:49:47Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC403-312001077800-110955 蒙古遊牧記 卷九.pdf",
+        "pageid": 125519409,
+        "size": 1019,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-27T07:32:39Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77356 盛京時報 第438卷.pdf",
+        "pageid": 131519658,
+        "size": 60844,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-18T22:03:58Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC403-312001084573-113626 雲南備征志 清道光11年(1831) 卷五.pdf",
+        "pageid": 125637241,
+        "size": 1129,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-28T11:32:07Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC416-02jh004631-14498 歷代地理志韻編今釋.pdf",
+        "pageid": 133306874,
+        "size": 19624,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-09-21T01:08:59Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77768 盛京時報 第427卷.pdf",
+        "pageid": 131519325,
+        "size": 131715,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-10T22:09:32Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77715 盛京時報 第413卷.pdf",
+        "pageid": 131518625,
+        "size": 168378,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-24T01:21:25Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77395 盛京時報 第318卷.pdf",
+        "pageid": 131511599,
+        "size": 191011,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-04T19:57:07Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77584 盛京時報 第359卷.pdf",
+        "pageid": 131513204,
+        "size": 208295,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-06T00:37:26Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77773 盛京時報 第432卷.pdf",
+        "pageid": 131519513,
+        "size": 164051,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-01T22:29:42Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77743 盛京時報 第425卷.pdf",
+        "pageid": 131519254,
+        "size": 120377,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-10T13:27:18Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:清史稿(一百十四).djvu",
+        "pageid": 67658572,
+        "size": 741,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-06T17:46:04Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:清史稿(一百四十二).djvu",
+        "pageid": 67658723,
+        "size": 743,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-22T10:54:30Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77742 盛京時報 第424卷.pdf",
+        "pageid": 131519222,
+        "size": 97386,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-08T19:07:35Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77562 盛京時報 第353卷.pdf",
+        "pageid": 131513060,
+        "size": 213137,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-14T23:00:43Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77526 盛京時報 第340卷.pdf",
+        "pageid": 131512676,
+        "size": 192001,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-09T21:56:20Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC416-13jh000470-42847 親民電報匯編索引.pdf",
+        "pageid": 131096616,
+        "size": 35106,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-26T17:33:21Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77586 盛京時報 第361卷.pdf",
+        "pageid": 131513301,
+        "size": 204138,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-21T01:31:57Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77495 盛京時報 第333卷.pdf",
+        "pageid": 131512450,
+        "size": 162269,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-16T19:04:08Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77740 盛京時報 第422卷.pdf",
+        "pageid": 131519173,
+        "size": 137506,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-08-16T17:07:05Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77612 盛京時報 第371卷.pdf",
+        "pageid": 131544404,
+        "size": 203278,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-19T22:28:26Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77447 盛京時報 第325卷.pdf",
+        "pageid": 131511838,
+        "size": 171420,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-15T05:14:17Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC403-312001075062-153626 南昌縣誌 民國24年(1935) 卷七十九.pdf",
+        "pageid": 125452060,
+        "size": 1777,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-03-05T12:31:13Z",
+        "query": "伊捷爾緬語 standard"
+      },
+      {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77760 盛京時報 第196卷.pdf",
+        "pageid": 131508139,
+        "size": 104197,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-08T22:49:06Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    ],
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "status": "provider_not_configured",
+      "records": [],
+      "errors": []
+    },
+    "equivalences": [
+      {
+        "text": "Itelmen",
+        "language": "en",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamchadal",
+        "language": "en",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen language",
+        "language": "en",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Língua itelmen",
+        "language": "pt",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma itelmen",
+        "language": "es",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma itelmeno",
+        "language": "es",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Idioma kamchadal",
+        "language": "es",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "itelmène",
+        "language": "fr",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamtchadale",
+        "language": "fr",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenisch",
+        "language": "de",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "itelmenische Sprache",
+        "language": "de",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "ительменский язык",
+        "language": "ru",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "камчадальский язык",
+        "language": "ru",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "западноительменский язык",
+        "language": "ru",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "لغة إيتلمينية",
+        "language": "ar",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "伊捷爾緬語",
+        "language": "zh",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "イテリメン語",
+        "language": "ja",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "カムチャダール語",
+        "language": "ja",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "이텔멘어",
+        "language": "ko",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "lingua Itelmen",
+        "language": "it",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "İtelmence",
+        "language": "tr",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "itl",
+        "language": "tr",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "język itelmeński",
+        "language": "pl",
+        "entity": "Q33624",
+        "source": "https://www.wikidata.org/wiki/Q33624",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmens",
+        "language": "en",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamchadal",
+        "language": "en",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenos",
+        "language": "es",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen",
+        "language": "es",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmeno",
+        "language": "es",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamchadal",
+        "language": "es",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmeni",
+        "language": "es",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "itelmén",
+        "language": "es",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmènes",
+        "language": "fr",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itel'menes",
+        "language": "fr",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itel'meny",
+        "language": "fr",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmène",
+        "language": "fr",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenes",
+        "language": "fr",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenen",
+        "language": "de",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itälmen",
+        "language": "de",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "ительмены",
+        "language": "ru",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "ительмы",
+        "language": "ru",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "ительмен",
+        "language": "ru",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "إيتلمنس",
+        "language": "ar",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "伊捷尔缅族",
+        "language": "zh",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "堪察加人",
+        "language": "zh",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "イテリメン族",
+        "language": "ja",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "カムチャダール族",
+        "language": "ja",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "イテリメン",
+        "language": "ja",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "カムチャダール",
+        "language": "ja",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "이텔멘족",
+        "language": "ko",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmeni",
+        "language": "it",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamchadal",
+        "language": "it",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen",
+        "language": "it",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Etelmen",
+        "language": "it",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "İtelmenler",
+        "language": "tr",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenen",
+        "language": "nl",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmeni",
+        "language": "nl",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmeni",
+        "language": "pl",
+        "entity": "Q1147405",
+        "source": "https://www.wikidata.org/wiki/Q1147405",
+        "status": "candidate"
+      },
+      {
+        "text": "itelmenite",
+        "language": "en",
+        "entity": "Q21682801",
+        "source": "https://www.wikidata.org/wiki/Q21682801",
+        "status": "candidate"
+      },
+      {
+        "text": "IMA2015-047",
+        "language": "en",
+        "entity": "Q21682801",
+        "source": "https://www.wikidata.org/wiki/Q21682801",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenit",
+        "language": "de",
+        "entity": "Q21682801",
+        "source": "https://www.wikidata.org/wiki/Q21682801",
+        "status": "candidate"
+      },
+      {
+        "text": "IMA 2015-047",
+        "language": "de",
+        "entity": "Q21682801",
+        "source": "https://www.wikidata.org/wiki/Q21682801",
+        "status": "candidate"
+      },
+      {
+        "text": "İtelmenit",
+        "language": "tr",
+        "entity": "Q21682801",
+        "source": "https://www.wikidata.org/wiki/Q21682801",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen mythology",
+        "language": "en",
+        "entity": "Q4205277",
+        "source": "https://www.wikidata.org/wiki/Q4205277",
+        "status": "candidate"
+      },
+      {
+        "text": "ительменская мифология",
+        "language": "ru",
+        "entity": "Q4205277",
+        "source": "https://www.wikidata.org/wiki/Q4205277",
+        "status": "candidate"
+      },
+      {
+        "text": "イテリメン神話",
+        "language": "ja",
+        "entity": "Q4205277",
+        "source": "https://www.wikidata.org/wiki/Q4205277",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen literature",
+        "language": "en",
+        "entity": "Q18634991",
+        "source": "https://www.wikidata.org/wiki/Q18634991",
+        "status": "candidate"
+      },
+      {
+        "text": "Ительменская литература",
+        "language": "ru",
+        "entity": "Q18634991",
+        "source": "https://www.wikidata.org/wiki/Q18634991",
+        "status": "candidate"
+      },
+      {
+        "text": "伊捷尔缅文学",
+        "language": "zh",
+        "entity": "Q18634991",
+        "source": "https://www.wikidata.org/wiki/Q18634991",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen literature",
+        "language": "en",
+        "entity": "Q110006524",
+        "source": "https://www.wikidata.org/wiki/Q110006524",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenische Literatur",
+        "language": "de",
+        "entity": "Q110006524",
+        "source": "https://www.wikidata.org/wiki/Q110006524",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen writing system",
+        "language": "en",
+        "entity": "Q65777599",
+        "source": "https://www.wikidata.org/wiki/Q65777599",
+        "status": "candidate"
+      },
+      {
+        "text": "Ительменская письменность",
+        "language": "ru",
+        "entity": "Q65777599",
+        "source": "https://www.wikidata.org/wiki/Q65777599",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+        "language": "en",
+        "entity": "Q58494210",
+        "source": "https://www.wikidata.org/wiki/Q58494210",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+        "language": "nl",
+        "entity": "Q58494210",
+        "source": "https://www.wikidata.org/wiki/Q58494210",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamchatkan",
+        "language": "en",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "Kamchatkan languages",
+        "language": "en",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "lenguas kamchatka",
+        "language": "es",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "ительменские языки",
+        "language": "ru",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "камчатские языки",
+        "language": "ru",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "堪察加語系",
+        "language": "zh",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "堪察加語",
+        "language": "zh",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "カムチャツカ語派",
+        "language": "ja",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "남부 축치캄차카어파",
+        "language": "ko",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "कमचातकी भाषाएँ",
+        "language": "hi",
+        "entity": "Q2606172",
+        "source": "https://www.wikidata.org/wiki/Q2606172",
+        "status": "candidate"
+      },
+      {
+        "text": "Itelmen Stories",
+        "language": "en",
+        "entity": "Q140482460",
+        "source": "https://www.wikidata.org/wiki/Q140482460",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Itelmen",
+      "en|Kamchadal",
+      "en|Itelmen language",
+      "pt|Língua itelmen",
+      "es|Idioma itelmen",
+      "es|Idioma itelmeno",
+      "es|Idioma kamchadal",
+      "fr|itelmène",
+      "fr|Kamtchadale",
+      "de|Itelmenisch",
+      "de|itelmenische Sprache",
+      "ru|ительменский язык",
+      "ru|камчадальский язык",
+      "ru|западноительменский язык",
+      "ar|لغة إيتلمينية",
+      "zh|伊捷爾緬語",
+      "ja|イテリメン語",
+      "ja|カムチャダール語",
+      "ko|이텔멘어",
+      "it|lingua Itelmen",
+      "tr|İtelmence",
+      "tr|itl",
+      "pl|język itelmeński",
+      "en|Itelmens",
+      "es|Itelmenos",
+      "es|Itelmen",
+      "es|Itelmeno",
+      "es|Kamchadal",
+      "es|Itelmeni",
+      "es|itelmén",
+      "fr|Itelmènes",
+      "fr|Itel'menes",
+      "fr|Itel'meny",
+      "fr|Itelmène",
+      "fr|Itelmenes",
+      "de|Itelmenen",
+      "de|Itälmen",
+      "ru|ительмены",
+      "ru|ительмы",
+      "ru|ительмен",
+      "ar|إيتلمنس",
+      "zh|伊捷尔缅族",
+      "zh|堪察加人",
+      "ja|イテリメン族",
+      "ja|カムチャダール族",
+      "ja|イテリメン",
+      "ja|カムチャダール",
+      "ko|이텔멘족",
+      "it|Itelmeni",
+      "it|Kamchadal",
+      "it|Itelmen",
+      "it|Etelmen",
+      "tr|İtelmenler",
+      "nl|Itelmenen",
+      "nl|Itelmeni",
+      "pl|Itelmeni",
+      "en|itelmenite",
+      "en|IMA2015-047",
+      "de|Itelmenit",
+      "de|IMA 2015-047",
+      "tr|İtelmenit",
+      "en|Itelmen mythology",
+      "ru|ительменская мифология",
+      "ja|イテリメン神話",
+      "en|Itelmen literature",
+      "ru|Ительменская литература",
+      "zh|伊捷尔缅文学",
+      "de|Itelmenische Literatur",
+      "en|Itelmen writing system",
+      "ru|Ительменская письменность",
+      "en|Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+      "nl|Itelmenite, Na2CuMg2(SO4)4, a new anhydrous sulphate mineral from the Tolbachik volcano",
+      "en|Kamchatkan",
+      "en|Kamchatkan languages",
+      "es|lenguas kamchatka",
+      "ru|ительменские языки",
+      "ru|камчатские языки",
+      "zh|堪察加語系",
+      "zh|堪察加語",
+      "ja|カムチャツカ語派",
+      "ko|남부 축치캄차카어파",
+      "hi|कमचातकी भाषाएँ",
+      "en|Itelmen Stories"
+    ],
+    "commons_queries_done": [
+      "Itelmen flag",
+      "Itelmen banner",
+      "Itelmen coat of arms",
+      "Itelmen standard",
+      "Kamchadal flag",
+      "Kamchadal banner",
+      "Kamchadal coat of arms",
+      "Kamchadal standard",
+      "Itelmen language flag",
+      "Itelmen language banner",
+      "Itelmen language coat of arms",
+      "Itelmen language standard",
+      "Língua itelmen flag",
+      "Língua itelmen banner",
+      "Língua itelmen coat of arms",
+      "Língua itelmen standard",
+      "Idioma itelmen flag",
+      "Idioma itelmen banner",
+      "Idioma itelmen coat of arms",
+      "Idioma itelmen standard",
+      "Idioma itelmeno flag",
+      "Idioma itelmeno banner",
+      "Idioma itelmeno coat of arms",
+      "Idioma itelmeno standard",
+      "Idioma kamchadal flag",
+      "Idioma kamchadal banner",
+      "Idioma kamchadal coat of arms",
+      "Idioma kamchadal standard",
+      "itelmène flag",
+      "itelmène banner",
+      "itelmène coat of arms",
+      "itelmène standard",
+      "Kamtchadale flag",
+      "Kamtchadale banner",
+      "Kamtchadale coat of arms",
+      "Kamtchadale standard",
+      "Itelmenisch flag",
+      "Itelmenisch banner",
+      "Itelmenisch coat of arms",
+      "Itelmenisch standard",
+      "itelmenische Sprache flag",
+      "itelmenische Sprache banner",
+      "itelmenische Sprache coat of arms",
+      "itelmenische Sprache standard",
+      "ительменский язык flag",
+      "ительменский язык banner",
+      "ительменский язык coat of arms",
+      "ительменский язык standard",
+      "камчадальский язык flag",
+      "камчадальский язык banner",
+      "камчадальский язык coat of arms",
+      "камчадальский язык standard",
+      "западноительменский язык flag",
+      "западноительменский язык banner",
+      "западноительменский язык coat of arms",
+      "западноительменский язык standard",
+      "لغة إيتلمينية flag",
+      "لغة إيتلمينية banner",
+      "لغة إيتلمينية coat of arms",
+      "لغة إيتلمينية standard",
+      "伊捷爾緬語 flag",
+      "伊捷爾緬語 banner",
+      "伊捷爾緬語 coat of arms",
+      "伊捷爾緬語 standard"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Itelmen",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Kamchadal",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Itelmen language",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Língua itelmen",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma itelmen",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma itelmeno",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma kamchadal",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "itelmène",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Kamtchadale",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Itelmenisch",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "itelmenische Sprache",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "ительменский язык",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "камчадальский язык",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "западноительменский язык",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "لغة إيتلمينية",
+        "status": "manual_review"
+      },
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "伊捷爾緬語",
+        "status": "manual_review"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Itelmen",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Kamchadal",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Itelmen language",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Língua itelmen",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma itelmen",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma itelmeno",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Idioma kamchadal",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "itelmène",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Kamtchadale",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Itelmenisch",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "itelmenische Sprache",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "ительменский язык",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "камчадальский язык",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "западноительменский язык",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "لغة إيتلمينية",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "伊捷爾緬語",
+        "status": "manual_review"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Хижины камчадалов гравюра.JPG",
+        "pageid": 22506416,
+        "size": 536,
+        "wordcount": 7,
+        "snippet": "DescriptionХижины камчадалов гравюра.JPG English: <span class=\"searchmatch\">Kamchadals</span> houses in Kamchatka. &quot;Хижины камчадалов&quot; на Камчатке. Гравюра 18 века. Date 18 сentury Source",
+        "timestamp": "2026-12-11T13:40:57Z",
+        "query": "Kamchadal flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Historisch dagverhaal der reize van den heer de Lesseps, - zedert het verlaaten van den Heer Graaf de La Perouse en zijne togtgenooten in de haven van St. Pieter & Paulus (IA historischdagver00less 0).pdf",
+        "pageid": 195368873,
+        "size": 2070,
+        "wordcount": 21,
+        "snippet": "Y8 blank) Includes: &quot;Daria&quot;, brief rhyme with musical notation in the <span class=\"searchmatch\">Kamchadal</span> language, v. 1, p. 88; &quot;Woordenboek der Kamschatsche, Koriaksche, Tchouktchische",
+        "timestamp": "2026-11-12T01:38:21Z",
+        "query": "Kamchadal flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Lloyd's Register of Shipping 1933 Steamers.pdf",
+        "pageid": 123191128,
+        "size": 556,
+        "wordcount": 152,
+        "snippet": "77415\n77403\n774-08\n77416\n77426\n77409\n77419\n77428\n77418\n77420\n77Hl\n\nK\n<span class=\"searchmatch\">Kamchadal</span> ............\nKamerun ...............\nKankyo :Marn.........\nKt1no i\\Iaru",
+        "timestamp": "2025-02-17T18:23:41Z",
+        "query": "Kamchadal flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Half-hour recreations in popular science (IA cu31924012238527).pdf",
+        "pageid": 97538914,
+        "size": 1212,
+        "wordcount": 21,
+        "snippet": "and zo-\n\n92,\n\nage, 347.\n\nJohn Frederick Meckel,\n\n39, 45, 46k\n\n\nINDEX\n<span class=\"searchmatch\">Kamchadals</span> of North-eastern\n\nAsia, 344.\n\nKant, 259.\n\nXI\n\nLuminous hydrogen gas, x",
+        "timestamp": "2026-09-17T17:20:41Z",
+        "query": "Kamchadal banner"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Ительмен.gif",
+        "pageid": 49930799,
+        "size": 830,
+        "wordcount": 21,
+        "snippet": "The original description page was here. All following user names refer to mhr.wikipedia. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-26T16:47:17Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Chukotko-Kamchatkan map.svg",
+        "pageid": 87654005,
+        "size": 761,
+        "wordcount": 158,
+        "snippet": "author name string: Noahedits URL: https://commons.wikimedia.org/wiki/user:Noahedits Wikimedia username: Noahedits determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-14T09:40:53Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:ISBN 9789232040961 UNESCO Atlas des langues en danger dans le monde - Seconde édition 2010 - 189451fre.pdf",
+        "pageid": 163434888,
+        "size": 595,
+        "wordcount": 174,
+        "snippet": "3.0 igotruetrue English Atlas of the World&#039;s <span class=\"searchmatch\">Languages</span> in Danger - Second edition 2010 (French-<span class=\"searchmatch\">language</span> translation of the third edition of the English",
+        "timestamp": "2026-11-28T21:52:50Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Histoire et description du Kamtchatka (microforme) (IA cihm 18197).pdf",
+        "pageid": 100036853,
+        "size": 1586,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-30T23:15:39Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Voyage en Siberie; contenant la Description du Kamtchatka; ou, l’on trouve; I. Les Moeurs and les Coutumes des Habitants du Kamtchatka (IA dli.granth.90383).pdf",
+        "pageid": 105053648,
+        "size": 1455,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-01T09:18:10Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:An account of a geographical and astronomical expedition to the northern parts of Russia, - for ascertaining the degrees of latitude and longitude of the mouth of the river Kovima (IA accountofgeograp00saue).pdf",
+        "pageid": 97983445,
+        "size": 2854,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-04T15:53:06Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Epea pteroenta, conveying revelations of the past (IA epeapteroentacon00benmiala).pdf",
+        "pageid": 95160049,
+        "size": 754,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-04T11:34:36Z",
+        "query": "Língua itelmen standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A new voyage round the world, in the years 1823, 24, 25, and 26 (IA newvoyageworld00kotzrich).pdf",
+        "pageid": 95870255,
+        "size": 942,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-28T04:26:23Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Das Kind in Brauch und Sitte der Volker - anthropologische Studien (IA b21705446 0002).pdf",
+        "pageid": 93129773,
+        "size": 1140,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-14T08:27:52Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A New Voyage Round the World, in the Year 1823,24,25, and 26 (in Two Volumes, Vol.II) (IA dli.granth.34934).pdf",
+        "pageid": 103968780,
+        "size": 1081,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-09T02:54:21Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A new voyage round the world, in the years 1823, 24, 25 and 26 (microform) (IA cihm 36176).pdf",
+        "pageid": 99370965,
+        "size": 1311,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-28T04:26:25Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:A new voyage round the world in the years 1823, 24, 25, and 26 (IA newvoyageroundwo02kotz).pdf",
+        "pageid": 91642743,
+        "size": 1088,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-02-28T04:26:39Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nieuwe ontdekkingsreize rondom de wereld in de jaren 1823, 24, 25 en 26 (microform) (IA cihm 18421).pdf",
+        "pageid": 99281402,
+        "size": 1459,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-09-21T20:24:50Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Navi.pdf",
+        "pageid": 30366394,
+        "size": 430,
+        "wordcount": 157,
+        "snippet": "wikibooks.org//en.wikipedia.org/wiki/<span class=\"searchmatch\">Itelmen</span>_<span class=\"searchmatch\">language</span>\n#unreleased\nhttp://en.wikibooks.org//en.wikipedia.org/wiki/Malay_<span class=\"searchmatch\">language</span>\nhttp://en.wikibooks.org//en.wikipedia",
+        "timestamp": "2020-10-27T20:19:57Z",
+        "query": "Itelmen language standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Map of Russia - Itelmenes(2008-03).png",
+        "pageid": 9676451,
+        "size": 1081,
+        "wordcount": 21,
+        "snippet": "The original description page was here. All following user names refer to fr.wikipedia. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-21T19:36:46Z",
+        "query": "itelmène standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Origin and history of the name of Taylor, with biographies of all the most noted persons of that name. And an account of the origin of surnames and forenames. Together wit (IA originhistoryofn1902amer).pdf",
+        "pageid": 197367454,
+        "size": 1218,
+        "wordcount": 15,
+        "snippet": "warlike tribe\nwho live on the left bank of the river Columbia. The\n\n<span class=\"searchmatch\">Kamtchadales</span>, Koriakes, and Kuriles, have\nthem significant names.\n\nall\n\nof\n\nSURNAMES",
+        "timestamp": "2026-08-16T18:26:43Z",
+        "query": "Kamtchadale flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:History of the names of men, nations, and places, in their connection with the progress of civilization; (IA historyofnamesof01salvuoft).pdf",
+        "pageid": 202787967,
+        "size": 1106,
+        "wordcount": 21,
+        "snippet": "warlike tribe\nriver Columbia.\n\nwho live on the left bank of the\n\nThe <span class=\"searchmatch\">Kamtchadales</span>, Koriakes, and Kuriles,\n\nhave all of them significant names.\n\nA young",
+        "timestamp": "2026-11-12T17:34:18Z",
+        "query": "Kamtchadale flag"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Common habit of a Kamtchadale with here child in 1768. Kamtchadale dans son habit ordinaire (NYPL b14140320-1638303).tiff",
+        "pageid": 50994288,
+        "size": 1710,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-14T14:03:59Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Full dress of a Kamtchadale in 1768. Kamtchadale dans sa plus grande Parûre (NYPL b14140320-1638301).tiff",
+        "pageid": 50994251,
+        "size": 1680,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-17T15:54:08Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Full dress of a Kamtchadale in 1768. Kamtchadale dans sa plus grande Parûre (NYPL b14140320-1638301).jpg",
+        "pageid": 51056301,
+        "size": 1704,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-17T15:54:07Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Common habit of a Kamtchadale with here child in 1768. Kamtchadale dans son habit ordinaire (NYPL b14140320-1638303).jpg",
+        "pageid": 51056353,
+        "size": 1789,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-14T14:03:58Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Femme kamtchadale dans son habit de cérémonie. - btv1b100510262.jpg",
+        "pageid": 162008854,
+        "size": 1493,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-09T21:02:46Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Jean-Baptiste Tilliard Femme kamtchadale das son habit de ceremonie.jpg",
+        "pageid": 17767973,
+        "size": 577,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-02T09:07:57Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Femme kamtchadale avec ses enfants, dans son Habit ordinaire. - J.B. Le Prince del. ; J.B. Tilliard sculp. - btv1b10051043j.jpg",
+        "pageid": 161257521,
+        "size": 1572,
+        "wordcount": 21,
+        "snippet": "https://creativecommons.org/publicdomain/mark/1.0/PDMCreative Commons Public Domain Mark 1.0falsefalse English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-10T20:40:39Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Types de kamtchadales.jpg",
+        "pageid": 30384838,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-27T22:49:12Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Map of Russia - Aléoutes Alioutors Kamtchadales(2008-03).png",
+        "pageid": 9699937,
+        "size": 1146,
+        "wordcount": 21,
+        "snippet": "The original description page was here. All following user names refer to fr.wikipedia. English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-14T09:41:27Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Cartes et figures du troisième voyage de Cook, 1785 Traineau des Kamtchadales (19385221230).jpg",
+        "pageid": 51618664,
+        "size": 1835,
+        "wordcount": 144,
+        "snippet": "publication date: 10 July 2015 operator: Flickr described at URL: https://www.flickr.com/photos/fdctsevilla/19385221230/ determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-10-27T11:27:31Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Nouvelle géographie universelle - la terre et les hommes (1876) (14593358907).jpg",
+        "pageid": 43185525,
+        "size": 5323,
+        "wordcount": 49,
+        "snippet": "circumstances: circa operator: Flickr described at URL: https://www.flickr.com/photos/internetarchivebookimages/14593358907 determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-17T11:01:36Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Homme du peuple indou.jpg",
+        "pageid": 30384777,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-11-16T05:46:05Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Soldat japonais 3.jpg",
+        "pageid": 30384826,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-14T17:41:47Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Koreck.jpg",
+        "pageid": 30384802,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-08T10:36:21Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Famille tartare katschentzes.jpg",
+        "pageid": 30384754,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-20T13:02:26Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Indou jouant du pennak.jpg",
+        "pageid": 30384784,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-09T13:46:01Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Groom in calcutta.jpg",
+        "pageid": 30384766,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-04-05T18:51:37Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Soldat japonais 2.jpg",
+        "pageid": 30384825,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-19T01:14:58Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Douran.jpg",
+        "pageid": 30384748,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-05-10T15:59:41Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:General japonais.jpg",
+        "pageid": 30384762,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-01T01:10:18Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Sous officier de cipahys2.jpg",
+        "pageid": 30384832,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-05-05T14:20:14Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Marchand chinois.jpg",
+        "pageid": 30384805,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-02T21:16:46Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Infanterie japonais musicien.jpg",
+        "pageid": 30384788,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-08T15:04:00Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Jeune fille indoue2.jpg",
+        "pageid": 30384799,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-10T10:50:04Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Karian.jpg",
+        "pageid": 30384800,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-22T23:24:50Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Jeune fille des monts imalaya.jpg",
+        "pageid": 30384795,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-02-16T12:14:32Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Soldat afghan.jpg",
+        "pageid": 30384816,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-04T07:52:00Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Parasol japonais.jpg",
+        "pageid": 30384809,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-08-27T02:05:16Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Groom in calcutta2.jpg",
+        "pageid": 30384771,
+        "size": 1883,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-09-18T00:23:36Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:Cavalier japonais.jpg",
+        "pageid": 30384747,
+        "size": 1981,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-20T04:15:25Z",
+        "query": "Kamtchadale standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77738 盛京時報 第420卷.pdf",
+        "pageid": 131519107,
+        "size": 109109,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-06T17:38:07Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77737 盛京時報 第419卷.pdf",
+        "pageid": 131519070,
+        "size": 105772,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-10T21:21:45Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77720 盛京時報 第418卷.pdf",
+        "pageid": 131519002,
+        "size": 177231,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-06T13:40:12Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77718 盛京時報 第416卷.pdf",
+        "pageid": 131518753,
+        "size": 159614,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-02T01:44:00Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77771 盛京時報 第430卷.pdf",
+        "pageid": 131519469,
+        "size": 140002,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-16T22:38:24Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77714 盛京時報 第412卷.pdf",
+        "pageid": 131518590,
+        "size": 163635,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-30T04:33:15Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77770 盛京時報 第429卷.pdf",
+        "pageid": 131519421,
+        "size": 112048,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-11-14T20:49:47Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC403-312001077800-110955 蒙古遊牧記 卷九.pdf",
+        "pageid": 125519409,
+        "size": 1019,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-07-27T07:32:39Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77356 盛京時報 第438卷.pdf",
+        "pageid": 131519658,
+        "size": 60844,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-06-18T22:03:58Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC403-312001084573-113626 雲南備征志 清道光11年(1831) 卷五.pdf",
+        "pageid": 125637241,
+        "size": 1129,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-28T11:32:07Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC416-02jh004631-14498 歷代地理志韻編今釋.pdf",
+        "pageid": 133306874,
+        "size": 19624,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-09-21T01:08:59Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77768 盛京時報 第427卷.pdf",
+        "pageid": 131519325,
+        "size": 131715,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-12-10T22:09:32Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77715 盛京時報 第413卷.pdf",
+        "pageid": 131518625,
+        "size": 168378,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-24T01:21:25Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77395 盛京時報 第318卷.pdf",
+        "pageid": 131511599,
+        "size": 191011,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-04T19:57:07Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77584 盛京時報 第359卷.pdf",
+        "pageid": 131513204,
+        "size": 208295,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-06T00:37:26Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77773 盛京時報 第432卷.pdf",
+        "pageid": 131519513,
+        "size": 164051,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-10-01T22:29:42Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77743 盛京時報 第425卷.pdf",
+        "pageid": 131519254,
+        "size": 120377,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-10T13:27:18Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:清史稿(一百十四).djvu",
+        "pageid": 67658572,
+        "size": 741,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-01-06T17:46:04Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:清史稿(一百四十二).djvu",
+        "pageid": 67658723,
+        "size": 743,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-08-22T10:54:30Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77742 盛京時報 第424卷.pdf",
+        "pageid": 131519222,
+        "size": 97386,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-10-08T19:07:35Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77562 盛京時報 第353卷.pdf",
+        "pageid": 131513060,
+        "size": 213137,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-03-14T23:00:43Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77526 盛京時報 第340卷.pdf",
+        "pageid": 131512676,
+        "size": 192001,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-09T21:56:20Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC416-13jh000470-42847 親民電報匯編索引.pdf",
+        "pageid": 131096616,
+        "size": 35106,
+        "wordcount": 7,
+        "snippet": "English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-09-26T17:33:21Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77586 盛京時報 第361卷.pdf",
+        "pageid": 131513301,
+        "size": 204138,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-12-21T01:31:57Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77495 盛京時報 第333卷.pdf",
+        "pageid": 131512450,
+        "size": 162269,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2026-04-16T19:04:08Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77740 盛京時報 第422卷.pdf",
+        "pageid": 131519173,
+        "size": 137506,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-08-16T17:07:05Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77612 盛京時報 第371卷.pdf",
+        "pageid": 131544404,
+        "size": 203278,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-19T22:28:26Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77447 盛京時報 第325卷.pdf",
+        "pageid": 131511838,
+        "size": 171420,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-07-15T05:14:17Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC403-312001075062-153626 南昌縣誌 民國24年(1935) 卷七十九.pdf",
+        "pageid": 125452060,
+        "size": 1777,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2025-03-05T12:31:13Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    },
+    {
+      "kind": "commons_candidate",
+      "status": "unverified",
+      "record": {
+        "ns": 6,
+        "title": "File:NLC511-023031103010001-77760 盛京時報 第196卷.pdf",
+        "pageid": 131508139,
+        "size": 104197,
+        "wordcount": 9,
+        "snippet": "&lt;&lt;&lt; previous next &gt;&gt;&gt; English determination method or <span class=\"searchmatch\">standard</span>: SHA-1",
+        "timestamp": "2024-12-08T22:49:06Z",
+        "query": "伊捷爾緬語 standard"
+      }
+    }
+  ],
+  "name": "Itelmen"
+}

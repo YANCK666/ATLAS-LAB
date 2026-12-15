@@ -1974,6 +1974,7 @@ sunMoveCheckbox.addEventListener("change", () => {
   // Integração do catálogo territorial contemporâneo com o motor histórico existente.
   // A ausência de imagem nunca bloqueia a camada territorial.
   const atlasRegionalSymbols=new Map(),atlasRegionalAttempts=new Map(),atlasRegionalPending=[],atlasRegionalQueued=new Set();
+  let atlasRegionalArea=new Set(),atlasRegionalAreaDate=null;
   let atlasRegionalWorkers=0;
   function atlasVisualCountryCode(row){
     const p=row.feature?.properties||{};
@@ -1987,12 +1988,12 @@ sunMoveCheckbox.addEventListener("change", () => {
     return candidates.find(v=>localFlags[v])||candidates.find(v=>/^[a-z]{2}-[a-z0-9-]+$/.test(v))||candidates[0]||String(row.name||'').toLowerCase();
   }
   function atlasRegionalRequest(row,code,countryCode,date){
+    if(!atlasRegionalArea.has(code)||date!==atlasRegionalAreaDate)return;
     if(!row.name||!code||atlasRegionalSymbols.has(code+'|'+date))return;
     const key=code+'|'+date;
     if(atlasRegionalQueued.has(key)||(atlasRegionalAttempts.get(key)||0)>Date.now())return;
     atlasRegionalQueued.add(key);
     atlasRegionalPending.push({row,code,key,date,countryCode});
-    atlasRegionalPump();
   }
   async function atlasRegionalNative(p,name,id,countryCode){
  const langs={CN:['zh','bo','ug','mn'],IR:['fa','ku','az','ar'],IQ:['ar','ku'],SA:['ar'],OM:['ar'],AE:['ar'],QA:['ar'],KW:['ar'],BH:['ar'],JO:['ar'],LB:['ar'],SY:['ar'],YE:['ar'],JP:['ja'],IN:['hi','bn','ta','te','mr','gu','kn','ml','pa','or','as','ur'],RU:['ru','tt','ba'],BR:['pt'],KR:['ko'],TH:['th'],VN:['vi'],ID:['id'],TR:['tr'],GR:['el'],IL:['he','ar'],UA:['uk'],GE:['ka'],AM:['hy'],ET:['am'],PK:['ur'],BD:['bn'],NP:['ne'],LK:['si','ta'],MM:['my'],KH:['km'],LA:['lo'],MN:['mn'],FR:['fr'],DE:['de'],ES:['es','ca','eu','gl'],IT:['it'],PT:['pt'],MX:['es'],AR:['es'],CL:['es'],CO:['es'],PE:['es'],EG:['ar'],MA:['ar','fr'],DZ:['ar','fr'],TN:['ar','fr']};
@@ -2005,8 +2006,9 @@ sunMoveCheckbox.addEventListener("change", () => {
  return {native,candidates};
 }
 function atlasRegionalPump(){
-    while(atlasRegionalWorkers<2&&atlasRegionalPending.length){
+    while(atlasRegionalWorkers<8&&atlasRegionalPending.length){
       const job=atlasRegionalPending.shift();
+      if(!atlasRegionalArea.has(job.code)||job.date!==atlasRegionalAreaDate){atlasRegionalQueued.delete(job.key);continue;}
       atlasRegionalWorkers++;
       void (async()=>{
         try{
@@ -2014,12 +2016,14 @@ function atlasRegionalPump(){
           const id=String(p.wikidataid||job.row.code||'');
           const record=/^Q\d+$/.test(id)?{id}:{};
           const native=await atlasRegionalNative(p,job.row.name,id,job.countryCode);
+          if(!atlasRegionalArea.has(job.code)||job.date!==atlasRegionalAreaDate)return;
           const rows=await atlasTerritoryFlags(job.row.name,job.date,[...native.native,p.name_local,p.name,p.name_pt,p.name_en].filter(Boolean),record);
           if(native.candidates.length)console.info('Atlas: candidatos locais para investigação',job.row.name,native.candidates);
 
           const eligible=[...new Map([...rows.filter(x=>!/fora da época consultada/i.test(String(x[4]||''))),...(job.date>=20200101?native.candidates:[])].map(x=>[x[1],x])).values()];
           const licensed=[];
           for(const x of eligible){
+            if(!atlasRegionalArea.has(job.code)||job.date!==atlasRegionalAreaDate)return;
             if(String(x[1]).startsWith('atlas-asset:'))continue;
             try{
               const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',titles:'File:'+x[1],redirects:'1',prop:'imageinfo',iiprop:'url|extmetadata',format:'json',origin:'*'}));
@@ -2036,7 +2040,7 @@ function atlasRegionalPump(){
             const selected=eligible.find(x=>x[1]===recovered.file);
             atlasRegionalSymbols.set(job.key,{src:recovered.url,file:recovered.file,source:selected?.[4]||'Motor de aquisição'});
             atlasResolvedFlagURLs.set(recovered.file,recovered.url);
-            if(vq('atlasFlags').value!=='none')renderVisual();
+            if(atlasRegionalArea.has(job.code)&&job.date===atlasRegionalAreaDate&&vq('atlasFlags').value!=='none')renderVisual();
           }else atlasRegionalAttempts.set(job.key,Date.now()+5*60*1000);
         }catch(e){
           atlasRegionalAttempts.set(job.key,Date.now()+2*60*1000);
@@ -2081,7 +2085,7 @@ function atlasRegionalPump(){
   function regionCircle(){const rect=svg.getBoundingClientRect(),m=wholeMap.getScreenCTM();if(!m)return null;const inv=m.inverse(),p=new DOMPoint(rect.left+rect.width/2,rect.top+rect.height/2).matrixTransform(inv),edge=new DOMPoint(rect.right,rect.bottom).matrixTransform(inv);return {x:p.x,y:p.y,r:Math.hypot(edge.x-p.x,edge.y-p.y)*1.2};}
   function nearRegion(f,c){if(!c)return true;const b=path.bounds(f);return Math.hypot(c.x-Math.max(b[0][0],Math.min(c.x,b[1][0])),c.y-Math.max(b[0][1],Math.min(c.y,b[1][1])))<=c.r;}
   async function refreshRegions(){const seq=++regionSeq;if(!regionIndex.length)return;const flags=vq('atlasFlags').value,needed=vq('atlasAdmin').checked||vq('stateToggle').checked||vq('stateNameToggle').checked||vq('atlasAll').checked||['state','all'].includes(flags);if(!needed){if(adminRows.length){adminRows.length=0;renderVisual();}regionSignature='';return;}const all=vq('atlasAll').checked,scope=vq('atlasScope').value,c=regionCircle(),manual=vq('atlasCountry').value,auto=vq('atlasAuto').checked;let keys=[];if(all&&c&&zoom>1.5){const isos=candidates65(countryFeatures,c).filter(f=>nearRegion(f,c)).map(countryIso).filter(Boolean).map(x=>x.toUpperCase());keys=[...new Set(regionIndex.filter(r=>isos.includes(r.iso)).map(r=>r.key))];}else if(all)keys=[];else if(selectedCountryFeature)keys=[...new Set(regionIndex.filter(r=>r.iso===String(countryIso(selectedCountryFeature)).toUpperCase()).map(r=>r.key))];else if(scope==='world')keys=[];else if(manual)keys=[manual];else if(c&&auto&&zoom>1.5){const ll=proj.invert([c.x,c.y]);const isos=candidates65(countryFeatures,c).filter(f=>nearRegion(f,c)).map(countryIso).filter(Boolean).map(x=>x.toUpperCase());keys=[...new Set(regionIndex.filter(r=>isos.includes(r.iso)).map(r=>r.key))];}const signature=JSON.stringify([keys,scope,all,auto,vq('atlasRegion').value,...(!all&&auto&&c?[Math.round(c.x*10),Math.round(c.y*10),Math.round(c.r*10)]:[])]);if(signature===regionSignature)return;vq('atlasVisualStatus').textContent='Carregando divisões selecionadas…';try{const rows=[];for(let i=0;i<keys.length;i+=8){rows.push(...(await Promise.all(keys.slice(i,i+8).map(regionLoad))).flat());if(seq!==regionSeq)return;}let visible=rows;if(!all&&auto&&!manual&&!selectedCountryFeature)visible=candidates65(rows,c).filter(r=>nearRegion(r.feature,c));if(!all&&!selectedCountryFeature&&scope==='state'&&vq('atlasRegion').value){const id=vq('atlasRegion').value;const ll=c&&proj.invert([c.x,c.y]);visible=id?rows.filter(r=>r.feature.properties.adm1_code===id):rows.filter(r=>ll&&d3.geoContains(r.feature,ll));}adminRows.splice(0,adminRows.length,...visible);regionSignature=signature;renderVisual();}catch(e){if(seq===regionSeq)vq('atlasVisualStatus').textContent='Falha ao carregar divisões: '+e.message;}}
-  function scheduleRegions(){clearTimeout(regionTimer);regionTimer=setTimeout(refreshRegions,250);}
+  function scheduleRegions(){clearTimeout(regionTimer);regionTimer=setTimeout(()=>{renderVisual();refreshRegions();},250);}
   function regionOptions(){const k=vq('atlasCountry').value;vq('atlasRegion').replaceChildren(new Option('Automático',''));for(const r of regionIndex.filter(r=>r.key===k))vq('atlasRegion').add(new Option(r.name,r.id));}
   async function loadVisualCatalog(){try{regionIndex=await fetchJSON('geography/regions/index.json');const countries=new Map(regionIndex.map(r=>[r.key,r.alias||r.key]));for(const [k,n] of [...countries].sort((a,b)=>a[1].localeCompare(b[1])))vq('atlasCountry').add(new Option(n,k));}catch(e){console.warn(e);}for(const [key,url] of Object.entries({flags:'flags/catalog.json',regional:'flags/regional-public.json'})){try{const data=await fetchJSON(url);Object.assign(localFlags,Object.fromEntries(Object.entries(data).map(([k,v])=>[k.toLowerCase(),key==='flags'?v.replace('flags/national/','flags/national/flags/'):v])));}catch(e){console.warn(e);}}syncCountry21();mountStateControls();renderVisual();scheduleRegions();}
   // LAB 6.4: progressive spatial selection, using the existing projected raster.
@@ -2123,6 +2127,13 @@ function atlasRegionalPump(){
     const activeRows=vq('atlasAll').checked?adminRows:selectedCountryFeature?adminRows.filter(r=>String(r.feature.properties.iso_a2||'').toLowerCase()===countryIso(selectedCountryFeature)):adminRows;
     const covered=new Set(stateMode?activeRows.map(r=>String(r.feature.properties.iso_a2||'').toLowerCase()):[]);
     let rows=countryFeatures.map(f=>({feature:f,name:countryName(f),code:countryIso(f)||'territory:'+String(f.properties?.name||f.id),baseOnly:stateMode&&(covered.has(String(countryIso(f)).toLowerCase())||(selectedCountryFeature===f))}));if(stateMode)rows.push(...activeRows);let count=0,missing=0;
+    const circle=regionCircle(), selected=selectedCountryFeature?String(countryIso(selectedCountryFeature)||'').toLowerCase():String(regionIndex.find(x=>x.key===vq('atlasCountry').value)?.iso||'').toLowerCase();
+    const spatialRows=flags==='none'?[]:rows.filter(r=>!r.baseOnly&&(!selected||atlasVisualCountryCode(r)===selected)&&nearRegion(r.feature,circle));
+    const dateNow=atlasDateKey(getSimulatedDate());atlasRegionalArea=new Set(spatialRows.map(atlasVisualRegionCode));atlasRegionalAreaDate=dateNow;
+    for(let i=atlasRegionalPending.length-1;i>=0;i--){const j=atlasRegionalPending[i];if(!atlasRegionalArea.has(j.code)||j.date!==dateNow){atlasRegionalQueued.delete(j.key);atlasRegionalPending.splice(i,1);}}
+    const distance=r=>{const p=path.centroid(r.feature);return circle?Math.hypot(p[0]-circle.x,p[1]-circle.y):0;};
+    spatialRows.sort((a,b)=>distance(a)-distance(b));for(const r of spatialRows){const code=atlasVisualRegionCode(r);if(!localFlags[code])atlasRegionalRequest(r,code,atlasVisualCountryCode(r),dateNow);}
+    atlasRegionalPending.sort((a,b)=>distance(a.row)-distance(b.row));atlasRegionalPump();
     // Teste 22: fundo e contorno territorial comuns, sem duplicar opacidade.
     if(flags!=='none')for(const r of rows){
       const code=atlasVisualRegionCode(r),countryCode=atlasVisualCountryCode(r);
@@ -2159,7 +2170,7 @@ function atlasRegionalPump(){
       }
       group.append('path').attr('d',d).attr('fill','none').attr('stroke',color).attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').attr('stroke-linejoin','round');
     }
-    if(flags!=='none')notes.push(count+' bandeiras solicitadas · catálogo local prioritário; símbolos ausentes marcados com ?; aquisição regional ativada.'+(missing?' · '+missing+' sem imagem':'')+(flags==='state'&&!selectedAdmin?'':''));
+    if(flags!=='none')notes.push(count+' bandeiras solicitadas · catálogo local prioritário; símbolos ausentes marcados com ?; aquisição por raio ativo · '+atlasRegionalArea.size+' territórios na área.'+(missing?' · '+missing+' sem imagem':'')+(flags==='state'&&!selectedAdmin?'':''));
     if(stateMode||vq('atlasAdmin').checked||vq('stateToggle').checked){visualGroup.selectAll('path.admin12').data(adminRows).join('path').attr('class','admin12').attr('d',r=>path(r.feature)).attr('fill','none').attr('stroke','#c4a1f0').attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').style('pointer-events','all').style('fill','transparent').on('click',(e,r)=>{e.stopPropagation();selectResult(r);});notes.push(adminRows.length+' divisões no catálogo local.');}
     if(vq('stateNameToggle').checked)visualGroup.selectAll('text.adminName21').data(adminRows).join('text').attr('class','adminName21 state-name').attr('x',r=>path.centroid(r.feature)[0]).attr('y',r=>path.centroid(r.feature)[1]).text(r=>r.name);if(vq('atlasClimate').checked)notes.push('Clima histórico: pacote temporal ainda não instalado.');vq('atlasVisualStatus').textContent=notes.join(' · ')||'Base original ativa.';}
   visualPanel.addEventListener('change',e=>{if(e.target.id==='atlasCountry')regionOptions();if(e.target.id==='atlasRegion'&&e.target.value){const r=regionIndex.find(r=>r.id===e.target.value&&r.key===vq('atlasCountry').value);if(r)selectResult({...r,kind:'admin',type:'Estado / província'});}regionSignature='';renderVisual();scheduleRegions();});vq('atlasOpacity').addEventListener('input',renderVisual);

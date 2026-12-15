@@ -10,7 +10,7 @@ import atlas_open_documents as documents
 
 ROOT=Path('atlas-global')
 RUN_OUTPUT=Path('atlas-discovery')
-ROUTE_GENERATION='independent-documentary-scoped-references-v5'
+ROUTE_GENERATION='description-first-visual-rank-v6'
 
 def stamp():return datetime.now(timezone.utc).isoformat()
 def read(path,default):
@@ -234,4 +234,5 @@ def main():
     atomic_json(ROOT/'summary.json',summary(plan,records));save_gaps(plan,records)
     print('ATLAS_GLOBAL_TOTAL',json.dumps(summary(plan,records)),flush=True)
 if __name__=='__main__':main()
+
 

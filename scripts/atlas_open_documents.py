@@ -5,7 +5,8 @@ import re,json,urllib.parse,unicodedata,hashlib,concurrent.futures
 from pathlib import Path
 from html.parser import HTMLParser
 import atlas_symbol_language as language
-SYMBOL=re.compile(r'coat.of.arms|emblem|symbol|flag|seal|herald|blason|bras[aã]o|bandeira|emblema|escudo|wappen|flagge|герб|флаг|県章|旗章|省徽|徽章|国徽|문장|lambang|चिह्न|शासन',re.I)
+import atlas_evidence_rank as ranking
+SYMBOL=re.compile(r'logo|coat.of.arms|emblem|symbol|flag|seal|herald|blason|bras[aã]o|bandeira|emblema|escudo|wappen|flagge|герб|флаг|県章|旗章|省徽|徽章|国徽|문장|lambang|चिह्न|शासन',re.I)
 HERALDIC=re.compile(r'\b(?:coat[ -]of[ -]arms|emblems?|flags?|state seal|provincial seal|heraldry|blason|bras[aã]o|bandeira|emblema|escudo|wappen|flagge|герб|флаг)\b|県章|旗章|省徽|徽章|国徽|문장|lambang|चिह्न',re.I)
 NONHERALDIC=re.compile(r'phonetic symbols?|romanization|romanisation|pinyin|symbolic notation|prefectural (?:bird|flower|tree|fish|animal)|state (?:bird|flower|tree|fish|animal)|símbolos? fonéticos?',re.I)
 MEANING=re.compile(r'represent|symboli[sz]|symbolis|meaning|signif|express|stands for|signifie|bedeut|steht für|символиз|обознач|象徴|表現|寓意|象征|상징|प्रतिनिधि',re.I)
@@ -18,7 +19,7 @@ def contains_alias(text,aliases):
     return any(((' '+norm(a)+' ') in n) or (any(ord(c)>127 for c in a) and len(a)>1 and norm(a) in n) for a in aliases if len(norm(a))>=3 or any(ord(c)>127 for c in a))
 class Document(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.parts=[];self.buf=[];self.title=[];self.head=[];self.images=[];self.links=[];self.skip=0;self.in_title=False;self.in_heading=False;self.anchor=None
+        super().__init__(convert_charrefs=True);self.parts=[];self.buf=[];self.title=[];self.head=[];self.images=[];self.links=[];self.skip=0;self.in_title=False;self.in_heading=False;self.anchor=None;self.og_images=[]
     def flush(self):
         p=' '.join(' '.join(self.buf).split());self.buf=[]
         if p:self.parts.append(p)
@@ -29,8 +30,9 @@ class Document(HTMLParser):
         if tag in ('p','h1','h2','h3','li','tr','br','div','section','article'):self.flush()
         if tag=='title':self.in_title=True
         if tag=='h1':self.in_heading=True
+        if tag=='meta' and a.get('property')=='og:image' and a.get('content'):self.og_images.append(a['content'])
         if tag=='img':
-            src=a.get('src') or a.get('data-src')
+            src=a.get('data-src') or a.get('src')
             if src:self.images.append((src,a.get('alt','') or a.get('title','')))
         if tag=='a' and a.get('href'):self.anchor=[a['href'],[]]
     def handle_endtag(self,tag):
@@ -104,7 +106,7 @@ def discover(engine,target,seeds):
             attempts.append({'provider':'linked_public_encyclopedia','found':len(ent.get('sitelinks',{}))})
         except Exception as exc:attempts.append({'provider':'linked_public_encyclopedia','error':str(exc)})
     return list(dict.fromkeys(urls))[:7],attempts
-def research(engine,target,seeds,assets,observations,known_images,context_sources):
+def research(engine,target,seeds,assets,observations,known_images,context_sources,pool):
     aliases=list(dict.fromkeys(target.get('aliases',[])+[target.get('name','')]+target.get('extra_aliases',[])))
     aliases=[a for a in aliases if a]
     urls,attempts=discover(engine,target,seeds)
@@ -131,9 +133,14 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
             for src,alt in doc.images+doc.links:
                 if not SYMBOL.search(alt) or not contains_alias(alt,aliases):continue
                 image_url=public_url(src,final)
-                if not image_url or not re.search(r'\.(?:png|gif|jpe?g|svg|webp)(?:$|\?)',image_url,re.I):continue
+                if not image_url or (not (src,alt) in doc.images and not re.search(r'\.(?:png|gif|jpe?g|svg|webp)(?:$|\?)',image_url,re.I)):continue
                 if image_url not in [v['url'] for v in rec['image_references']]:
                     rec['image_references'].append({'url':image_url,'label':alt[:180],'state':'documentary_link_only'})
+            if territory_match and passages and (HERALDIC.search(title) or re.search(r'state logo|provincial logo|prefectural symbol',title,re.I)):
+                for src in doc.og_images[:1]:
+                    u=public_url(src,final)
+                    if u and u not in [v['url'] for v in rec['image_references']]:
+                        rec['image_references'].append({'url':u,'label':title[:180],'state':'article_image_lead_requires_visual_corroboration'})
             # Follow external references explicitly about the symbol, not arbitrary page photos.
             if (territory_match or passages) and external_count<3:
                 for href,txt in doc.links:
@@ -145,6 +152,7 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
         evidence.append(rec)
     # For an explicitly identified public documentary image, retrieve and decode
     # for comparison only. Unknown reuse rights never erase textual findings.
+    reference_bytes=[]
     for d in evidence:
         if not d['passages'] and not d.get('territory_in_title'):continue
         for known in known_images:
@@ -159,6 +167,9 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
                 if not mt.startswith('image/'):raise ValueError('not an image')
                 engine.visual_pixels(bb)
                 ref.update(status=st,bytes=len(bb),sha256=hashlib.sha256(bb).hexdigest(),state='retrieved_decoded_reference',reuse_rights='unassessed',publication_eligible=False)
+                if d['passages'] and not target.get('historical_probe'):
+                    reference_bytes.append({'source':d['url'],'url':u,'bytes':bb})
+
             except Exception as exc:ref['error']=str(exc)
     useful=[d for d in evidence if d['passages']]
     hosts={h.removeprefix('www.') for h in (d['publisher_host'] for d in useful)}
@@ -195,11 +206,13 @@ def research(engine,target,seeds,assets,observations,known_images,context_source
                 if yr and v.get('state')=='retrieved_decoded_reference':
                     dated.append({**v,'document':d['url'],'documented_period':[int(yr[1]),int(yr[2])],'current_territory_mapping':False})
     latest=max(dated,key=lambda d:(d['documented_period'][1],d['documented_period'][0]),default=None)
-    return {'context_references':contexts,'latest_dated_image_reference':latest,'id':target['id'],'historical_probe':bool(target.get('historical_probe')),'coordinates':target.get('coordinates'),'source_attempts':attempts,'documents':evidence,'documentary_hosts':sorted(hosts),'meaning_passages':meanings,'matched_visible_observations':observed,'dates':dates,'motifs':sorted(motifs),'state':'documentary_evidence_found' if useful else 'continue_alternate_sources','meaning_automatically_proven':False,'publication_eligible':False}
+    rank=ranking.rank(engine,target['id'],reference_bytes,pool) if not target.get('historical_probe') else None
+    if rank is not None:print('ATLAS_REVERSE_RANK',json.dumps({'id':target['id'],**rank},ensure_ascii=False),flush=True)
+    return {'image_evidence_rank':rank,'context_references':contexts,'latest_dated_image_reference':latest,'id':target['id'],'historical_probe':bool(target.get('historical_probe')),'coordinates':target.get('coordinates'),'source_attempts':attempts,'documents':evidence,'documentary_hosts':sorted(hosts),'meaning_passages':meanings,'matched_visible_observations':observed,'dates':dates,'motifs':sorted(motifs),'state':'documentary_evidence_found' if useful else 'continue_alternate_sources','meaning_automatically_proven':False,'publication_eligible':False}
 def run(engine,targets,records,config):
     by_id=config.get('sources',{});obs=config.get('observations',[])
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        futures={pool.submit(research,engine,t,by_id.get(t['id'],[]),records.get(t['id'],{}).get('assets',[]),obs,config.get('image_references',{}).get(t['id'],[]),config.get('context_sources',{}).get(t['id'],[])):t['id'] for t in targets}
+        futures={pool.submit(research,engine,t,by_id.get(t['id'],[]),records.get(t['id'],{}).get('assets',[]),obs,config.get('image_references',{}).get(t['id'],[]),config.get('context_sources',{}).get(t['id'],[]),ranking.load_pool(records,t['id'])):t['id'] for t in targets}
         result={}
         for f in concurrent.futures.as_completed(futures):
             ident=futures[f]
@@ -208,3 +221,4 @@ def run(engine,targets,records,config):
             result[ident]=r
             print('ATLAS_DOCUMENTARY',json.dumps({'id':ident,'state':r['state'],'hosts':r.get('documentary_hosts',[]),'meaning_passages':r.get('meaning_passages',0),'dates':r.get('dates',[]),'motifs':r.get('motifs',[]),'contexts':r.get('context_references',[]),'latest_dated_image_reference':r.get('latest_dated_image_reference'),'visual_observations':r.get('matched_visible_observations',[]),'source_attempts':[{'url':d['url'],'status':d['status'],'error':d.get('error'),'passages':len(d['passages']),'image_references':len(d['image_references']),'decoded_references':sum(x.get('state')=='retrieved_decoded_reference' for x in d['image_references']),'image_errors':[x.get('error') for x in d['image_references'] if x.get('error')]} for d in r.get('documents',[])]},ensure_ascii=False),flush=True)
     return result
+

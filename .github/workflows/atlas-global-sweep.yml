@@ -6,6 +6,7 @@ on:
       - '.github/workflows/atlas-global-sweep.yml'
       - 'scripts/atlas_global_queue.py'
       - 'scripts/atlas_open_documents.py'
+      - 'scripts/atlas_evidence_rank.py'
       - 'scripts/atlas_symbol_language.py'
       - 'scripts/atlas-documentary-sources.json'
       - 'scripts/atlas-global-config.json'
@@ -30,6 +31,7 @@ jobs:
             scripts/atlas_discover_government.py
             scripts/atlas_global_queue.py
             scripts/atlas_open_documents.py
+            scripts/atlas_evidence_rank.py
             scripts/atlas_symbol_language.py
             scripts/atlas-documentary-sources.json
             scripts/atlas-global-config.json
@@ -77,7 +79,7 @@ jobs:
           fi
       - name: Executar lotes territoriais com checkpoint
         run: |
-          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py scripts/atlas_open_documents.py scripts/atlas_symbol_language.py
+          python3 -m py_compile scripts/atlas_discover_government.py scripts/atlas_global_queue.py scripts/atlas_open_documents.py scripts/atlas_evidence_rank.py scripts/atlas_symbol_language.py
           args=()
           [ "$ATLAS_RETRY" != true ] || args+=(--retry-unresolved)
           [ ! -d atlas-seed ] || args+=(--seed-dir atlas-seed)
@@ -90,4 +92,5 @@ jobs:
           path: atlas-global/
           retention-days: 30
           if-no-files-found: error
+
 

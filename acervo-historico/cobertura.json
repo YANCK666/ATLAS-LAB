@@ -1,7 +1,7 @@
 {
   "entities": 3001,
-  "records": 675,
-  "local": 30,
+  "records": 677,
+  "local": 32,
   "unresolved": [
     "'Amuwu",
     "?",
@@ -2973,13 +2973,11 @@
     "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)"
   ],
   "errors": [
-    "Iran: HTTP Error 429: Too many requests (76af2b0)",
-    "Italy: HTTP Error 429: Too many requests (76af2b0)",
     "Japan: HTTP Error 429: Too many requests (76af2b0)",
     "Mexico: HTTP Error 429: Too many requests (76af2b0)",
-    "Netherlands: HTTP Error 429: Too Many Requests",
-    "Norway: HTTP Error 429: Too Many Requests",
-    "Poland: HTTP Error 429: Too Many Requests",
+    "Netherlands: HTTP Error 429: Too many requests (76af2b0)",
+    "Norway: HTTP Error 429: Too many requests (76af2b0)",
+    "Poland: HTTP Error 429: Too many requests (76af2b0)",
     "Portugal: HTTP Error 429: Too Many Requests",
     "Russia: HTTP Error 429: Too Many Requests",
     "Spain: HTTP Error 429: Too Many Requests",

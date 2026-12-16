@@ -8248,6 +8248,20 @@
       "license": "Public domain",
       "entity": "Q38",
       "from": 20060728
+    },
+    {
+      "names": [
+        "Japan"
+      ],
+      "to": 99991231,
+      "file": "Flag of Japan.svg",
+      "svg": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"900\" height=\"600\">\r\n<rect fill=\"#fff\" height=\"600\" width=\"900\"/>\r\n<circle fill=\"#bc002d\" cx=\"450\" cy=\"300\" r=\"180\"/>\n</svg>",
+      "status": "aproximado",
+      "source": "Commons FlagsData · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
+      "license": "Public domain",
+      "entity": "Q17",
+      "from": 19990813
     }
   ],
   "sources": [

@@ -75,7 +75,7 @@ async function queueTest(){
  const visualGroup={selectAll(){return this},filter(){return this},text(){}}
  const q={...ctx,atlasRegionalWorkers:0,atlasRegionalPending:[{code,key,countryCode:'il',date,row:{name:il.name,feature:{properties:il}}}],
    atlasRegionalSymbols:new Map(),atlasRegionalArea:new Set([code]),atlasRegionalAreaDate:date,
-   atlasRegionalQueued:new Set([key]),atlasRegionalStatus:new Map(),atlasRegionalAttempts:new Map(),
+   atlasRegionalQueued:new Set([key]),atlasRegionalStatus:new Map(),atlasRegionalRetried:new Set(),atlasRegionalAttempts:new Map(),
    atlasRegionalEvidence:new Map(),atlasCulturalSVG:()=>null,visualGroup,adminCountries:new Map(),localStorage:storage,
    atlasResolvedFlagURLs:new Map(),atlasDateNumber:Number,atlasAssociativeDiscovery:async()=>[],
    atlasRegionalNative:async()=>({native:[],candidates:[]}),atlasTerritoryFlags:async()=>[
@@ -94,3 +94,36 @@ async function queueTest(){
  console.log('Queue test passed')
 }
 queueTest().catch(e=>{console.error(e);process.exitCode=1})
+
+async function recoveryTest(){
+ const p=rows.find(r=>r.wikidataid==='Q41079'),code='cn-nm',date=20261217
+ const aliases=ctx.atlasRegionalAliases(p,p.name_pt),key=A.key(p,code)+'|'+date
+ const file='Flag of Inner Mongolia.svg',entry={file,src:'https://upload.wikimedia.org/example.svg',rank:2}
+ storage.setItem('atlas-symbol-v2:'+code+'|'+date,JSON.stringify(entry))
+ assert(A.restore(storage,key,code,date,p,aliases)?.review)
+ assert(!A.restore(storage,key+'x',code,date+1,p,aliases))
+ storage.setItem('atlas-symbol-v2:'+code+'|'+date,JSON.stringify({...entry,file:'Flag of Inner Mongolia City.svg'}))
+ assert(!A.restore(storage,key,code,date,p,aliases))
+ const v=A.match(p,aliases,file,'Flag of Inner Mongolia, China')
+ assert(!v.ok&&A.provisional(p,aliases,file,'Flag of Inner Mongolia, China',v))
+ assert(!A.provisional(p,aliases,file,'',v))
+ assert(!A.provisional(p,aliases,'Flag of Inner Mongolia in the National Games of China.svg','China',v))
+ const search=[],categories=[],seen=[]
+ const mock={...ctx,atlasDateNumber:Number,atlasJSON:async url=>{
+   const q=new URL(url).searchParams
+   if(q.has('ids'))return {entities:{Q41079:{labels:{zh:{value:'内蒙古自治区'}},claims:{P94:[{mainsnak:{datavalue:{value:'Example.svg'}}}]}}}}
+   if(q.has('srsearch')){search.push(q.get('srsearch'));return {error:{code:'cirrussearch-too-busy-error'}}}
+   categories.push(q.get('cmtitle'))
+   return {query:{categorymembers:[{ns:6,title:'File:'+file}]}}
+ }}
+ vm.runInNewContext(script.slice(script.indexOf('function atlasRegionalAliases'),script.indexOf('// Independent discovery evidence')),mock)
+ const result=await mock.atlasRegionalNative(p,p.name_pt,p.wikidataid,'cn',list=>seen.push(...list))
+ assert.equal(seen[0][1],'Example.svg')
+ assert(search.some(x=>x.includes('内蒙古自治区')&&!x.includes('Zìzhìqu')))
+ assert(search.every(x=>!x.includes('|')))
+ assert(result.issues.includes('cirrussearch-too-busy-error'))
+ assert(categories.includes('Category:Flags of Inner Mongolia'))
+ assert.equal(result.candidates[0][1],file)
+ console.log('Cache, language, fallback and direct claim tests passed')
+}
+recoveryTest().catch(e=>{console.error(e);process.exitCode=1})

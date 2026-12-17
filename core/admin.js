@@ -140,5 +140,30 @@
     }
     return true;
   }
-  g.AtlasAdmin={countryCheck,match,types,label,query,key,store,reuse,norm};
+  function unrelated(file,date){
+    const t=norm(file);
+    return /\b(national games|sports|football|proposed|fictional|fantasy|separatist|independence movement|political party|reconstruction|proposal)\b/.test(t)||
+      (date>=20200101&&/\b(historical|former|autonomous government|people s party|1[0-9]{3})\b/.test(t));
+  }
+  function provisional(p,aliases,file,desc,verdict,sameKey=false){
+    if(!['nível não demonstrado','categoria desconhecida'].includes(verdict.reason)||verdict.actual)return false;
+    const title=norm(file.replace(/\.[a-z]+$/i,''));
+    const bare=title.replace(/^(?:flag|coat of arms|emblem|seal|bandeira|brasao|bandera|escudo|drapeau|blason) (?:of |do |da |de |du |del )?(?:the )?/,'');
+    // Only the entire name may match. Never infer a district from a municipal title.
+    if(title===bare||!aliases.some(n=>norm(n).length>=3&&norm(n)===bare))return false;
+    if(/\b(historical|former|proposed|unofficial|fictional|municipal|city of|reconstruction)\b/.test(norm(desc)))return false;
+    return sameKey||!!p.admin&&contains(norm(desc),norm(p.admin));
+  }
+  function restore(storage,key,code,date,p,aliases){
+    const get=k=>{try{return JSON.parse(storage.getItem(k)||'null');}catch{return null;}};
+    const current=get('atlas-symbol-v3:'+key);
+    if(current?.src)return current;
+    const old=get('atlas-symbol-v2:'+code+'|'+date);
+    if(!old?.src||!old.file||!p.adm1_code||unrelated(old.file,date))return;
+    const v=match(p,aliases,old.file);
+    if(!v.ok&&!['nível não demonstrado','categoria desconhecida'].includes(v.reason))return;
+    if(!v.ok&&!provisional(p,aliases,old.file,'',v,true))return;
+    return {...old,rank:0.6,review:true,source:'Referência anterior em revisão · '+(old.source||old.file)};
+  }
+  g.AtlasAdmin={restore,provisional,unrelated,countryCheck,match,types,label,query,key,store,reuse,norm};
 })(globalThis);

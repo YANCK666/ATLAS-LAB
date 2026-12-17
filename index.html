@@ -700,7 +700,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
 <script src="./interface/terrain.js"></script>
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
-<script src="./core/admin.js?v=1"></script>
+<script src="./core/admin.js?v=2"></script>
 <script src="./core/dual.js"></script>
 <script src="./core/investigation.js?v=lab69"></script>
 <script src="./core/human.js?v=exp3"></script>
@@ -1993,7 +1993,8 @@ sunMoveCheckbox.addEventListener("change", () => {
     if(!atlasRegionalArea.has(code)||date!==atlasRegionalAreaDate)return;
     if(!row.name||!code||row.unnamed)return;
     const key=AtlasAdmin.key(row.feature?.properties||{},code)+'|'+date;
-    if(atlasRegionalSymbols.has(key))return;
+    const cached=atlasRegionalSymbols.get(key);
+    if(cached&&!cached.review)return;
     if(atlasRegionalQueued.has(key)||(atlasRegionalAttempts.get(key)||0)>Date.now())return;
     atlasRegionalQueued.add(key);
     atlasRegionalPending.push({row,code,key,date,countryCode});
@@ -2019,21 +2020,64 @@ async function atlasAdminContext(p,entity){
  }
  if(parents.length===1)p.atlasParentHint=data.entities?.[parents[0]]?.labels?.pt?.value||label(parents[0]);
 }
-async function atlasRegionalNative(p,name,id,countryCode){
+async function atlasRegionalNative(p,name,id,countryCode,onDirect){
  const langs={CN:['zh','bo','ug','mn'],IR:['fa','ku','az','ar'],IQ:['ar','ku'],SA:['ar'],OM:['ar'],AE:['ar'],QA:['ar'],KW:['ar'],BH:['ar'],JO:['ar'],LB:['ar'],SY:['ar'],YE:['ar'],JP:['ja'],IN:['hi','bn','ta','te','mr','gu','kn','ml','pa','or','as','ur'],RU:['ru','tt','ba'],BR:['pt'],KR:['ko'],TH:['th'],VN:['vi'],ID:['id'],TR:['tr'],GR:['el'],IL:['he','ar'],UA:['uk'],GE:['ka'],AM:['hy'],ET:['am'],PK:['ur'],BD:['bn'],NP:['ne'],LK:['si','ta'],MM:['my'],KH:['km'],LA:['lo'],MN:['mn'],FR:['fr'],DE:['de'],ES:['es','ca','eu','gl'],IT:['it'],PT:['pt'],MX:['es'],AR:['es'],CL:['es'],CO:['es'],PE:['es'],EG:['ar'],MA:['ar','fr'],DZ:['ar','fr'],TN:['ar','fr']};
  const terms={he:'דגל OR סמל OR חותם',zh:'旗帜 OR 徽章',fa:'پرچم OR نشان',ar:'علم OR شعار OR ختم',ja:'旗 OR 章',hi:'ध्वज OR प्रतीक',ru:'флаг OR герб',pt:'bandeira OR brasão',es:'bandera OR escudo',fr:'drapeau OR blason',de:'Flagge OR Wappen',ko:'기 OR 문장',tr:'bayrak OR arma',id:'bendera OR lambang',vi:'cờ OR biểu trưng',th:'ธง OR ตรา',bn:'পতাকা OR প্রতীক',ta:'கொடி OR சின்னம்',te:'జెండా OR చిహ్నం',ku:'ala OR nîşan',ur:'پرچم OR نشان'};
  const ls=langs[String(p.iso_a2||p.ISO_A2||countryCode||'').toUpperCase()]||[];
  let labels={};if(/^Q\d+$/.test(id))try{const j=await atlasJSON('https://www.wikidata.org/w/api.php?'+new URLSearchParams({action:'wbgetentities',ids:id,props:'labels|claims',languages:[...ls,'en'].join('|'),format:'json',origin:'*'}));const entity=j.entities?.[id];labels=entity?.labels||{};
+ if(onDirect&&entity){
+   const direct=[];
+   for(const prop of ['P41','P94','P154'])for(const claim of entity.claims?.[prop]||[]){
+     const file=claim.mainsnak?.datavalue?.value;
+     if(typeof file!=='string'||claim.rank==='deprecated')continue;
+     const date=k=>atlasDateNumber(claim.qualifiers?.[k]?.[0]?.datavalue?.value?.time);
+     direct.push([id,file,date('P580'),date('P582'),'Wikidata '+prop+' · '+id]);
+   }
+   if(direct.length)onDirect(direct);
+ }
  const flags=(entity?.claims?.P41||[]).filter(c=>c.rank!=='deprecated'&&!c.qualifiers?.P582);
  p.atlasNoFlag=flags.length>0&&flags.every(c=>c.mainsnak?.snaktype==='novalue');
  if(!p.type&&!p.type_en)await atlasAdminContext(p,entity).catch(()=>{});
  }catch(e){}
  const native=[...new Set([p.name_local,...ls.map(l=>labels[l]?.value)].filter(Boolean))];
- const queries=ls.flatMap(l=>{const n=labels[l]?.value||p.name_local;return n&&terms[l]?[{name:n,query:'"'+n+'" '+AtlasAdmin.query(p,l)+' ('+terms[l]+')'}]:[];});
+ const candidates=[], issues=[], files=new Set();
+ const queries=new Set(), en=p.name_en||p.name||name;
  const qualifier=AtlasAdmin.query(p,'en');
- if(qualifier&&p.admin)queries.unshift({name,query:'"'+(p.name_en||p.name||name)+'" "'+qualifier+'" "'+p.admin+'" (flag OR emblem OR seal OR "coat of arms")'});
- const candidates=[];await Promise.allSettled(queries.map(async q=>{const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',list:'search',srnamespace:'6',srsearch:q.query,srlimit:'12',format:'json',origin:'*'}));for(const h of j.query?.search||[]){const file=String(h.title||'').replace(/^File:/,'');if(file)candidates.push([id||'local',file,null,null,'Commons · candidato em idioma local; identidade e autenticidade não verificadas']);}}));
- return {native,candidates};
+ // Keep native queries independent of the category. Avoid mixed scripts and combined aliases.
+ for(const l of ls){
+   if(!terms[l])continue;
+   const names=String(labels[l]?.value||p.name_local||'').split('|').map(t=>t.trim()).filter(Boolean);
+   for(const n of names)queries.add('"'+n+'" ('+terms[l]+')');
+ }
+ if(qualifier&&p.admin)queries.add('"'+en+'" "'+qualifier+'" "'+p.admin+'" (flag OR emblem OR seal OR "coat of arms")');
+ const add=file=>{
+   if(!file||files.has(file))return;
+   files.add(file);
+   candidates.push([id||'local',file,null,null,'Commons · candidato em idioma local; identidade e autenticidade não verificadas']);
+ };
+ const ask=async params=>{
+   try{
+     const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',...params,format:'json',origin:'*'}));
+     if(j.error){issues.push(j.error.code||'API');return [];}
+     return j.query?.[params.list]||[];
+   }catch(e){issues.push(e.name==='TimeoutError'?'tempo esgotado':e.message);return [];}
+ };
+ const search=async query=>{
+   for(const hit of await ask({list:'search',srnamespace:'6',srsearch:query,srlimit:'12'}))
+     add(String(hit.title||'').replace(/^File:/,''));
+ };
+ await Promise.all([...queries].map(search));
+ if(!candidates.length){
+   if(!issues.some(x=>/busy|ratelimit|429/.test(x)))await search('"'+en+'" (flag OR emblem OR "coat of arms")');
+   if(!candidates.length){
+     const category=title=>ask({list:'categorymembers',cmtitle:'Category:'+title,cmlimit:'30'});
+     const entries=await category('Flags of '+en);
+     if(entries.some(x=>x.title==='Category:SVG flags of '+en))entries.push(...await category('SVG flags of '+en));
+     for(const hit of entries)if(hit.ns===6)add(hit.title.slice(5));
+   }
+ }
+ return {native,candidates,issues};
+
 }
 
 // Independent discovery evidence; never equate cultural or community material with official flags.
@@ -2096,10 +2140,11 @@ function atlasCulturalSVG(job,evidence){
  }
  return null;
 }
-const atlasRegionalStatus=new Map();
+const failedLegacy=new Set(),atlasRegionalStatus=new Map(),atlasRegionalRetried=new Set();
 function atlasSymbolState(code,date,local,symbols,queued,pending,status,attempts,now,unit=code){
  const key=unit+'|'+date;
  if(local[code])return ['Acervo local · símbolo disponível','#8ed6a4'];
+ if(symbols.get(key)?.review)return ['Referência anterior · '+(queued.has(key)?'revalidando':status.get(key)||'em revisão'),'#e8c77c'];
  if(symbols.has(key))return symbols.get(key).rank===2?['Vínculo por identificador','#8ed6a4']:['Representação candidata · em revisão','#e8c77c'];
  if(queued.has(key))return pending.some(j=>j.key===key)?['Na fila de consulta','#e8c77c']:['Consultando fontes · '+(status.get(key)||'em andamento'),'#e8c77c'];
  if((attempts.get(key)||0)>now)return [status.get(key)||'Consulta encerrada · nova tentativa disponível','#efa98b'];
@@ -2121,6 +2166,8 @@ function atlasRegionalPump(){
  atlasRegionalWorkers++;
  void(async()=>{
  let found=false,best=0,seen=new Set(),failed=false;
+ const issues=new Set();
+ const note=e=>{failed=true;issues.add(String(e?.message||e||'consulta interrompida').slice(0,75));};
  const status=t=>{atlasRegionalStatus.set(job.key,t);t=AtlasAdmin.label(job.row.feature?.properties||{})+' · '+t;if(active())visualGroup.selectAll('title').filter(function(){return this.getAttribute('data-region-key')===job.key;}).text(t);};
  try{
  status('Pesquisando símbolos territoriais');
@@ -2128,6 +2175,7 @@ function atlasRegionalPump(){
  const process=async(rows,native,cultural=false)=>{
  if(!active()||best>=2)return;
  const candidateKey=x=>JSON.stringify([cultural,x[0],x[1],x[4]]);
+ for(const issue of native.issues||[])note(issue);
  const eligible=rows.filter(x=>(x[2]==null||atlasDateNumber(x[2])<=job.date)&&(x[3]==null||atlasDateNumber(x[3])>job.date)&&!/fora da época consultada/i.test(String(x[4]||''))&&!seen.has(candidateKey(x))&&!String(x[1]).startsWith('atlas-asset:'));
  eligible.forEach(x=>seen.add(candidateKey(x)));
  if(eligible.length)status('Referências encontradas · em validação');
@@ -2135,14 +2183,18 @@ function atlasRegionalPump(){
  await Promise.allSettled(eligible.slice(i,i+4).map(async x=>{
  try{
  const j=await atlasJSON('https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',titles:'File:'+x[1],redirects:'1',prop:'imageinfo',iiprop:'url|extmetadata',format:'json',origin:'*'}));
+              if(j.error){note(j.error.code);return;}
               const im=Object.values(j.query?.pages||{})[0]?.imageinfo?.[0],m=im?.extmetadata||{},lic=m.LicenseShortName?.value||'';
               if(!/^(CC0|CC BY(?:-SA)?(?: [0-9.]+)?|Public domain|PDM)$/i.test(lic))return null;
               const unverified=/identidade e autenticidade não verificadas/i.test(String(x[4]));
  const linked=!unverified&&!cultural&&/^Q\d+$/.test(id)&&x[0]===id;
  const metadata=String(m.ImageDescription?.value||'').replace(/<[^>]*>/g,' ');
  if(!linked&&!AtlasAdmin.countryCheck(p,String(x[1]).replace(/\.[a-z]+$/i,''),adminCountries))return;
- const verdict=AtlasAdmin.match(p,atlasRegionalAliases(p,job.row.name,native.native),x[1],metadata,linked);
- if(!verdict.ok){
+ const aliases=atlasRegionalAliases(p,job.row.name,native.native);
+ const verdict=AtlasAdmin.match(p,aliases,x[1],metadata,linked);
+ const tentative=!linked&&!verdict.ok&&AtlasAdmin.provisional(p,aliases,x[1],metadata,verdict);
+ if(!linked&&AtlasAdmin.unrelated(x[1],job.date))return;
+ if(!verdict.ok&&!tentative){
    if(verdict.save&&verdict.actual&&verdict.reason==='outra categoria'){
      try{AtlasAdmin.store(p,job.row.name,verdict.actual,job.date,x[1],localStorage);}catch{}
    }
@@ -2151,7 +2203,7 @@ function atlasRegionalPump(){
  if(!linked&&/fictional|fantasy|proposal|proposed/i.test(x[1]))return;
  if(!linked&&job.date<20200101&&x[2]==null)return;
  if(unverified){
- const desc=String(m.ImageDescription?.value||'').replace(/<[^>]*>/g,' ');const title=String(x[1]);const identity=atlasRegionalMatch(p,job.row.name,native.native,title,desc);const kind=/\b(flag|coat of arms|emblem|seal|banner|escudo|selo)\b|דגל|סמל|חותם|پرچم|نشان|علم|شعار|旗|徽章|флаг|герб|bandeira|brasão/i; if(!identity||!kind.test(title)||/proposed|fictional|unofficial|historical|former|proposal/i.test(title+' '+desc))return null; x[4]='Commons · candidato regional por nome e descrição; licença '+lic+' · vigência não confirmada · '+(im.descriptionurl||'');
+ const desc=String(m.ImageDescription?.value||'').replace(/<[^>]*>/g,' ');const title=String(x[1]);const identity=atlasRegionalMatch(p,job.row.name,native.native,title,desc);const kind=/\b(flag|coat of arms|emblem|seal|banner|escudo|selo)\b|דגל|סמל|חותם|پرچم|نشان|علم|شعار|旗|徽章|флаг|герб|bandeira|brasão/i; if((!identity&&!tentative)||!kind.test(title)||/proposed|fictional|unofficial|historical|former|proposal/i.test(title+' '+desc))return null; x[4]='Commons · candidato regional por nome e descrição; licença '+lic+' · vigência não confirmada · '+(im.descriptionurl||'');
  }
               
  if(cultural){
@@ -2159,34 +2211,49 @@ function atlasRegionalPump(){
  
  const identity=atlasRegionalMatch(p,job.row.name,native.native,title,desc);
  const kind=/flag|coat of arms|emblem|seal|banner|standard|brasão|bandeira|estandarte|דגל|סמל|חותם|پرچم|نشان|علم|شعار|旗|徽章/i;
- if(!identity||!kind.test(title)||/fictional|fiction|fantasy|proposed|proposal/i.test(title+' '+desc))return;
+ if((!identity&&!tentative)||!kind.test(title)||/fictional|fiction|fantasy|proposed|proposal/i.test(title+' '+desc))return;
  if(job.date<20200101)return;
  x[4]='Referência cultural ou histórica candidata · não confirma bandeira administrativa vigente · '+(im.descriptionurl||'')+' · '+lic+' · '+String(m.Artist?.value||'').replace(/<[^>]*>/g,' ');
  }
- const rank=linked?2:cultural?1:1.5;
+ const rank=linked?2:tentative?0.8:cultural?1:1.5;
  if(!linked&&p.atlasNoFlag&&/flag|bandeira|דגל|علم|旗/i.test(x[1]))return;
- if(!linked&&!cultural)x[4]='Candidato por nome e categoria · '+x[4];
+ if(tentative)x[4]='Referência candidata · categoria por confirmar · '+(im.descriptionurl||x[1]);
+ else if(!linked&&!cultural)x[4]='Candidato por nome e categoria · '+x[4];
  if(!im.url||!active()||best>=rank)return;
  atlasResolvedFlagURLs.set(x[1],im.url);
  const recovered=await atlasRecoverFlag([x[1]],atlasLoadFlagImage,atlasCommonsImageURL);
  if(!recovered||best>=rank||!active())return;
- found=true;best=rank;const entry={src:recovered.url,file:recovered.file,source:x[4],rank};atlasRegionalSymbols.set(job.key,entry);try{localStorage.setItem('atlas-symbol-v3:'+job.key,JSON.stringify(entry));}catch(e){}
+ found=true;best=rank;atlasRegionalAttempts.delete(job.key);atlasRegionalRetried.delete(job.key);const entry={src:recovered.url,file:recovered.file,source:x[4],rank};atlasRegionalSymbols.set(job.key,entry);try{localStorage.setItem('atlas-symbol-v3:'+job.key,JSON.stringify(entry));}catch(e){}
  status('Símbolo recuperado · '+x[4]);if(vq('atlasFlags').value!=='none')renderVisual();
- }catch(e){failed=true;}
+ }catch(e){note(e);}
  }));
  }
  };
- const nativePromise=atlasRegionalNative(p,job.row.name,id,job.countryCode);
+ let directJob;
+ const nativePromise=atlasRegionalNative(p,job.row.name,id,job.countryCode,rows=>{
+   directJob=process(rows,{native:[]}).catch(note);
+ });
  await Promise.allSettled([
- nativePromise.then(native=>{let saved=[];try{saved=AtlasAdmin.reuse(p,job.row.name,job.date,localStorage);}catch{}return process(job.date>=20200101?[...saved,...native.candidates]:[],native);}).catch(()=>{failed=true;}),
- nativePromise.then(async native=>process(await atlasAssociativeDiscovery(job,p,id,native),native,true)).catch(()=>{failed=true;}),
- atlasTerritoryFlags(job.row.name,job.date,[p.name_local,p.name,p.name_pt,p.name_en].filter(Boolean),{...p,...record}).then(rows=>process(rows,{native:[]})).catch(()=>{failed=true;})
+ nativePromise.then(native=>{let saved=[];try{saved=AtlasAdmin.reuse(p,job.row.name,job.date,localStorage);}catch{}return process(job.date>=20200101?[...saved,...native.candidates]:[],native);}).catch(note),
+ nativePromise.then(()=>directJob),
+ nativePromise.then(async native=>best>=2||native.issues?.some(i=>/busy|ratelimit|429/.test(i))?null:process(await atlasAssociativeDiscovery(job,p,id,native),native,true)).catch(note),
+ atlasTerritoryFlags(job.row.name,job.date,[p.name_local,p.name,p.name_pt,p.name_en].filter(Boolean),{...p,...record}).then(rows=>process(rows,{native:[]})).catch(note)
  ]);
- if(!found&&active()){
+ if(!found&&active()&&!atlasRegionalSymbols.has(job.key)){
  const generated=atlasCulturalSVG(job,atlasRegionalEvidence.get(job.key)||[]);
  if(generated){found=true;atlasRegionalSymbols.set(job.key,generated);try{localStorage.setItem('atlas-symbol-v3:'+job.key,JSON.stringify(generated));}catch(e){}status(generated.source);if(vq('atlasFlags').value!=='none')renderVisual();}
  }
- if(!found&&active()){status(p.atlasNoFlag&&job.date>=20200101?'Wikidata indica ausência de bandeira · outros símbolos em investigação':failed?'Pesquisa incompleta · falha de consulta ou validação':'Símbolo em investigação · nenhuma correspondência confirmada');atlasRegionalAttempts.set(job.key,Date.now()+60000);}
+ if(!found&&active()){
+ const busy=[...issues].some(x=>/busy|ratelimit|429/i.test(x));
+ const why=busy?'Commons sobrecarregado':failed?'Consulta incompleta · '+([...issues][0]||'fonte indisponível'):'Sem correspondência confirmada';
+ const retry=failed&&!atlasRegionalRetried.has(job.key);
+ status(p.atlasNoFlag&&job.date>=20200101?'Wikidata indica ausência de bandeira · outros símbolos em investigação':why+(retry?' · nova tentativa em 1 min':' · em investigação'));
+ atlasRegionalAttempts.set(job.key,Date.now()+60000);
+ if(retry&&typeof setTimeout==='function')setTimeout(()=>{
+   if(!active()||atlasRegionalQueued.has(job.key)||!atlasRegionalAttempts.has(job.key))return;
+   atlasRegionalRetried.add(job.key);atlasRegionalRequest(job.row,job.code,job.countryCode,job.date);atlasRegionalPump();
+ },60500);
+ }
  }catch(e){status('Falha na pesquisa · nova tentativa disponível');atlasRegionalAttempts.set(job.key,Date.now()+60000);}
  finally{atlasRegionalQueued.delete(job.key);atlasRegionalWorkers--;atlasRegionalPump();}
  })();
@@ -2267,7 +2334,7 @@ function atlasRegionalPump(){
     let rows=countryFeatures.map(f=>({feature:f,name:countryName(f),code:countryIso(f)||'territory:'+String(f.properties?.name||f.id),baseOnly:stateMode&&(covered.has(String(countryIso(f)).toLowerCase())||(selectedCountryFeature===f))}));if(stateMode)rows.push(...activeRows);let count=0,missing=0;
     const circle=regionCircle(), selected=selectedCountryFeature?String(countryIso(selectedCountryFeature)||'').toLowerCase():String(regionIndex.find(x=>x.key===vq('atlasCountry').value)?.iso||'').toLowerCase();
     const spatialRows=flags==='none'?[]:rows.filter(r=>!r.baseOnly&&(!selected||atlasVisualCountryCode(r)===selected)&&nearRegion(r.feature,circle));
-    const dateNow=atlasDateKey(getSimulatedDate());atlasRegionalArea=new Set(spatialRows.map(atlasVisualRegionCode));atlasRegionalAreaDate=dateNow;
+    const dateNow=atlasDateKey(getSimulatedDate());if(atlasRegionalAreaDate!==dateNow)atlasRegionalRetried.clear();atlasRegionalArea=new Set(spatialRows.map(atlasVisualRegionCode));atlasRegionalAreaDate=dateNow;
     for(let i=atlasRegionalPending.length-1;i>=0;i--){const j=atlasRegionalPending[i];if(!atlasRegionalArea.has(j.code)||j.date!==dateNow){atlasRegionalQueued.delete(j.key);atlasRegionalPending.splice(i,1);}}
     const distance=r=>{const p=path.centroid(r.feature);return circle?Math.hypot(p[0]-circle.x,p[1]-circle.y):0;};
     spatialRows.sort((a,b)=>distance(a)-distance(b));for(const r of spatialRows){const code=atlasVisualRegionCode(r);if(!localFlags[code])atlasRegionalRequest(r,code,atlasVisualCountryCode(r),dateNow);}
@@ -2277,7 +2344,11 @@ function atlasRegionalPump(){
       const code=atlasVisualRegionCode(r),countryCode=atlasVisualCountryCode(r);
       const simulated=getSimulatedDate(),date=simulated.getUTCFullYear()*10000+(simulated.getUTCMonth()+1)*100+simulated.getUTCDate();
       const p=r.feature?.properties||{},regionalKey=AtlasAdmin.key(p,code)+'|'+date;
-      let regional=atlasRegionalSymbols.get(regionalKey);if(!regional)try{const saved=JSON.parse(localStorage.getItem('atlas-symbol-v3:'+regionalKey)||'null');if(saved?.src){regional=saved;atlasRegionalSymbols.set(regionalKey,saved);}}catch(e){}
+      let regional=atlasRegionalSymbols.get(regionalKey);
+      if(!regional&&!r.baseOnly&&!localFlags[code]&&!failedLegacy.has(regionalKey))try{
+        regional=AtlasAdmin.restore(localStorage,regionalKey,code,date,p,atlasRegionalAliases(p,r.name));
+        if(regional)atlasRegionalSymbols.set(regionalKey,regional);
+      }catch{}
       const own=typeof localFlags[code]==='string'?localFlags[code]:regional?.src;
       const parent=typeof localFlags[countryCode]==='string'?localFlags[countryCode]:/^[a-z]{2}$/.test(countryCode)?'flags/national/flags/'+countryCode+'.svg':null;
       const regionalText=({"q34800":"新","q17269":"藏","q41079":"蒙","q42392":"甘","q43194":"滇","q19206":"黑","q45208":"吉","q43934":"辽","q15176":"桂","q15175":"粤","q42200":"琼","q41705":"闽","q16967":"浙","q8686":"沪","q16963":"苏","q43407":"鲁","q21208":"冀","q11736":"津","q956":"京","q19770":"川","q11725":"渝","q47097":"黔","q45761":"湘","q57448":"宁","q47974":"陕","q45833":"青","q46913":"晋","q57052":"赣","q43684":"豫","q46862":"鄂","q40956":"皖"})[String(r.feature?.properties?.wikidataid||'').toLowerCase()];
@@ -2304,7 +2375,12 @@ function atlasRegionalPump(){
           const w=pb[1][0]-pb[0][0],h=pb[1][1]-pb[0][1];if(w<=0||h<=0)continue;
           const id='atlasFlagClip'+count++;
           visualDefs.append('clipPath').attr('id',id).attr('clipPathUnits','userSpaceOnUse').append('path').attr('d',pd).attr('clip-rule','evenodd');
-          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(r.name)atlasRegionalRequest(r,code,countryCode,date);if(this.getAttribute('href')!=='flags/desconhecida.svg')this.setAttribute('href',alternative&&this.getAttribute('href')!==alternative?alternative:'flags/desconhecida.svg');else this.remove();});
+          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(regional&&this.getAttribute('href')===regional.src&&atlasRegionalSymbols.get(regionalKey)===regional){
+            if(regional.review)failedLegacy.add(regionalKey);
+            atlasRegionalSymbols.delete(regionalKey);
+            try{localStorage.removeItem('atlas-symbol-v3:'+regionalKey);}catch{}
+          }
+          if(r.name){atlasRegionalRequest(r,code,countryCode,date);atlasRegionalPump();}if(this.getAttribute('href')!=='flags/desconhecida.svg')this.setAttribute('href',alternative&&this.getAttribute('href')!==alternative?alternative:'flags/desconhecida.svg');else this.remove();});
         }
       }
       group.append('path').attr('d',d).attr('fill','none').attr('stroke',color).attr('stroke-width',.5).attr('vector-effect','non-scaling-stroke').attr('stroke-linejoin','round');

@@ -701,6 +701,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
 <script src="./core/currency.js"></script>
 <script src="./core/fiscal.js"></script>
 <script src="./core/admin.js?v=2"></script>
+<script src="./core/routes.js?v=1"></script>
 <script src="./core/dual.js"></script>
 <script src="./core/investigation.js?v=lab69"></script>
 <script src="./core/human.js?v=exp3"></script>
@@ -2152,9 +2153,12 @@ function atlasSymbolState(code,date,local,symbols,queued,pending,status,attempts
 }
 function atlasRefreshSelectedSymbol(){
  const el=document.getElementById('atlasSelectedSymbolStatus');if(!el)return;
- const r=currentObject;el.hidden=objectPanel.hidden||!r||!['admin','state','country'].includes(r.kind);if(el.hidden)return;
+ const r=currentObject;el.hidden=objectPanel.hidden||!r||!['admin','state','country'].includes(r.kind);if(el.hidden){globalThis.AtlasRoutes?.show(el,null,0);return}
  const d=getSimulatedDate(),date=d.getUTCFullYear()*10000+(d.getUTCMonth()+1)*100+d.getUTCDate(),code=atlasVisualRegionCode(r);
- const [label,color]=atlasSymbolState(code,date,localFlags,atlasRegionalSymbols,atlasRegionalQueued,atlasRegionalPending,atlasRegionalStatus,atlasRegionalAttempts,Date.now(),AtlasAdmin.key(r.feature?.properties||{},code));
+ const props=r.feature?.properties||{}, routeAPI=globalThis.AtlasRoutes;
+ routeAPI?.show(el,props,date);
+ const candidate=routeAPI?.choose(props,date,localFlags[code],atlasRegionalSymbols.get(AtlasAdmin.key(props,code)+'|'+date));
+ const [label,color]=candidate?[candidate.source,'#e8c77c']:atlasSymbolState(code,date,localFlags,atlasRegionalSymbols,atlasRegionalQueued,atlasRegionalPending,atlasRegionalStatus,atlasRegionalAttempts,Date.now(),AtlasAdmin.key(r.feature?.properties||{},code));
  const text=(r.kind==='admin'?AtlasAdmin.label(r.feature?.properties||{})+' · ':'')+'Símbolo territorial: '+label;if(el.textContent!==text)el.textContent=text;el.style.color=color;
 }
 
@@ -2349,7 +2353,8 @@ function atlasRegionalPump(){
         regional=AtlasAdmin.restore(localStorage,regionalKey,code,date,p,atlasRegionalAliases(p,r.name));
         if(regional)atlasRegionalSymbols.set(regionalKey,regional);
       }catch{}
-      const own=typeof localFlags[code]==='string'?localFlags[code]:regional?.src;
+      const route=!r.baseOnly&&globalThis.AtlasRoutes?.choose(p,date,localFlags[code],regional);
+      const own=typeof localFlags[code]==='string'?localFlags[code]:route?.src||regional?.src;
       const parent=typeof localFlags[countryCode]==='string'?localFlags[countryCode]:/^[a-z]{2}$/.test(countryCode)?'flags/national/flags/'+countryCode+'.svg':null;
       const regionalText=({"q34800":"新","q17269":"藏","q41079":"蒙","q42392":"甘","q43194":"滇","q19206":"黑","q45208":"吉","q43934":"辽","q15176":"桂","q15175":"粤","q42200":"琼","q41705":"闽","q16967":"浙","q8686":"沪","q16963":"苏","q43407":"鲁","q21208":"冀","q11736":"津","q956":"京","q19770":"川","q11725":"渝","q47097":"黔","q45761":"湘","q57448":"宁","q47974":"陕","q45833":"青","q46913":"晋","q57052":"赣","q43684":"豫","q46862":"鄂","q40956":"皖"})[String(r.feature?.properties?.wikidataid||'').toLowerCase()];
       
@@ -2367,7 +2372,7 @@ function atlasRegionalPump(){
       const color='#c4a1f0';
       const group=visualGroup.append('g').attr('opacity',opacity);
       group.append('path').attr('d',d).attr('fill',color).attr('fill-rule','evenodd');
-      if(!r.baseOnly)group.append('title').attr('data-region-key',regionalKey).text(AtlasAdmin.label(p)+' · '+(conflict?'Disputa territorial · China, Taiwan e Vietnã · não indica conflito armado ativo':own?'Símbolo territorial: '+(regional?.source||'catálogo local'):(atlasRegionalStatus.get(regionalKey)||(alternative?'Representação gráfica Atlas · identificação regional · não oficial':'Símbolo em investigação'))));
+      if(!r.baseOnly)group.append('title').attr('data-region-key',regionalKey).text(AtlasAdmin.label(p)+' · '+(conflict?'Disputa territorial · China, Taiwan e Vietnã · não indica conflito armado ativo':own?'Símbolo territorial: '+(route?.source||regional?.source||'catálogo local'):(atlasRegionalStatus.get(regionalKey)||(alternative?'Representação gráfica Atlas · identificação regional · não oficial':'Símbolo em investigação'))));
       if(!r.baseOnly&&src){
         const parts=f.geometry?.type==='MultiPolygon'?f.geometry.coordinates.map(coordinates=>normalizeGeo({...f,geometry:{type:'Polygon',coordinates}})):[f];
         for(const part of parts){
@@ -2375,7 +2380,8 @@ function atlasRegionalPump(){
           const w=pb[1][0]-pb[0][0],h=pb[1][1]-pb[0][1];if(w<=0||h<=0)continue;
           const id='atlasFlagClip'+count++;
           visualDefs.append('clipPath').attr('id',id).attr('clipPathUnits','userSpaceOnUse').append('path').attr('d',pd).attr('clip-rule','evenodd');
-          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(regional&&this.getAttribute('href')===regional.src&&atlasRegionalSymbols.get(regionalKey)===regional){
+          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(route&&this.getAttribute('href')===route.src){globalThis.AtlasRoutes.fail(p,route.src,renderVisual);this.remove();return}
+          if(regional&&this.getAttribute('href')===regional.src&&atlasRegionalSymbols.get(regionalKey)===regional){
             if(regional.review)failedLegacy.add(regionalKey);
             atlasRegionalSymbols.delete(regionalKey);
             try{localStorage.removeItem('atlas-symbol-v3:'+regionalKey);}catch{}
@@ -6762,6 +6768,7 @@ atlasArchive.relations=atlasArchive.relations||{};atlasArchive.relations[id]={re
   loadElevation20();
   loadStarCatalog();
   loadVisualCatalog();
+  globalThis.AtlasRoutes?.init(()=>{if(vq("atlasFlags").value!=="none")renderVisual()});
   initMap();
 })();
 </script>

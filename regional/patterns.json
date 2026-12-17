@@ -1,0 +1,12 @@
+{
+  "EG-C": {
+    "inscription":"القاهرة",
+    "motif":"Mesquita de Al-Azhar e nome do Cairo",
+    "source":"https://www.cairo.gov.eg/ar/about-governorate/cairo-in-lines/",
+    "variants":[
+      {"kind":"emblema","description":"Sol amarelo sobre a mesquita e inscrição em azul.","url":"https://www.cairo.gov.eg/images/cairo%20logo.png"},
+      {"kind":"bandeira relatada","description":"Branco acima de azul-claro. Disco branco central com anel azul-escuro, minaretes e inscrição em vermelho. Vigência incerta.","url":"https://www.fotw.info/Flags/eg-g-cai.html","field":["white","blue"],"ring":"navy","ink":"red"},
+      {"kind":"candidata de acervo","description":"Fundo azul uniforme com o emblema solar. Vigência incerta.","url":"https://raw.githubusercontent.com/amckenna41/iso3166-flags/eaa2517171af760f07ec107513820d3d3d08b341/iso3166-2-flags/EG/EG-C.png"}
+    ]
+  }
+}

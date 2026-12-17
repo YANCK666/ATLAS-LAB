@@ -1,0 +1,10 @@
+# Fontes regionais do LAB
+
+A seleção usa chaves ADM1 e ISO, coincidência nominal e categoria. As prévias WebP são candidatas do recorte de 2026, sem comprovação de vigência. Quatro imagens compartilhadas entre pares ficam para revisão. O Cairo tem versões divergentes e a nova camada mantém essas versões no painel. As consultas preexistentes permanecem independentes. Nenhum emblema do coletor substitui uma bandeira.
+
+- Diretório de referência por país e subdivisão adaptado do [Dateno](https://github.com/datenoio/dataportals-registry), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Seleção de catálogos públicos e redução aos campos de navegação. A inclusão de um endereço não comprova disponibilidade ou presença de símbolos.
+- Dados [iso3166-2 1.8.4](https://pypi.org/project/iso3166-2/1.8.4/) e miniaturas de [iso3166-flags](https://github.com/amckenna41/iso3166-flags/tree/eaa2517171af760f07ec107513820d3d3d08b341). Licenças dos projetos em LICENSES.txt. Conferir direitos e regras locais para cada símbolo.
+- Para reproduzir os índices com o cruzamento externo, usar Python 3, Pillow, Cairo e librsvg. Executar `python regional/build.py Atlas_Fontes.json iso.json flags.zip` com o dicionário ISO por país e o arquivo do commit acima.
+- Atualizar as rotas fixas com `python regional/collect.py` usando curl e pdftotext. Revisar evidence.json antes da publicação. O coletor lê páginas e índices sem executar JavaScript. Identificação de emblemas limitada às legendas e endereços cadastrados. As demais referências são para consulta manual.
+- Para comparar o padrão bicolor relatado do Cairo com imagens locais, usar `python regional/compare.py emblema.png imagem1.png imagem2.png` com Pillow e NumPy. O modelo de cores e posições é uma transcrição manual da referência em patterns.json. Os coeficientes Dice das máscaras superior e inferior são experimentais. Não constituem reconhecimento de escrita ou de monumento. O teste roda fora do navegador.
+- Testes a partir da raiz com `node tests/routes.cjs`, `node tests/admin.cjs` e `node tests/dual.cjs`.

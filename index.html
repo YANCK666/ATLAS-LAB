@@ -202,16 +202,16 @@ h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(28px, 4vw
 
 
 #universalSearch {position:fixed;right:16px;top:16px;width:min(390px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;z-index:3000;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 12px 45px #0009;touch-action:pan-y;user-select:text;}
-#universalSearch[hidden]{display:none} #mapwrap:fullscreen #universalSearch{position:absolute} #universalSearch input{width:100%;padding:12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font:inherit} #universalSearch button,#openAtlasSearch{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;cursor:pointer;font:inherit} #atlasResults button{display:block;width:100%;text-align:left;margin-top:6px} #atlasResults small{display:block;color:var(--muted)} #atlasSearchStatus{font-size:12px;color:var(--muted);margin:10px 0} .state-outline{fill:none;stroke:#bfa1e8;stroke-width:.7;vector-effect:non-scaling-stroke;pointer-events:none} .state-name{fill:#e0c9ff;font-size:5px;text-anchor:middle;pointer-events:none} #searchHighlight{fill:#bfa1e833;stroke:#e0c9ff;stroke-width:2;vector-effect:non-scaling-stroke;pointer-events:none}
+#universalSearch[hidden]{display:none} #mapwrap:is(:fullscreen,.atlas-window) #universalSearch{position:absolute} #universalSearch input{width:100%;padding:12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font:inherit} #universalSearch button,#openAtlasSearch{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;cursor:pointer;font:inherit} #atlasResults button{display:block;width:100%;text-align:left;margin-top:6px} #atlasResults small{display:block;color:var(--muted)} #atlasSearchStatus{font-size:12px;color:var(--muted);margin:10px 0} .state-outline{fill:none;stroke:#bfa1e8;stroke-width:.7;vector-effect:non-scaling-stroke;pointer-events:none} .state-name{fill:#e0c9ff;font-size:5px;text-anchor:middle;pointer-events:none} #searchHighlight{fill:#bfa1e833;stroke:#e0c9ff;stroke-width:2;vector-effect:non-scaling-stroke;pointer-events:none}
 
-#mapTimeButton{display:none} #mapwrap:fullscreen #mapTimeButton{display:flex}
+#mapTimeButton{display:none} #mapwrap:is(:fullscreen,.atlas-window) #mapTimeButton{display:flex}
 #timeOverlay{position:absolute;right:64px;top:12px;width:min(390px,calc(100% - 76px));max-height:calc(100% - 24px);overflow:auto;z-index:3000;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 12px 45px #0009;touch-action:pan-y;user-select:text}
 #timeOverlay[hidden]{display:none} #timeOverlay .time-control{margin:0;border:0;padding:0} #timeOverlay .time-machine .field{min-width:0} #closeTimeOverlay{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}
-#mapwrap:fullscreen #universalSearch,#mapwrap:fullscreen #timeOverlay{left:12px;right:auto;width:min(390px,calc(100% - 76px));box-sizing:border-box;max-height:calc(100% - 24px)}
-#mapwrap:fullscreen #universalSearch{max-height:42%;top:12px}
-#mapwrap:fullscreen #timeOverlay{top:calc(42% + 24px);max-height:calc(58% - 36px)}
-#mapwrap:fullscreen .atlas-drag-handle{cursor:grab;touch-action:none;user-select:none}
-#mapwrap:fullscreen .atlas-drag-handle:active{cursor:grabbing}
+#mapwrap:is(:fullscreen,.atlas-window) #universalSearch,#mapwrap:is(:fullscreen,.atlas-window) #timeOverlay{left:12px;right:auto;width:min(390px,calc(100% - 76px));box-sizing:border-box;max-height:calc(100% - 24px)}
+#mapwrap:is(:fullscreen,.atlas-window) #universalSearch{max-height:42%;top:12px}
+#mapwrap:is(:fullscreen,.atlas-window) #timeOverlay{top:calc(42% + 24px);max-height:calc(58% - 36px)}
+#mapwrap:is(:fullscreen,.atlas-window) .atlas-drag-handle{cursor:grab;touch-action:none;user-select:none}
+#mapwrap:is(:fullscreen,.atlas-window) .atlas-drag-handle:active{cursor:grabbing}
 
 #atlas3dToggle,#atlasHeightToggle{display:flex}
 #atlasScene{display:contents} #atlasPlanes,#atlasAxis{display:none}
@@ -392,6 +392,8 @@ body:not(.atlas-in-fullscreen) #mapwrap{width:min(70vw,calc(100dvh - 230px));min
 body:not(.atlas-in-fullscreen) #mapwrap>:not(#atlasScene):not(#map){visibility:hidden!important}
 body:not(.atlas-in-fullscreen) .panel>:not(.clock-display){display:none!important}
 body:not(.atlas-in-fullscreen) .panel .clock-display{position:absolute;top:16px;right:22px;margin:0;min-width:170px;padding:8px 18px;z-index:3}
+#mapwrap.atlas-window{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;z-index:10000;border-radius:0;background:var(--bg)}
+#atlasPortalEntry a{color:var(--accent);text-underline-offset:3px}
 #atlasPortalEntry{text-align:center;color:var(--muted)}
 #atlasPortalEntry button{background:var(--accent);color:var(--bg);border:0;border-radius:8px;padding:12px 26px;font:700 14px var(--f-body);letter-spacing:.08em;cursor:pointer}
 #atlasPortalEntry p{font-size:12px;margin-top:8px;letter-spacing:.12em}
@@ -603,7 +605,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
         </div>
       </section>
 
-<div id="atlasPortalEntry"><p class="portal-phrase">Imagine entrar no site e encontrar o mundo em movimento, acompanhando o tempo real.</p><p class="portal-description">O Sol, a Lua e os planetas em suas posições calculadas, com informações discretas ao redor do mapa.</p><button type="button" id="atlasPortalExplore">EXPLORAR ATLAS ↗</button><p>Território · Tempo · Conhecimento</p><small id="atlasPortalStatus" role="status"></small></div>
+<div id="atlasPortalEntry"><p class="portal-phrase">Imagine entrar no site e encontrar o mundo em movimento, acompanhando o tempo real.</p><p class="portal-description">O Sol, a Lua e os planetas em suas posições calculadas, com informações discretas ao redor do mapa.</p><button type="button" id="atlasPortalExplore">EXPLORAR ATLAS ↗</button><p><a href="./candidatas.html">Ver bandeiras candidatas · 2026</a></p><small id="atlasPortalStatus" role="status"></small></div>
     </section>
 
     <section class="panel">
@@ -1578,7 +1580,8 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
   document.getElementById("btnZoomOut").onclick=()=>{if(!cameraLocked)zoomAt({x:CX,y:CY},1/1.3);};
 
   document.getElementById("btnFullscreen").addEventListener("click", () => {
-    if (!document.fullscreenElement) mapWrap.requestFullscreen().catch(err => console.log(err));
+    if(mapWrap.classList.contains('atlas-window'))window.atlasWindowMode(false);
+    else if (!document.fullscreenElement) document.getElementById('atlasPortalExplore').click();
     else document.exitFullscreen();
   });
 
@@ -1882,7 +1885,7 @@ sunMoveCheckbox.addEventListener("change", () => {
     for(const event of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(event,()=>{drag=null;});
   }
   draggablePanel(searchPanel);draggablePanel(timeOverlay);
-  document.addEventListener('fullscreenchange',()=>{resetPanelPositions();if(document.fullscreenElement===mapWrap){openSearch(undefined,false);openTimeOverlay();requestAnimationFrame(()=>{if(document.fullscreenElement===mapWrap)timeOverlay.style.top=Math.min(searchPanel.offsetTop+searchPanel.offsetHeight+12,Math.max(12,mapWrap.clientHeight-timeOverlay.offsetHeight-12))+'px';});}else{closeTimeOverlay();searchPanel.hidden=true;}});
+  document.addEventListener('fullscreenchange',()=>{resetPanelPositions();if((document.fullscreenElement===mapWrap||mapWrap.classList.contains("atlas-window"))){openSearch(undefined,false);openTimeOverlay();requestAnimationFrame(()=>{if((document.fullscreenElement===mapWrap||mapWrap.classList.contains("atlas-window")))timeOverlay.style.top=Math.min(searchPanel.offsetTop+searchPanel.offsetHeight+12,Math.max(12,mapWrap.clientHeight-timeOverlay.offsetHeight-12))+'px';});}else{closeTimeOverlay();searchPanel.hidden=true;}});
 
   const aq=searchPanel.querySelector('#atlasQuery'), ar=searchPanel.querySelector('#atlasResults'), ast=searchPanel.querySelector('#atlasSearchStatus');
   const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -2153,11 +2156,22 @@ function atlasSymbolState(code,date,local,symbols,queued,pending,status,attempts
 }
 function atlasRefreshSelectedSymbol(){
  const el=document.getElementById('atlasSelectedSymbolStatus');if(!el)return;
- const r=currentObject;el.hidden=objectPanel.hidden||!r||!['admin','state','country'].includes(r.kind);if(el.hidden){globalThis.AtlasRoutes?.show(el,null,0);return}
+ const r=currentObject;el.hidden=objectPanel.hidden||!r||!['admin','state','country'].includes(r.kind);if(el.hidden){document.getElementById('atlasCandidatePreview')?.remove();globalThis.AtlasRoutes?.show(el,null,0);return}
  const d=getSimulatedDate(),date=d.getUTCFullYear()*10000+(d.getUTCMonth()+1)*100+d.getUTCDate(),code=atlasVisualRegionCode(r);
  const props=r.feature?.properties||{}, routeAPI=globalThis.AtlasRoutes;
  routeAPI?.show(el,props,date);
  const candidate=routeAPI?.choose(props,date,localFlags[code],atlasRegionalSymbols.get(AtlasAdmin.key(props,code)+'|'+date));
+ let preview=document.getElementById('atlasCandidatePreview');
+ if(candidate){
+   if(!preview){
+     preview=document.createElement('a');preview.id='atlasCandidatePreview';preview.href='./candidatas.html';
+     preview.style.cssText='display:flex;align-items:center;gap:12px;color:#d5c4ff;font-size:12px;margin:7px 0';
+     const img=new Image();img.style.cssText='width:90px;height:54px;object-fit:contain';
+     preview.append(img,'Ver outras candidatas ↗');el.after(preview);
+   }
+   if(preview.firstChild.src!==candidate.src)preview.firstChild.src=candidate.src;
+   preview.firstChild.alt='Candidata de '+r.name;
+ }else preview?.remove();
  const [label,color]=candidate?[candidate.source,'#e8c77c']:atlasSymbolState(code,date,localFlags,atlasRegionalSymbols,atlasRegionalQueued,atlasRegionalPending,atlasRegionalStatus,atlasRegionalAttempts,Date.now(),AtlasAdmin.key(r.feature?.properties||{},code));
  const text=(r.kind==='admin'?AtlasAdmin.label(r.feature?.properties||{})+' · ':'')+'Símbolo territorial: '+label;if(el.textContent!==text)el.textContent=text;el.style.color=color;
 }
@@ -4243,7 +4257,7 @@ function atlasRegionalPump(){
   function rg71Fullscreen(){
     const fs=document.fullscreenElement;
     rg71Toolbar.style.display=
-      fs && (fs===mapWrap || fs.contains(mapWrap))
+      mapWrap.classList.contains("atlas-window") || fs && (fs===mapWrap || fs.contains(mapWrap))
       ?'block':'none';
     rg71Sync();
   }
@@ -6767,9 +6781,24 @@ atlasArchive.relations=atlasArchive.relations||{};atlasArchive.relations[id]={re
   historyDate();setInterval(historyDate,1000);
   loadElevation20();
   loadStarCatalog();
-  loadVisualCatalog();
-  globalThis.AtlasRoutes?.init(()=>{if(vq("atlasFlags").value!=="none")renderVisual()});
-  initMap();
+  const catalogReady=loadVisualCatalog();
+  const previewsReady=globalThis.AtlasRoutes?.init(()=>{if(vq("atlasFlags").value!=="none")renderVisual()});
+  const mapReady=initMap();
+  const targetCode=new URLSearchParams(location.search).get('candidata');
+  if(targetCode)Promise.allSettled([catalogReady,previewsReady,mapReady]).then(async()=>{
+    const r=regionIndex.find(r=>r.id===targetCode);
+    if(!r){document.getElementById('atlasPortalStatus').textContent='Divisão indisponível. Abra a lista de candidatas.';return}
+    window.atlasWindowMode(true);
+    closeTimeOverlay();
+    try{
+      const rows=await regionLoad(r.key);
+      const found=rows.find(x=>x.feature.properties.adm1_code===r.id);
+      if(!found)throw Error('Divisão indisponível');
+      await selectResult({...r,...found,kind:'admin'});
+      closeTimeOverlay();
+      renderVisual();
+    }catch(e){ast.textContent='Falha ao abrir '+r.name+' · '+e.message}
+  });
 })();
 </script>
 <script>
@@ -6784,9 +6813,19 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 <script id="atlasPortal70Script">
 (function(){
  const map=document.getElementById('mapwrap'), button=document.getElementById('atlasPortalExplore'), status=document.getElementById('atlasPortalStatus');
- function sync(){document.body.classList.toggle('atlas-in-fullscreen',document.fullscreenElement===map);}
+ window.atlasWindowMode=on=>{
+   map.classList.toggle('atlas-window',on);
+   sync();
+   if(!on&&location.search.includes('candidata='))history.replaceState(null,'',location.pathname);
+   document.dispatchEvent(new Event('fullscreenchange'));
+   window.dispatchEvent(new Event('resize'));
+ };
+ document.addEventListener('keydown',e=>{
+   if(e.key==='Escape'&&map.classList.contains('atlas-window')&&!document.querySelector('dialog[open]'))window.atlasWindowMode(false);
+ });
+ function sync(){document.body.classList.toggle('atlas-in-fullscreen',document.fullscreenElement===map||map.classList.contains('atlas-window'));}
  document.addEventListener('fullscreenchange',sync);
- button.addEventListener('click',async()=>{try{if(!map.requestFullscreen)throw Error('Tela cheia indisponível');await map.requestFullscreen();status.textContent='';}catch(e){status.textContent='Não foi possível abrir a tela cheia neste navegador.';}});
+ button.addEventListener('click',async()=>{try{if(!map.requestFullscreen)throw Error('Tela cheia indisponível');await map.requestFullscreen();status.textContent='';}catch(e){window.atlasWindowMode(true);}});
  sync();
 })();
 </script><link rel="stylesheet" href="./interface/guia.css?v=lab70book">

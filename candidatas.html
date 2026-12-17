@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bandeiras candidatas · ATLAS LAB</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1019;color:#f3f1ff;font:15px/1.5 system-ui}main{max-width:1260px;margin:auto;padding:28px 4vw}header,section{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font:600 13px monospace;letter-spacing:2px;color:#c7abfa}a{color:#d4bcff;text-underline-offset:4px}h1{font-size:clamp(26px,4vw,42px);margin:28px 0 6px;letter-spacing:-1px}p{color:#c1c8da;margin:4px 0 22px;max-width:720px}input,select{background:#171c29;border:1px solid #41495e;border-radius:8px;color:inherit;font:inherit;padding:11px;max-width:100%;flex:1 1 240px}section{position:sticky;top:0;padding:12px 0;background:#0d1019}output{font:13px monospace;color:#92dac4}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,198px),1fr));gap:15px;margin:12px 0}article{background:#181e2c;border-radius:12px;border:1px solid #303a4d;padding:14px;display:flex;flex-direction:column;justify-content:space-between}article:hover{border-color:#bb9bea}img{display:block;width:100%;height:110px;object-fit:contain;margin:6px auto 18px}strong,small{display:block;overflow-wrap:anywhere}small{color:#b6bfce;margin:3px 0 16px}article a{text-decoration:none;font-size:13px}article a:first-child{font-size:16px;color:white}article div{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #303a4d;padding-top:11px}a:hover{text-decoration:underline}
+</style>
+<main>
+<header>ATLAS / LAB · 2026 <a href="./">Voltar ao Atlas</a></header>
+<h1>Bandeiras candidatas</h1>
+<p>Escolha uma imagem para abrir a subdivisão no mapa. A identificação é provisória. O Atlas pode exibir outra versão quando encontra uma referência prioritária.</p>
+<section><input type="search" placeholder="Buscar território ou código" aria-label="Buscar território ou código"><select aria-label="País"><option value="">Todos os países</option></select><output aria-live="polite">Carregando…</output></section>
+<div id="grid"></div>
+</main>
+<script>
+const q=document.querySelector('input'), country=document.querySelector('select'),out=document.querySelector('output'),grid=document.getElementById('grid');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const make=(tag,txt)=>{const node=document.createElement(tag);node.textContent=txt;return node};
+async function start(){
+ const names=new Intl.DisplayNames(['pt-BR'],{type:'region'});
+ const load=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path);return r.json()};
+ const [regions,...parts]=await Promise.all([load('./geography/regions/index.json'),...[0,1,2,3].map(i=>load('./regional/flags'+i+'.json'))]);
+ const flags=Object.assign({},...parts);
+ const list=regions.flatMap(r=>{
+   const f=flags[r.id];if(!f?.preview||f.code==='EG-C')return [];
+   const place=names.of(f.code.slice(0,2)), title=r.name||f.name;
+   const card=document.createElement('article'),link=make('a',''),img=new Image();
+   link.href='./?candidata='+encodeURIComponent(r.id);
+   img.alt='Candidata de '+title;img.src='data:image/webp;base64,'+f.preview;
+   link.append(img,make('strong',title),make('small',place+' · '+f.code));
+   const bottom=make('div',''),go=make('a','Ver no mapa →'),source=make('a','Fonte ↗');
+   go.href=link.href;source.href=f.url;source.target='_blank';source.rel='noreferrer';
+   bottom.append(go,source);card.append(link,bottom);
+   return [{place,title,card,img,search:norm([title,f.name,place,f.code,r.alias].join(' '))}];
+ }).sort((a,b)=>a.place.localeCompare(b.place,'pt-BR')||a.title.localeCompare(b.title,'pt-BR'));
+ for(const place of new Set(list.map(r=>r.place)))country.add(new Option(place,place));
+ let failed=0;
+ function filter(){
+   const text=norm(q.value.trim()),rows=list.filter(r=>(!country.value||country.value===r.place)&&r.search.includes(text));
+   grid.replaceChildren(...rows.map(r=>r.card));out.textContent=rows.length+' de '+list.length+(failed?' · '+failed+' falhas':'');
+ }
+ q.oninput=country.onchange=filter;filter();
+ const result=await Promise.allSettled(list.map(r=>r.img.decode()));
+ failed=result.filter(r=>r.status==='rejected').length;
+ if(failed)filter();
+ else out.title=list.length+' imagens decodificadas';
+}
+start().catch(()=>{out.textContent='Falha ao carregar a lista. Recarregue a página.'});
+</script>
+</html>

@@ -8262,6 +8262,20 @@
       "license": "Public domain",
       "entity": "Q17",
       "from": 19990813
+    },
+    {
+      "names": [
+        "Netherlands"
+      ],
+      "to": 99991231,
+      "file": "Flag of the Netherlands.svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"900\" height=\"600\" viewBox=\"0 0 9 6\">\r\n<rect fill=\"#21468B\"\twidth=\"9\" height=\"6\"/>\r\n<rect fill=\"#FFF\" width=\"9\" height=\"4\"/>\r\n<rect fill=\"#AE1C28\"\twidth=\"9\" height=\"2\"/>\r\n</svg>",
+      "status": "aproximado",
+      "source": "Commons FlagsData · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg",
+      "license": "Public domain",
+      "entity": "Q55",
+      "from": 18060101
     }
   ],
   "sources": [

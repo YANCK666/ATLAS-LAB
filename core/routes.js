@@ -265,11 +265,45 @@ globalThis.AtlasRoutes=(()=>{
     'CN-XZ':['藏牦牦 · mascote turístico regional · 2025','https://wlt.xizang.gov.cn/ztzl_69/wenlv/202509/t20250918_500490.html','https://wlt.xizang.gov.cn/ztzl_69/wenlv/202509/W020250918603194343435.jpg']
   };
   const markers=new Map();
+  // Original Atlas pictograms. Coordinates match the 45-degree polar projection.
+  function culturalMarker(code){
+    const ref=regionalSources[code];
+    if(!ref)return;
+    const yak=code==='CN-XZ';
+    const art=yak?`<rect width="600" height="461" fill="#23445b"/>
+      <path d="M0 305L117 161 154 197 269 81 442 276 484 242 600 353V461H0Z" fill="#39627b"/>
+      <g transform="translate(220 167)">
+      <circle r="99" fill="#ebb256"/>
+      <path fill="#fff1cb" stroke="#352b30" stroke-width="5" d="M-39-20Q-117-21-104-88Q-91-44-38-49H38Q91-44 104-88Q117-21 39-20Z"/>
+      <path fill="#302830" d="M-44-33Q-68-33-85-17Q-66 0-51-4L-58 39-43 28-37 60-29 53-17 71 0 84 17 71 29 53 37 60 43 28 58 39 51-4Q66 0 85-17Q68-33 44-33Q38-56 20-58L23-67 4-61-7-73-11-59Q-39-59-44-33Z"/>
+      <path fill="#f8e5bc" d="M-18-50L-3-39 14-52 8-17 0 17-10-17Z M-37-17L-19-10Q-26 1-37-17M37-17L19-10Q26 1 37-17"/>
+      <ellipse cy="35" rx="29" ry="20" fill="#efe2cb"/>
+      <path d="M-18 31l8 5m28-5l-8 5" stroke="#302830" stroke-width="7" stroke-linecap="round"/>
+      </g>`:`<rect width="600" height="1248" fill="#135776"/>
+      <path fill="#168274" d="M0 575Q300 387 600 570V1248H0Z"/>
+      <path fill="#286456" d="M0 720Q285 758 600 620V1248H0Z"/>
+      <g transform="translate(444 491) rotate(5)">
+      <circle cy="-128" r="72" fill="#efbb5c"/>
+      <g fill="#5b2d24" stroke="#ffdf94" stroke-width="5" stroke-linejoin="round">
+      <path d="M-11 81V-104Q-22-131-32-139L-21-141-33-158-18-156-16-185-2-171 15-184 12-165 46-135 34-120 7-134 12-109V81Z"/>
+      <path d="M-50 40H50L72 154H-72Z"/>
+      <path fill="#efbd6a" d="M-40 51H40L56 141H-56Z"/>
+      </g>
+      <circle cx="10" cy="-152" r="4" fill="#fff2c6"/>
+      <path stroke="#f4d080" stroke-width="10" d="M-36-92H30M-29-67H37"/>
+      <path stroke="#482524" stroke-width="7" d="M-24 114H24M-35 78q16 3 0 25M35 78q-16 3 0 25"/>
+      <path stroke="#fff9db" stroke-width="3" d="M-5-105V149M5-105V149"/>
+      <path stroke="#f6e4ae" stroke-width="6" d="M-79 104L83 68"/>
+      </g>`;
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 '+(yak?461:1248)+'" preserveAspectRatio="none">'+art+'</svg>';
+    return {src:'data:image/svg+xml,'+encodeURIComponent(svg),source:'Ilustração cultural Atlas · '+(yak?'iaque':'morin khuur (马头琴)')+' · não oficial · '+ref[1]};
+  }
   function cnMarker(p,record){
     const code=p.iso_3166_2, row=cnRegions[code];
     if(!row||row[0]!==p.adm1_code||row[1]!==p.wikidataid||bad.has(row[0]))return;
     const file=String(record?.file||'')+' '+String(record?.src||'').slice(0,220);
-    if(record && !record.review && (record.rank==null || record.rank>=1.5)&&!/protest|demonstration|抗议|示威|flag[_ %]+of[_ %]+(?:the[_ %]+)?(?:people.s[_ %]+republic[_ %]+of[_ %]+)?china\b|\/cn\.svg\b/i.test(file.replace(/%20/gi,' ')))return;
+    if(record?.src && (!record.review || record.rank===0.6)&&!/protest|demonstration|抗议|示威|flag[_ %]+of[_ %]+(?:the[_ %]+)?(?:people.s[_ %]+republic[_ %]+of[_ %]+)?china\b|\/cn\.svg\b/i.test(file.replace(/%20/gi,' ')))return;
+    if(regionalSources[code])return culturalMarker(code);
     if(!markers.has(code)){
       const glyph=row[2];
       const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="none"><rect width="1500" height="1000" fill="#f3e7ce"/><path transform="translate(470 710) scale(.56 -.56)" fill="#8b342e" d="'+outlines[glyph]+'"/></svg>';

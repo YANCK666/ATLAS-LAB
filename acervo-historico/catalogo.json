@@ -8276,6 +8276,20 @@
       "license": "Public domain",
       "entity": "Q55",
       "from": 18060101
+    },
+    {
+      "names": [
+        "Norway"
+      ],
+      "to": 99991231,
+      "file": "Flag of Norway.svg",
+      "svg": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.1\" viewBox=\"0 0 22 16\">\n\t<title>Flag of Norway</title>\n\t<rect width=\"22\" height=\"16\" fill=\"#ba0c2f\"/>\n\t<path d=\"M0,8h22M8,0v16\" stroke=\"#fff\" stroke-width=\"4\"/>\n\t<path d=\"M0,8h22M8,0v16\" stroke=\"#00205b\" stroke-width=\"2\"/>\n</svg>",
+      "status": "aproximado",
+      "source": "Commons FlagsData · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
+      "license": "Public domain",
+      "entity": "Q20",
+      "from": 18210713
     }
   ],
   "sources": [

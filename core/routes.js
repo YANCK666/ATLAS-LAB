@@ -323,12 +323,37 @@ globalThis.AtlasRoutes=(()=>{
       grid:[30,20],stars:[[5,5,3],[10,2,1],[12,4,1],[12,7,1],[10,9,1]],
       source:'https://www.hmo.gov.cn/2026/08/21/ARTIWKE1rlCR6FZJ8iOxTHXP260821.shtml'};
   }
+  const artPacks={"AR-C":0,"AU-NSW":0,"AZ-NX":0,"CG-16":0,"ES-A":0,"ES-CS":0,"ES-GC":0,"ES-TF":1,"ES-V":1,"ES-ZA":1,"FR-2A":1,"FR-2B":1,"GB-ABD":1,"GB-BDF":1,"GB-BNS":1,"GB-CBF":1,"GB-DUR":1,"GB-ELN":1,"GB-ERW":1,"GB-FAL":2,"GB-FLN":2,"GB-GLS":2,"GB-GWN":2,"GB-MAN":2,"GB-MON":2,"GB-MRY":2,"GB-POW":2,"GB-RCT":2,"GB-STG":2,"GB-VGL":2,"GL-SM":2,"GR-69":2,"GR-A":2,"GR-C":2,"IL-JM":2,"IL-TA":2,"IQ-BA":2,"IQ-SD":2,"IT-AG":3,"IT-CT":3,"IT-ME":3,"IT-SR":4,"JP-01":4,"LT-AL":4,"LV-022":4,"LV-050":4,"LV-JEL":4,"LV-VEN":4,"MD-GA":4,"MD-RE":4,"MD-SN":4,"MX-MIC":5,"NG-FC":5,"NZ-AUK":5,"PH-ISA":5,"PH-PAN":6,"PH-QUE":6,"PK-GB":6,"RO-AR":6,"RO-B":6,"RS-14":6,"SE-S":6,"SI-085":7,"SI-096":7,"SI-133":7,"SK-BC":7,"SK-BL":7,"SK-NI":7,"SK-PV":7,"SK-TA":7,"SK-TC":7,"SK-ZI":7,"TW-HSZ":7,"TW-TXG":7};
+  const packed=new Map(),loading=new Set(),packFailed=new Set();
+  function localArt(code){
+    const part=artPacks[code];
+    if(!Number.isInteger(part))return;
+    if(!loading.has(part)){
+      loading.add(part);
+      read('art'+part).then(files=>{
+        for(const [key,svg] of Object.entries(files)){
+          if(artPacks[key]===part && typeof svg==='string' && svg.includes('<svg'))
+            packed.set(key,'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg));
+        }
+        version++;redraw();
+      }).catch(()=>{packFailed.add(part);version++;redraw();setTimeout(()=>{loading.delete(part);packFailed.delete(part)},60000)});
+    }
+    return packed.get(code);
+  }
+  const regionalHints={"CN-XJ":["Xinjiang","新疆","Tian Shan","https://www.xinjiang.gov.cn/xinjiang/lyjg/201912/f74fa70bcf1c4d14ae3439fa3ba508bc.shtml","Flag of Xinjiang in the National Games of China (2025).svg","Montanhas Tian Shan"],"CN-XZ":["Tibet","西藏","snow lions sun rays","https://wlt.xizang.gov.cn/ztzl_69/wenlv/202509/t20250918_500490.html","Flag of Tibet in the National Games of China (2025).svg","Mascote turístico de iaque"],"CN-NM":["Inner Mongolia","内蒙古","morin khuur","https://wlj.ordos.gov.cn/xwdt_138767/wlzx_138768/202410/t20241001_1787746.html","Flag of Inner Mongolia in the National Games of China (2025).svg","Marca turística no telão"],"CN-GS":["Gansu","甘肃","bronze horse","https://www.gswbj.gov.cn/a/2026/12/14/30560.html","Flag of Gansu in the National Games of China.svg","Cavalo de bronze"],"CN-YN":["Yunnan","云南","camellia","https://www.ynxc.gov.cn/html/2024/whxdfocus_0410/11577.html","Flag of Yunnan in the National Games of China (2025).svg","Camélia de Kunming"],"CN-HL":["Heilongjiang","黑龙江","red crowned crane","https://wlt.hlj.gov.cn/wlt/c114172/202508/c00_31863860.shtml","Flag of Heilongjiang in the National Games of China.svg","Grous de Qiqihar"],"CN-JL":["Jilin","吉林","Changbai","https://www.jl.gov.cn/szfzt/gzlfz/gzdt/202412/t20241210_3329869.html","Flag of Jilin in the National Games of China.svg","Montanha Changbai"],"CN-LN":["Liaoning","辽宁","jade","https://whly.ln.gov.cn/whly/zfxxgk/fdzdgknr/jyta/szxta/szxssjschy2026n/2026081116465321912/index.shtml","Flag of Liaoning in the National Games of China (2025).svg","Cultura do jade"],"CN-GX":["Guangxi","广西","embroidered ball","https://www.gxbszx.gov.cn/html/news-view-162695.html","Flag of Guangxi in the National Games of China.svg","Bola bordada zhuang"],"CN-GD":["Guangdong","广东","kapok","https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_8828479.html","Flag of Guangdong in the National Games of China (2025).svg","Flores de kapok de Guangzhou"],"CN-HI":["Hainan","海南","coconut","https://lyj.hainan.gov.cn/ywdt/zwdt/202209/t20220926_3273257.html","Flag of Hainan in the National Games of China.svg","Coqueiro"],"CN-FJ":["Fujian","福建","tourism logo","https://wlt.fujian.gov.cn/zwgk/wlyw/zykf/202203/t20220313_5858418.htm","Flag of Fujian in the National Games of China (2025).svg","Marcas turísticas provinciais"],"CN-ZJ":["Zhejiang","浙江","West Lake","https://www.zjzx.gov.cn/zxyw/content_91693","Flag of Zhejiang in the National Games of China.svg","Lago Oeste"],"CN-SH":["Shanghai","上海","white magnolia ship propeller","https://tjj.sh.gov.cn/shgl/20180620/0014-216731.html","Flag of Shanghai in the National Games of China.svg","Emblema municipal"],"CN-JS":["Jiangsu","江苏","jasmine","https://xcb.wuxi.gov.cn/doc/2013/09/11/634580.shtml","Flag of Jiangsu in the National Games of China (2025).svg","Jasmim"],"CN-SD":["Shandong","山东","Mount Tai","https://tsgw.taian.gov.cn/art/2022/7/21/art_198376_10297721.html","Flag of Shandong in the National Games of China (2025).svg","Monte Tai"],"CN-HE":["Hebei","河北","Great Wall","https://whly.hebei.gov.cn/c/2019-12-02/559216.html","Flag of Hebei in the National Games of China (2025).svg","Grande Muralha"],"CN-TJ":["Tianjin","天津","Yangliuqing","https://www.tj.gov.cn/sq/yztj/mswh/202005/t20200520_2468007.html","Flag of Tianjin in the National Games of China (2025).svg","Gravuras de Yangliuqing"],"CN-BJ":["Beijing","北京","rose","https://yllhj.beijing.gov.cn/ztxx/lhysh/st/202106/t20210615_2412777.shtml","Flag of Beijing in the National Games of China (2025).svg","Rosa chinesa"],"CN-SC":["Sichuan","四川","giant panda","https://www.mct.gov.cn/whzx/qgwhxxlb/sc/201904/t20190417_842894.htm","Flag of Sichuan in the National Games of China (2025).svg","Marca turística com panda"],"CN-CQ":["Chongqing","重庆","camellia","https://www.cqyz.gov.cn/zwxx_229/yzyw/202311/t20231123_12598403.html","Flag of Chongqing in the National Games of China (2025).svg","Camélia"],"CN-GZ":["Guizhou","贵州","Miao embroidery","https://www.tongren.gov.cn/2022/0218/263764.shtml","Flag of Guizhou in the National Games of China (2025).svg","Bordado miao"],"CN-HN":["Hunan","湖南","hibiscus","https://hunan.gov.cn/topic/2020hnjksc/jkscwzewm/202412/t20241223_33533684.html","Flag of Hunan in the National Games of China (2025).svg","Hibisco"],"CN-NX":["Ningxia","宁夏","goji","https://www.spp.gov.cn/spp/nxjcp/202108/t20210823_577741.shtml","Flag of Ningxia in the National Games of China (2025).svg","Goji de Zhongning"],"CN-SN":["Shaanxi","陕西","terracotta warriors","https://www.sxbb.gov.cn/site-sxdjgl/yearlyReport_view/315672","Flag of Shaanxi in the National Games of China (2025).svg","Exército de terracota"],"CN-QH":["Qinghai","青海","Qinghai Lake","https://www.forestry.gov.cn/main/5462/20220915/084311491784196.html","Flag of Qinghai in the National Games of China.svg","Lago Qinghai"],"CN-SX":["Shanxi","山西","Yingxian pagoda","https://www.mfa.gov.cn/gjhdq_676201/gj_676203/dyz_681240/1206_681342/1206x2_681362/202605/t20260527_11918711.shtml","Flag of Shanxi in the National Games of China (2025).svg","Pagode de madeira de Yingxian"],"CN-JX":["Jiangxi","江西","Jingdezhen porcelain","https://www.jdz.gov.cn/zsnj/jdzsz/jdzszsc1985/dej/cywwz/zyyc/P020201114580705201716.pdf#page=4","Flag of Jiangxi in the National Games of China (2025).svg","Porcelana de Jingdezhen"],"CN-HA":["Henan","河南","oracle bones","https://www.mct.gov.cn/whzx/qgwhxxlb/hn/202605/t20260518_965867.htm","Flag of Henan in the National Games of China.svg","Escrita em ossos oraculares"],"CN-HB":["Hubei","湖北","bronze bells","https://wlt.hubei.gov.cn/zfxxgk/fdzdgknr/qtzdgknr/jytabl/rddbjy/202008/W020191121751958066372.pdf#page=1","Flag of Hubei in the National Games of China (2025).svg","Sinos de bronze"],"CN-AH":["Anhui","安徽","Huangshan pine","https://www.forestry.gov.cn/c/www/dfdt/596061.jhtml","Flag of Anhui in the National Games of China (2025).svg","Pinheiro de Huangshan"]};
+  function hints(p){
+    const c=p.iso_3166_2;
+    if(cnRegions[c]?.[0]===p.adm1_code && cnRegions[c]?.[1]===p.wikidataid)return regionalHints[c];
+  }
   function choose(p,date,local,record){
     if(local || Math.floor(date/10000)!==2026)return;
     if(Object.hasOwn(cnRegions,p.iso_3166_2))return cnMarker(p,record);
     if(record && record.rank!==0.5)return;
     const key=p.adm1_code,code=p.iso_3166_2;
     if(!code||code==='EG-C')return; // Multiple undated designs, compare in panel.
+    const svg=localArt(code);
+    if(svg&&!bad.has(key))return {src:svg,source:'Imagem regional local · candidata por código ISO'};
+    if(!svg&&Number.isInteger(artPacks[code])&&!packFailed.has(artPacks[code]))return;
     const flag=flags[key];
 
     if(flag?.code===code&&flag.preview&&!bad.has(key))
@@ -358,6 +383,11 @@ globalThis.AtlasRoutes=(()=>{
     const summary=document.createElement('summary');
     summary.textContent='Fontes e evidências · '+code+' · 2026';
     box.append(summary);
+    const info=hints(p);
+    if(info){
+      link(box,'Referência local · '+info[5],info[3]);
+      link(box,'Delegação esportiva · '+(info[4].includes('(2025)')?'Jogos de 2025':'edição a conferir'),'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(info[4].replace(/ /g,'_')));
+    }
     const national=nationalReference(p,date);
     if(national)link(box,national.description+' · referência nacional consultada em 18/12/2026',national.source);
     if(code==="CN-XZ" && id==="CHN-1662")link(box,"Bandeira tibetana · referência ilustrada (PDF)",tibetanSource);
@@ -414,5 +444,5 @@ globalThis.AtlasRoutes=(()=>{
     };
     panel?.remove();panel=box;el.after(box);
   }
-  return {init,choose,fail,show,nationalReference};
+  return {init,choose,fail,show,nationalReference,hints};
 })();

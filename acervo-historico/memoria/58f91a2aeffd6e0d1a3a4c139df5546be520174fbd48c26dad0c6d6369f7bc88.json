@@ -1,1 +1,483 @@
-{"name": "Bahamas", "evidence": [{"names": ["Bahamas"], "from": 19640101, "to": 19730710, "file": "Flag of the Bahamas (1964–1973).svg", "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab", "status": "unverified", "entity": "Q778", "kind": "flag", "identity_exact": true, "search_origin": ["Bahamas", "Bahamas"], "atlas_origin": ["Bahamas", "Bahamas"], "territory_status": "matched", "investigation_target": ["Bahamas", "Bahamas"]}, {"names": ["Bahamas"], "from": 19730710, "to": null, "file": "Flag of the Bahamas.svg", "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab", "status": "unverified", "entity": "Q778", "kind": "flag", "identity_exact": true, "search_origin": ["Bahamas", "Bahamas"], "atlas_origin": ["Bahamas", "Bahamas"], "territory_status": "matched", "investigation_target": ["Bahamas", "Bahamas"]}, {"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Bahamas", "status": "manual_review"}}], "discovery": {"hits": {"Q778": {"labels": {"en": "The Bahamas", "pt": "Bahamas", "es": "Bahamas", "fr": "Bahamas", "de": "Bahamas", "ru": "Багамские Острова", "ar": "جزر البهاما", "zh": "巴哈馬", "ja": "バハマ", "ko": "바하마", "it": "Bahamas", "fa": "باهاما", "tr": "Bahamalar"}, "descriptions": {"en": "island sovereign state in the West Indies", "pt": "país insular na América do Norte", "es": "país insular del Caribe", "fr": "État insulaire au large des Caraïbes", "de": "Inselstaat im Atlantik, Teil der Westindischen Inseln", "ru": "страна в Северной Америке", "ar": "دولة جزرية في المحيط الأطلسي", "zh": "國家", "ja": "カリブ海の島国", "ko": "북아메리카의 국가", "it": "stato insulare dell'America centrale", "fa": "کشوری در قاره آمریکای شمالی", "tr": "Batı Hint Adaları'nda bulunan egemen ada devleti"}, "exact": true}, "Q4842324": {"labels": {"en": "Bahamas", "pt": "Bahamas", "es": "Bahamas", "fr": "Bahamas", "de": "Bahamas", "ru": "Bahamas", "ar": "باهاماس", "zh": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "Bahamas", "tr": "Bahamas"}, "descriptions": {"en": "Canadian singer-songwriter", "pt": "Músico canadense", "es": "músico canadiense", "fr": "musicien canadien", "de": "Kanadischer Musiker", "ru": "Canadian singer-songwriter", "ar": "موسيقي كندي", "zh": "Canadian singer-songwriter", "ja": "Canadian singer-songwriter", "ko": "Canadian singer-songwriter", "it": "musicista canadese", "fa": "خواننده کانادایی", "tr": "Canadian singer-songwriter"}, "exact": true}, "Q5363289": {"labels": {"en": "Lucayan Archipelago", "pt": "Arquipélago das Lucaias", "es": "Archipiélago de las Lucayas", "fr": "îles Lucayes", "de": "Lucayische Inseln", "ru": "Багамские острова", "ar": "Lucayan Archipelago", "zh": "卢卡亚群岛", "ja": "バハマ諸島", "ko": "루케이언 제도", "it": "Arcipelago delle Bahama", "fa": "مجمع‌الجزایر لوکایی", "tr": "Lucayan Adaları"}, "descriptions": {"en": "archipelago in the Northwestern West Indies", "pt": "arquipélago da América Central", "es": "archipiélago en el noroeste de las Indias Occidentales", "fr": "archipel d'Amérique du Nord", "de": "Archipel im Atlantik", "ru": "archipelago in the Northwestern West Indies", "ar": "archipelago in the Northwestern West Indies", "zh": "archipelago in the Northwestern West Indies", "ja": "archipelago in the Northwestern West Indies", "ko": "archipelago in the Northwestern West Indies", "it": "arcipelago americano", "fa": "archipelago in the Northwestern West Indies", "tr": "Atlas Okyanusu'nda bulunan takımadalar"}, "exact": true}, "Q16530679": {"labels": {"en": "Bahamas", "pt": "Bahamas", "es": "Bahamas/We'll Be Out", "fr": "Bahamas", "de": "Bahamas", "ru": "Bahamas", "ar": "Bahamas", "zh": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "Bahamas", "tr": "Bahamas"}, "descriptions": {"en": "1979 single by Kangaroo", "pt": "1979 single by Kangaroo", "es": "1979 single by Kangaroo", "fr": "1979 single by Kangaroo", "de": "1979 single by Kangaroo", "ru": "1979 single by Kangaroo", "ar": "1979 single by Kangaroo", "zh": "1979 single by Kangaroo", "ja": "1979 single by Kangaroo", "ko": "1979 single by Kangaroo", "it": "singolo dei Kangaroo del 1979", "fa": "1979 single by Kangaroo", "tr": "1979 single by Kangaroo"}, "exact": true}, "Q800198": {"labels": {"en": "Bahamas", "pt": "Bahamas", "es": "Bahamas", "fr": "Bahamas", "de": "Bahamas", "ru": "Bahamas", "ar": "Bahamas", "zh": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "باهاما (مجله)", "tr": "Bahamas"}, "descriptions": {"en": "German political magazine", "pt": "German political magazine", "es": "German political magazine", "fr": "magazine politique allemand", "de": "deutsche politische Zeitschrift", "ru": "German political magazine", "ar": "German political magazine", "zh": "German political magazine", "ja": "German political magazine", "ko": "German political magazine", "it": "German political magazine", "fa": "German political magazine", "tr": "German political magazine"}, "exact": true}, "Q77884625": {"labels": {"en": "Bahamas", "pt": "Bahamas", "es": "Bahamas", "de": "Bahamas", "ru": "Bahamas", "ar": "Bahamas", "zh": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "Bahamas", "tr": "Bahamas"}, "descriptions": {"en": "painting by Ed Paschke", "pt": "pintura de Ed Paschke", "es": "cuadro de Ed Paschke", "de": "Gemälde von Ed Paschke", "ru": "painting by Ed Paschke", "ar": "painting by Ed Paschke", "zh": "painting by Ed Paschke", "ja": "painting by Ed Paschke", "ko": "painting by Ed Paschke", "it": "dipinto di Ed Paschke", "fa": "painting by Ed Paschke", "tr": "painting by Ed Paschke"}, "exact": true}, "Q6459112": {"labels": {"en": "LMS Jubilee Class 5596 “Bahamas”", "pt": "LMS Jubilee Class 5596 “Bahamas”", "ru": "LMS Jubilee Class 5596 “Bahamas”", "ar": "LMS Jubilee Class 5596 “Bahamas”", "zh": "LMS Jubilee Class 5596 “Bahamas”", "ja": "LMS Jubilee Class 5596 “Bahamas”", "ko": "LMS Jubilee Class 5596 “Bahamas”", "it": "LMS Jubilee Class 5596 “Bahamas”", "fa": "LMS Jubilee Class 5596 “Bahamas”", "tr": "LMS Jubilee Class 5596 “Bahamas”"}, "descriptions": {"en": "preserved British 4-6-0 locomotive", "pt": "preserved British 4-6-0 locomotive", "ru": "preserved British 4-6-0 locomotive", "ar": "preserved British 4-6-0 locomotive", "zh": "preserved British 4-6-0 locomotive", "ja": "preserved British 4-6-0 locomotive", "ko": "preserved British 4-6-0 locomotive", "it": "preserved British 4-6-0 locomotive", "fa": "preserved British 4-6-0 locomotive", "tr": "preserved British 4-6-0 locomotive"}, "exact": true}, "Q800208": {"labels": {"en": "Bahamasair", "es": "Bahamasair"}, "descriptions": {"en": "national airline of The Bahamas, United Kingdom", "es": "aerolínea de bandera bahameña"}, "exact": false}, "Q244590": {"labels": {"en": "Bahamas men's national football team", "fr": "équipe des Bahamas de football", "de": "Bahamasische Fußballnationalmannschaft"}, "descriptions": {"en": "men's national association football team representing the Bahamas", "fr": "équipe nationale de football", "de": "Auswahlmannschaft von den Bahamas"}, "exact": false}, "Q435057": {"labels": {"en": "Bahamas at the Olympics", "pt": "Bahamas nos Jogos Olímpicos", "es": "Bahamas en los Juegos Olímpicos", "fr": "Bahamas aux Jeux olympiques"}, "descriptions": {"en": "Participation of athletes from the Bahamas in the Olympic Games", "pt": "Participation of athletes from the Bahamas in the Olympic Games", "es": "participación de este país en los juegos olímpicos", "fr": "délégation olympique"}, "exact": false}, "Q110473280": {"labels": {"pt": "Bahamas", "es": "Bahamas", "fr": "Bahamas", "de": "Bahamas", "ru": "Bahamas", "ar": "Bahamas", "zh": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "Bahamas", "tr": "Bahamas"}, "descriptions": {"pt": "1999 studio album by Ritmo Tribale", "es": "1999 studio album by Ritmo Tribale", "fr": "1999 studio album by Ritmo Tribale", "de": "1999 studio album by Ritmo Tribale", "ru": "1999 studio album by Ritmo Tribale", "ar": "1999 studio album by Ritmo Tribale", "zh": "1999 studio album by Ritmo Tribale", "ja": "1999 studio album by Ritmo Tribale", "ko": "1999 studio album by Ritmo Tribale", "it": "1999 studio album by Ritmo Tribale", "fa": "1999 studio album by Ritmo Tribale", "tr": "1999 studio album by Ritmo Tribale"}, "exact": true}, "Q136555730": {"labels": {"pt": "Bahamas", "ru": "Bahamas", "ar": "Bahamas", "zh": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "Bahamas", "tr": "Bahamas"}, "descriptions": {"pt": "Song by Young John", "ru": "Song by Young John", "ar": "أغنية من أداء يونغ جون", "zh": "Song by Young John", "ja": "Song by Young John", "ko": "Song by Young John", "it": "Song by Young John", "fa": "Song by Young John", "tr": "Song by Young John"}, "exact": true}, "Q4842371": {"labels": {"es": "Bahamas en los Juegos Paralímpicos", "fr": "Bahamas aux Jeux paralympiques"}, "descriptions": {"es": "sporting event delegation", "fr": "sporting event delegation"}, "exact": false}, "Q19969357": {"labels": {"fr": "Bahamas aux Jeux olympiques d'été de 2016"}, "descriptions": {"fr": "délégation olympique"}, "exact": false}, "Q122710534": {"labels": {"de": "Bahamas", "ru": "Bahamas", "ar": "Bahamas", "ja": "Bahamas", "ko": "Bahamas", "it": "Bahamas", "fa": "Bahamas", "tr": "Bahamas"}, "descriptions": {"de": "Schiff, Baujahr 1975", "ru": "ship built in 1975", "ar": "ship built in 1975", "ja": "ship built in 1975", "ko": "ship built in 1975", "it": "ship built in 1975", "fa": "ship built in 1975", "tr": "ship built in 1975"}, "exact": true}, "Q2606456": {"labels": {"de": "Bahamas Football Association"}, "descriptions": {"de": "nationaler Fußballverband der Bahamas"}, "exact": false}, "Q40807": {"labels": {"zh": "天佑國王"}, "descriptions": {"zh": "英国国歌"}, "exact": false}}, "claims": {}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it", "fa", "tr"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [], "expanded_done": [], "commons_queries_done": [], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Bahamas", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {},
+    "commons": [],
+    "commons_queries_done": [],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Bahamas",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {
+      "Q110473280": {
+        "descriptions": {
+          "ar": "1999 studio album by Ritmo Tribale",
+          "de": "1999 studio album by Ritmo Tribale",
+          "es": "1999 studio album by Ritmo Tribale",
+          "fa": "1999 studio album by Ritmo Tribale",
+          "fr": "1999 studio album by Ritmo Tribale",
+          "it": "1999 studio album by Ritmo Tribale",
+          "ja": "1999 studio album by Ritmo Tribale",
+          "ko": "1999 studio album by Ritmo Tribale",
+          "pt": "1999 studio album by Ritmo Tribale",
+          "ru": "1999 studio album by Ritmo Tribale",
+          "tr": "1999 studio album by Ritmo Tribale",
+          "zh": "1999 studio album by Ritmo Tribale"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Bahamas",
+          "de": "Bahamas",
+          "es": "Bahamas",
+          "fa": "Bahamas",
+          "fr": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "pt": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas",
+          "zh": "Bahamas"
+        }
+      },
+      "Q122710534": {
+        "descriptions": {
+          "ar": "ship built in 1975",
+          "de": "Schiff, Baujahr 1975",
+          "fa": "ship built in 1975",
+          "it": "ship built in 1975",
+          "ja": "ship built in 1975",
+          "ko": "ship built in 1975",
+          "ru": "ship built in 1975",
+          "tr": "ship built in 1975"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Bahamas",
+          "de": "Bahamas",
+          "fa": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas"
+        }
+      },
+      "Q136555730": {
+        "descriptions": {
+          "ar": "أغنية من أداء يونغ جون",
+          "fa": "Song by Young John",
+          "it": "Song by Young John",
+          "ja": "Song by Young John",
+          "ko": "Song by Young John",
+          "pt": "Song by Young John",
+          "ru": "Song by Young John",
+          "tr": "Song by Young John",
+          "zh": "Song by Young John"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Bahamas",
+          "fa": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "pt": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas",
+          "zh": "Bahamas"
+        }
+      },
+      "Q16530679": {
+        "descriptions": {
+          "ar": "1979 single by Kangaroo",
+          "de": "1979 single by Kangaroo",
+          "en": "1979 single by Kangaroo",
+          "es": "1979 single by Kangaroo",
+          "fa": "1979 single by Kangaroo",
+          "fr": "1979 single by Kangaroo",
+          "it": "singolo dei Kangaroo del 1979",
+          "ja": "1979 single by Kangaroo",
+          "ko": "1979 single by Kangaroo",
+          "pt": "1979 single by Kangaroo",
+          "ru": "1979 single by Kangaroo",
+          "tr": "1979 single by Kangaroo",
+          "zh": "1979 single by Kangaroo"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Bahamas",
+          "de": "Bahamas",
+          "en": "Bahamas",
+          "es": "Bahamas/We'll Be Out",
+          "fa": "Bahamas",
+          "fr": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "pt": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas",
+          "zh": "Bahamas"
+        }
+      },
+      "Q19969357": {
+        "descriptions": {
+          "fr": "délégation olympique"
+        },
+        "exact": false,
+        "labels": {
+          "fr": "Bahamas aux Jeux olympiques d'été de 2016"
+        }
+      },
+      "Q244590": {
+        "descriptions": {
+          "de": "Auswahlmannschaft von den Bahamas",
+          "en": "men's national association football team representing the Bahamas",
+          "fr": "équipe nationale de football"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Bahamasische Fußballnationalmannschaft",
+          "en": "Bahamas men's national football team",
+          "fr": "équipe des Bahamas de football"
+        }
+      },
+      "Q2606456": {
+        "descriptions": {
+          "de": "nationaler Fußballverband der Bahamas"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Bahamas Football Association"
+        }
+      },
+      "Q40807": {
+        "descriptions": {
+          "zh": "英国国歌"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "天佑國王"
+        }
+      },
+      "Q435057": {
+        "descriptions": {
+          "en": "Participation of athletes from the Bahamas in the Olympic Games",
+          "es": "participación de este país en los juegos olímpicos",
+          "fr": "délégation olympique",
+          "pt": "Participation of athletes from the Bahamas in the Olympic Games"
+        },
+        "exact": false,
+        "labels": {
+          "en": "Bahamas at the Olympics",
+          "es": "Bahamas en los Juegos Olímpicos",
+          "fr": "Bahamas aux Jeux olympiques",
+          "pt": "Bahamas nos Jogos Olímpicos"
+        }
+      },
+      "Q4842324": {
+        "descriptions": {
+          "ar": "موسيقي كندي",
+          "de": "Kanadischer Musiker",
+          "en": "Canadian singer-songwriter",
+          "es": "músico canadiense",
+          "fa": "خواننده کانادایی",
+          "fr": "musicien canadien",
+          "it": "musicista canadese",
+          "ja": "Canadian singer-songwriter",
+          "ko": "Canadian singer-songwriter",
+          "pt": "Músico canadense",
+          "ru": "Canadian singer-songwriter",
+          "tr": "Canadian singer-songwriter",
+          "zh": "Canadian singer-songwriter"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "باهاماس",
+          "de": "Bahamas",
+          "en": "Bahamas",
+          "es": "Bahamas",
+          "fa": "Bahamas",
+          "fr": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "pt": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas",
+          "zh": "Bahamas"
+        }
+      },
+      "Q4842371": {
+        "descriptions": {
+          "es": "sporting event delegation",
+          "fr": "sporting event delegation"
+        },
+        "exact": false,
+        "labels": {
+          "es": "Bahamas en los Juegos Paralímpicos",
+          "fr": "Bahamas aux Jeux paralympiques"
+        }
+      },
+      "Q5363289": {
+        "descriptions": {
+          "ar": "archipelago in the Northwestern West Indies",
+          "de": "Archipel im Atlantik",
+          "en": "archipelago in the Northwestern West Indies",
+          "es": "archipiélago en el noroeste de las Indias Occidentales",
+          "fa": "archipelago in the Northwestern West Indies",
+          "fr": "archipel d'Amérique du Nord",
+          "it": "arcipelago americano",
+          "ja": "archipelago in the Northwestern West Indies",
+          "ko": "archipelago in the Northwestern West Indies",
+          "pt": "arquipélago da América Central",
+          "ru": "archipelago in the Northwestern West Indies",
+          "tr": "Atlas Okyanusu'nda bulunan takımadalar",
+          "zh": "archipelago in the Northwestern West Indies"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Lucayan Archipelago",
+          "de": "Lucayische Inseln",
+          "en": "Lucayan Archipelago",
+          "es": "Archipiélago de las Lucayas",
+          "fa": "مجمع‌الجزایر لوکایی",
+          "fr": "îles Lucayes",
+          "it": "Arcipelago delle Bahama",
+          "ja": "バハマ諸島",
+          "ko": "루케이언 제도",
+          "pt": "Arquipélago das Lucaias",
+          "ru": "Багамские острова",
+          "tr": "Lucayan Adaları",
+          "zh": "卢卡亚群岛"
+        }
+      },
+      "Q6459112": {
+        "descriptions": {
+          "ar": "preserved British 4-6-0 locomotive",
+          "en": "preserved British 4-6-0 locomotive",
+          "fa": "preserved British 4-6-0 locomotive",
+          "it": "preserved British 4-6-0 locomotive",
+          "ja": "preserved British 4-6-0 locomotive",
+          "ko": "preserved British 4-6-0 locomotive",
+          "pt": "preserved British 4-6-0 locomotive",
+          "ru": "preserved British 4-6-0 locomotive",
+          "tr": "preserved British 4-6-0 locomotive",
+          "zh": "preserved British 4-6-0 locomotive"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "LMS Jubilee Class 5596 “Bahamas”",
+          "en": "LMS Jubilee Class 5596 “Bahamas”",
+          "fa": "LMS Jubilee Class 5596 “Bahamas”",
+          "it": "LMS Jubilee Class 5596 “Bahamas”",
+          "ja": "LMS Jubilee Class 5596 “Bahamas”",
+          "ko": "LMS Jubilee Class 5596 “Bahamas”",
+          "pt": "LMS Jubilee Class 5596 “Bahamas”",
+          "ru": "LMS Jubilee Class 5596 “Bahamas”",
+          "tr": "LMS Jubilee Class 5596 “Bahamas”",
+          "zh": "LMS Jubilee Class 5596 “Bahamas”"
+        }
+      },
+      "Q778": {
+        "descriptions": {
+          "ar": "دولة جزرية في المحيط الأطلسي",
+          "de": "Inselstaat im Atlantik, Teil der Westindischen Inseln",
+          "en": "island sovereign state in the West Indies",
+          "es": "país insular del Caribe",
+          "fa": "کشوری در قاره آمریکای شمالی",
+          "fr": "État insulaire au large des Caraïbes",
+          "it": "stato insulare dell'America centrale",
+          "ja": "カリブ海の島国",
+          "ko": "북아메리카의 국가",
+          "pt": "país insular na América do Norte",
+          "ru": "страна в Северной Америке",
+          "tr": "Batı Hint Adaları'nda bulunan egemen ada devleti",
+          "zh": "國家"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "جزر البهاما",
+          "de": "Bahamas",
+          "en": "The Bahamas",
+          "es": "Bahamas",
+          "fa": "باهاما",
+          "fr": "Bahamas",
+          "it": "Bahamas",
+          "ja": "バハマ",
+          "ko": "바하마",
+          "pt": "Bahamas",
+          "ru": "Багамские Острова",
+          "tr": "Bahamalar",
+          "zh": "巴哈馬"
+        }
+      },
+      "Q77884625": {
+        "descriptions": {
+          "ar": "painting by Ed Paschke",
+          "de": "Gemälde von Ed Paschke",
+          "en": "painting by Ed Paschke",
+          "es": "cuadro de Ed Paschke",
+          "fa": "painting by Ed Paschke",
+          "it": "dipinto di Ed Paschke",
+          "ja": "painting by Ed Paschke",
+          "ko": "painting by Ed Paschke",
+          "pt": "pintura de Ed Paschke",
+          "ru": "painting by Ed Paschke",
+          "tr": "painting by Ed Paschke",
+          "zh": "painting by Ed Paschke"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Bahamas",
+          "de": "Bahamas",
+          "en": "Bahamas",
+          "es": "Bahamas",
+          "fa": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "pt": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas",
+          "zh": "Bahamas"
+        }
+      },
+      "Q800198": {
+        "descriptions": {
+          "ar": "German political magazine",
+          "de": "deutsche politische Zeitschrift",
+          "en": "German political magazine",
+          "es": "German political magazine",
+          "fa": "German political magazine",
+          "fr": "magazine politique allemand",
+          "it": "German political magazine",
+          "ja": "German political magazine",
+          "ko": "German political magazine",
+          "pt": "German political magazine",
+          "ru": "German political magazine",
+          "tr": "German political magazine",
+          "zh": "German political magazine"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Bahamas",
+          "de": "Bahamas",
+          "en": "Bahamas",
+          "es": "Bahamas",
+          "fa": "باهاما (مجله)",
+          "fr": "Bahamas",
+          "it": "Bahamas",
+          "ja": "Bahamas",
+          "ko": "Bahamas",
+          "pt": "Bahamas",
+          "ru": "Bahamas",
+          "tr": "Bahamas",
+          "zh": "Bahamas"
+        }
+      },
+      "Q800208": {
+        "descriptions": {
+          "en": "national airline of The Bahamas, United Kingdom",
+          "es": "aerolínea de bandera bahameña"
+        },
+        "exact": false,
+        "labels": {
+          "en": "Bahamasair",
+          "es": "Bahamasair"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "names": [
+        "Bahamas"
+      ],
+      "from": 19640101,
+      "to": 19730710,
+      "file": "Flag of the Bahamas (1964–1973).svg",
+      "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+      "status": "unverified",
+      "entity": "Q778",
+      "kind": "flag",
+      "identity_exact": true,
+      "search_origin": [
+        "Bahamas",
+        "Bahamas"
+      ],
+      "atlas_origin": [
+        "Bahamas",
+        "Bahamas"
+      ],
+      "territory_status": "matched",
+      "investigation_target": [
+        "Bahamas",
+        "Bahamas"
+      ]
+    },
+    {
+      "names": [
+        "Bahamas"
+      ],
+      "from": 19730710,
+      "to": null,
+      "file": "Flag of the Bahamas.svg",
+      "source": "https://commons.wikimedia.org/wiki/Data:FlagsData.tab",
+      "status": "unverified",
+      "entity": "Q778",
+      "kind": "flag",
+      "identity_exact": true,
+      "search_origin": [
+        "Bahamas",
+        "Bahamas"
+      ],
+      "atlas_origin": [
+        "Bahamas",
+        "Bahamas"
+      ],
+      "territory_status": "matched",
+      "investigation_target": [
+        "Bahamas",
+        "Bahamas"
+      ]
+    },
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Bahamas",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Bahamas"
+}

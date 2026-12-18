@@ -1,1 +1,120 @@
-{"name": "Yadhaigana", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Yadhaigana", "status": "manual_review"}}], "discovery": {"hits": {"Q28224402": {"labels": {"en": "Yadhaigana", "pt": "Yadhaigana", "es": "Yadhaigana", "fr": "Yadhaigana", "de": "Yadhaigana", "ru": "Yadhaigana", "ar": "Yadhaigana", "zh": "Yadhaigana", "ja": "Yadhaigana", "ko": "Yadhaigana", "it": "Yadhaigana", "fa": "Yadhaigana", "tr": "Yadhaigana", "nl": "Yadhaigana", "pl": "Yadhaigana", "hi": "Yadhaigana"}, "descriptions": {"en": "", "pt": "", "es": "", "fr": "", "de": "", "ru": "", "ar": "", "zh": "", "ja": "", "ko": "", "it": "", "fa": "", "tr": "", "nl": "", "pl": "", "hi": ""}, "exact": true}}, "claims": {"Q28224402": {"labels": {"en": {"language": "en", "value": "Yadhaigana"}}, "aliases": {}, "claims": {}}}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it", "fa", "tr", "nl", "pl", "hi"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [{"text": "Yadhaigana", "language": "en", "entity": "Q28224402", "source": "https://www.wikidata.org/wiki/Q28224402", "status": "candidate"}], "expanded_done": ["en|Yadhaigana"], "commons_queries_done": ["Yadhaigana flag", "Yadhaigana banner", "Yadhaigana coat of arms", "Yadhaigana standard"], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Yadhaigana", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {
+      "Q28224402": {
+        "aliases": {},
+        "claims": {},
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Yadhaigana"
+          }
+        }
+      }
+    },
+    "commons": [],
+    "commons_queries_done": [
+      "Yadhaigana flag",
+      "Yadhaigana banner",
+      "Yadhaigana coat of arms",
+      "Yadhaigana standard"
+    ],
+    "equivalences": [
+      {
+        "text": "Yadhaigana",
+        "language": "en",
+        "entity": "Q28224402",
+        "source": "https://www.wikidata.org/wiki/Q28224402",
+        "status": "candidate"
+      }
+    ],
+    "expanded_done": [
+      "en|Yadhaigana"
+    ],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Yadhaigana",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {
+      "Q28224402": {
+        "descriptions": {
+          "ar": "",
+          "de": "",
+          "en": "",
+          "es": "",
+          "fa": "",
+          "fr": "",
+          "hi": "",
+          "it": "",
+          "ja": "",
+          "ko": "",
+          "nl": "",
+          "pl": "",
+          "pt": "",
+          "ru": "",
+          "tr": "",
+          "zh": ""
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Yadhaigana",
+          "de": "Yadhaigana",
+          "en": "Yadhaigana",
+          "es": "Yadhaigana",
+          "fa": "Yadhaigana",
+          "fr": "Yadhaigana",
+          "hi": "Yadhaigana",
+          "it": "Yadhaigana",
+          "ja": "Yadhaigana",
+          "ko": "Yadhaigana",
+          "nl": "Yadhaigana",
+          "pl": "Yadhaigana",
+          "pt": "Yadhaigana",
+          "ru": "Yadhaigana",
+          "tr": "Yadhaigana",
+          "zh": "Yadhaigana"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Yadhaigana",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Yadhaigana"
+}

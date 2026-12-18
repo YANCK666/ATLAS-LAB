@@ -1,61 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q28224574": {
-        "labels": {
-          "en": "Ngan'gimerri",
-          "pt": "Ngan'gimerri",
-          "es": "Ngan'gimerri",
-          "fr": "Ngan'gimerri",
-          "de": "Ngan'gimerri",
-          "ru": "Ngan'gimerri",
-          "ar": "Ngan'gimerri",
-          "zh": "Ngan'gimerri",
-          "ja": "Ngan'gimerri",
-          "ko": "Ngan'gimerri",
-          "it": "Ngan'gimerri",
-          "fa": "Ngan'gimerri",
-          "tr": "Ngan'gimerri",
-          "nl": "Ngan'gimerri",
-          "pl": "Ngan'gimerri",
-          "hi": "Ngan'gimerri"
-        },
-        "descriptions": {
-          "en": "Aboriginal Australian people",
-          "pt": "Aboriginal Australian people",
-          "es": "Aboriginal Australian people",
-          "fr": "Aboriginal Australian people",
-          "de": "Aboriginal Australian people",
-          "ru": "Aboriginal Australian people",
-          "ar": "Aboriginal Australian people",
-          "zh": "Aboriginal Australian people",
-          "ja": "Aboriginal Australian people",
-          "ko": "Aboriginal Australian people",
-          "it": "Aboriginal Australian people",
-          "fa": "Aboriginal Australian people",
-          "tr": "Aboriginal Australian people",
-          "nl": "Aboriginal Australian people",
-          "pl": "Aboriginal Australian people",
-          "hi": "Aboriginal Australian people"
-        },
-        "exact": false
-      },
-      "Q39088397": {
-        "labels": {
-          "en": "Nanggikorongo"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q28224574": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Ngan'gimerri"
-          }
-        },
         "aliases": {
           "en": [
             {
@@ -142,33 +88,22 @@
               "rank": "normal"
             }
           ]
+        },
+        "labels": {
+          "en": {
+            "language": "en",
+            "value": "Ngan'gimerri"
+          }
         }
       }
     },
     "commons": [],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Ngan’giwumirri flag",
+      "Ngan’giwumirri banner",
+      "Ngan’giwumirri coat of arms",
+      "Ngan’giwumirri standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Ngan'gimerri",
@@ -301,12 +236,6 @@
       "en|Ngan'giwumirri",
       "en|Ngangiwumirr"
     ],
-    "commons_queries_done": [
-      "Ngan’giwumirri flag",
-      "Ngan’giwumirri banner",
-      "Ngan’giwumirri coat of arms",
-      "Ngan’giwumirri standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -314,7 +243,78 @@
         "query": "Ngan’giwumirri",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q28224574": {
+        "descriptions": {
+          "ar": "Aboriginal Australian people",
+          "de": "Aboriginal Australian people",
+          "en": "Aboriginal Australian people",
+          "es": "Aboriginal Australian people",
+          "fa": "Aboriginal Australian people",
+          "fr": "Aboriginal Australian people",
+          "hi": "Aboriginal Australian people",
+          "it": "Aboriginal Australian people",
+          "ja": "Aboriginal Australian people",
+          "ko": "Aboriginal Australian people",
+          "nl": "Aboriginal Australian people",
+          "pl": "Aboriginal Australian people",
+          "pt": "Aboriginal Australian people",
+          "ru": "Aboriginal Australian people",
+          "tr": "Aboriginal Australian people",
+          "zh": "Aboriginal Australian people"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Ngan'gimerri",
+          "de": "Ngan'gimerri",
+          "en": "Ngan'gimerri",
+          "es": "Ngan'gimerri",
+          "fa": "Ngan'gimerri",
+          "fr": "Ngan'gimerri",
+          "hi": "Ngan'gimerri",
+          "it": "Ngan'gimerri",
+          "ja": "Ngan'gimerri",
+          "ko": "Ngan'gimerri",
+          "nl": "Ngan'gimerri",
+          "pl": "Ngan'gimerri",
+          "pt": "Ngan'gimerri",
+          "ru": "Ngan'gimerri",
+          "tr": "Ngan'gimerri",
+          "zh": "Ngan'gimerri"
+        }
+      },
+      "Q39088397": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "en": "Nanggikorongo"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

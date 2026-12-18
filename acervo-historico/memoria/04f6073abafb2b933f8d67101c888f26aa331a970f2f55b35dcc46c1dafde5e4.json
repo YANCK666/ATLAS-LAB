@@ -1,1 +1,466 @@
-{"name": "Goa", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Goa", "status": "manual_review"}}], "discovery": {"hits": {"Q28018111": {"labels": {"en": "GOA", "pt": "GOA", "es": "GOA", "fr": "GOA", "de": "GOA", "ru": "GOA", "ar": "GOA", "zh": "基因本体注释数据库", "ja": "GOA", "ko": "GOA"}, "descriptions": {"en": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "pt": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "es": "proporciona anotaciones de ontología génica de alta calidad para proteínas en UniProtKB", "fr": "base de données biologiques", "de": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "ru": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "ar": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "zh": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "ja": "provides high-quality gene ontology annotations to proteins in the UniProtKB", "ko": "provides high-quality gene ontology annotations to proteins in the UniProtKB"}, "exact": true}, "Q208782": {"labels": {"en": "Goa", "pt": "Goa", "es": "Goa", "fr": "Goa", "de": "Goa", "ru": "Goa", "ar": "Goa", "ja": "Goa", "ko": "고아"}, "descriptions": {"en": "municipality of the Philippines in the province of Camarines Sur", "pt": "municipality of the Philippines in the province of Camarines Sur", "es": "municipio de Filipinas en la provincia de Camarines Sur", "fr": "municipalité des Philippines", "de": "Gemeinde in der philippinischen Provinz Camarines Sur", "ru": "municipality of the Philippines in the province of Camarines Sur", "ar": "بلدية في كامارينس سور، الفلبين", "ja": "municipality of the Philippines in the province of Camarines Sur", "ko": "필리핀 카마리네스 수르 주에 있는 자치단체"}, "exact": true}, "Q1171": {"labels": {"en": "Goa", "pt": "Goa", "es": "Goa", "fr": "Goa", "de": "Goa", "ru": "Гоа", "ar": "غوا", "zh": "果阿邦", "ja": "ゴア州", "ko": "고아주"}, "descriptions": {"en": "state in western India", "pt": "estado da Índia com história colonial portuguesa", "es": "estado de la India", "fr": "État de l'Inde", "de": "indischer Bundesstaat", "ru": "штат в Индии", "ar": "ولاية هندية", "zh": "印度西部的一个邦", "ja": "インドの州", "ko": "state in western India"}, "exact": true}, "Q1431383": {"labels": {"en": "Genoa Cristoforo Colombo Airport", "pt": "Aeroporto Internacional Cristovão Colombo", "es": "Aeropuerto de Génova", "fr": "aéroport de Gênes-Christophe Colomb", "ru": "Международный аэропорт имени Христофора Колумба", "ar": "مطار جنوة كريستوفورو كولومبو", "ja": "ジェノヴァ＝セストリ空港", "ko": "제노바 크리스토포로 콜롬보 공항"}, "descriptions": {"en": "international airport of Genoa, Italy", "pt": "aeroporto italiano", "es": "international airport of Genoa, Italy", "fr": "aéroport desservant Gênes, Italie", "ru": "аэропорт в Италии", "ar": "مطار في إيطاليا", "ja": "イタリアの空港", "ko": "international airport of Genoa, Italy"}, "exact": true}, "Q39000095": {"labels": {"en": "Goa", "pt": "Goa", "es": "Goa", "fr": "Goa", "de": "Goa", "ru": "Goa", "ar": "Goa", "zh": "Goa", "ja": "Goa", "ko": "Goa"}, "descriptions": {"en": "family name", "pt": "sobrenome", "es": "apellido", "fr": "nom de famille", "de": "Familienname", "ru": "фамилия - Goa", "ar": "اسم العائلة (Goa)", "zh": "姓氏 (Goa)", "ja": "姓 (Goa)", "ko": "성씨 (Goa)"}, "exact": true}, "Q19725987": {"labels": {"en": "Goa", "pt": "Goa", "es": "Goa", "fr": "Goa", "ru": "Goa", "ar": "Goa", "ko": "Goa"}, "descriptions": {"en": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia", "pt": "aldeia da Indonésia", "es": "pueblo de Indonesia", "fr": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia", "ru": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia", "ar": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia", "ko": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia"}, "exact": true}, "Q201330": {"labels": {"en": "goalkeeper", "fr": "gardien de but", "de": "Fußballtorwart"}, "descriptions": {"en": "position in association football", "fr": "joueur chargé de protéger le but de son équipe, au football (ou soccer)", "de": "Spielerposition im Fußball"}, "exact": false}, "Q1533410": {"labels": {"en": "Goa", "fr": "Goa", "de": "Goa", "ru": "Goa", "ar": "Goa", "ko": "Goa"}, "descriptions": {"en": "board game", "fr": "jeu de société", "de": "Brettspiel", "ru": "board game", "ar": "board game", "ko": "board game"}, "exact": true}, "Q96105165": {"labels": {"en": "GOA release 2020-03-11", "de": "GOA release 2020-03-11"}, "descriptions": {"en": "release of GOA", "de": "release of GOA"}, "exact": false}, "Q1317534": {"labels": {"en": "goaltender"}, "descriptions": {"en": "person who blocks the goal in ice hockey"}, "exact": false}, "Q553907": {"labels": {"pt": "Velha Goa"}, "descriptions": {"pt": "antiga cidade em Goa, Índia"}, "exact": false}, "Q66675926": {"labels": {"pt": "Grande-Oficial da Ordem de Avis"}, "descriptions": {"pt": "grau da da Ordem de São Bento de Avis"}, "exact": true}, "Q108234": {"labels": {"pt": "Goa Norte"}, "descriptions": {"pt": "district of Goa, India"}, "exact": false}, "Q108244": {"labels": {"pt": "Goa Sul"}, "descriptions": {"pt": "district of Goa, India"}, "exact": false}, "Q835131": {"labels": {"es": "Goa trance", "ru": "гоа-транс", "ar": "غوا ترانس", "ja": "ゴア・トランス", "ko": "고아 트랜스"}, "descriptions": {"es": "subgenre of trance music", "ru": "музыкальный жанр", "ar": "subgenre of trance music", "ja": "subgenre of trance music", "ko": "subgenre of trance music"}, "exact": false}, "Q35509": {"labels": {"es": "cueva", "de": "Höhle"}, "descriptions": {"es": "vacío natural bajo la superficie de la Tierra", "de": "natürlich entstandener unterirdischer Hohlraum"}, "exact": true}, "Q4789399": {"labels": {"es": "Ferrocarril Gran Oeste Argentino"}, "descriptions": {"es": "empresa ferroviaria en Argentina"}, "exact": true}, "Q1771871": {"labels": {"es": "Gun Owners of America"}, "descriptions": {"es": "organización estadounidense que defiende el derecho a portar armas"}, "exact": true}, "Q172964": {"labels": {"fr": "gardien de but", "de": "Torwart"}, "descriptions": {"fr": "position de jeu dans un sport collectif", "de": "Mitspieler einer Mannschafts-Ballsportart"}, "exact": false}, "Q18530": {"labels": {"fr": "but", "de": "Tor"}, "descriptions": {"fr": "méthode de point dans de nombreux sports", "de": "Methode zum Erzielen von Punkten in verschiedenen Sportarten"}, "exact": false}, "Q853920": {"labels": {"ru": "Тибетский дзерен", "ar": "غزال التبت", "ja": "チベットガゼル", "ko": "티베트가젤"}, "descriptions": {"ru": "species of antelope that inhabits the Tibetan plateau", "ar": "نوع من الثدييات", "ja": "species of antelope that inhabits the Tibetan plateau", "ko": "species of antelope that inhabits the Tibetan plateau"}, "exact": true}, "Q312471": {"labels": {"ru": "С-125", "ar": "سام 3", "ja": "S-125", "ko": "S-125"}, "descriptions": {"ru": "советский ЗРК", "ar": "surface-to-air missile system", "ja": "surface-to-air missile system", "ko": "surface-to-air missile system"}, "exact": true}, "Q869862": {"labels": {"zh": "一球成名"}, "descriptions": {"zh": "2005 film directed by Danny Cannon"}, "exact": false}, "Q1533419": {"labels": {"zh": "Goal.com"}, "descriptions": {"zh": "足球网站"}, "exact": false}, "Q937781": {"labels": {"zh": "goatse.cx"}, "descriptions": {"zh": "惊悚网站"}, "exact": false}, "Q241522": {"labels": {"zh": "Goa"}, "descriptions": {"zh": "维基媒体消歧义页"}, "exact": true}, "Q20869918": {"labels": {"zh": "Goanna (軟體)"}, "descriptions": {"zh": "software"}, "exact": false}, "Q122921080": {"labels": {"zh": "GOAT：最強特務"}, "descriptions": {"zh": "film by Venkat Prabhu"}, "exact": false}, "Q21496293": {"labels": {"zh": "Goad"}, "descriptions": {"zh": "姓氏 (Goad)"}, "exact": false}, "Q119659321": {"labels": {"ja": "GoA"}, "descriptions": {"ja": "日本の企業"}, "exact": true}, "Q11201325": {"labels": {"ja": "GOA"}, "descriptions": {"ja": "technical term byToyota Motors"}, "exact": true}}, "claims": {}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [], "expanded_done": [], "commons_queries_done": [], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Goa", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {},
+    "commons": [],
+    "commons_queries_done": [],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Goa",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {
+      "Q108234": {
+        "descriptions": {
+          "pt": "district of Goa, India"
+        },
+        "exact": false,
+        "labels": {
+          "pt": "Goa Norte"
+        }
+      },
+      "Q108244": {
+        "descriptions": {
+          "pt": "district of Goa, India"
+        },
+        "exact": false,
+        "labels": {
+          "pt": "Goa Sul"
+        }
+      },
+      "Q11201325": {
+        "descriptions": {
+          "ja": "technical term byToyota Motors"
+        },
+        "exact": true,
+        "labels": {
+          "ja": "GOA"
+        }
+      },
+      "Q1171": {
+        "descriptions": {
+          "ar": "ولاية هندية",
+          "de": "indischer Bundesstaat",
+          "en": "state in western India",
+          "es": "estado de la India",
+          "fr": "État de l'Inde",
+          "ja": "インドの州",
+          "ko": "state in western India",
+          "pt": "estado da Índia com história colonial portuguesa",
+          "ru": "штат в Индии",
+          "zh": "印度西部的一个邦"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "غوا",
+          "de": "Goa",
+          "en": "Goa",
+          "es": "Goa",
+          "fr": "Goa",
+          "ja": "ゴア州",
+          "ko": "고아주",
+          "pt": "Goa",
+          "ru": "Гоа",
+          "zh": "果阿邦"
+        }
+      },
+      "Q119659321": {
+        "descriptions": {
+          "ja": "日本の企業"
+        },
+        "exact": true,
+        "labels": {
+          "ja": "GoA"
+        }
+      },
+      "Q122921080": {
+        "descriptions": {
+          "zh": "film by Venkat Prabhu"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "GOAT：最強特務"
+        }
+      },
+      "Q1317534": {
+        "descriptions": {
+          "en": "person who blocks the goal in ice hockey"
+        },
+        "exact": false,
+        "labels": {
+          "en": "goaltender"
+        }
+      },
+      "Q1431383": {
+        "descriptions": {
+          "ar": "مطار في إيطاليا",
+          "en": "international airport of Genoa, Italy",
+          "es": "international airport of Genoa, Italy",
+          "fr": "aéroport desservant Gênes, Italie",
+          "ja": "イタリアの空港",
+          "ko": "international airport of Genoa, Italy",
+          "pt": "aeroporto italiano",
+          "ru": "аэропорт в Италии"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "مطار جنوة كريستوفورو كولومبو",
+          "en": "Genoa Cristoforo Colombo Airport",
+          "es": "Aeropuerto de Génova",
+          "fr": "aéroport de Gênes-Christophe Colomb",
+          "ja": "ジェノヴァ＝セストリ空港",
+          "ko": "제노바 크리스토포로 콜롬보 공항",
+          "pt": "Aeroporto Internacional Cristovão Colombo",
+          "ru": "Международный аэропорт имени Христофора Колумба"
+        }
+      },
+      "Q1533410": {
+        "descriptions": {
+          "ar": "board game",
+          "de": "Brettspiel",
+          "en": "board game",
+          "fr": "jeu de société",
+          "ko": "board game",
+          "ru": "board game"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Goa",
+          "de": "Goa",
+          "en": "Goa",
+          "fr": "Goa",
+          "ko": "Goa",
+          "ru": "Goa"
+        }
+      },
+      "Q1533419": {
+        "descriptions": {
+          "zh": "足球网站"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "Goal.com"
+        }
+      },
+      "Q172964": {
+        "descriptions": {
+          "de": "Mitspieler einer Mannschafts-Ballsportart",
+          "fr": "position de jeu dans un sport collectif"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Torwart",
+          "fr": "gardien de but"
+        }
+      },
+      "Q1771871": {
+        "descriptions": {
+          "es": "organización estadounidense que defiende el derecho a portar armas"
+        },
+        "exact": true,
+        "labels": {
+          "es": "Gun Owners of America"
+        }
+      },
+      "Q18530": {
+        "descriptions": {
+          "de": "Methode zum Erzielen von Punkten in verschiedenen Sportarten",
+          "fr": "méthode de point dans de nombreux sports"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Tor",
+          "fr": "but"
+        }
+      },
+      "Q19725987": {
+        "descriptions": {
+          "ar": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia",
+          "en": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia",
+          "es": "pueblo de Indonesia",
+          "fr": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia",
+          "ko": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia",
+          "pt": "aldeia da Indonésia",
+          "ru": "village in West Sumbawa Regency, West Nusa Tenggara, Indonesia"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Goa",
+          "en": "Goa",
+          "es": "Goa",
+          "fr": "Goa",
+          "ko": "Goa",
+          "pt": "Goa",
+          "ru": "Goa"
+        }
+      },
+      "Q201330": {
+        "descriptions": {
+          "de": "Spielerposition im Fußball",
+          "en": "position in association football",
+          "fr": "joueur chargé de protéger le but de son équipe, au football (ou soccer)"
+        },
+        "exact": false,
+        "labels": {
+          "de": "Fußballtorwart",
+          "en": "goalkeeper",
+          "fr": "gardien de but"
+        }
+      },
+      "Q20869918": {
+        "descriptions": {
+          "zh": "software"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "Goanna (軟體)"
+        }
+      },
+      "Q208782": {
+        "descriptions": {
+          "ar": "بلدية في كامارينس سور، الفلبين",
+          "de": "Gemeinde in der philippinischen Provinz Camarines Sur",
+          "en": "municipality of the Philippines in the province of Camarines Sur",
+          "es": "municipio de Filipinas en la provincia de Camarines Sur",
+          "fr": "municipalité des Philippines",
+          "ja": "municipality of the Philippines in the province of Camarines Sur",
+          "ko": "필리핀 카마리네스 수르 주에 있는 자치단체",
+          "pt": "municipality of the Philippines in the province of Camarines Sur",
+          "ru": "municipality of the Philippines in the province of Camarines Sur"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Goa",
+          "de": "Goa",
+          "en": "Goa",
+          "es": "Goa",
+          "fr": "Goa",
+          "ja": "Goa",
+          "ko": "고아",
+          "pt": "Goa",
+          "ru": "Goa"
+        }
+      },
+      "Q21496293": {
+        "descriptions": {
+          "zh": "姓氏 (Goad)"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "Goad"
+        }
+      },
+      "Q241522": {
+        "descriptions": {
+          "zh": "维基媒体消歧义页"
+        },
+        "exact": true,
+        "labels": {
+          "zh": "Goa"
+        }
+      },
+      "Q28018111": {
+        "descriptions": {
+          "ar": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "de": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "en": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "es": "proporciona anotaciones de ontología génica de alta calidad para proteínas en UniProtKB",
+          "fr": "base de données biologiques",
+          "ja": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "ko": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "pt": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "ru": "provides high-quality gene ontology annotations to proteins in the UniProtKB",
+          "zh": "provides high-quality gene ontology annotations to proteins in the UniProtKB"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "GOA",
+          "de": "GOA",
+          "en": "GOA",
+          "es": "GOA",
+          "fr": "GOA",
+          "ja": "GOA",
+          "ko": "GOA",
+          "pt": "GOA",
+          "ru": "GOA",
+          "zh": "基因本体注释数据库"
+        }
+      },
+      "Q312471": {
+        "descriptions": {
+          "ar": "surface-to-air missile system",
+          "ja": "surface-to-air missile system",
+          "ko": "surface-to-air missile system",
+          "ru": "советский ЗРК"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "سام 3",
+          "ja": "S-125",
+          "ko": "S-125",
+          "ru": "С-125"
+        }
+      },
+      "Q35509": {
+        "descriptions": {
+          "de": "natürlich entstandener unterirdischer Hohlraum",
+          "es": "vacío natural bajo la superficie de la Tierra"
+        },
+        "exact": true,
+        "labels": {
+          "de": "Höhle",
+          "es": "cueva"
+        }
+      },
+      "Q39000095": {
+        "descriptions": {
+          "ar": "اسم العائلة (Goa)",
+          "de": "Familienname",
+          "en": "family name",
+          "es": "apellido",
+          "fr": "nom de famille",
+          "ja": "姓 (Goa)",
+          "ko": "성씨 (Goa)",
+          "pt": "sobrenome",
+          "ru": "фамилия - Goa",
+          "zh": "姓氏 (Goa)"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Goa",
+          "de": "Goa",
+          "en": "Goa",
+          "es": "Goa",
+          "fr": "Goa",
+          "ja": "Goa",
+          "ko": "Goa",
+          "pt": "Goa",
+          "ru": "Goa",
+          "zh": "Goa"
+        }
+      },
+      "Q4789399": {
+        "descriptions": {
+          "es": "empresa ferroviaria en Argentina"
+        },
+        "exact": true,
+        "labels": {
+          "es": "Ferrocarril Gran Oeste Argentino"
+        }
+      },
+      "Q553907": {
+        "descriptions": {
+          "pt": "antiga cidade em Goa, Índia"
+        },
+        "exact": false,
+        "labels": {
+          "pt": "Velha Goa"
+        }
+      },
+      "Q66675926": {
+        "descriptions": {
+          "pt": "grau da da Ordem de São Bento de Avis"
+        },
+        "exact": true,
+        "labels": {
+          "pt": "Grande-Oficial da Ordem de Avis"
+        }
+      },
+      "Q835131": {
+        "descriptions": {
+          "ar": "subgenre of trance music",
+          "es": "subgenre of trance music",
+          "ja": "subgenre of trance music",
+          "ko": "subgenre of trance music",
+          "ru": "музыкальный жанр"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "غوا ترانس",
+          "es": "Goa trance",
+          "ja": "ゴア・トランス",
+          "ko": "고아 트랜스",
+          "ru": "гоа-транс"
+        }
+      },
+      "Q853920": {
+        "descriptions": {
+          "ar": "نوع من الثدييات",
+          "ja": "species of antelope that inhabits the Tibetan plateau",
+          "ko": "species of antelope that inhabits the Tibetan plateau",
+          "ru": "species of antelope that inhabits the Tibetan plateau"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "غزال التبت",
+          "ja": "チベットガゼル",
+          "ko": "티베트가젤",
+          "ru": "Тибетский дзерен"
+        }
+      },
+      "Q869862": {
+        "descriptions": {
+          "zh": "2005 film directed by Danny Cannon"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "一球成名"
+        }
+      },
+      "Q937781": {
+        "descriptions": {
+          "zh": "惊悚网站"
+        },
+        "exact": false,
+        "labels": {
+          "zh": "goatse.cx"
+        }
+      },
+      "Q96105165": {
+        "descriptions": {
+          "de": "release of GOA",
+          "en": "release of GOA"
+        },
+        "exact": false,
+        "labels": {
+          "de": "GOA release 2020-03-11",
+          "en": "GOA release 2020-03-11"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Goa",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Goa"
+}

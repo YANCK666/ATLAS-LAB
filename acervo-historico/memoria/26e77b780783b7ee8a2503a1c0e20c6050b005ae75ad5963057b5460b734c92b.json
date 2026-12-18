@@ -1,320 +1,40 @@
 {
   "discovery": {
-    "hits": {
-      "Q62389": {
-        "labels": {
-          "en": "Icelandic Commonwealth",
-          "pt": "Icelandic Commonwealth",
-          "es": "Icelandic Commonwealth",
-          "fr": "Icelandic Commonwealth",
-          "de": "Icelandic Commonwealth",
-          "ru": "Icelandic Commonwealth",
-          "ar": "Icelandic Commonwealth",
-          "zh": "Icelandic Commonwealth",
-          "ja": "Icelandic Commonwealth",
-          "ko": "Icelandic Commonwealth",
-          "it": "Icelandic Commonwealth",
-          "fa": "Icelandic Commonwealth",
-          "tr": "Icelandic Commonwealth",
-          "nl": "Icelandic Commonwealth",
-          "pl": "Icelandic Commonwealth",
-          "hi": "Icelandic Commonwealth"
-        },
-        "descriptions": {
-          "en": "predecessor state of Iceland",
-          "pt": "Um estado extinto onde hoje é a Islândia de 930–1262",
-          "es": "antiguo sistema político no estatal de Islandia (930-1264)",
-          "fr": "entité politique indépendante en Islande de 930 à 1262",
-          "de": "historischer Staat",
-          "ru": "республиканское государство существовавшее на территории Исландии в 930—1262 годах",
-          "ar": "predecessor state of Iceland",
-          "zh": "歐洲國家",
-          "ja": "predecessor state of Iceland",
-          "ko": "predecessor state of Iceland",
-          "it": "Islanda fra il 930 e il 1262",
-          "fa": "predecessor state of Iceland",
-          "tr": "predecessor state of Iceland",
-          "nl": "historisch land",
-          "pl": "predecessor state of Iceland",
-          "hi": "predecessor state of Iceland"
-        },
-        "exact": true
-      },
-      "Q189": {
-        "labels": {
-          "ru": "Iceland",
-          "ja": "Iceland"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q62567": {
-        "labels": {
-          "ru": "Kingdom of Iceland"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3740828": {
-        "labels": {
-          "ru": "Iceland"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3393383": {
-        "labels": {
-          "ru": "Iceland hotspot"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16427214": {
-        "labels": {
-          "ru": "Iceland under home rule"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q3591815": {
-        "labels": {
-          "ru": "Governorate of Iceland"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q25681638": {
-        "labels": {
-          "ru": "Исландия"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q55374777": {
-        "labels": {
-          "ja": "Minister for Foreign Affairs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1829531": {
-        "labels": {
-          "ja": "list of ministers for Foreign Affairs"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q16429370": {
-        "labels": {
-          "ja": "Minister for the Environment, Energy and Climate (Iceland)"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1448248": {
-        "labels": {
-          "ja": "Ministry of Fisheries and Agriculture of Iceland"
-        },
-        "descriptions": {},
-        "exact": false
-      },
-      "Q1816353": {
-        "labels": {
-          "ja": "Ministry of Finance"
-        },
-        "descriptions": {},
-        "exact": false
-      }
-    },
     "claims": {
       "Q62389": {
-        "labels": {
-          "pt": {
-            "language": "pt",
-            "value": "Comunidade Islandesa"
-          },
-          "is": {
-            "language": "is",
-            "value": "Þjóðveldið"
-          },
-          "ru": {
-            "language": "ru",
-            "value": "Исландия эпохи народовластия"
-          },
-          "fr": {
-            "language": "fr",
-            "value": "État libre islandais"
-          },
-          "en": {
-            "language": "en",
-            "value": "Icelandic Commonwealth"
-          },
-          "es": {
-            "language": "es",
-            "value": "Mancomunidad Islandesa"
-          },
-          "oc": {
-            "language": "oc",
-            "value": "Estat liure d'Islàndia"
-          },
-          "uk": {
-            "language": "uk",
-            "value": "Ісландська Вільна держава"
-          },
-          "it": {
-            "language": "it",
-            "value": "Stato libero d'Islanda"
-          },
-          "el": {
-            "language": "el",
-            "value": "Ισλανδική Κοινοπολιτεία"
-          },
-          "sh": {
-            "language": "sh",
-            "value": "Islandska Slobodna Država"
-          },
-          "ur": {
-            "language": "ur",
-            "value": "آئس لینڈی دولت مشترکہ"
-          },
-          "sv": {
-            "language": "sv",
-            "value": "Fristaten Island"
-          },
-          "da": {
-            "language": "da",
-            "value": "Den islandske fristat"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "IJslands Gemenebest"
-          },
-          "ca": {
-            "language": "ca",
-            "value": "Estat lliure d'Islàndia"
-          },
-          "et": {
-            "language": "et",
-            "value": "Islandi vaba riik"
-          },
-          "zh": {
-            "language": "zh",
-            "value": "冰島自由邦"
-          },
-          "ko": {
-            "language": "ko",
-            "value": "아이슬란드 자유국"
-          },
-          "ja": {
-            "language": "ja",
-            "value": "アイスランド自治州"
-          },
-          "cs": {
-            "language": "cs",
-            "value": "Islandské společenství"
-          },
-          "id": {
-            "language": "id",
-            "value": "Persemakmuran Islandia"
-          },
-          "pl": {
-            "language": "pl",
-            "value": "Wolna Wspólnota Islandzka"
-          },
-          "eo": {
-            "language": "eo",
-            "value": "Libera Ŝtato de Islando"
-          },
-          "mk": {
-            "language": "mk",
-            "value": "Исландско Народовластие"
-          },
-          "ar": {
-            "language": "ar",
-            "value": "كومنولث آيسلندي"
-          },
-          "nb": {
-            "language": "nb",
-            "value": "Den islandske fristat"
-          },
-          "fi": {
-            "language": "fi",
-            "value": "Islannin vapaavaltio"
-          },
-          "la": {
-            "language": "la",
-            "value": "Islandia antiqua libera"
-          },
-          "hu": {
-            "language": "hu",
-            "value": "Izlandi Szabadállam"
-          },
-          "be": {
-            "language": "be",
-            "value": "Ісландская Вольная Дзяржава"
-          },
-          "vec": {
-            "language": "vec",
-            "value": "Stato lìbaro d'Islanda"
-          },
-          "hy": {
-            "language": "hy",
-            "value": "Իսլանդիա"
-          },
-          "os": {
-            "language": "os",
-            "value": "Исландиаг сæрибар паддзахад"
-          },
-          "sl": {
-            "language": "sl",
-            "value": "Islandska skupnost"
-          },
-          "de": {
-            "language": "de",
-            "value": "Freistaat Island"
-          },
-          "bn": {
-            "language": "bn",
-            "value": "আইসল্যান্ডীয় কমনওয়েলথ"
-          },
-          "ro": {
-            "language": "ro",
-            "value": "Comunitatea Islandeză"
-          },
-          "gl": {
-            "language": "gl",
-            "value": "Mancomunidade Islandesa"
-          },
-          "th": {
-            "language": "th",
-            "value": "เครือรัฐไอซ์แลนด์"
-          }
-        },
         "aliases": {
-          "pt": [
+          "da": [
             {
-              "language": "pt",
-              "value": "Estado Livre Islandês"
+              "language": "da",
+              "value": "Islandske fristat"
             }
           ],
-          "is": [
+          "en": [
             {
-              "language": "is",
-              "value": "Þjóðveldi"
+              "language": "en",
+              "value": "Þjóðveldið Ísland"
             },
             {
-              "language": "is",
+              "language": "en",
+              "value": "Icelandic Free State"
+            },
+            {
+              "language": "en",
+              "value": "Free State of Iceland"
+            }
+          ],
+          "es": [
+            {
+              "language": "es",
+              "value": "Estado Libre Islandes"
+            },
+            {
+              "language": "es",
+              "value": "Estado Libre Islandés"
+            },
+            {
+              "language": "es",
               "value": "Þjóðveldisöld"
-            }
-          ],
-          "ru": [
-            {
-              "language": "ru",
-              "value": "Исландское народовластие"
-            },
-            {
-              "language": "ru",
-              "value": "Исландия"
             }
           ],
           "fr": [
@@ -335,17 +55,13 @@
               "value": "Thjodveldisöld"
             }
           ],
-          "es": [
+          "is": [
             {
-              "language": "es",
-              "value": "Estado Libre Islandes"
+              "language": "is",
+              "value": "Þjóðveldi"
             },
             {
-              "language": "es",
-              "value": "Estado Libre Islandés"
-            },
-            {
-              "language": "es",
+              "language": "is",
               "value": "Þjóðveldisöld"
             }
           ],
@@ -375,6 +91,46 @@
               "value": "Thjodveldid"
             }
           ],
+          "ja": [
+            {
+              "language": "ja",
+              "value": "アイスランド共和国"
+            }
+          ],
+          "mk": [
+            {
+              "language": "mk",
+              "value": "Слободна Држава Исланд"
+            }
+          ],
+          "nl": [
+            {
+              "language": "nl",
+              "value": "Gemenebest van IJsland"
+            }
+          ],
+          "pl": [
+            {
+              "language": "pl",
+              "value": "Islandzka Wolna Wspólnota"
+            }
+          ],
+          "pt": [
+            {
+              "language": "pt",
+              "value": "Estado Livre Islandês"
+            }
+          ],
+          "ru": [
+            {
+              "language": "ru",
+              "value": "Исландское народовластие"
+            },
+            {
+              "language": "ru",
+              "value": "Исландия"
+            }
+          ],
           "sh": [
             {
               "language": "sh",
@@ -383,6 +139,12 @@
             {
               "language": "sh",
               "value": "Islandska Komuna"
+            }
+          ],
+          "sl": [
+            {
+              "language": "sl",
+              "value": "Islandska svobodna država"
             }
           ],
           "sv": [
@@ -394,119 +156,9 @@
               "language": "sv",
               "value": "Þjóðveldið Ísland"
             }
-          ],
-          "da": [
-            {
-              "language": "da",
-              "value": "Islandske fristat"
-            }
-          ],
-          "nl": [
-            {
-              "language": "nl",
-              "value": "Gemenebest van IJsland"
-            }
-          ],
-          "en": [
-            {
-              "language": "en",
-              "value": "Þjóðveldið Ísland"
-            },
-            {
-              "language": "en",
-              "value": "Icelandic Free State"
-            },
-            {
-              "language": "en",
-              "value": "Free State of Iceland"
-            }
-          ],
-          "ja": [
-            {
-              "language": "ja",
-              "value": "アイスランド共和国"
-            }
-          ],
-          "pl": [
-            {
-              "language": "pl",
-              "value": "Islandzka Wolna Wspólnota"
-            }
-          ],
-          "mk": [
-            {
-              "language": "mk",
-              "value": "Слободна Држава Исланд"
-            }
-          ],
-          "sl": [
-            {
-              "language": "sl",
-              "value": "Islandska svobodna država"
-            }
           ]
         },
         "claims": {
-          "P41": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P41",
-                "hash": "010a3138e1e18644b189a31f4bcc4b290bea65f1",
-                "datavalue": {
-                  "value": "Flag of The Icelandic Commonwealth.svg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q62389$a61e544c-4f0c-f0f7-6c94-a40aae409b4b",
-              "rank": "normal"
-            }
-          ],
-          "P94": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P94",
-                "hash": "a33dac296887a643cb085f963ab7fb498e249f09",
-                "datavalue": {
-                  "value": "Coat of arms of the Icelandic Commonwealth.svg",
-                  "type": "string"
-                },
-                "datatype": "commonsMedia"
-              },
-              "type": "statement",
-              "id": "Q62389$ABA1B7E7-DCD0-4B69-AC77-3CA4765897CA",
-              "rank": "normal",
-              "references": [
-                {
-                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
-                  "snaks": {
-                    "P143": [
-                      {
-                        "snaktype": "value",
-                        "property": "P143",
-                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
-                        "datavalue": {
-                          "value": {
-                            "entity-type": "item",
-                            "numeric-id": 328,
-                            "id": "Q328"
-                          },
-                          "type": "wikibase-entityid"
-                        },
-                        "datatype": "wikibase-item"
-                      }
-                    ]
-                  },
-                  "snaks-order": [
-                    "P143"
-                  ]
-                }
-              ]
-            }
-          ],
           "P242": [
             {
               "mainsnak": {
@@ -548,6 +200,107 @@
                   ]
                 }
               ]
+            }
+          ],
+          "P31": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "8ef72935bbd0850be07948cbc1801c5af7c1e7a7",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 3024240,
+                    "id": "Q3024240"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "id": "Q62389$2ccfbcf9-4494-90ee-4f41-9584c3840d21",
+              "rank": "preferred"
+            },
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P31",
+                "hash": "c0756f7fedfc54b5b296b7d6dbbcf17a8e134d78",
+                "datavalue": {
+                  "value": {
+                    "entity-type": "item",
+                    "numeric-id": 3624078,
+                    "id": "Q3624078"
+                  },
+                  "type": "wikibase-entityid"
+                },
+                "datatype": "wikibase-item"
+              },
+              "type": "statement",
+              "qualifiers": {
+                "P582": [
+                  {
+                    "snaktype": "value",
+                    "property": "P582",
+                    "hash": "73a6b55d5a54ab12637c67f81bacec07fb721faf",
+                    "datavalue": {
+                      "value": {
+                        "time": "+1262-00-00T00:00:00Z",
+                        "timezone": 0,
+                        "before": 0,
+                        "after": 0,
+                        "precision": 9,
+                        "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+                      },
+                      "type": "time"
+                    },
+                    "datatype": "time"
+                  }
+                ],
+                "P580": [
+                  {
+                    "snaktype": "value",
+                    "property": "P580",
+                    "hash": "2b2c0c7cb5246cbee9dfe6d8ccc50947c78a8ef6",
+                    "datavalue": {
+                      "value": {
+                        "time": "+0930-00-00T00:00:00Z",
+                        "timezone": 0,
+                        "before": 0,
+                        "after": 0,
+                        "precision": 9,
+                        "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+                      },
+                      "type": "time"
+                    },
+                    "datatype": "time"
+                  }
+                ]
+              },
+              "qualifiers-order": [
+                "P582",
+                "P580"
+              ],
+              "id": "Q62389$6a63e050-4fce-f4f5-c1df-86bda02ce0d8",
+              "rank": "normal"
+            }
+          ],
+          "P41": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P41",
+                "hash": "010a3138e1e18644b189a31f4bcc4b290bea65f1",
+                "datavalue": {
+                  "value": "Flag of The Icelandic Commonwealth.svg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q62389$a61e544c-4f0c-f0f7-6c94-a40aae409b4b",
+              "rank": "normal"
             }
           ],
           "P571": [
@@ -676,90 +429,6 @@
               ]
             }
           ],
-          "P31": [
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "8ef72935bbd0850be07948cbc1801c5af7c1e7a7",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 3024240,
-                    "id": "Q3024240"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "id": "Q62389$2ccfbcf9-4494-90ee-4f41-9584c3840d21",
-              "rank": "preferred"
-            },
-            {
-              "mainsnak": {
-                "snaktype": "value",
-                "property": "P31",
-                "hash": "c0756f7fedfc54b5b296b7d6dbbcf17a8e134d78",
-                "datavalue": {
-                  "value": {
-                    "entity-type": "item",
-                    "numeric-id": 3624078,
-                    "id": "Q3624078"
-                  },
-                  "type": "wikibase-entityid"
-                },
-                "datatype": "wikibase-item"
-              },
-              "type": "statement",
-              "qualifiers": {
-                "P582": [
-                  {
-                    "snaktype": "value",
-                    "property": "P582",
-                    "hash": "73a6b55d5a54ab12637c67f81bacec07fb721faf",
-                    "datavalue": {
-                      "value": {
-                        "time": "+1262-00-00T00:00:00Z",
-                        "timezone": 0,
-                        "before": 0,
-                        "after": 0,
-                        "precision": 9,
-                        "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
-                      },
-                      "type": "time"
-                    },
-                    "datatype": "time"
-                  }
-                ],
-                "P580": [
-                  {
-                    "snaktype": "value",
-                    "property": "P580",
-                    "hash": "2b2c0c7cb5246cbee9dfe6d8ccc50947c78a8ef6",
-                    "datavalue": {
-                      "value": {
-                        "time": "+0930-00-00T00:00:00Z",
-                        "timezone": 0,
-                        "before": 0,
-                        "after": 0,
-                        "precision": 9,
-                        "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
-                      },
-                      "type": "time"
-                    },
-                    "datatype": "time"
-                  }
-                ]
-              },
-              "qualifiers-order": [
-                "P582",
-                "P580"
-              ],
-              "id": "Q62389$6a63e050-4fce-f4f5-c1df-86bda02ce0d8",
-              "rank": "normal"
-            }
-          ],
           "P625": [
             {
               "mainsnak": {
@@ -808,7 +477,212 @@
                 }
               ]
             }
+          ],
+          "P94": [
+            {
+              "mainsnak": {
+                "snaktype": "value",
+                "property": "P94",
+                "hash": "a33dac296887a643cb085f963ab7fb498e249f09",
+                "datavalue": {
+                  "value": "Coat of arms of the Icelandic Commonwealth.svg",
+                  "type": "string"
+                },
+                "datatype": "commonsMedia"
+              },
+              "type": "statement",
+              "id": "Q62389$ABA1B7E7-DCD0-4B69-AC77-3CA4765897CA",
+              "rank": "normal",
+              "references": [
+                {
+                  "hash": "fa278ebfc458360e5aed63d5058cca83c46134f1",
+                  "snaks": {
+                    "P143": [
+                      {
+                        "snaktype": "value",
+                        "property": "P143",
+                        "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                        "datavalue": {
+                          "value": {
+                            "entity-type": "item",
+                            "numeric-id": 328,
+                            "id": "Q328"
+                          },
+                          "type": "wikibase-entityid"
+                        },
+                        "datatype": "wikibase-item"
+                      }
+                    ]
+                  },
+                  "snaks-order": [
+                    "P143"
+                  ]
+                }
+              ]
+            }
           ]
+        },
+        "labels": {
+          "ar": {
+            "language": "ar",
+            "value": "كومنولث آيسلندي"
+          },
+          "be": {
+            "language": "be",
+            "value": "Ісландская Вольная Дзяржава"
+          },
+          "bn": {
+            "language": "bn",
+            "value": "আইসল্যান্ডীয় কমনওয়েলথ"
+          },
+          "ca": {
+            "language": "ca",
+            "value": "Estat lliure d'Islàndia"
+          },
+          "cs": {
+            "language": "cs",
+            "value": "Islandské společenství"
+          },
+          "da": {
+            "language": "da",
+            "value": "Den islandske fristat"
+          },
+          "de": {
+            "language": "de",
+            "value": "Freistaat Island"
+          },
+          "el": {
+            "language": "el",
+            "value": "Ισλανδική Κοινοπολιτεία"
+          },
+          "en": {
+            "language": "en",
+            "value": "Icelandic Commonwealth"
+          },
+          "eo": {
+            "language": "eo",
+            "value": "Libera Ŝtato de Islando"
+          },
+          "es": {
+            "language": "es",
+            "value": "Mancomunidad Islandesa"
+          },
+          "et": {
+            "language": "et",
+            "value": "Islandi vaba riik"
+          },
+          "fi": {
+            "language": "fi",
+            "value": "Islannin vapaavaltio"
+          },
+          "fr": {
+            "language": "fr",
+            "value": "État libre islandais"
+          },
+          "gl": {
+            "language": "gl",
+            "value": "Mancomunidade Islandesa"
+          },
+          "hu": {
+            "language": "hu",
+            "value": "Izlandi Szabadállam"
+          },
+          "hy": {
+            "language": "hy",
+            "value": "Իսլանդիա"
+          },
+          "id": {
+            "language": "id",
+            "value": "Persemakmuran Islandia"
+          },
+          "is": {
+            "language": "is",
+            "value": "Þjóðveldið"
+          },
+          "it": {
+            "language": "it",
+            "value": "Stato libero d'Islanda"
+          },
+          "ja": {
+            "language": "ja",
+            "value": "アイスランド自治州"
+          },
+          "ko": {
+            "language": "ko",
+            "value": "아이슬란드 자유국"
+          },
+          "la": {
+            "language": "la",
+            "value": "Islandia antiqua libera"
+          },
+          "mk": {
+            "language": "mk",
+            "value": "Исландско Народовластие"
+          },
+          "nb": {
+            "language": "nb",
+            "value": "Den islandske fristat"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "IJslands Gemenebest"
+          },
+          "oc": {
+            "language": "oc",
+            "value": "Estat liure d'Islàndia"
+          },
+          "os": {
+            "language": "os",
+            "value": "Исландиаг сæрибар паддзахад"
+          },
+          "pl": {
+            "language": "pl",
+            "value": "Wolna Wspólnota Islandzka"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Comunidade Islandesa"
+          },
+          "ro": {
+            "language": "ro",
+            "value": "Comunitatea Islandeză"
+          },
+          "ru": {
+            "language": "ru",
+            "value": "Исландия эпохи народовластия"
+          },
+          "sh": {
+            "language": "sh",
+            "value": "Islandska Slobodna Država"
+          },
+          "sl": {
+            "language": "sl",
+            "value": "Islandska skupnost"
+          },
+          "sv": {
+            "language": "sv",
+            "value": "Fristaten Island"
+          },
+          "th": {
+            "language": "th",
+            "value": "เครือรัฐไอซ์แลนด์"
+          },
+          "uk": {
+            "language": "uk",
+            "value": "Ісландська Вільна держава"
+          },
+          "ur": {
+            "language": "ur",
+            "value": "آئس لینڈی دولت مشترکہ"
+          },
+          "vec": {
+            "language": "vec",
+            "value": "Stato lìbaro d'Islanda"
+          },
+          "zh": {
+            "language": "zh",
+            "value": "冰島自由邦"
+          }
         }
       }
     },
@@ -5044,29 +4918,72 @@
         "query": "Freistaat Island standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Icelandic Commonwealth flag",
+      "Icelandic Commonwealth banner",
+      "Icelandic Commonwealth coat of arms",
+      "Icelandic Commonwealth standard",
+      "Þjóðveldið Ísland flag",
+      "Þjóðveldið Ísland banner",
+      "Þjóðveldið Ísland coat of arms",
+      "Þjóðveldið Ísland standard",
+      "Icelandic Free State flag",
+      "Icelandic Free State banner",
+      "Icelandic Free State coat of arms",
+      "Icelandic Free State standard",
+      "Free State of Iceland flag",
+      "Free State of Iceland banner",
+      "Free State of Iceland coat of arms",
+      "Free State of Iceland standard",
+      "Comunidade Islandesa flag",
+      "Comunidade Islandesa banner",
+      "Comunidade Islandesa coat of arms",
+      "Comunidade Islandesa standard",
+      "Estado Livre Islandês flag",
+      "Estado Livre Islandês banner",
+      "Estado Livre Islandês coat of arms",
+      "Estado Livre Islandês standard",
+      "Mancomunidad Islandesa flag",
+      "Mancomunidad Islandesa banner",
+      "Mancomunidad Islandesa coat of arms",
+      "Mancomunidad Islandesa standard",
+      "Estado Libre Islandes flag",
+      "Estado Libre Islandes banner",
+      "Estado Libre Islandes coat of arms",
+      "Estado Libre Islandes standard",
+      "Estado Libre Islandés flag",
+      "Estado Libre Islandés banner",
+      "Estado Libre Islandés coat of arms",
+      "Estado Libre Islandés standard",
+      "Þjóðveldisöld flag",
+      "Þjóðveldisöld banner",
+      "Þjóðveldisöld coat of arms",
+      "Þjóðveldisöld standard",
+      "État libre islandais flag",
+      "État libre islandais banner",
+      "État libre islandais coat of arms",
+      "État libre islandais standard",
+      "Thjodveldisold flag",
+      "Thjodveldisold banner",
+      "Thjodveldisold coat of arms",
+      "Thjodveldisold standard",
+      "Etat libre islandais flag",
+      "Etat libre islandais banner",
+      "Etat libre islandais coat of arms",
+      "Etat libre islandais standard",
+      "Thjodveldisöld flag",
+      "Thjodveldisöld banner",
+      "Thjodveldisöld coat of arms",
+      "Thjodveldisöld standard",
+      "Freistaat Island flag",
+      "Freistaat Island banner",
+      "Freistaat Island coat of arms",
+      "Freistaat Island standard",
+      "Исландия эпохи народовластия flag",
+      "Исландия эпохи народовластия banner",
+      "Исландия эпохи народовластия coat of arms",
+      "Исландия эпохи народовластия standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Icelandic Commonwealth",
@@ -5351,72 +5268,6 @@
       "pl|Wolna Wspólnota Islandzka",
       "pl|Islandzka Wolna Wspólnota"
     ],
-    "commons_queries_done": [
-      "Icelandic Commonwealth flag",
-      "Icelandic Commonwealth banner",
-      "Icelandic Commonwealth coat of arms",
-      "Icelandic Commonwealth standard",
-      "Þjóðveldið Ísland flag",
-      "Þjóðveldið Ísland banner",
-      "Þjóðveldið Ísland coat of arms",
-      "Þjóðveldið Ísland standard",
-      "Icelandic Free State flag",
-      "Icelandic Free State banner",
-      "Icelandic Free State coat of arms",
-      "Icelandic Free State standard",
-      "Free State of Iceland flag",
-      "Free State of Iceland banner",
-      "Free State of Iceland coat of arms",
-      "Free State of Iceland standard",
-      "Comunidade Islandesa flag",
-      "Comunidade Islandesa banner",
-      "Comunidade Islandesa coat of arms",
-      "Comunidade Islandesa standard",
-      "Estado Livre Islandês flag",
-      "Estado Livre Islandês banner",
-      "Estado Livre Islandês coat of arms",
-      "Estado Livre Islandês standard",
-      "Mancomunidad Islandesa flag",
-      "Mancomunidad Islandesa banner",
-      "Mancomunidad Islandesa coat of arms",
-      "Mancomunidad Islandesa standard",
-      "Estado Libre Islandes flag",
-      "Estado Libre Islandes banner",
-      "Estado Libre Islandes coat of arms",
-      "Estado Libre Islandes standard",
-      "Estado Libre Islandés flag",
-      "Estado Libre Islandés banner",
-      "Estado Libre Islandés coat of arms",
-      "Estado Libre Islandés standard",
-      "Þjóðveldisöld flag",
-      "Þjóðveldisöld banner",
-      "Þjóðveldisöld coat of arms",
-      "Þjóðveldisöld standard",
-      "État libre islandais flag",
-      "État libre islandais banner",
-      "État libre islandais coat of arms",
-      "État libre islandais standard",
-      "Thjodveldisold flag",
-      "Thjodveldisold banner",
-      "Thjodveldisold coat of arms",
-      "Thjodveldisold standard",
-      "Etat libre islandais flag",
-      "Etat libre islandais banner",
-      "Etat libre islandais coat of arms",
-      "Etat libre islandais standard",
-      "Thjodveldisöld flag",
-      "Thjodveldisöld banner",
-      "Thjodveldisöld coat of arms",
-      "Thjodveldisöld standard",
-      "Freistaat Island flag",
-      "Freistaat Island banner",
-      "Freistaat Island coat of arms",
-      "Freistaat Island standard",
-      "Исландия эпохи народовластия flag",
-      "Исландия эпохи народовластия banner",
-      "Исландия эпохи народовластия coat of arms",
-      "Исландия эпохи народовластия standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -5514,7 +5365,156 @@
         "query": "Исландия эпохи народовластия",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q1448248": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Ministry of Fisheries and Agriculture of Iceland"
+        }
+      },
+      "Q16427214": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Iceland under home rule"
+        }
+      },
+      "Q16429370": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Minister for the Environment, Energy and Climate (Iceland)"
+        }
+      },
+      "Q1816353": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Ministry of Finance"
+        }
+      },
+      "Q1829531": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "list of ministers for Foreign Affairs"
+        }
+      },
+      "Q189": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Iceland",
+          "ru": "Iceland"
+        }
+      },
+      "Q25681638": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Исландия"
+        }
+      },
+      "Q3393383": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Iceland hotspot"
+        }
+      },
+      "Q3591815": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Governorate of Iceland"
+        }
+      },
+      "Q3740828": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Iceland"
+        }
+      },
+      "Q55374777": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ja": "Minister for Foreign Affairs"
+        }
+      },
+      "Q62389": {
+        "descriptions": {
+          "ar": "predecessor state of Iceland",
+          "de": "historischer Staat",
+          "en": "predecessor state of Iceland",
+          "es": "antiguo sistema político no estatal de Islandia (930-1264)",
+          "fa": "predecessor state of Iceland",
+          "fr": "entité politique indépendante en Islande de 930 à 1262",
+          "hi": "predecessor state of Iceland",
+          "it": "Islanda fra il 930 e il 1262",
+          "ja": "predecessor state of Iceland",
+          "ko": "predecessor state of Iceland",
+          "nl": "historisch land",
+          "pl": "predecessor state of Iceland",
+          "pt": "Um estado extinto onde hoje é a Islândia de 930–1262",
+          "ru": "республиканское государство существовавшее на территории Исландии в 930—1262 годах",
+          "tr": "predecessor state of Iceland",
+          "zh": "歐洲國家"
+        },
+        "exact": true,
+        "labels": {
+          "ar": "Icelandic Commonwealth",
+          "de": "Icelandic Commonwealth",
+          "en": "Icelandic Commonwealth",
+          "es": "Icelandic Commonwealth",
+          "fa": "Icelandic Commonwealth",
+          "fr": "Icelandic Commonwealth",
+          "hi": "Icelandic Commonwealth",
+          "it": "Icelandic Commonwealth",
+          "ja": "Icelandic Commonwealth",
+          "ko": "Icelandic Commonwealth",
+          "nl": "Icelandic Commonwealth",
+          "pl": "Icelandic Commonwealth",
+          "pt": "Icelandic Commonwealth",
+          "ru": "Icelandic Commonwealth",
+          "tr": "Icelandic Commonwealth",
+          "zh": "Icelandic Commonwealth"
+        }
+      },
+      "Q62567": {
+        "descriptions": {},
+        "exact": false,
+        "labels": {
+          "ru": "Kingdom of Iceland"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

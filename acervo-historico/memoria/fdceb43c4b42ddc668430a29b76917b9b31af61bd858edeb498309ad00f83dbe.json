@@ -1,86 +1,7 @@
 {
   "discovery": {
-    "hits": {
-      "Q42303686": {
-        "labels": {
-          "en": "Yaznee Nasheeda",
-          "pt": "Yaznee Nasheeda",
-          "es": "Yaznee Nasheeda",
-          "fr": "Yaznee Nasheeda",
-          "de": "Yaznee Nasheeda",
-          "ru": "Yaznee Nasheeda",
-          "ar": "Yaznee Nasheeda",
-          "zh": "Yaznee Nasheeda",
-          "ja": "Yaznee Nasheeda",
-          "ko": "Yaznee Nasheeda",
-          "it": "Yaznee Nasheeda",
-          "fa": "Yaznee Nasheeda",
-          "tr": "Yaznee Nasheeda",
-          "nl": "Yaznee Nasheeda",
-          "pl": "Yaznee Nasheeda",
-          "hi": "Yaznee Nasheeda"
-        },
-        "descriptions": {
-          "en": "Maldivian middle-distance runner",
-          "pt": "Maldivian middle-distance runner",
-          "es": "Maldivian middle-distance runner",
-          "fr": "Maldivian middle-distance runner",
-          "de": "Maldivian middle-distance runner",
-          "ru": "Maldivian middle-distance runner",
-          "ar": "Maldivian middle-distance runner",
-          "zh": "Maldivian middle-distance runner",
-          "ja": "Maldivian middle-distance runner",
-          "ko": "Maldivian middle-distance runner",
-          "it": "Maldivian middle-distance runner",
-          "fa": "Maldivian middle-distance runner",
-          "tr": "Maldivian middle-distance runner",
-          "nl": "Maldivian middle-distance runner",
-          "pl": "Maldivian middle-distance runner",
-          "hi": "Maldivian middle-distance runner"
-        },
-        "exact": false
-      }
-    },
     "claims": {
       "Q42303686": {
-        "labels": {
-          "en": {
-            "language": "en",
-            "value": "Yaznee Nasheeda"
-          },
-          "nl": {
-            "language": "nl",
-            "value": "Yaznee Nasheeda"
-          },
-          "ast": {
-            "language": "ast",
-            "value": "Yaznee Nasheeda"
-          },
-          "es": {
-            "language": "es",
-            "value": "Yaznee Nasheeda"
-          },
-          "ga": {
-            "language": "ga",
-            "value": "Yaznee Nasheeda"
-          },
-          "pt": {
-            "language": "pt",
-            "value": "Yaznee Nasheeda"
-          },
-          "pt-br": {
-            "language": "pt-br",
-            "value": "Yaznee Nasheeda"
-          },
-          "sq": {
-            "language": "sq",
-            "value": "Yaznee Nasheeda"
-          },
-          "bn": {
-            "language": "bn",
-            "value": "ইয়াজনি নাশিদা"
-          }
-        },
         "aliases": {},
         "claims": {
           "P31": [
@@ -130,6 +51,44 @@
               ]
             }
           ]
+        },
+        "labels": {
+          "ast": {
+            "language": "ast",
+            "value": "Yaznee Nasheeda"
+          },
+          "bn": {
+            "language": "bn",
+            "value": "ইয়াজনি নাশিদা"
+          },
+          "en": {
+            "language": "en",
+            "value": "Yaznee Nasheeda"
+          },
+          "es": {
+            "language": "es",
+            "value": "Yaznee Nasheeda"
+          },
+          "ga": {
+            "language": "ga",
+            "value": "Yaznee Nasheeda"
+          },
+          "nl": {
+            "language": "nl",
+            "value": "Yaznee Nasheeda"
+          },
+          "pt": {
+            "language": "pt",
+            "value": "Yaznee Nasheeda"
+          },
+          "pt-br": {
+            "language": "pt-br",
+            "value": "Yaznee Nasheeda"
+          },
+          "sq": {
+            "language": "sq",
+            "value": "Yaznee Nasheeda"
+          }
         }
       }
     },
@@ -155,29 +114,12 @@
         "query": "Yazne standard"
       }
     ],
-    "languages_done": [
-      "en",
-      "pt",
-      "es",
-      "fr",
-      "de",
-      "ru",
-      "ar",
-      "zh",
-      "ja",
-      "ko",
-      "it",
-      "fa",
-      "tr",
-      "nl",
-      "pl",
-      "hi"
+    "commons_queries_done": [
+      "Yazne flag",
+      "Yazne banner",
+      "Yazne coat of arms",
+      "Yazne standard"
     ],
-    "local": {
-      "status": "provider_not_configured",
-      "records": [],
-      "errors": []
-    },
     "equivalences": [
       {
         "text": "Yaznee Nasheeda",
@@ -214,12 +156,6 @@
       "es|Yaznee Nasheeda",
       "nl|Yaznee Nasheeda"
     ],
-    "commons_queries_done": [
-      "Yazne flag",
-      "Yazne banner",
-      "Yazne coat of arms",
-      "Yazne standard"
-    ],
     "external_references": [
       {
         "source": "Flags of the World",
@@ -227,7 +163,71 @@
         "query": "Yazne",
         "status": "manual_review"
       }
-    ]
+    ],
+    "hits": {
+      "Q42303686": {
+        "descriptions": {
+          "ar": "Maldivian middle-distance runner",
+          "de": "Maldivian middle-distance runner",
+          "en": "Maldivian middle-distance runner",
+          "es": "Maldivian middle-distance runner",
+          "fa": "Maldivian middle-distance runner",
+          "fr": "Maldivian middle-distance runner",
+          "hi": "Maldivian middle-distance runner",
+          "it": "Maldivian middle-distance runner",
+          "ja": "Maldivian middle-distance runner",
+          "ko": "Maldivian middle-distance runner",
+          "nl": "Maldivian middle-distance runner",
+          "pl": "Maldivian middle-distance runner",
+          "pt": "Maldivian middle-distance runner",
+          "ru": "Maldivian middle-distance runner",
+          "tr": "Maldivian middle-distance runner",
+          "zh": "Maldivian middle-distance runner"
+        },
+        "exact": false,
+        "labels": {
+          "ar": "Yaznee Nasheeda",
+          "de": "Yaznee Nasheeda",
+          "en": "Yaznee Nasheeda",
+          "es": "Yaznee Nasheeda",
+          "fa": "Yaznee Nasheeda",
+          "fr": "Yaznee Nasheeda",
+          "hi": "Yaznee Nasheeda",
+          "it": "Yaznee Nasheeda",
+          "ja": "Yaznee Nasheeda",
+          "ko": "Yaznee Nasheeda",
+          "nl": "Yaznee Nasheeda",
+          "pl": "Yaznee Nasheeda",
+          "pt": "Yaznee Nasheeda",
+          "ru": "Yaznee Nasheeda",
+          "tr": "Yaznee Nasheeda",
+          "zh": "Yaznee Nasheeda"
+        }
+      }
+    },
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

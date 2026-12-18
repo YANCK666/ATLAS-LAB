@@ -1,6 +1,5 @@
 {
   "discovery": {
-    "hits": {},
     "claims": {},
     "commons": [
       {
@@ -374,6 +373,23 @@
         "query": "Munsee Lenape standard"
       }
     ],
+    "commons_queries_done": [
+      "Munsee Lenape flag",
+      "Munsee Lenape banner",
+      "Munsee Lenape coat of arms",
+      "Munsee Lenape standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Munsee Lenape",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
     "languages_done": [
       "en",
       "pt",
@@ -393,26 +409,10 @@
       "hi"
     ],
     "local": {
-      "status": "provider_not_configured",
+      "errors": [],
       "records": [],
-      "errors": []
-    },
-    "equivalences": [],
-    "expanded_done": [],
-    "commons_queries_done": [
-      "Munsee Lenape flag",
-      "Munsee Lenape banner",
-      "Munsee Lenape coat of arms",
-      "Munsee Lenape standard"
-    ],
-    "external_references": [
-      {
-        "source": "Flags of the World",
-        "url": "https://www.crwflags.com/fotw/flags/",
-        "query": "Munsee Lenape",
-        "status": "manual_review"
-      }
-    ]
+      "status": "provider_not_configured"
+    }
   },
   "evidence": [
     {

@@ -1,1 +1,59 @@
-{"name": "Nicarao/Nahoa", "evidence": [{"kind": "external_reference", "status": "unverified", "record": {"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Nicarao/Nahoa", "status": "manual_review"}}], "discovery": {"hits": {}, "claims": {}, "commons": [], "languages_done": ["en", "pt", "es", "fr", "de", "ru", "ar", "zh", "ja", "ko", "it", "fa", "tr", "nl", "pl", "hi"], "local": {"status": "provider_not_configured", "records": [], "errors": []}, "equivalences": [], "expanded_done": [], "commons_queries_done": ["Nicarao/Nahoa flag", "Nicarao/Nahoa banner", "Nicarao/Nahoa coat of arms", "Nicarao/Nahoa standard"], "external_references": [{"source": "Flags of the World", "url": "https://www.crwflags.com/fotw/flags/", "query": "Nicarao/Nahoa", "status": "manual_review"}]}}
+{
+  "discovery": {
+    "claims": {},
+    "commons": [],
+    "commons_queries_done": [
+      "Nicarao/Nahoa flag",
+      "Nicarao/Nahoa banner",
+      "Nicarao/Nahoa coat of arms",
+      "Nicarao/Nahoa standard"
+    ],
+    "equivalences": [],
+    "expanded_done": [],
+    "external_references": [
+      {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nicarao/Nahoa",
+        "status": "manual_review"
+      }
+    ],
+    "hits": {},
+    "languages_done": [
+      "en",
+      "pt",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "ar",
+      "zh",
+      "ja",
+      "ko",
+      "it",
+      "fa",
+      "tr",
+      "nl",
+      "pl",
+      "hi"
+    ],
+    "local": {
+      "errors": [],
+      "records": [],
+      "status": "provider_not_configured"
+    }
+  },
+  "evidence": [
+    {
+      "kind": "external_reference",
+      "status": "unverified",
+      "record": {
+        "source": "Flags of the World",
+        "url": "https://www.crwflags.com/fotw/flags/",
+        "query": "Nicarao/Nahoa",
+        "status": "manual_review"
+      }
+    }
+  ],
+  "name": "Nicarao/Nahoa"
+}

@@ -8290,6 +8290,20 @@
       "license": "Public domain",
       "entity": "Q20",
       "from": 18210713
+    },
+    {
+      "names": [
+        "Poland"
+      ],
+      "to": 99991231,
+      "file": "Flag of Poland.svg",
+      "svg": "<?xml version=\"1.0\"?>\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"640\" height=\"400\" viewBox=\"0 0 8 5\">\n<rect width=\"8\" height=\"5\" fill=\"#dc143c\"/>\n<rect width=\"8\" height=\"2.5\" fill=\"#fff\"/>\n</svg>",
+      "status": "aproximado",
+      "source": "Commons FlagsData · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg",
+      "license": "Public domain",
+      "entity": "Q36",
+      "from": 19800131
     }
   ],
   "sources": [

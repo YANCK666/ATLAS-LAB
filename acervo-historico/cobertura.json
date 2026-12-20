@@ -1,7 +1,7 @@
 {
   "entities": 3001,
-  "records": 681,
-  "local": 36,
+  "records": 682,
+  "local": 37,
   "unresolved": [
     "'Amuwu",
     "?",
@@ -2973,7 +2973,6 @@
     "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)"
   ],
   "errors": [
-    "Portugal: HTTP Error 429: Too many requests (76af2b0)",
     "Russia: HTTP Error 429: Too many requests (76af2b0)",
     "Spain: HTTP Error 429: Too many requests (76af2b0)",
     "Spain: HTTP Error 429: Too many requests (76af2b0)",

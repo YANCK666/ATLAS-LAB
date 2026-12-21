@@ -8318,6 +8318,20 @@
       "license": "Public domain",
       "entity": "Q45",
       "from": 19110630
+    },
+    {
+      "names": [
+        "Russia"
+      ],
+      "to": 99991231,
+      "file": "Flag of Russia.svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 9 6\" width=\"900\" height=\"600\"><path fill=\"#fff\" d=\"M0 0h9v3H0z\"/><path fill=\"#d52b1e\" d=\"M0 3h9v3H0z\"/><path fill=\"#0039a6\" d=\"M0 2h9v2H0z\"/></svg>",
+      "status": "aproximado",
+      "source": "Commons FlagsData · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+      "license": "Public domain",
+      "entity": "Q159",
+      "from": 19931211
     }
   ],
   "sources": [

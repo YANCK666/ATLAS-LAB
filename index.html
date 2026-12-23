@@ -1993,7 +1993,14 @@ sunMoveCheckbox.addEventListener("change", () => {
     const candidates=[row.code,p.wikidataid,p.iso_3166_2,p.iso_3166_2_code,p.adm1_code].filter(Boolean).map(v=>String(v).toLowerCase());
     return candidates.find(v=>localFlags[v])||candidates.find(v=>/^[a-z]{2}-[a-z0-9-]+$/.test(v))||candidates[0]||String(row.name||'').toLowerCase();
   }
+  const cnMainlandIDs={"CN-XJ":"CHN-1756","CN-XZ":"CHN-1662","CN-NM":"CHN-1838","CN-GS":"CHN-1150","CN-YN":"CHN-1810","CN-HL":"CHN-1839","CN-JL":"CHN-1828","CN-LN":"CHN-1813","CN-GX":"CHN-1152","CN-GD":"CHN-1180","CN-HI":"CHN-1775","CN-FJ":"CHN-1178","CN-ZJ":"CHN-1820","CN-SH":"CHN-1819","CN-JS":"CHN-1818","CN-SD":"CHN-1814","CN-HE":"CHN-1811","CN-TJ":"CHN-1816","CN-BJ":"CHN-1155","CN-SC":"CHN-1809","CN-CQ":"CHN-1154","CN-GZ":"CHN-1153","CN-HN":"CHN-1808","CN-NX":"CHN-1803","CN-SN":"CHN-1804","CN-QH":"CHN-1151","CN-SX":"CHN-1805","CN-JX":"CHN-1817","CN-HA":"CHN-1812","CN-HB":"CHN-1807","CN-AH":"CHN-1179"};
+  const cnNational={src:'flags/national/flags/cn.svg',source:'China · bandeira nacional compartilhada · uso atual'};
+  function cnShared(p,date){
+    return p?.iso_a2==='CN' && p.adm1_code && cnMainlandIDs[p.iso_3166_2]===p.adm1_code &&
+      Math.floor(date/10000)===new Date().getUTCFullYear() ? cnNational : null;
+  }
   function atlasRegionalRequest(row,code,countryCode,date){
+    if(cnShared(row.feature?.properties,date))return;
     if(!atlasRegionalArea.has(code)||date!==atlasRegionalAreaDate)return;
     if(!row.name||!code||row.unnamed)return;
     const key=AtlasAdmin.key(row.feature?.properties||{},code)+'|'+date;
@@ -2160,7 +2167,8 @@ function atlasRefreshSelectedSymbol(){
  const d=getSimulatedDate(),date=d.getUTCFullYear()*10000+(d.getUTCMonth()+1)*100+d.getUTCDate(),code=atlasVisualRegionCode(r);
  const props=r.feature?.properties||{}, routeAPI=globalThis.AtlasRoutes;
  routeAPI?.show(el,props,date);
- const candidate=routeAPI?.choose(props,date,localFlags[code],atlasRegionalSymbols.get(AtlasAdmin.key(props,code)+'|'+date));
+ const shared=cnShared(props,date);
+ const candidate=shared||routeAPI?.choose(props,date,localFlags[code],atlasRegionalSymbols.get(AtlasAdmin.key(props,code)+'|'+date));
  let preview=document.getElementById('atlasCandidatePreview');
  if(candidate){
    if(!preview){
@@ -2170,7 +2178,23 @@ function atlasRefreshSelectedSymbol(){
      preview.append(img,'Ver outras candidatas ↗');el.after(preview);
    }
    if(preview.firstChild.src!==candidate.src)preview.firstChild.src=candidate.src;
-   preview.firstChild.alt='Candidata de '+r.name;
+   preview.firstChild.alt=shared?shared.source:'Candidata de '+r.name;
+   const key=shared?props.iso_3166_2:'';
+   if(preview.dataset.region!==key){
+     preview.dataset.region=key;
+     preview.replaceChildren(preview.firstChild);
+     const other=shared&&({
+       'CN-XZ':[routeAPI?.choose(props,date)?.src,'Administração Central Tibetana'],
+       'CN-XJ':['https://upload.wikimedia.org/wikipedia/commons/2/2c/Kokbayraq_flag.svg','Kök Bayraq · movimento do Turquestão Oriental'],
+       'CN-NM':["https://upload.wikimedia.org/wikipedia/commons/6/62/Flag_of_the_Inner_Mongolian_People%27s_Party.svg",'Partido Popular da Mongólia Interior']
+     })[key];
+     if(other){
+       const img=new Image();img.alt=other[1];img.style.cssText='width:62px;object-fit:contain';
+       img.onerror=()=>img.remove();if(other[0]){img.src=other[0];preview.append(img)}
+       preview.append('🔴 Disputa simbólica · '+other[1]+' · uso não provincial ↗');
+     }else preview.append(shared?'Bandeira nacional · ver fontes ↗':'Ver outras candidatas ↗');
+     preview.href=shared?'https://en.wikipedia.org/wiki/List_of_Chinese_flags':'./candidatas.html';
+   }
  }else preview?.remove();
  const [label,color]=candidate?[candidate.source,'#e8c77c']:atlasSymbolState(code,date,localFlags,atlasRegionalSymbols,atlasRegionalQueued,atlasRegionalPending,atlasRegionalStatus,atlasRegionalAttempts,Date.now(),AtlasAdmin.key(r.feature?.properties||{},code));
  const text=(r.kind==='admin'?AtlasAdmin.label(r.feature?.properties||{})+' · ':'')+'Símbolo territorial: '+label;if(el.textContent!==text)el.textContent=text;el.style.color=color;
@@ -2367,7 +2391,8 @@ function atlasRegionalPump(){
         regional=AtlasAdmin.restore(localStorage,regionalKey,code,date,p,atlasRegionalAliases(p,r.name));
         if(regional)atlasRegionalSymbols.set(regionalKey,regional);
       }catch{}
-      const route=!r.baseOnly&&globalThis.AtlasRoutes?.choose(p,date,localFlags[code],regional);
+      const shared=!r.baseOnly&&cnShared(p,date);
+      const route=!shared&&!r.baseOnly&&globalThis.AtlasRoutes?.choose(p,date,localFlags[code],regional);
       const own=typeof localFlags[code]==='string'?localFlags[code]:route?.src||regional?.src;
       const parent=typeof localFlags[countryCode]==='string'?localFlags[countryCode]:/^[a-z]{2}$/.test(countryCode)?'flags/national/flags/'+countryCode+'.svg':null;
       const regionalText=({"q34800":"新","q17269":"藏","q41079":"蒙","q42392":"甘","q43194":"滇","q19206":"黑","q45208":"吉","q43934":"辽","q15176":"桂","q15175":"粤","q42200":"琼","q41705":"闽","q16967":"浙","q8686":"沪","q16963":"苏","q43407":"鲁","q21208":"冀","q11736":"津","q956":"京","q19770":"川","q11725":"渝","q47097":"黔","q45761":"湘","q57448":"宁","q47974":"陕","q45833":"青","q46913":"晋","q57052":"赣","q43684":"豫","q46862":"鄂","q40956":"皖"})[String(r.feature?.properties?.wikidataid||'').toLowerCase()];
@@ -2379,14 +2404,14 @@ function atlasRegionalPump(){
       const conflict=disputed?svgData('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><defs><clipPath id="a"><path d="M150 150 L20.096 75 A150 150 0 0 1 279.904 75 Z"/></clipPath><clipPath id="b"><path d="M150 150 L279.904 75 A150 150 0 0 1 150 300 Z"/></clipPath><clipPath id="c"><path d="M150 150 L150 300 A150 150 0 0 1 20.096 75 Z"/></clipPath></defs><g clip-path="url(#a)"><rect width="300" height="300" fill="#de2910"/><polygon points="'+star(125,48,24)+'" fill="#ffde00"/>'+[[160,23],[173,40],[173,59],[160,76]].map(([x,y])=>'<polygon points="'+star(x,y,7)+'" fill="#ffde00"/>').join('')+'</g><g clip-path="url(#b)"><rect width="300" height="300" fill="#da251d"/><polygon points="'+star(232,199,35)+'" fill="#ffff00"/></g><g clip-path="url(#c)"><rect width="300" height="300" fill="#fe0000"/><rect x="0" y="100" width="108" height="100" fill="#000095"/><g fill="white">'+Array.from({length:12},(_,i)=>'<path d="M54 118 L48 139 L60 139 Z" transform="rotate('+(i*30)+' 54 150)"/>').join('')+'<circle cx="54" cy="150" r="17"/></g></g><circle cx="150" cy="150" r="37" fill="#fff" stroke="#b91c1c" stroke-width="5"/><path d="M130 130 L170 170 M170 130 L130 170 M126 155 L145 174 M155 174 L174 155" stroke="#d00000" stroke-width="7" stroke-linecap="round"/></svg>'):null;
       const label=regionalText||({"IRN-3237":"آذربایجان غربی","IRN-3238":"آذربایجان شرقی","IRN-3230":"اردبیل","IRN-3240":"گیلان","IRN-3241":"کردستان","IRN-3239":"کرمانشاه","IRN-3221":"ایلام","IRN-3219":"خوزستان","IRN-3246":"خراسان شمالی","IRN-3213":"گلستان","IRN-3245":"خراسان رضوی","IRN-3244":"خراسان جنوبی","IRN-3247":"سیستان و بلوچستان","IRN-3210":"بوشهر","IRN-3228":"هرمزگان","IRN-3214":"مازندران","IRN-3215":"سمنان","IRN-3234":"زنجان","IRN-3235":"قزوین","IRN-3231":"مرکزی","IRN-3211":"اصفهان","IRN-3218":"چهارمحال و بختیاری","IRN-3209":"کهگیلویه و بویراحمد","IRN-3212":"فارس","IRN-3248":"کرمان","IRN-3233":"همدان","IRN-3220":"لرستان","IRN-3217":"یزد","IRN-3232":"قم","IRN-3216":"تهران","IRN-5490":"البرز","SAU-1098":"الشرقية","SAU-861":"الحدود الشمالية","SAU-862":"الجوف","SAU-1096":"نجران","SAU-886":"عسير","SAU-887":"جازان","SAU-848":"تبوك","SAU-845":"المدينة المنورة","SAU-888":"مكة المكرمة","SAU-1097":"الرياض","SAU-846":"القصيم","SAU-847":"حائل","SAU-885":"الباحة","IRQ-3046":"دهوك","IRQ-3050":"أربيل","IRQ-3222":"البصرة","IRQ-3223":"المثنى","IRQ-3242":"السليمانية","IRQ-3243":"ديالى","IRQ-3227":"واسط","IRQ-3226":"ميسان","IRQ-3471":"الأنبار","IRQ-3061":"النجف","IRQ-3051":"نينوى","IRQ-3052":"صلاح الدين","IRQ-3049":"كركوك","IRQ-3063":"بغداد","IRQ-3472":"بابل","IRQ-3224":"القادسية","IRQ-3225":"ذي قار","IRQ-3062":"كربلاء"})[p.adm1_code]||((r.kind==='admin'||p.adm1_code)&&r.name?String(p.name_local||p.name_pt||r.name).trim():null);
       const alternative=label?svgData('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><rect width="300" height="200" fill="#f3e7ce"/><rect x="12" y="12" width="276" height="176" rx="8" fill="none" stroke="#8b342e" stroke-width="5"/><text x="150" y="108" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="'+Math.min(100,440/Math.max(1,Array.from(label).length))+'" fill="#8b342e">'+esc(label)+'</text></svg>'):null;
-      const src=conflict||own||alternative||'flags/desconhecida.svg';
-      if(!own&&!r.baseOnly&&r.name)atlasRegionalRequest(r,code,countryCode,date);
-      if(!own&&!alternative&&!conflict&&!r.baseOnly)missing++;
+      const src=conflict||shared?.src||own||alternative||'flags/desconhecida.svg';
+      if(!shared&&!own&&!r.baseOnly&&r.name)atlasRegionalRequest(r,code,countryCode,date);
+      if(!shared&&!own&&!alternative&&!conflict&&!r.baseOnly)missing++;
       const f=r.feature,d=path(f); if(!d)continue;
       const color='#c4a1f0';
       const group=visualGroup.append('g').attr('opacity',opacity);
       group.append('path').attr('d',d).attr('fill',color).attr('fill-rule','evenodd');
-      if(!r.baseOnly)group.append('title').attr('data-region-key',regionalKey).text(AtlasAdmin.label(p)+' · '+(conflict?'Disputa territorial · China, Taiwan e Vietnã · não indica conflito armado ativo':own?'Símbolo territorial: '+(route?.source||regional?.source||'catálogo local'):(atlasRegionalStatus.get(regionalKey)||(alternative?'Representação gráfica Atlas · identificação regional · não oficial':'Símbolo em investigação'))));
+      if(!r.baseOnly)group.append('title').attr('data-region-key',regionalKey).text(AtlasAdmin.label(p)+' · '+(conflict?'Disputa territorial · China, Taiwan e Vietnã · não indica conflito armado ativo':shared?shared.source:own?'Símbolo territorial: '+(route?.source||regional?.source||'catálogo local'):(atlasRegionalStatus.get(regionalKey)||(alternative?'Representação gráfica Atlas · identificação regional · não oficial':'Símbolo em investigação'))));
       if(!r.baseOnly&&src){
         const parts=f.geometry?.type==='MultiPolygon'?f.geometry.coordinates.map(coordinates=>normalizeGeo({...f,geometry:{type:'Polygon',coordinates}})):[f];
         for(const part of parts){
@@ -2394,7 +2419,8 @@ function atlasRegionalPump(){
           const w=pb[1][0]-pb[0][0],h=pb[1][1]-pb[0][1];if(w<=0||h<=0)continue;
           const id='atlasFlagClip'+count++;
           visualDefs.append('clipPath').attr('id',id).attr('clipPathUnits','userSpaceOnUse').append('path').attr('d',pd).attr('clip-rule','evenodd');
-          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(route&&this.getAttribute('href')===route.src){globalThis.AtlasRoutes.fail(p,route.src,renderVisual);this.remove();return}
+          group.append('image').attr('clip-path',`url(#${id})`).attr('href',src).attr('x',pb[0][0]).attr('y',pb[0][1]).attr('width',w).attr('height',h).attr('preserveAspectRatio','none').on('error',function(){if(shared&&this.getAttribute('href')===shared.src){this.setAttribute('href',alternative||'flags/desconhecida.svg');return}
+          if(route&&this.getAttribute('href')===route.src){globalThis.AtlasRoutes.fail(p,route.src,renderVisual);this.remove();return}
           if(regional&&this.getAttribute('href')===regional.src&&atlasRegionalSymbols.get(regionalKey)===regional){
             if(regional.review)failedLegacy.add(regionalKey);
             atlasRegionalSymbols.delete(regionalKey);
@@ -6617,6 +6643,18 @@ let politicalIndex=null,politicalKey='',politicalRequest=0;let atlasShownPeriod=
       marks.append('circle').attr('r',1.4).attr('fill','#242424').attr('stroke','#f4d6a1').attr('stroke-width',.2);
       marks.append('text').attr('text-anchor','middle').attr('dy','.35em').attr('font-size',1.8).attr('fill','#f4d6a1').text(a=>({david:'◆',solomon:'◆',egypt21:'☥',babylon:'✴',assyria:'☀'}[a.id]||'◆'));
       marks.append('title').text(a=>a.label+' · '+a.symbolReference+' · '+(a.symbolSource||a.source||'Fonte específica pendente')+' · referência cultural, período aproximado');
+      // Fuzhou: sede do governo, sem inferir fronteiras. Critério cronológico
+      // https://www.worldstatesmen.org/China.html (Li Jishen, 22/11/1933 a 13/01/1934).
+      // Redesenho de File:Flag_of_Fujian_People's_Government.svg
+      const clock=getSimulatedDate(),day=civil*10000+(clock.getUTCMonth()+1)*100+clock.getUTCDate();
+      if(day>=19331122&&day<=19340113){
+        const pin=refs.append('g').attr('class','atlasFuzhou').attr('transform','translate('+proj([119.2965,26.0745]).join(',')+') scale(.045)').style('pointer-events','all');
+        pin.append('title').text('Fuzhou · Governo Popular de Fujian · referência de governo, 22/11/1933 a 13/01/1934');
+        pin.append('path').attr('d','M0 0V-120').attr('stroke','white').attr('stroke-width',4);
+        pin.append('path').attr('d','M0-120h150v50H0Z').attr('fill','#d80027');
+        pin.append('path').attr('d','M0-70h150v50H0Z').attr('fill','#002366');
+        pin.append('path').attr('d','M75-87l4 12h12l-10 7 4 12-10-7-10 7 4-12-10-7h12Z').attr('fill','#ffda00');
+      }
       politicalStatus.title=cultures.map(a=>a.label+' — '+a.symbolReference).join('\n');
       if(!politicalIndex)politicalIndex=await d3.json(historicalBase+'index.json');
       if(token!==politicalRequest)return;

@@ -1,7 +1,7 @@
 {
   "entities": 3001,
-  "records": 685,
-  "local": 40,
+  "records": 686,
+  "local": 41,
   "unresolved": [
     "'Amuwu",
     "?",
@@ -2973,9 +2973,6 @@
     "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)"
   ],
   "errors": [
-    "USA: HTTP Error 429: Too many requests (76af2b0)",
-    "United States: HTTP Error 429: Too many requests (76af2b0)",
-    "United States of America: HTTP Error 429: Too many requests (76af2b0)",
     "entity: HTTP Error 429: Too many requests (76af2b0)"
   ]
 }

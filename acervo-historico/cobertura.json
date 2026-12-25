@@ -2972,7 +2972,5 @@
     "ᓀᐦᐃᔭᐤ ᐊᐢᑭᕀ Nêhiyaw-Askiy (Plains Cree)",
     "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)"
   ],
-  "errors": [
-    "entity: HTTP Error 429: Too many requests (76af2b0)"
-  ]
+  "errors": []
 }

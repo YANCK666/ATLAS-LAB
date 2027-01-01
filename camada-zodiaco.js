@@ -231,6 +231,12 @@
        clicar de novo tira só aquela. Começa vazio: nada aparece no
        mapa até selecionar. Chinês é o mesmo id em Mapas e no Lunar. */
     compare: new Set(),
+    /* Itens individuais persistentes (Yank 17:11): subpasta dentro de
+       cada tradição. Selecionar só o Dragão no Chinês, voltar e somar
+       uma constelação Tupi ou um signo do Zodíaco não apaga o Dragão.
+       Ids: item:chines:<animal>, item:tupi:<i>; signos reusam sign:<i>.
+       Clicável = desclicável, azulzinho, sobreposto na cor da tradição. */
+    items: new Set(),
     arte: false,   /* só aparece ao ativar o toggle ou selecionar */
     glifos: false, /* idem */
     selected: new Set(),
@@ -321,7 +327,7 @@
   }
 
   /* ---------- SVG da camada ---------- */
-  var gFios, gCompare, gArt, gGlyph, gLink, gHi;
+  var gFios, gCompare, gItems, gArt, gGlyph, gLink, gHi;
   var TRAD_COLORS = { ocidental: "#6ecbff", hindu: "#ffb86b",
     chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
   function svgEl(tag, attrs) {
@@ -369,11 +375,12 @@
     var g = svgEl("g", { id: "zodiacoPacote" });
     gFios = svgEl("g", { id: "zodiacoFios", "pointer-events": "none" });
     gCompare = svgEl("g", { id: "zodiacoComparacao", "pointer-events": "none" });
+    gItems = svgEl("g", { id: "zodiacoItens", "pointer-events": "none" });
     gArt = svgEl("g", { id: "zodiacoArte" });
     gGlyph = svgEl("g", { id: "zodiacoGlifos", "pointer-events": "none" });
     gLink = svgEl("g", { id: "zodiacoLigacoes", "pointer-events": "none" });
     gHi = svgEl("g", { id: "zodiacoDestaque", "pointer-events": "none" });
-    g.append(gFios, gCompare, gArt, gGlyph, gLink, gHi);
+    g.append(gFios, gCompare, gItems, gArt, gGlyph, gLink, gHi);
     sky.appendChild(g);
     return true;
   }
@@ -479,6 +486,58 @@
     });
   }
 
+  var CHINESE_ANIMALS = [
+    ["Rato", "鼠"], ["Boi", "牛"], ["Tigre", "虎"], ["Coelho", "兔"],
+    ["Dragão", "龍"], ["Serpente", "蛇"], ["Cavalo", "馬"], ["Cabra", "羊"],
+    ["Macaco", "猴"], ["Galo", "雞"], ["Cão", "狗"], ["Porco", "豬"]
+  ];
+  /* Itens individuais sobrepostos, cada um na cor da tradição, sem
+     texto interno no mapa. Chinês não ganha constelação inventada:
+     o animal fica como selo em volta da Lua (parte lunar do ciclo),
+     posição esquemática por animal. Tupi: Homem Velho acende a cadeia
+     conferida; os demais ganham selo verde no centroide do signo da
+     estação do período (referência sazonal, não desenho inventado —
+     desenhar cada constelação segue na fila). */
+  function drawItems() {
+    if (!gItems) return;
+    gItems.replaceChildren();
+    var keep = gCompare;
+    state.items.forEach(function (id) {
+      var parts = id.split(":");
+      if (parts[1] === "chines") {
+        var ai = CHINESE_ANIMALS.findIndex(function (a) {
+          return normText(a[0]) === parts[2];
+        });
+        var moon = bodyPoint("Lua");
+        if (ai < 0 || !moon) return;
+        var ang = (ai / 12) * Math.PI * 2 - Math.PI / 2;
+        var p = { x: moon.x + Math.cos(ang) * 38,
+                  y: moon.y + Math.sin(ang) * 38 };
+        gCompare = gItems;
+        compareRing(p, 15, TRAD_COLORS.chines);
+        compareGlyph(p, CHINESE_ANIMALS[ai][1], TRAD_COLORS.chines, 7);
+        gCompare = keep;
+      } else if (parts[1] === "tupi") {
+        var ti = +parts[2];
+        gCompare = gItems;
+        if (ti === 0) {
+          EXTRA_CHAINS.slice(0, 3).forEach(function (chain) {
+            compareChain(chain, TRAD_COLORS.tupi, 3);
+          });
+        } else if (TUPI[ti]) {
+          /* Signo da estação: mês do meio do período -> centroide. */
+          var midMonth = TUPI[ti][1] % 12;
+          var c = state.signPts[midMonth];
+          if (c) {
+            compareRing(c, 22, TRAD_COLORS.tupi, "4 4");
+            compareGlyph(c, "❧", TRAD_COLORS.tupi, -26);
+          }
+        }
+        gCompare = keep;
+      }
+    });
+  }
+
   function drawSvg() {
     pruneOldClock();
     if (!ensureSvg()) return;
@@ -498,6 +557,7 @@
       };
     });
     drawCompare();
+    drawItems();
     {
       /* Fios das 12 zodiacais + complementares, estrela a estrela.
          Todos só com o Asterismo ativado; a cadeia do signo selecionado
@@ -558,6 +618,19 @@
         gGlyph.appendChild(t);
       });
     }
+    state.items.forEach(function (id) {
+      var parts = id.split(":");
+      if (parts[1] === "chines") {
+        var a = CHINESE_ANIMALS.filter(function (x) {
+          return normText(x[0]) === parts[2];
+        })[0];
+        if (a) lines.push(a[1] + " " + a[0] + " (Chinês) selecionado — " +
+          "fica lá ao somar itens de outras tradições.");
+      } else if (parts[1] === "tupi" && TUPI[+parts[2]]) {
+        lines.push("❧ " + TUPI[+parts[2]][0] + " (Tupi-Guarani) " +
+          "selecionada — fica lá ao somar itens de outras tradições.");
+      }
+    });
     if (state.searchGlow) {
       /* Brilhinho da busca: linha ligando + estrelas em destaque, na cor
          do recorte (azul asterismo, dourado Órion, verde Tupi). */
@@ -676,6 +749,23 @@
       if (id === "axis:ASC") setNative("rbSigns", true);
     }
     refresh();
+  }
+
+  function toggleItem(id) {
+    if (state.items.has(id)) state.items.delete(id);
+    else state.items.add(id);
+    refresh();
+  }
+  function itemButton(id, label) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "zp-info" + (state.items.has(id) ? " zp-sel" : "");
+    b.setAttribute("aria-pressed", String(state.items.has(id)));
+    b.textContent = label;
+    b.title = "Selecionar só este item e deixar ele lá; voltar e somar " +
+      "outro de outra tradição não apaga este. Clique de novo para tirar.";
+    b.onclick = function () { toggleItem(id); };
+    return b;
   }
 
   /* Física da comparação: clicável = desclicável, seleção múltipla.
@@ -824,8 +914,7 @@
       infoBox.appendChild(note("Compare com a aba Ocidental: a diferença é o " +
         "desencontro entre signo tropical e constelação. Nakshatras e dashas: fila."));
     } else if (trad === "chines") {
-      var animals = ["Rato", "Boi", "Tigre", "Coelho", "Dragão", "Serpente",
-        "Cavalo", "Cabra", "Macaco", "Galo", "Cão", "Porco"];
+      var animals = CHINESE_ANIMALS.map(function (a) { return a[0]; });
       var elements = ["Madeira", "Fogo", "Terra", "Metal", "Água"];
       var y = date.getFullYear();
       infoBox.appendChild(note("Horóscopo chinês — ano de " + y + ": " +
@@ -839,6 +928,19 @@
         "solstícios e equinócios). Por isso o Chinês mora em Mapas Astrais " +
         "e também no Lunar, linkado: é o mesmo estado, selecionar num " +
         "lugar acende azulzinho no outro, sem duplicar controle."));
+      infoBox.appendChild(note("Subpasta dos 12 animais: selecione só " +
+        "um (ex.: o Dragão) e deixe ele lá; voltar e somar um item Tupi " +
+        "ou do Zodíaco não apaga este. O selo do animal fica em volta " +
+        "da Lua, parte lunar do ciclo."));
+      var animalGrid = document.createElement("div");
+      animalGrid.className = "zp-signs";
+      CHINESE_ANIMALS.forEach(function (a) {
+        var cur = a[0] === animals[((y - 4) % 12 + 12) % 12];
+        animalGrid.appendChild(itemButton(
+          "item:chines:" + normText(a[0]),
+          a[1] + " " + a[0] + (cur ? " · ano atual" : "")));
+      });
+      infoBox.appendChild(animalGrid);
       ["body:Sun", "body:Moon"].forEach(function (id) {
         var b = bodyById(id);
         if (b) infoBox.appendChild(infoButton(b.id, bodyLabel(b)));
@@ -853,13 +955,17 @@
         var start = t[1] * 100 + t[2], end = next[1] * 100 + next[2];
         var current = start < end ? (md >= start && md < end)
           : (md >= start || md < end);
-        var p = note((t[3] ? "★ " : "· ") + t[0] + " — " + t[2] + "/" + t[1] +
-          " a " + (next[2] - 1) + "/" + next[1] + (current ? "  ← período atual" : ""));
-        if (current) p.className += " zp-current";
-        infoBox.appendChild(p);
+        var btn = itemButton("item:tupi:" + i,
+          (t[3] ? "★ " : "· ") + t[0] + " — " + t[2] + "/" + t[1] +
+          " a " + (next[2] - 1) + "/" + next[1] +
+          (current ? "  ← período atual" : ""));
+        infoBox.appendChild(btn);
       });
-      infoBox.appendChild(note("Desenhar cada constelação no céu: fila " +
-        "(Homem Velho já tem linhas conferidas)."));
+      infoBox.appendChild(note("Subpasta das constelações: selecione só " +
+        "uma e deixe ela lá, somando com itens de outras tradições sem " +
+        "apagar. Homem Velho acende as linhas conferidas; as demais " +
+        "ganham selo verde na estação do período até o desenho de cada " +
+        "constelação sair da fila."));
     } else {
       /* Maia · Tzolk'in: engrenagem de ciclos ao lado do céu, sem bicho
          em constelação e sem texto novo no mapa. */
@@ -1036,6 +1142,25 @@
           id: "body:" + bd[0], label: bd[2] + " " + bd[1],
           type: "Astro · brilha na seleção", selectId: "body:" + bd[0] } });
     });
+    /* Itens individuais das subpastas: animal chinês ou constelação
+       Tupi pelo nome acendem como item persistente, sem apagar os
+       outros itens já selecionados. */
+    CHINESE_ANIMALS.forEach(function (a) {
+      if (normText(a[0]).indexOf(q) === 0)
+        out.push({ rank: normText(a[0]) === q ? 0 : 1, entry: {
+          id: "item:chines:" + normText(a[0]),
+          label: a[1] + " " + a[0] + " · Chinês",
+          type: "Animal chinês · item que fica selecionado",
+          color: TRAD_COLORS.chines,
+          itemId: "item:chines:" + normText(a[0]) } });
+    });
+    TUPI.forEach(function (t, i) {
+      if (normText(t[0]).indexOf(q) === 0 && i !== 0)
+        out.push({ rank: normText(t[0]) === q ? 0 : 1, entry: {
+          id: "item:tupi:" + i, label: "❧ " + t[0] + " · Tupi-Guarani",
+          type: "Constelação Tupi-Guarani · item que fica selecionado",
+          color: TRAD_COLORS.tupi, itemId: "item:tupi:" + i } });
+    });
     /* Qualquer estrela nomeada do céu desenhado, pelo nome exato. */
     document.querySelectorAll("#stars circle[data-atlas-name]")
       .forEach(function (el) {
@@ -1059,7 +1184,9 @@
   }
   function pickSearch(entry) {
     ensureStarsOn();
-    if (entry.selectId) {
+    if (entry.itemId) {
+      toggleItem(entry.itemId);
+    } else if (entry.selectId) {
       state.searchGlow = null;
       if (!state.selected.has(entry.selectId)) toggleSelect(entry.selectId);
       else refresh();
@@ -1334,6 +1461,20 @@
     zBox.appendChild(note("Opções do Zodíaco — valem para o céu inteiro. " +
       "Ligou, aparece; clicou de novo, desseleciona e sai."));
     zBox.appendChild(toggleGrid(["ecliptica", "arte", "asterismo", "glifos"]));
+    zBox.appendChild(note("Subpasta dos 12 signos/constelações: " +
+      "selecione só uma e deixe ela lá; somar o Dragão chinês ou uma " +
+      "constelação Tupi não apaga esta."));
+    var zSigns = document.createElement("div");
+    zSigns.className = "zp-signs"; zSigns.id = "zpZodiacoSigns";
+    SIGNS.forEach(function (name, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "zp-info";
+      b.dataset.zpSign = i;
+      b.textContent = SIGN_GLYPH[i] + " " + name;
+      b.onclick = function () { toggleSelect("sign:" + i); };
+      zSigns.appendChild(b);
+    });
+    zBox.appendChild(zSigns);
     var actions = document.createElement("div");
     actions.className = "zp-tabs";
     var all = document.createElement("button");
@@ -1348,7 +1489,7 @@
     clear.type = "button"; clear.textContent = "Limpar seleção";
     clear.onclick = function () {
       state.selected.clear(); state.searchGlow = null;
-      state.compare.clear(); refresh();
+      state.compare.clear(); state.items.clear(); refresh();
     };
     actions.append(all, clear);
     zBox.appendChild(actions);
@@ -1458,6 +1599,11 @@
         colors[state.lunarTrad] || "#ffe58a");
       setEgregore(lunarBox, state.lunarTrad);
     }
+    panel.querySelectorAll("[data-zp-sign]").forEach(function (b) {
+      var on = state.selected.has("sign:" + b.dataset.zpSign);
+      b.classList.toggle("zp-sel", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
     panel.querySelectorAll("[data-zp-toggle]").forEach(function (box) {
       box.checked = toggleValue(box.dataset.zpToggle);
     });
@@ -1500,6 +1646,8 @@
     select: toggleSelect,
     compare: function () { return Array.from(state.compare); },
     toggleTradition: toggleTradition,
+    items: function () { return Array.from(state.items); },
+    toggleItem: toggleItem,
     maya: function (date) { return mayaInfo(date || simulatedDate()); },
     search: function (term) {
       var hits = searchMatches(term);

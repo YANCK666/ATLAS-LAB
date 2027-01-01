@@ -940,7 +940,7 @@
           state.compare.has("ocidental") || state.compare.has("hindu");
         var selChain = ci < 12 && state.selected.has("sign:" + ci) &&
           !signLayerOn;
-        if (!fiosTodos && !selChain) return;
+        if (!selChain) return; /* Yank: esconder fitinha roxa duplicada */
         var pts = chain.map(starPoint).filter(Boolean);
         if (pts.length < 2) return;
         gFios.appendChild(svgEl("polyline", {

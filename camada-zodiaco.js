@@ -595,7 +595,7 @@
     marco: "M24 86 V44 M40 86 V34 M56 86 V40 M72 86 V50 M18 44 H78 M50 16 a10 10 0 1 1 .1 0"
   };
   function schematicArt(p, kind, color, scale, force) {
-    if (!p || (!state.arte && !force) || !gArt || !SCHEMATIC_ART[kind]) return;
+    if (!p || !state.arte || !gArt || !SCHEMATIC_ART[kind]) return;
     var s = scale || 44;
     var transform = "translate(" + p.x + " " + p.y + ") scale(" +
       (s / 100) + ") translate(-50 -50)";

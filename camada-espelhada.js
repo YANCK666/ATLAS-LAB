@@ -180,7 +180,7 @@
 
     // Faixa de ampliação: só o espaço ENTRE a borda do Atlas e o
     // círculo externo. Dentro do Atlas não se desenha nada.
-    var faixa = el('path', { fill: 'rgba(196,161,240,.06)', 'fill-rule': 'evenodd',
+    var faixa = el('path', { fill: '#e8def6', 'fill-rule': 'evenodd',
       'pointer-events': 'none',
       d: 'M ' + (OX - R_FORA) + ' ' + OY +
          ' a ' + R_FORA + ' ' + R_FORA + ' 0 1 0 ' + (2 * R_FORA) + ' 0' +

@@ -8,7 +8,7 @@
 <style>
 :root {
   --bg: #0b0710; --panel: #15101c; --soft: #221a2e; --ink: #f0e9fb; --muted: #a996c0;
-  --line: #3a2d4c; --sea: #e8def6; --land: #2e2340; --accent: #c4a1f0; --sel: #e9b8ff;
+  --line: #3a2d4c; --sea: #110c18; --land: #2e2340; --accent: #c4a1f0; --sel: #e9b8ff;
   --green: #4ade80; --hist: #8b5fc7; --star: #fffbe6; --const: #4da6ff;
   --f-display: "Young Serif", Georgia, serif; 
   --f-body: "Hanken Grotesk", system-ui, sans-serif;
@@ -6992,7 +6992,7 @@ const sync=document.createElement('label');sync.innerHTML='<input type="checkbox
 const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);timer=null;play.textContent='▶';}play.onclick=()=>{if(timer){stop();return;}if(sc.checked||sel.options.length<2)return;play.textContent='■';timer=setInterval(()=>{sel.selectedIndex=(sel.selectedIndex+1)%sel.options.length;render();},1800);};b.onclick=()=>{p.hidden=!p.hidden;b.setAttribute('aria-pressed',String(!p.hidden));g.style.display=p.hidden?'none':'';if(p.hidden)stop();};}
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
-<script src="./camada-espelhada.js?v=11"></script>
-<script src="./camada-zodiaco.js?v=31"></script>
+<script src="./camada-espelhada.js?v=12"></script>
+<script src="./camada-zodiaco.js?v=32"></script>
 </body>
 </html>

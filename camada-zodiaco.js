@@ -219,6 +219,7 @@
 
   var state = {
     trad: "ocidental",
+    view: "ocidental", /* "zodiaco" = opções gerais; senão a tradição */
     arte: false,   /* só aparece ao ativar o toggle ou selecionar */
     glifos: false, /* idem */
     selected: new Set(),
@@ -329,7 +330,7 @@
       "#revbSigns text,#revbSigns line{display:none!important}" +
       "#revbSigns polyline{stroke-width:1.15px;opacity:.58;" +
       "stroke-linecap:round}" +
-      "label:has(> #rbSigns){display:none!important}";
+      "label:has(> #rbSigns),label:has(> #rbHouses),label:has(> #rbAspects){display:none!important}";
     document.head.appendChild(style);
   }
   function pruneOldClock() {
@@ -546,7 +547,7 @@
     ["arte", "Arte do bicho", null, "Arte da constelação (desenho do animal)"],
     ["asterismo", "Asterismo", "zLines", "Asterismo (fios entre as estrelas)"],
     ["glifos", "Glifos", null, "Glifos (símbolos dos signos e planetas)"],
-    ["casas", "Casas", "rbHouses", "Casas astrológicas"],
+    ["casas", "Casas iguais", "rbHouses", "Casas iguais a partir do ascendente"],
     ["aspectos", "Aspectos", "rbAspects", "Aspectos entre planetas"]
   ];
   function setNative(id, on) {
@@ -984,6 +985,9 @@
       "border:1px solid var(--line,#445);border-radius:9px;padding:7px 10px;" +
       "min-height:38px;background:var(--soft,transparent);color:var(--ink,inherit)}" +
       ".zp-tabs button{flex:1 1 auto;white-space:normal;line-height:1.25}" +
+      ".zp-tabs button{border-top:3px solid var(--zp-c,#6ecbff)}" +
+      ".zp-dot-tab{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--zp-c,#6ecbff);margin-right:6px;box-shadow:0 0 5px var(--zp-c,#6ecbff)}" +
+      ".zp-sub{border:1px solid var(--zp-c,#445);border-left:4px solid var(--zp-c,#6ecbff);border-radius:10px;padding:8px;margin:6px 0}" +
       ".zp-tabs button[aria-pressed=true]{border-color:#6ecbff;color:#bfe9ff;" +
       "background:rgba(110,203,255,.18);box-shadow:0 0 0 1px #6ecbff inset}" +
       ".zp-info{display:block;width:100%;text-align:left;margin:4px 0;" +
@@ -1028,37 +1032,65 @@
 
     panel = document.createElement("div");
     panel.id = "zodiacoPacotePanel";
+    /* Abas principais selecionáveis, igual às de cima (Superfície,
+       Atmosfera): Zodíaco com as opções gerais dele e uma aba por
+       tradição, cada uma com sua cor; seleção continua azulzinha.
+       Clicar abre as sub-opções daquela aba logo abaixo. */
+    var VIEWS = [
+      ["zodiaco", "Zodíaco", "#c4a1f0"],
+      ["ocidental", "Ocidental · tropical", "#6ecbff"],
+      ["hindu", "Hindu · védico", "#ffb86b"],
+      ["chines", "Chinês", "#ff8a8a"],
+      ["tupi", "Tupi-Guarani", "#7cfc9a"],
+      ["maia", "Maia · Tzolk’in", "#ffe58a"]
+    ];
     var tabs = document.createElement("div");
     tabs.className = "zp-tabs";
-    [["ocidental", "Ocidental · tropical"], ["hindu", "Hindu · védico"],
-     ["chines", "Chinês"], ["tupi", "Tupi-Guarani"],
-     ["maia", "Maia · Tzolk’in"]].forEach(function (t) {
+    VIEWS.forEach(function (t) {
       var b = document.createElement("button");
-      b.type = "button"; b.textContent = t[1]; b.dataset.trad = t[0];
-      b.setAttribute("aria-pressed", String(state.trad === t[0]));
-      b.onclick = function () { state.trad = t[0]; refresh(); };
+      b.type = "button"; b.dataset.view = t[0];
+      b.style.setProperty("--zp-c", t[2]);
+      var dot = document.createElement("span");
+      dot.className = "zp-dot-tab";
+      b.append(dot, document.createTextNode(t[1]));
+      b.setAttribute("aria-pressed", String(state.view === t[0]));
+      b.onclick = function () {
+        state.view = t[0];
+        if (t[0] !== "zodiaco") state.trad = t[0];
+        refresh();
+      };
       tabs.appendChild(b);
     });
     panel.appendChild(tabs);
 
-    var toggles = document.createElement("div");
-    toggles.className = "zp-toggles";
-    TOGGLES.forEach(function (t) {
-      var label = document.createElement("label");
-      label.className = "zp-toggle";
-      label.title = t[3] || t[1];
-      var box = document.createElement("input");
-      box.type = "checkbox"; box.dataset.zpToggle = t[0];
-      box.setAttribute("aria-label", t[3] || t[1]);
-      box.checked = toggleValue(t[0]);
-      box.onchange = function () { setToggle(t[0], box.checked); };
-      var text = document.createElement("span");
-      text.textContent = t[1];
-      label.append(box, text);
-      toggles.appendChild(label);
-    });
-    panel.appendChild(toggles);
+    function toggleGrid(keys) {
+      var grid = document.createElement("div");
+      grid.className = "zp-toggles";
+      TOGGLES.filter(function (t) { return keys.indexOf(t[0]) >= 0; })
+        .forEach(function (t) {
+          var label = document.createElement("label");
+          label.className = "zp-toggle";
+          label.title = t[3] || t[1];
+          var box = document.createElement("input");
+          box.type = "checkbox"; box.dataset.zpToggle = t[0];
+          box.setAttribute("aria-label", t[3] || t[1]);
+          box.checked = toggleValue(t[0]);
+          box.onchange = function () { setToggle(t[0], box.checked); };
+          var text = document.createElement("span");
+          text.textContent = t[1];
+          label.append(box, text);
+          grid.appendChild(label);
+        });
+      return grid;
+    }
 
+    /* Sub-aba Zodíaco: opções gerais do céu zodiacal. */
+    var zBox = document.createElement("div");
+    zBox.className = "zp-sub"; zBox.id = "zpZodiacoBox";
+    zBox.style.setProperty("--zp-c", "#c4a1f0");
+    zBox.appendChild(note("Opções do Zodíaco — valem para o céu inteiro. " +
+      "Ligou, aparece; clicou de novo, desseleciona e sai."));
+    zBox.appendChild(toggleGrid(["ecliptica", "arte", "asterismo", "glifos"]));
     var actions = document.createElement("div");
     actions.className = "zp-tabs";
     var all = document.createElement("button");
@@ -1075,13 +1107,25 @@
       state.selected.clear(); state.searchGlow = null; refresh();
     };
     actions.append(all, clear);
-    panel.appendChild(actions);
+    zBox.appendChild(actions);
+    panel.appendChild(zBox);
 
+    /* Sub-aba da tradição: Ocidental/Tropical traz Casas iguais e
+       Aspectos no mesmo padrão visual dos toggles novos (sem o
+       quadradinho antigo duplicado do núcleo). */
+    var tBox = document.createElement("div");
+    tBox.className = "zp-sub"; tBox.id = "zpTradBox";
+    var ocBox = document.createElement("div");
+    ocBox.id = "zpOcidentalBox";
+    ocBox.appendChild(note("Opções do Ocidental · tropical:"));
+    ocBox.appendChild(toggleGrid(["casas", "aspectos"]));
+    tBox.appendChild(ocBox);
     infoBox = document.createElement("div");
-    panel.appendChild(infoBox);
+    tBox.appendChild(infoBox);
     interpBox = document.createElement("div");
     interpBox.id = "zodiacoInterp";
-    panel.appendChild(interpBox);
+    tBox.appendChild(interpBox);
+    panel.appendChild(tBox);
 
     var astral = $("rbAstral");
     if (astral && astral.parentNode === host) host.insertBefore(panel, astral);
@@ -1091,9 +1135,19 @@
 
   function syncPanel() {
     if (!panel) return;
-    panel.querySelectorAll("[data-trad]").forEach(function (b) {
-      b.setAttribute("aria-pressed", String(state.trad === b.dataset.trad));
+    panel.querySelectorAll("[data-view]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(state.view === b.dataset.view));
     });
+    var zBox = $("zpZodiacoBox"), tBox = $("zpTradBox"),
+      ocBox = $("zpOcidentalBox");
+    if (zBox) zBox.hidden = state.view !== "zodiaco";
+    if (tBox) {
+      tBox.hidden = state.view === "zodiaco";
+      var colors = { ocidental: "#6ecbff", hindu: "#ffb86b",
+        chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
+      tBox.style.setProperty("--zp-c", colors[state.trad] || "#6ecbff");
+    }
+    if (ocBox) ocBox.hidden = state.trad !== "ocidental";
     panel.querySelectorAll("[data-zp-toggle]").forEach(function (box) {
       box.checked = toggleValue(box.dataset.zpToggle);
     });

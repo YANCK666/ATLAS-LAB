@@ -284,8 +284,11 @@
     items: new Set(),
     /* Três camadas separadas por item/tradição (Yank 17:25): nome
        (skin/rótulo), símbolo/glifo e desenho/arte do bicho, cada uma
-       liga/desliga sozinha. Selecionar acende com brilho (anel/halo/
-       fios) mesmo com as três desligadas — não é só o símbolo. */
+       liga/desliga sozinha. Brilho (Yank 17:36): não é círculo em
+       volta — é o desenho inteiro na cor da tradição/seleção,
+       preenchido e contornado luminoso seguindo arte/asterismo/
+       símbolo. Onde só há ponto/corpo sem desenho, fica marcador
+       discreto (limite rotulado no painel). */
     nomes: false,
     arte: false,
     glifos: false,
@@ -481,28 +484,74 @@
      a cadeia conferida do Homem Velho. Chinês/Maia não ganham posição
      inventada: marcam os corpos dos ciclos deles (Sol-Lua lunissolar;
      Sol-Lua-Vênus-Marte da engrenagem maia). */
-  function compareRing(p, r, color, dash) {
+  /* Brilho contornando o desenho (Yank 17:36): nada de anel circular
+     genérico onde há desenho. O desenho inteiro entra na cor da
+     tradição/seleção — preenchimento translúcido da mesma cor +
+     contorno luminoso seguindo o traço (underlay grosso apagado por
+     baixo, traço vivo por cima). compareRing virou só marcador
+     discreto para ponto/corpo sem desenho (Sol, Lua, planeta, lugar,
+     estrela solta): pontinho preenchido, sem voltinha. */
+  function compareRing(p, r, color) {
     if (!p) return;
-    /* Brilho da seleção: halo preenchido + anel, visível mesmo com
-       nome/símbolo/desenho desligados. */
     gCompare.appendChild(svgEl("circle", {
-      cx: p.x, cy: p.y, r: r + 7, fill: color, opacity: .16,
-      style: "filter:drop-shadow(0 0 9px " + color + ")"
-    }));
-    gCompare.appendChild(svgEl("circle", {
-      cx: p.x, cy: p.y, r: r, fill: "none", stroke: color,
-      "stroke-width": 2.4, "stroke-dasharray": dash || "none", opacity: .98,
+      cx: p.x, cy: p.y, r: Math.max(2.6, Math.min(4.2, r * .22)),
+      fill: color, opacity: .95,
       style: "filter:drop-shadow(0 0 6px " + color + ")"
     }));
   }
-  /* Camada Símbolos: só desenha com o toggle Símbolos ligado.
-     Selecionar não força o símbolo; quem acende é o brilho. */
-  function compareGlyph(p, glyph, color, dy) {
-    if (!p || !state.glifos) return;
+  function glowPath(target, d, transform, color, width) {
+    /* Contorno luminoso + desenho inteiro colorido. */
+    var under = {
+      d: d, fill: color, "fill-opacity": .30, stroke: color,
+      "stroke-width": (width || 3) * 3.2, "stroke-linecap": "round",
+      "stroke-linejoin": "round", opacity: .38,
+      style: "pointer-events:none;filter:drop-shadow(0 0 7px " + color + ")"
+    };
+    var mainAttrs = {
+      d: d, fill: color, "fill-opacity": .34, stroke: color,
+      "stroke-width": width || 3, "stroke-linecap": "round",
+      "stroke-linejoin": "round", opacity: 1,
+      style: "filter:drop-shadow(0 0 8px " + color + ")"
+    };
+    if (transform) { under.transform = transform; mainAttrs.transform = transform; }
+    target.appendChild(svgEl("path", under));
+    var main = svgEl("path", mainAttrs);
+    target.appendChild(main);
+    return main;
+  }
+  function glowChain(target, pts, color, width) {
+    if (!pts || pts.length < 2) return;
+    var points = pts.map(function (p) { return p.x + "," + p.y; }).join(" ");
+    target.appendChild(svgEl("polyline", {
+      points: points, fill: "none", stroke: color,
+      "stroke-width": (width || 2.6) * 3, "stroke-linejoin": "round",
+      "stroke-linecap": "round", opacity: .30,
+      style: "filter:drop-shadow(0 0 6px " + color + ")"
+    }));
+    target.appendChild(svgEl("polyline", {
+      points: points, fill: "none", stroke: color,
+      "stroke-width": width || 2.6, "stroke-linejoin": "round",
+      "stroke-linecap": "round", opacity: 1,
+      style: "filter:drop-shadow(0 0 5px " + color + ")"
+    }));
+    pts.forEach(function (p) {
+      target.appendChild(svgEl("circle", {
+        cx: p.x, cy: p.y, r: 3.2, fill: "#ffffff", stroke: color,
+        "stroke-width": 1.6,
+        style: "filter:drop-shadow(0 0 6px " + color + ")"
+      }));
+    });
+  }
+  /* Camada Símbolos: com o toggle Símbolos ligado, ou forçado quando
+     o item/tradição está selecionado — aí o símbolo inteiro entra na
+     cor, contornado luminoso, sem círculo em volta. */
+  function compareGlyph(p, glyph, color, dy, force) {
+    if (!p || (!state.glifos && !force)) return;
     var t = svgEl("text", {
       x: p.x, y: p.y + dy, "text-anchor": "middle", "font-size": 19,
-      fill: color,
-      style: "font-family:Georgia,serif;filter:drop-shadow(0 0 5px " + color + ")"
+      fill: color, stroke: color, "stroke-width": force ? 1.1 : .4,
+      style: "paint-order:stroke;font-family:Georgia,serif;" +
+        "filter:drop-shadow(0 0 " + (force ? 9 : 5) + "px " + color + ")"
     });
     t.textContent = glyph;
     gCompare.appendChild(t);
@@ -536,31 +585,34 @@
     zigurate: "M16 86 H84 M26 86 V70 H74 V86 M36 70 V54 H64 V70 M44 54 V38 H56 V54 M50 38 V22 M42 28 H58",
     marco: "M24 86 V44 M40 86 V34 M56 86 V40 M72 86 V50 M18 44 H78 M50 16 a10 10 0 1 1 .1 0"
   };
-  function schematicArt(p, kind, color, scale) {
-    if (!p || !state.arte || !gArt || !SCHEMATIC_ART[kind]) return;
+  function schematicArt(p, kind, color, scale, force) {
+    if (!p || (!state.arte && !force) || !gArt || !SCHEMATIC_ART[kind]) return;
     var s = scale || 44;
-    /* Arte de fundo opaca/discreta (Yank 17:28): não chama atenção
-       nem confunde com o chão — quem brilha é a seleção, o nome e
-       o símbolo; o desenho só acompanha, apagado. */
+    var transform = "translate(" + p.x + " " + p.y + ") scale(" +
+      (s / 100) + ") translate(-50 -50)";
+    if (force) {
+      /* Selecionado/tradição ativa: desenho inteiro na cor, preenchido
+         e contornado luminoso (Yank 17:36) — não só a voltinha. */
+      glowPath(gArt, SCHEMATIC_ART[kind], transform, color, 3.4);
+      return;
+    }
+    /* Arte de fundo opaca/discreta (Yank 17:28): sem seleção, não
+       chama atenção nem confunde com o chão. */
     gArt.appendChild(svgEl("path", {
-      d: SCHEMATIC_ART[kind], fill: "none", stroke: color,
+      d: SCHEMATIC_ART[kind], fill: color, "fill-opacity": .10,
+      stroke: color,
       "stroke-width": 2.2, "stroke-linecap": "round",
       "stroke-linejoin": "round", opacity: .38,
-      transform: "translate(" + p.x + " " + p.y + ") scale(" +
-        (s / 100) + ") translate(-50 -50)",
+      transform: transform,
       style: "pointer-events:none;filter:saturate(.45)"
     }));
   }
   function compareChain(names, color, width) {
     var pts = names.map(starPoint).filter(Boolean);
-    if (pts.length < 2) return;
-    gCompare.appendChild(svgEl("polyline", {
-      points: pts.map(function (p) { return p.x + "," + p.y; }).join(" "),
-      fill: "none", stroke: color, "stroke-width": width || 2.4,
-      "stroke-linejoin": "round", "stroke-linecap": "round", opacity: .95,
-      style: "filter:drop-shadow(0 0 4px " + color + ")"
-    }));
-    pts.forEach(function (p) { compareRing(p, 6, color); });
+    if (pts.length === 1) { compareRing(pts[0], 6, color); return; }
+    /* Asterismo inteiro na cor, contorno seguindo os fios e as
+       estrelas — sem anel em cada estrela. */
+    glowChain(gCompare, pts, color, width || 2.4);
   }
   /* Ponto geográfico na projeção do próprio Atlas (azimutal
      equidistante, polo norte no centro, R=372): usa o d3 da página
@@ -614,25 +666,26 @@
       var p = decanPoint(n);
       if (!p) continue;
       var big = only === n;
-      if (!state.arte) {
-        /* Sem a camada Desenho: só o ponto/brilho da seleção. */
+      if (!state.arte && !big) {
+        /* Decano não selecionado e sem camada Desenho: ponto discreto. */
         gCompare.appendChild(svgEl("circle", {
-          cx: p.x, cy: p.y, r: big ? 3.4 : 2, fill: TRAD_COLORS.egito,
+          cx: p.x, cy: p.y, r: 2, fill: TRAD_COLORS.egito,
           opacity: .9,
           style: "filter:drop-shadow(0 0 5px " + TRAD_COLORS.egito + ")"
         }));
-        if (big) compareRing(p, 20, TRAD_COLORS.egito);
         continue;
       }
-      gCompare.appendChild(svgEl("path", {
-        d: "M" + p.x + " " + (p.y - (big ? 13 : 7)) + " L" +
-          (p.x + (big ? 9 : 5)) + " " + p.y + " L" + p.x + " " +
-          (p.y + (big ? 13 : 7)) + " L" + (p.x - (big ? 9 : 5)) + " " +
-          p.y + " Z",
-        fill: big ? TRAD_COLORS.egito : "rgba(242,193,78,.35)",
-        stroke: TRAD_COLORS.egito, "stroke-width": big ? 2.4 : 1.4,
+      /* Losango do decano inteiro na cor, contorno seguindo o desenho
+         — selecionado brilha preenchido, sem círculo em volta. */
+      var diamond = "M" + p.x + " " + (p.y - (big ? 15 : 7)) + " L" +
+        (p.x + (big ? 11 : 5)) + " " + p.y + " L" + p.x + " " +
+        (p.y + (big ? 15 : 7)) + " L" + (p.x - (big ? 11 : 5)) + " " +
+        p.y + " Z";
+      if (big) glowPath(gCompare, diamond, null, TRAD_COLORS.egito, 2.6);
+      else gCompare.appendChild(svgEl("path", {
+        d: diamond, fill: "rgba(242,193,78,.35)",
+        stroke: TRAD_COLORS.egito, "stroke-width": 1.4,
         style: "filter:drop-shadow(0 0 5px " + TRAD_COLORS.egito + ")" }));
-      if (big) compareRing(p, 20, TRAD_COLORS.egito);
     }
     gCompare = keep;
   }
@@ -640,12 +693,13 @@
     var p = geoPoint(place[3], place[4]);
     if (!p) return;
     var keep = gCompare; gCompare = target;
-    compareRing(p, bright ? 17 : 10, place[5], bright ? null : "4 4");
-    compareRing(p, bright ? 8 : 5, place[5]);
-    if (bright) compareGlyph(p, place[6], place[5], -22);
+    /* Lugar é ponto geográfico: marcador discreto; selecionado, o
+       desenho do marco e o símbolo entram inteiros na cor. */
+    compareRing(p, bright ? 17 : 10, place[5]);
+    if (bright) compareGlyph(p, place[6], place[5], -22, true);
     gCompare = keep;
     drawName(p, place[1], place[5], bright ? -30 : -18, 13);
-    if (bright) schematicArt({ x: p.x, y: p.y + 30 }, "marco", place[5], 36);
+    if (bright) schematicArt({ x: p.x, y: p.y + 30 }, "marco", place[5], 40, true);
   }
   function drawCompare() {
     if (!gCompare) return;
@@ -654,22 +708,24 @@
       var color = TRAD_COLORS[trad];
       if (!color) return;
       if (trad === "ocidental" || trad === "hindu") {
-        /* Ocidental: glifo tropical embaixo do centroide. Hindu:
-           glifo sideral em cima + fios das constelações, porque lá o
-           signo é amarrado na constelação. Sobrepostos, dá para ver
-           os dois sem um apagar o outro. */
-        if (trad === "hindu")
-          CHAINS.forEach(function (chain) { compareChain(chain, color, 1.8); });
+        /* Ocidental/Hindu (Yank 17:36): nada de voltinha amarela/
+           laranja em volta do signo — os fios da constelação e o
+           desenho do bicho (em drawSvg) entram inteiros na cor da
+           tradição, preenchidos e contornados luminosos. Glifo
+           tropical embaixo do centroide, sideral em cima; sobrepostos,
+           os dois desenhos se veem sem um apagar o outro. Corpo sem
+           desenho fica marcador discreto. */
+        CHAINS.forEach(function (chain) {
+          compareChain(chain, color, trad === "hindu" ? 2.2 : 1.9);
+        });
         state.signPts.forEach(function (c, i) {
           if (!c) return;
-          compareRing(c, trad === "hindu" ? 25 : 18, color,
-            trad === "hindu" ? "5 4" : null);
-          compareGlyph(c, SIGN_GLYPH[i], color, trad === "hindu" ? -30 : 42);
+          compareGlyph(c, SIGN_GLYPH[i], color,
+            trad === "hindu" ? -30 : 42, true);
           drawName(c, SIGNS[i], color, trad === "hindu" ? -46 : 60, 13);
         });
         state.bodies.forEach(function (b) {
-          compareRing(bodyPoint(b.name), trad === "hindu" ? 15 : 11, color,
-            trad === "hindu" ? "4 3" : null);
+          compareRing(bodyPoint(b.name), 11, color);
         });
         if (trad === "ocidental") compareRing(ascPoint(), 13, color);
       } else if (trad === "chines") {
@@ -679,11 +735,11 @@
           "stroke-width": 2.2, "stroke-dasharray": "7 5", opacity: .9,
           style: "filter:drop-shadow(0 0 4px " + color + ")"
         }));
-        compareRing(sun, 21, color); compareRing(moon, 21, color, "5 4");
-        compareGlyph(moon, "龍", color, -28);
+        compareRing(sun, 21, color); compareRing(moon, 21, color);
+        compareGlyph(moon, "龍", color, -28, true);
         drawName(moon, "China", color, -46, 15);
         if (moon) schematicArt({ x: moon.x + 52, y: moon.y - 44 },
-          "dragao", color, 52);
+          "dragao", color, 56, true);
       } else if (trad === "tupi") {
         EXTRA_CHAINS.slice(0, 3).forEach(function (chain) {
           compareChain(chain, color, 2.6);
@@ -692,7 +748,7 @@
         drawName(hv, "Homem Velho", color, 34, 14);
         var ald = starPoint("Aldebaran");
         if (ald) schematicArt({ x: ald.x - 34, y: ald.y - 30 },
-          "folha", color, 44);
+          "folha", color, 48, true);
       } else if (trad === "mesopotamia") {
         drawThreePaths(gCompare);
         MESO_ITEMS.slice(1).forEach(function (item) {
@@ -700,21 +756,21 @@
             compareChain(chain, color, 1.9);
           });
         });
-        compareGlyph(bodyPoint("Lua"), "𒀭", color, -30);
+        compareGlyph(bodyPoint("Lua"), "𒀭", color, -30, true);
         drawName(bodyPoint("Lua"), "Enki/Ea", color, -48, 14);
         var luaMeso = bodyPoint("Lua");
         if (luaMeso) schematicArt({ x: luaMeso.x + 50, y: luaMeso.y + 34 },
-          "zigurate", color, 48);
+          "zigurate", color, 52, true);
       } else if (trad === "egito") {
         drawDecans(gCompare, null);
-        compareRing(bodyPoint("Sol"), 24, color, "3 6");
+        compareRing(bodyPoint("Sol"), 24, color);
         var sirius = starPoint("Sirius");
         if (sirius) {
           compareRing(sirius, 15, color);
-          compareGlyph(sirius, "☥", color, -20);
+          compareGlyph(sirius, "☥", color, -20, true);
           drawName(sirius, "Sopdet · Sirius", color, -36, 13);
           schematicArt({ x: sirius.x + 44, y: sirius.y + 30 },
-            "piramide", color, 48);
+            "piramide", color, 52, true);
         }
       } else if (trad === "lugares") {
         PLACES.forEach(function (place) {
@@ -729,14 +785,16 @@
           "stroke-dasharray": "3 6", "stroke-linejoin": "round", opacity: .9,
           style: "filter:drop-shadow(0 0 4px " + color + ")"
         }));
-        pts.forEach(function (p) { compareRing(p, 27, color, "2 5"); });
-        compareGlyph(bodyPoint("Lua"), "▲", color, -34);
+        /* Corpos da engrenagem: marcador discreto; quem entra inteiro
+           na cor é o polígono dos ciclos e a pirâmide. */
+        pts.forEach(function (p) { compareRing(p, 27, color); });
+        compareGlyph(bodyPoint("Lua"), "▲", color, -34, true);
         var myDay = mayaInfo(simulatedDate());
         drawName(bodyPoint("Lua"),
           myDay.number + " " + MAYA_DAYS[myDay.dayIndex], color, -52, 14);
         var luaMaia = bodyPoint("Lua");
         if (luaMaia) schematicArt({ x: luaMaia.x - 52, y: luaMaia.y + 36 },
-          "piramide", color, 50);
+          "piramide", color, 54, true);
       }
     });
   }
@@ -775,13 +833,13 @@
         var p = { x: moon.x + Math.cos(ang) * 38,
                   y: moon.y + Math.sin(ang) * 38 };
         gCompare = gItems;
-        compareRing(p, 15, TRAD_COLORS.chines);
-        compareGlyph(p, CHINESE_ANIMALS[ai][1], TRAD_COLORS.chines, 7);
+        compareGlyph(p, CHINESE_ANIMALS[ai][1], TRAD_COLORS.chines, -26, true);
         gCompare = keep;
-        drawName(p, CHINESE_ANIMALS[ai][0], TRAD_COLORS.chines, -24, 13);
-        schematicArt({ x: p.x, y: p.y + 34 },
+        drawName(p, CHINESE_ANIMALS[ai][0], TRAD_COLORS.chines, -44, 13);
+        /* Animal inteiro na cor, no lugar do selo — sem círculo. */
+        schematicArt(p,
           CHINESE_ANIMALS[ai][0] === "Dragão" ? "dragao" : "animal",
-          TRAD_COLORS.chines, 42);
+          TRAD_COLORS.chines, 52, true);
       } else if (parts[1] === "tupi") {
         var ti = +parts[2];
         gCompare = gItems;
@@ -794,20 +852,17 @@
           drawName(hvP, TUPI[0][0], TRAD_COLORS.tupi, 34, 14);
           var aldP = starPoint("Aldebaran");
           if (aldP) schematicArt({ x: aldP.x - 34, y: aldP.y - 30 },
-            "folha", TRAD_COLORS.tupi, 44);
+            "folha", TRAD_COLORS.tupi, 48, true);
         } else if (TUPI[ti]) {
           /* Signo da estação: mês do meio do período -> centroide. */
           var midMonth = TUPI[ti][1] % 12;
           var c = state.signPts[midMonth];
-          if (c) {
-            compareRing(c, 22, TRAD_COLORS.tupi, "4 4");
-            compareGlyph(c, "❧", TRAD_COLORS.tupi, -26);
-          }
+          if (c) compareGlyph(c, "❧", TRAD_COLORS.tupi, -30, true);
           gCompare = keep;
           if (c) {
-            drawName(c, TUPI[ti][0], TRAD_COLORS.tupi, -42, 13);
-            schematicArt({ x: c.x, y: c.y + 38 }, "folha",
-              TRAD_COLORS.tupi, 42);
+            drawName(c, TUPI[ti][0], TRAD_COLORS.tupi, -48, 13);
+            /* Selo sazonal honesto, mas desenho inteiro na cor. */
+            schematicArt(c, "folha", TRAD_COLORS.tupi, 52, true);
           }
         } else gCompare = keep;
       } else if (parts[1] === "mesopotamia") {
@@ -826,14 +881,14 @@
         drawName(mesoAnchor, mi[1], TRAD_COLORS.mesopotamia, -30, 13);
         if (mesoAnchor) schematicArt(
           { x: mesoAnchor.x + 42, y: mesoAnchor.y + 32 },
-          "zigurate", TRAD_COLORS.mesopotamia, 44);
+          "zigurate", TRAD_COLORS.mesopotamia, 48, true);
       } else if (parts[1] === "egito") {
         drawDecans(gItems, +parts[2]);
         var decP = decanPoint(+parts[2]);
         drawName(decP, "Decano " + (+parts[2] + 1),
           TRAD_COLORS.egito, -30, 13);
         if (decP) schematicArt({ x: decP.x, y: decP.y + 36 },
-          "piramide", TRAD_COLORS.egito, 42);
+          "piramide", TRAD_COLORS.egito, 46, true);
       } else if (parts[1] === "lugar") {
         var place = PLACES.filter(function (x) {
           return x[0] === parts[2];
@@ -884,25 +939,47 @@
         }));
       });
     }
-    /* Camada Desenho dos signos: só com Arte ligada. Selecionado
-       brilha mais forte; selecionar não força o desenho. */
-    if (state.arte) state.signPts.forEach(function (c, i) {
+    /* Camada Desenho dos signos (Yank 17:36): com Arte ligada, o
+       desenho aparece discreto; signo selecionado ou tradição
+       Ocidental/Hindu ativa força o desenho INTEIRO na cor da
+       seleção/tradição — preenchido e contornado luminoso seguindo
+       a arte, não só a voltinha amarela/laranja. Hindu + Ocidental
+       sobrepostos desenham os dois: laranja por baixo mais grosso,
+       azul por cima. */
+    state.signPts.forEach(function (c, i) {
       if (!c) return;
       var sel = state.selected.has("sign:" + i);
-      var artColor = sel ? "#6ecbff"
-        : state.compare.has("hindu") && !state.compare.has("ocidental")
-          ? TRAD_COLORS.hindu : "#e3adff";
+      var hindu = state.compare.has("hindu");
+      var ocidental = state.compare.has("ocidental");
+      if (!state.arte && !sel && !hindu && !ocidental) return;
       var s = Math.max(38, Math.min(120, c.spread * 1.5));
-      var path = svgEl("path", {
-        d: ART[i], fill: "none", stroke: artColor,
-        "stroke-width": sel ? 3 : 2.2, "stroke-linecap": "round",
-        "stroke-linejoin": "round", opacity: sel ? 1 : 0.55,
-        transform: "translate(" + c.x + " " + c.y + ") scale(" + (s / 100) + ") translate(-50 -50)",
-        style: "pointer-events:stroke;cursor:pointer;filter:drop-shadow(0 0 " +
-          (sel ? 8 : 3) + "px " + artColor + ")"
-      });
-      path.addEventListener("click", function () { toggleSelect("sign:" + i); });
-      gArt.appendChild(path);
+      var transform = "translate(" + c.x + " " + c.y + ") scale(" +
+        (s / 100) + ") translate(-50 -50)";
+      if (sel) {
+        glowPath(gArt, ART[i], transform, "#6ecbff", 3.2)
+          .addEventListener("click", function () {
+            toggleSelect("sign:" + i);
+          });
+      } else if (hindu || ocidental) {
+        if (hindu) glowPath(gArt, ART[i], transform,
+          TRAD_COLORS.hindu, ocidental ? 4.4 : 3.2);
+        if (ocidental) glowPath(gArt, ART[i], transform,
+          TRAD_COLORS.ocidental, 2.6);
+      } else {
+        var path = svgEl("path", {
+          d: ART[i], fill: "#e3adff", "fill-opacity": .12,
+          stroke: "#e3adff",
+          "stroke-width": 2.2, "stroke-linecap": "round",
+          "stroke-linejoin": "round", opacity: 0.55,
+          transform: transform,
+          style: "pointer-events:stroke;cursor:pointer;" +
+            "filter:drop-shadow(0 0 3px #e3adff)"
+        });
+        path.addEventListener("click", function () {
+          toggleSelect("sign:" + i);
+        });
+        gArt.appendChild(path);
+      }
     });
     /* Camada Símbolos dos signos/corpos: só com Símbolos ligado. */
     if (state.glifos) {
@@ -965,16 +1042,14 @@
           }));
         }
       });
+      /* Estrelas do recorte: pontinho luminoso na cor, sem anel —
+         quem contorna é o fio do asterismo acima. */
       Object.keys(seen).forEach(function (name) {
         var p = seen[name];
         gHi.appendChild(svgEl("circle", {
-          cx: p.x, cy: p.y, r: 8, fill: "rgba(255,255,255,.25)",
-          stroke: glow.color, "stroke-width": 2.2,
+          cx: p.x, cy: p.y, r: 3.4, fill: "#ffffff", stroke: glow.color,
+          "stroke-width": 1.8,
           style: "filter:drop-shadow(0 0 7px " + glow.color + ")"
-        }));
-        gHi.appendChild(svgEl("circle", {
-          cx: p.x, cy: p.y, r: 3, fill: "#ffffff",
-          style: "filter:drop-shadow(0 0 6px " + glow.color + ")"
         }));
       });
     }
@@ -1002,28 +1077,31 @@
     }
     pts.forEach(function (p) {
       if (p.id.indexOf("sign:") === 0) {
+        /* Signo selecionado: desenho inteiro azul (em gArt) + fios da
+           constelação contornados aqui. Sem círculo em volta. */
         var c = state.signPts[+p.id.slice(5)];
-        if (c) c.pts.forEach(function (sp) {
-          gHi.appendChild(svgEl("circle", {
-            cx: sp.x, cy: sp.y, r: 6, fill: "rgba(110,203,255,.35)",
-            stroke: "#6ecbff", "stroke-width": 1.6,
-            style: "filter:drop-shadow(0 0 5px rgba(110,203,255,1))"
-          }));
-        });
+        if (c) glowChain(gHi, c.pts, "#6ecbff", 2.6);
+        return;
       }
+      /* Corpo/ascendente sem desenho próprio: marcador discreto +
+         símbolo inteiro na cor da seleção, contornado luminoso. */
       gHi.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 24, fill: "#6ecbff", opacity: .18,
-        style: "filter:drop-shadow(0 0 10px rgba(110,203,255,1))"
+        cx: p.x, cy: p.y, r: 4, fill: "#6ecbff",
+        style: "filter:drop-shadow(0 0 8px rgba(110,203,255,1))"
       }));
-      gHi.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 15, fill: "none", stroke: "#6ecbff",
-        "stroke-width": 2.6,
-        style: "filter:drop-shadow(0 0 7px rgba(110,203,255,1))"
-      }));
-      gHi.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 21, fill: "none", stroke: "rgba(110,203,255,.45)",
-        "stroke-width": 1.2
-      }));
+      var body = state.bodies.filter(function (b) {
+        return b.id === p.id;
+      })[0];
+      if (body) {
+        var gt = svgEl("text", {
+          x: p.x + 11, y: p.y - 9, "font-size": 19, fill: "#6ecbff",
+          stroke: "#6ecbff", "stroke-width": 1.1,
+          style: "paint-order:stroke;font-family:Georgia,serif;" +
+            "filter:drop-shadow(0 0 9px rgba(110,203,255,1))"
+        });
+        gt.textContent = body.glyph;
+        gHi.appendChild(gt);
+      }
     });
   }
 
@@ -2608,8 +2686,11 @@
     zBox.appendChild(note("Opções do Zodíaco — valem para o céu inteiro. " +
       "Três camadas separadas: Nomes (rótulo), Símbolos (glifo) e Arte " +
       "do bicho (desenho, esquemático onde ainda não há arte final) — " +
-      "cada uma liga/desliga sozinha, em todas as tradições. Selecionar " +
-      "acende com brilho mesmo com as três desligadas."));
+      "cada uma liga/desliga sozinha, em todas as tradições. Brilho: " +
+      "o desenho inteiro entra na cor da tradição/seleção, preenchido " +
+      "e contornado luminoso — sem círculo em volta. Onde só há " +
+      "ponto/corpo sem desenho (Sol, Lua, planeta, lugar), fica só " +
+      "um marcador discreto e o símbolo na cor."));
     zBox.appendChild(toggleGrid(
       ["ecliptica", "nomes", "glifos", "arte", "asterismo"]));
     zBox.appendChild(note("Subpasta dos 12 signos/constelações: " +

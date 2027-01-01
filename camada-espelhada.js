@@ -43,15 +43,15 @@
 //   Morto, âncora em Israel (lat 31,5, lon 35,5 — não há localidade
 //   nomeada no Atlas, então entra pelas coordenadas na projeção dele).
 //   A proporção parte dali, aplica φ no raio a partir do centro e sai
-//   certinha na bolinha/cratera grifada de vermelho (tangência).
+//   certinha na bolinha/cratera grifada de vermelho (borda do Atlas).
 // - ADENDO (2027-01-01): medida Mar Morto -> bolinha vermelha marcada
 //   com caneta no Paint desenhada e rotulada com as medidas reais
 //   (260,6 px = 0,70·R; círculo de raio igual a essa distância,
 //   centrado no Mar Morto, passa pela bolinha). HONESTO: essa
 //   distância NÃO é φ·R (601,9) nem fecha o φ radial do Mar Morto
 //   (ponto φ cai 176,4 px antes da bolinha, ângulo fechado pelo
-//   giro). Os círculos do Atlas/Novas Terras seguem R e R·φ com
-//   tangência na bolinha; a medida é referência, sem ajuste escondido.
+//   giro). Os círculos do Atlas/Novas Terras seguem R e R·φ,
+//   concêntricos desde a v6; a medida é referência, sem ajuste escondido.
 // - Blocos liga/desliga (padrão das camadas do Atlas) para: medida
 //   Mar Morto->bolinha, territórios novos e marcas φ.
 // - ADENDO 2 (2027-01-01): a opção de ativar/desativar a linha de
@@ -66,7 +66,7 @@
 //   logarítmica tipo concha de caracol (raio ×φ a cada quarto de
 //   volta), saindo do Mar Morto, girando pelo norte/oeste (lado
 //   cheio das Américas; Austrália no lado aberto) e fechando na
-//   bolinha/tangência do círculo Novas Terras.
+//   bolinha na borda do Atlas.
 // - Os novos territórios entram como camada EDITÁVEL por cima, só na
 //   faixa externa: arrastar para mover, duplo clique para renomear,
 //   posições salvas no navegador e exportáveis em JSON, para mexerem
@@ -76,33 +76,37 @@
 //   e o anel de referência ao redor do centro tem preenchimento
 //   transparente.
 //
-// Deslocamento (correções do Diogo): os círculos NÃO são concêntricos;
-// são excêntricos e quase tangentes no lado inferior-direito. Com φ
-// cravado: externo de raio R_fora, Atlas interno de raio R_fora/φ, e o
-// deslocamento entre centros para tangência interna é
-// R_fora - R_fora/φ = 0,382·R_fora, na direção baixo-direita medida no
-// print (~28° abaixo da horizontal). O desenho à mão mede razão ~1,45,
-// ainda não φ exato; aqui o raio é ajustado para φ mantendo a direção
-// do deslocamento e o ponto de tangência/âncora inferior-direito.
+// CORREÇÃO v6 (2027-01-01, teste no site da v5): o círculo externo
+// era excêntrico (centro deslocado para cima/esquerda, tangência
+// inferior-direita), então ao ampliar o conjunto caía no canto
+// superior esquerdo e o Atlas ficava no quadrante inferior direito
+// do círculo grande. Instrução permanente do Yank: Atlas SEMPRE
+// centrado, com o espaço extra ao redor. Agora os círculos são
+// CONCÊNTRICOS: Novas Terras com o mesmo centro do Atlas (400,400)
+// e raio R·φ; o enquadramento ampliado é centrado nesse mesmo ponto.
+// A bolinha continua sendo o ponto na borda do Atlas (direção
+// ~28,4° baixo-direita) onde a espiral áurea fecha — só não é mais
+// ponto de tangência entre os dois círculos.
 (function () {
   'use strict';
   var PHI = (1 + Math.sqrt(5)) / 2; // 1,6180339887 — cravado
   var CX = 400, CY = 400, R = 372;  // Atlas existente (não alterar)
   var R_FORA = R * PHI;             // 602,0 — Novas Terras
-  // Tangência interna inferior-direita: deslocamento entre centros
-  // = R_FORA - R = 229,9 (0,382·R_FORA), direção do print normalizada.
-  var DESLOC = R_FORA - R;
+  // Direção da bolinha na borda do Atlas (~28,4° p/ baixo-direita),
+  // onde a espiral áurea fecha. Não desloca mais o círculo externo.
   var DIR_N = Math.hypot(0.24, 0.13);
-  var DIR_X = 0.24 / DIR_N, DIR_Y = 0.13 / DIR_N; // ~28,4° p/ baixo-direita
-  var OX = CX - DESLOC * DIR_X;     // ~197,8
-  var OY = CY - DESLOC * DIR_Y;     // ~290,5
-  // Ponto de tangência/âncora: (CX + R·DIR_X, CY + R·DIR_Y) ~ (727, 577)
+  var DIR_X = 0.24 / DIR_N, DIR_Y = 0.13 / DIR_N;
+  // CONCÊNTRICO: mesmo centro do Atlas. É isto que mantém o Atlas
+  // no meio da tela e o espaço extra/Novas Terras ao redor dele.
+  var OX = CX;                      // 400
+  var OY = CY;                      // 400
+  // Ponto da bolinha/âncora: (CX + R·DIR_X, CY + R·DIR_Y) ~ (727, 577)
   var NS = 'http://www.w3.org/2000/svg';
   var VIEWBOX_ORIGINAL = '0 0 800 800';
   var margem = 46;
   // Enquadramento ampliado CENTRADO no Atlas (400,400): ele não sai do
   // meio da tela; só abre espaço a mais em volta para as novas terras.
-  var MEIO = DESLOC + R_FORA + margem; // alcança a borda externa
+  var MEIO = R_FORA + margem; // alcança a borda externa concêntrica
   var VIEWBOX_AMPLIADO = [CX - MEIO, CY - MEIO, 2 * MEIO, 2 * MEIO].join(' ');
 
   function el(nome, attrs) {
@@ -464,8 +468,14 @@
       botao.setAttribute('aria-label', botao.title);
     }
     // Só o enquadramento muda; o Atlas em si não é tocado e fica
-    // sempre centrado.
-    if (svg) svg.setAttribute('viewBox', ligada ? VIEWBOX_AMPLIADO : VIEWBOX_ORIGINAL);
+    // sempre centrado. O viewBox ampliado é quadrado e centrado em
+    // (400,400) — o mesmo centro do Atlas e do círculo externo
+    // concêntrico — e xMidYMid garante o centro mesmo se a janela
+    // do mapa não for quadrada. Desampliar restaura o original.
+    if (svg) {
+      svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+      svg.setAttribute('viewBox', ligada ? VIEWBOX_AMPLIADO : VIEWBOX_ORIGINAL);
+    }
   }
 
   // Move botão + checkbox (os originais, sem duplicar IDs) para o

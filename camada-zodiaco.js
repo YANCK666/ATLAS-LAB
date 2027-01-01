@@ -912,7 +912,7 @@
     pruneOldClock();
     if (!ensureSvg()) return;
     gFios.replaceChildren();
-    gArt.replaceChildren(); gNames.replaceChildren();
+    gArt.replaceChildren(); gArt.style.display=state.arte?"":"none"; gNames.replaceChildren();
     gGlyph.replaceChildren();
     gLink.replaceChildren(); gHi.replaceChildren();
     state.signPts = CHAINS.map(function (chain) {

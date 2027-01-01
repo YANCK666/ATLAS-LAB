@@ -507,15 +507,19 @@
     t.textContent = glyph;
     gCompare.appendChild(t);
   }
-  /* Camada Nomes (skin/rótulo): só com o toggle Nomes ligado. */
+  /* Camada Nomes (skin/rótulo): só com o toggle Nomes ligado.
+     Nome sempre claro com contorno escuro grosso (Yank 17:28):
+     contrastante e nítido sobre qualquer fundo do chão — ex.:
+     "China" não some no vermelho opaco; a cor da tradição fica
+     só no brilho ao redor, sem pintar a letra. */
   function drawName(p, text, color, dy, size) {
     if (!p || !state.nomes || !gNames) return;
     var t = svgEl("text", {
       x: p.x, y: p.y + (dy || 0), "text-anchor": "middle",
-      "font-size": size || 13, "font-weight": 700, fill: color,
-      stroke: "rgba(10,6,24,.88)", "stroke-width": 3.5,
+      "font-size": size || 13, "font-weight": 800, fill: "#ffffff",
+      stroke: "rgba(4,6,16,.96)", "stroke-width": 4.5,
       style: "paint-order:stroke;font-family:Georgia,serif;" +
-        "filter:drop-shadow(0 0 5px " + color + ")"
+        "filter:drop-shadow(0 0 6px " + color + ")"
     });
     t.textContent = text;
     gNames.appendChild(t);
@@ -535,13 +539,16 @@
   function schematicArt(p, kind, color, scale) {
     if (!p || !state.arte || !gArt || !SCHEMATIC_ART[kind]) return;
     var s = scale || 44;
+    /* Arte de fundo opaca/discreta (Yank 17:28): não chama atenção
+       nem confunde com o chão — quem brilha é a seleção, o nome e
+       o símbolo; o desenho só acompanha, apagado. */
     gArt.appendChild(svgEl("path", {
       d: SCHEMATIC_ART[kind], fill: "none", stroke: color,
-      "stroke-width": 2.4, "stroke-linecap": "round",
-      "stroke-linejoin": "round", opacity: .92,
+      "stroke-width": 2.2, "stroke-linecap": "round",
+      "stroke-linejoin": "round", opacity: .38,
       transform: "translate(" + p.x + " " + p.y + ") scale(" +
         (s / 100) + ") translate(-50 -50)",
-      style: "pointer-events:none;filter:drop-shadow(0 0 5px " + color + ")"
+      style: "pointer-events:none;filter:saturate(.45)"
     }));
   }
   function compareChain(names, color, width) {
@@ -674,7 +681,7 @@
         }));
         compareRing(sun, 21, color); compareRing(moon, 21, color, "5 4");
         compareGlyph(moon, "龍", color, -28);
-        drawName(moon, "Chinês", color, -46, 14);
+        drawName(moon, "China", color, -46, 15);
         if (moon) schematicArt({ x: moon.x + 52, y: moon.y - 44 },
           "dragao", color, 52);
       } else if (trad === "tupi") {
@@ -1256,6 +1263,10 @@
         "solstícios e equinócios). Por isso o Chinês mora em Mapas Astrais " +
         "e também no Lunar, linkado: é o mesmo estado, selecionar num " +
         "lugar acende azulzinho no outro, sem duplicar controle."));
+      infoBox.appendChild(note("Fundo da camada: só o dragão chinês, " +
+        "opaco/discreto. A juba em chamas lembra o dragão tibetano " +
+        "como referência visual vizinha — parentesco de desenho, " +
+        "sem misturar tradições nem calendários."));
       infoBox.appendChild(note("Subpasta dos 12 animais: selecione só " +
         "um (ex.: o Dragão) e deixe ele lá; voltar e somar um item Tupi " +
         "ou do Zodíaco não apaga este. O selo do animal fica em volta " +
@@ -1821,15 +1832,19 @@
       "<path d='M214 138q14-30 34-34-2 22-14 34zM306 138q-14-30-34-34 2 22 14 34z" +
       "M260 146q-16-34 0-52 16 18 0 52zM226 146q34 14 68 0-10 16-34 16t-34-16z'/>" +
       "<circle cx='212' cy='52' r='3' fill='currentColor'/><circle cx='308' cy='40' r='2' fill='currentColor'/>",
+    /* Chinês: fundo só com o dragão chinês (Yank 17:28) — sem pérola,
+       nuvens ou outros motivos. A juba em chamas/cachos lembra, como
+       referência visual vizinha e respeitosa, o dragão tibetano;
+       é só parentesco de desenho, sem misturar as tradições nem os
+       calendários. */
     chines:
       "<path d='M138 142c34-8 30-44 58-50 24-5 34 22 58 14 20-7 18-34 34-46'/>" +
       "<path d='M288 60q22-14 30 2-8 12-24 10M292 50l-4-16M300 54l8-14'/>" +
       "<circle cx='296' cy='58' r='3' fill='currentColor'/>" +
       "<path d='M310 74q14 4 18 14M306 82q12 10 10 22'/>" +
+      "<path d='M282 44q-4-14 8-20M272 52q-12-8-8-20M296 38q2-12 14-14'/>" +
       "<path d='M176 104q10 10 22 4M214 92q10 12 24 8M252 104q12 8 24 0'/>" +
-      "<path d='M188 122l-8 16M188 138l-10 2M188 138l-2 10M262 116l2 18M264 134l-10 6M264 134l4 10'/>" +
-      "<circle cx='300' cy='128' r='11'/><circle cx='300' cy='128' r='4'/>" +
-      "<path d='M150 44q14-12 26 0-12 8-26 0zM196 28q12-10 22 0-10 7-22 0z'/>",
+      "<path d='M188 122l-8 16M188 138l-10 2M188 138l-2 10M262 116l2 18M264 134l-10 6M264 134l4 10'/>",
     tupi:
       "<path d='M286 14q26 22 16 52-28-8-30-38 6-12 14-14zM272 66q4-26 14-52'/>" +
       "<path d='M158 128q16-12 30-4l14-16M202 108l10-4-6 10M176 132l-4 22M190 132l6 22'/>" +
@@ -1906,12 +1921,14 @@
       ".zp-ico{display:inline-block;margin-right:6px;color:var(--zp-c,#6ecbff);" +
       "font-size:14px;line-height:1;text-shadow:0 0 7px var(--zp-c,#6ecbff)}" +
       ".zp-sub{position:relative;overflow:hidden;border:1px solid var(--zp-c,#445);border-left:4px solid var(--zp-c,#6ecbff);border-radius:10px;padding:8px;margin:6px 0;" +
-      "background:radial-gradient(120% 90% at 88% 0%,color-mix(in srgb,var(--zp-c,#6ecbff) 17%,transparent),transparent 62%)}" +
+      "background:radial-gradient(120% 90% at 88% 0%,color-mix(in srgb,var(--zp-c,#6ecbff) 8%,transparent),transparent 62%),rgba(7,9,20,.55)}" +
       ".zp-sub>:not(.zp-egre){position:relative;z-index:1}" +
-      /* Egrégora da tradição: desenho próprio discreto no fundo da
-         sub-aba (não vai para o mapa), animação coloridinha lenta. */
+      /* Egrégora da tradição: arte de fundo opaca/discreta (Yank
+         17:28) — bem apagada e dessaturada para não chamar atenção
+         nem confundir com o texto/chão (ex.: vermelho chinês).
+         Só no painel, não vai para o mapa. */
       ".zp-egre{position:absolute;inset:0;z-index:0;pointer-events:none;" +
-      "opacity:.17;color:var(--zp-c,#6ecbff)}" +
+      "opacity:.07;filter:saturate(.35) contrast(.8);color:var(--zp-c,#6ecbff)}" +
       ".zp-egre svg{width:100%;height:100%;display:block;" +
       "animation:zpEgreDrift 16s ease-in-out infinite alternate}" +
       "@keyframes zpEgreDrift{from{transform:translate(6px,2px) scale(1.02)}" +
@@ -1926,8 +1943,16 @@
       ".zp-layer-head{display:flex;align-items:stretch;gap:0}" +
       ".zp-layer-sel{flex:1 1 auto;text-align:left;font:inherit;font-size:13px;" +
       "cursor:pointer;border:0;border-top:3px solid var(--zp-c,#6ecbff);" +
-      "padding:9px 10px;min-height:42px;color:var(--ink,inherit);" +
-      "background:linear-gradient(160deg,color-mix(in srgb,var(--zp-c,#6ecbff) 24%,transparent),transparent 68%)}" +
+      "padding:9px 10px;min-height:42px;color:#ffffff;" +
+      "background:linear-gradient(160deg,color-mix(in srgb,var(--zp-c,#6ecbff) 16%,transparent),transparent 68%),rgba(7,9,20,.72)}" +
+      /* Nome da tradição/país (ex.: China) em plaquinha escura com
+         letra branca: contraste garantido sobre qualquer fundo
+         colorido/opaco, bem nítido (Yank 17:28, todas conferidas). */
+      ".zp-layer-name{display:inline-block;background:rgba(4,6,16,.88);" +
+      "color:#ffffff;font-weight:800;letter-spacing:.02em;" +
+      "padding:2px 9px;border-radius:999px;" +
+      "border:1px solid color-mix(in srgb,var(--zp-c,#6ecbff) 65%,transparent);" +
+      "text-shadow:0 1px 2px #000}" +
       ".zp-layer-sel.zp-sel{color:#dff3ff!important;font-weight:700;" +
       "background:rgba(110,203,255,.32)!important;" +
       "box-shadow:0 0 0 2px #6ecbff inset,0 0 9px rgba(110,203,255,.55)!important}" +
@@ -2025,7 +2050,10 @@
       var ico = document.createElement("span");
       ico.className = "zp-ico"; ico.setAttribute("aria-hidden", "true");
       ico.textContent = icon;
-      sel.append(ico, document.createTextNode(label));
+      var nameEl = document.createElement("span");
+      nameEl.className = "zp-layer-name";
+      nameEl.textContent = label;
+      sel.append(ico, nameEl);
       var open = document.createElement("button");
       open.type = "button";
       open.className = "zp-layer-open";
@@ -2126,7 +2154,7 @@
        dentro dela (Hindu + Chinês abertos juntos, sem recolher). */
     [["ocidental", "Ocidental · tropical", "#6ecbff", "✚"],
      ["hindu", "Hindu · védico", "#ffb86b", "ॐ"],
-     ["chines", "Chinês", "#ff8a8a", "龍"],
+     ["chines", "China · Chinês", "#ff8a8a", "龍"],
      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"],
      ["mesopotamia", "Mesopotâmia · Enki/Ea", "#2dd4bf", "𒀭"],
      ["egito", "Egito · decanos", "#f2c14e", "☥"],
@@ -2167,7 +2195,7 @@
       lunarLayers.className = "zp-layers";
       lunarPanel.appendChild(lunarLayers);
       [["maia", "Maia · Tzolk’in", "#ffe58a", "▲"],
-       ["chines", "Chinês · lunissolar", "#ff8a8a", "龍"]]
+       ["chines", "China · lunissolar", "#ff8a8a", "龍"]]
         .forEach(function (t) {
           var layer = layerRow("lunar:" + t[0], t[0], t[1], t[2], t[3]);
           var info = document.createElement("div");

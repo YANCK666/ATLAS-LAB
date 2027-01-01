@@ -2911,7 +2911,7 @@
       ($("inputDay") || {}).value, ($("timeSlider") || {}).value,
       ($("observerLat") || {}).value, ($("observerLon") || {}).value,
       first ? first.getAttribute("cx") : "",
-      document.querySelectorAll("#planetLayer circle").length,
+      document.querySelectorAll("#planetLayer circle").length, ($("reDateSummary")||{}).textContent||"", ($("rcLunarOut")||{}).textContent||"",
       TOGGLES.map(function (t) { return toggleValue(t[0]) ? 1 : 0; }).join("")
     ].join("|");
     if (sig !== lastSig) { lastSig = sig; refresh(); }

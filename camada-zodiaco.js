@@ -330,10 +330,24 @@
     }
     var pts = selectedPoints();
     for (var i = 0; i + 1 < pts.length; i++) {
+      /* Halo escuro por baixo + fio claro por cima: a ligação continua
+         visível sobre a grade verde e sobre as constelações. */
       gLink.appendChild(svgEl("line", {
         x1: pts[i].x, y1: pts[i].y, x2: pts[i + 1].x, y2: pts[i + 1].y,
-        stroke: "#ffe58a", "stroke-width": 1.6, "stroke-dasharray": "5 3",
-        opacity: 0.9, style: "filter:drop-shadow(0 0 3px rgba(255,229,138,.9))"
+        stroke: "rgba(20,10,40,.75)", "stroke-width": 5.5,
+        "stroke-linecap": "round"
+      }));
+      gLink.appendChild(svgEl("line", {
+        x1: pts[i].x, y1: pts[i].y, x2: pts[i + 1].x, y2: pts[i + 1].y,
+        stroke: "#ffe58a", "stroke-width": 2.6, "stroke-dasharray": "8 4",
+        "stroke-linecap": "round", opacity: 1,
+        style: "filter:drop-shadow(0 0 4px rgba(255,229,138,1))"
+      }));
+      gLink.appendChild(svgEl("circle", {
+        cx: (pts[i].x + pts[i + 1].x) / 2, cy: (pts[i].y + pts[i + 1].y) / 2,
+        r: 3.4, fill: "#ffe58a", stroke: "rgba(20,10,40,.8)",
+        "stroke-width": 1.4,
+        style: "filter:drop-shadow(0 0 4px rgba(255,229,138,1))"
       }));
     }
     pts.forEach(function (p) {
@@ -361,13 +375,14 @@
 
   /* ---------- Painel ---------- */
   var panel, infoBox, interpBox;
+  /* [chave, rótulo curto que cabe no painel, controle nativo, nome completo] */
   var TOGGLES = [
-    ["ecliptica", "Eclíptica e signos", "rbSigns"],
-    ["arte", "Arte da constelação", null],
-    ["asterismo", "Asterismo", "zLines"],
-    ["glifos", "Glifos", null],
-    ["casas", "Casas", "rbHouses"],
-    ["aspectos", "Aspectos", "rbAspects"]
+    ["ecliptica", "Eclíptica", "rbSigns", "Eclíptica e signos"],
+    ["arte", "Arte do bicho", null, "Arte da constelação (desenho do animal)"],
+    ["asterismo", "Asterismo", "zLines", "Asterismo (fios entre as estrelas)"],
+    ["glifos", "Glifos", null, "Glifos (símbolos dos signos e planetas)"],
+    ["casas", "Casas", "rbHouses", "Casas astrológicas"],
+    ["aspectos", "Aspectos", "rbAspects", "Aspectos entre planetas"]
   ];
   function setNative(id, on) {
     var el = $(id);
@@ -677,18 +692,34 @@
     if (!host || $("zodiacoPacotePanel")) return false;
     var style = document.createElement("style");
     style.textContent =
-      ".zp-tabs{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}" +
-      ".zp-tabs button,.zp-info{font:inherit;font-size:12px;cursor:pointer;" +
-      "border:1px solid var(--line,#445);border-radius:8px;padding:5px 8px;" +
-      "background:var(--soft,transparent);color:var(--ink,inherit)}" +
-      ".zp-tabs button[aria-pressed=true]{border-color:#c4a1f0;color:#e3adff}" +
-      ".zp-info{display:block;width:100%;text-align:left;margin:3px 0}" +
-      ".zp-info.zp-sel{border-color:#ffe58a;color:#ffe58a}" +
-      ".zp-signs{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:6px}" +
+      ".zp-tabs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}" +
+      ".zp-tabs button,.zp-info{font:inherit;font-size:12.5px;cursor:pointer;" +
+      "border:1px solid var(--line,#445);border-radius:9px;padding:7px 10px;" +
+      "min-height:38px;background:var(--soft,transparent);color:var(--ink,inherit)}" +
+      ".zp-tabs button{flex:1 1 auto;white-space:normal;line-height:1.25}" +
+      ".zp-tabs button[aria-pressed=true]{border-color:#c4a1f0;color:#e3adff;" +
+      "background:rgba(196,161,240,.14)}" +
+      ".zp-info{display:block;width:100%;text-align:left;margin:4px 0;" +
+      "line-height:1.35;overflow-wrap:break-word}" +
+      ".zp-info.zp-sel{border-color:#ffe58a;color:#ffe58a;" +
+      "background:rgba(255,229,138,.10)}" +
+      ".zp-signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));" +
+      "gap:4px;margin-top:6px}" +
       ".zp-signs .zp-info{margin:0}" +
-      ".zp-note{font-size:11px;color:var(--muted,#99a);margin:6px 0}" +
+      ".zp-note{font-size:11.5px;line-height:1.45;color:var(--muted,#99a);margin:6px 0}" +
       ".zp-current{color:#ffe58a}" +
-      ".zp-toggles{display:grid;grid-template-columns:1fr 1fr;gap:3px}" +
+      /* Toggles: 2 colunas só se couber; em painel estreito viram 1 coluna,
+         com texto inteiro, sem truncar nem ficar vertical. */
+      ".zp-toggles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:5px}" +
+      ".zp-toggle{display:flex;align-items:center;gap:8px;min-height:42px;" +
+      "padding:7px 9px;border:1px solid var(--line,#445);border-radius:9px;" +
+      "background:var(--bg,transparent);font-size:12.5px;line-height:1.3;cursor:pointer}" +
+      ".zp-toggle input{width:18px;height:18px;margin:0;flex:0 0 auto;" +
+      "accent-color:#c4a1f0;cursor:pointer}" +
+      ".zp-toggle span{flex:1 1 auto;min-width:0;overflow-wrap:break-word;" +
+      "white-space:normal}" +
+      ".zp-toggle:has(input:checked){border-color:#c4a1f0;" +
+      "background:rgba(196,161,240,.12)}" +
       ".zp-big{font-size:18px;margin:6px 0;color:#ffe9b8}" +
       ".zp-days{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;" +
       "font-size:11px;color:var(--muted,#99a);margin:6px 0}" +
@@ -727,12 +758,16 @@
     toggles.className = "zp-toggles";
     TOGGLES.forEach(function (t) {
       var label = document.createElement("label");
-      label.className = "layeritem";
+      label.className = "zp-toggle";
+      label.title = t[3] || t[1];
       var box = document.createElement("input");
       box.type = "checkbox"; box.dataset.zpToggle = t[0];
+      box.setAttribute("aria-label", t[3] || t[1]);
       box.checked = toggleValue(t[0]);
       box.onchange = function () { setToggle(t[0], box.checked); };
-      label.append(box, document.createTextNode(" " + t[1]));
+      var text = document.createElement("span");
+      text.textContent = t[1];
+      label.append(box, text);
       toggles.appendChild(label);
     });
     panel.appendChild(toggles);

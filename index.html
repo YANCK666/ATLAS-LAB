@@ -1179,7 +1179,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
     }
   }
 
-  function updateReadouts(date) {
+  function updateReadouts(date) { window.__atlasSimDate=date.getTime();
     /* GMT 584283, mesma conta do painel Lunar (rcExtras) e da aba Maia. */
     const jdnTz = Math.floor(date.getTime() / 86400000 + 2440587.5 + 0.5);
     const dTz = jdnTz - 584283;
@@ -6993,6 +6993,6 @@ const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);t
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
 <script src="./camada-espelhada.js?v=11"></script>
-<script src="./camada-zodiaco.js?v=24"></script>
+<script src="./camada-zodiaco.js?v=25"></script>
 </body>
 </html>

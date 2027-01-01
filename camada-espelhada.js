@@ -110,11 +110,27 @@
 // gerado por harmônicas — NÃO copia o design do mapa de referência,
 // que segue só como proporção/quais terras existem. Editável/
 // renomeável como antes; sem textos internos.
+//
+// ADENDO 7 (2027-01-01, v10): Yank testou a v9 e achou pouco
+// espaço no círculo maior para aparecerem todas as referências.
+// Autorizou o próximo passo na mesma proporção: círculo maior
+// ampliado mais uma vez por φ — raio R·φ² = 372·2,618 ≈ 973,9,
+// concêntrico, Atlas centrado/intocado. O círculo anterior R·φ
+// (≈601,9) fica como anel de referência intermediário discreto,
+// para não perder a referência da v9. Territórios redistribuídos
+// no anel maior mantendo a posição relativa na faixa (mesma
+// fração entre borda do Atlas e borda externa) e tamanho ×φ,
+// arco O/NO/N lado Américas, Austrália aberto, costa v9 mantida.
+// Espiral espelhada do Mar Morto continua na medida correta até
+// a nova barreirinha R·φ² (varredura ~390,2°, saída ~39,7°).
+// Posições salvas antigas (dx/dy da v9) são migradas ×φ e
+// limitadas ao anel novo; salvamentos novos gravam versao:10.
 (function () {
   'use strict';
   var PHI = (1 + Math.sqrt(5)) / 2; // 1,6180339887 — cravado
   var CX = 400, CY = 400, R = 372;  // Atlas existente (não alterar)
-  var R_FORA = R * PHI;             // 602,0 — Novas Terras
+  var R_PHI = R * PHI;              // 601,9 — anel intermediário (v9)
+  var R_FORA = R * PHI * PHI;       // 973,9 — Novas Terras (v10)
   // Direção da bolinha na borda do Atlas (~28,4° p/ baixo-direita),
   // onde a espiral áurea fecha. Não desloca mais o círculo externo.
   var DIR_N = Math.hypot(0.24, 0.13);
@@ -164,8 +180,11 @@
 
     // Círculo externo das Novas Terras (amarelo, como no print)
     circulo(g, R_FORA, '#c4a1f0', 4);
+    // Anel de referência intermediário: o círculo maior da v9
+    // (R·φ), discreto, para a referência anterior não se perder.
+    circulo(g, R_PHI, 'rgba(196,161,240,.55)', 2, '10 8');
     // Meio da faixa em φ: R·√φ, tracejado, só referência de proporção
-    circulo(g, R * Math.sqrt(PHI), 'rgba(196,161,240,.45)', 2, '8 8');
+    circulo(g, R * Math.sqrt(PHI), 'rgba(196,161,240,.28)', 2, '8 8');
 
     // 12 marcas na faixa externa (mesma divisão da roda dos signos),
     // girando devagar em torno do centro, espelhadas.
@@ -234,13 +253,15 @@
     // (lat 31,5, lon 35,5 -> ~519,2/420,0, r=120,9, direção 9,5°),
     // sentido CRESCENTE (leste -> sul -> oeste -> norte -> NE),
     // distanciando como se fosse infinita até o corte exato na
-    // barreirinha: borda do círculo grande Novas Terras (R·φ).
+    // barreirinha: borda do círculo grande Novas Terras (R·φ²
+    // desde a v10; cruza o anel intermediário R·φ no caminho).
     // NÃO passa por Santa Catarina (lat -27,5, lon -50,5 ->
     // ~376,7/641,7, r=242,8, direção 95,5°) — instrução do Yank:
     // não precisa passar por cima, faz na medida correta. Na
     // direção de SC (varredura 86°) ela está em r=191,5, curta
     // 51,3 px; distância mínima ao ponto de SC ~49,6 px.
-    //   varredura total = 90° · log(R·φ/r0)/log(φ)  (~300,2°)
+    //   varredura total = 90° · log(R·φ²/r0)/log(φ)  (~390,2°,
+    //   uma volta completa + ~30,2°; saída direção ~39,7°)
     var santaCatarina = pontoAtlas(-27.5, -50.5);
     var rSC = Math.hypot(santaCatarina[0] - CX, santaCatarina[1] - CY);
     var raioInicial = Math.hypot(continente[0] - CX,
@@ -248,8 +269,8 @@
     var angInicial = Math.atan2(continente[1] - CY,
       continente[0] - CX); // ~9,5°
     var varreduraGraus = 90 * Math.log(R_FORA / raioInicial) /
-      Math.log(PHI); // ~300,2° até a barreira
-    var razaoEspiral = R_FORA / raioInicial; // ~4,979
+      Math.log(PHI); // ~390,2° até a nova barreira R·φ²
+    var razaoEspiral = R_FORA / raioInicial; // ~8,055
     var polo = [CX, CY]; // espiral centrada no Atlas
     var pontosEspiral = [];
     var distMinSC = Infinity, varreduraMinSC = 0;
@@ -288,7 +309,8 @@
       marMorto: continente, bolinha: bolinhaSul,
       distanciaPx: distMedida, distanciaEmR: distMedida / R,
       pontoPhiRadial: phiPonto, erroPhiPx: erroPhi,
-      raioAtlas: R, raioNovasTerras: R_FORA, phi: PHI,
+      raioAtlas: R, raioAnelIntermediarioPhi: R_PHI,
+      raioNovasTerras: R_FORA, phi: PHI,
       espiral: { polo: polo, raioInicialPx: raioInicial,
         inicio: 'Mar Morto (lat 31,5, lon 35,5)',
         pontoInicial: pontoInicial,
@@ -319,12 +341,17 @@
     // interno (lado das Américas cheio; lado da Austrália aberto).
     // Só posição/porte geral vêm das referências combinadas; o
     // desenho é genérico, no estilo do Atlas, sem copiar o design
-    // do mapa de referência. ang/dist/tam/alonga = mesma proporção
-    // dos blocos anteriores — não mudar sem o Yank pedir.
+    // do mapa de referência. v10: redistribuídos no anel maior
+    // (R..R·φ²) mantendo a posição relativa na faixa — mesma
+    // fração entre a borda do Atlas e a borda externa que tinham
+    // na v9 (505/515/510 na faixa 372..601,9 viram ~720/746/733
+    // na faixa 372..973,9) — e tamanho ×φ (105/88/76 -> 170/142/
+    // 123), com folga radial (envelope ~595..851, dentro do anel)
+    // para todas as referências aparecerem sem apertar.
     var molde = [
-      { id: 'territorio-1', nome: 'Terra externa NO (provisório)', ang: -118, dist: 505, tam: 105, alonga: 1.7, semente: 1.7 },
-      { id: 'territorio-2', nome: 'Terra externa O (provisório)', ang: -168, dist: 515, tam: 88, alonga: 1.5, semente: 4.3 },
-      { id: 'territorio-3', nome: 'Terra externa N (provisório)', ang: -68,  dist: 510, tam: 76, alonga: 1.4, semente: 7.9 }
+      { id: 'territorio-1', nome: 'Terra externa NO (provisório)', ang: -118, dist: 720, tam: 170, alonga: 1.7, semente: 1.7 },
+      { id: 'territorio-2', nome: 'Terra externa O (provisório)', ang: -168, dist: 746, tam: 142, alonga: 1.5, semente: 4.3 },
+      { id: 'territorio-3', nome: 'Terra externa N (provisório)', ang: -68,  dist: 733, tam: 123, alonga: 1.4, semente: 7.9 }
     ];
 
     // Costa de continente: raio modulado por harmônicas de várias
@@ -376,6 +403,22 @@
       var cx = OX + t.dist * Math.cos(a), cy = OY + t.dist * Math.sin(a);
       var salvo = salvos[t.id] || {};
       var dx = salvo.dx || 0, dy = salvo.dy || 0;
+      // Migração v9 -> v10: dx/dy salvos eram relativos aos
+      // centros antigos (anel menor). Escala o deslocamento por φ
+      // (mesma proporção no anel maior) e limita o centro final
+      // ao anel novo, para posição antiga não apertar nem sair
+      // da faixa. Salvamentos da v10 trazem versao:10 e entram
+      // como estão. Nome renomeado é preservado sempre.
+      if (salvo.versao !== 10 && (dx || dy)) {
+        dx *= PHI; dy *= PHI;
+        var vx = (cx + dx) - OX, vy = (cy + dy) - OY;
+        var vr = Math.hypot(vx, vy);
+        var vrLimite = Math.max(R + 90, Math.min(R_FORA - 90, vr));
+        if (vr > 0 && vrLimite !== vr) {
+          dx = OX + vx * vrLimite / vr - cx;
+          dy = OY + vy * vrLimite / vr - cy;
+        }
+      }
       var nome = salvo.nome || t.nome;
       // Nome provisório/interno não aparece escrito no mapa; só um
       // nome que o usuário realmente renomeou é mostrado. A edição
@@ -410,7 +453,7 @@
             'stroke-width': 1.8, 'stroke-linejoin': 'round' }));
         });
       var rot = el('text', { x: cx, y: cy, 'text-anchor': 'middle',
-        fill: '#f0e9fb', 'font-size': 17, 'font-weight': 'bold',
+        fill: '#f0e9fb', 'font-size': 24, 'font-weight': 'bold',
         'pointer-events': 'none',
         style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
       rot.textContent = nomeVisivel;
@@ -421,7 +464,7 @@
       territorios.appendChild(grupo);
 
       function salvar() {
-        salvos[t.id] = { dx: dx, dy: dy, nome: nome };
+        salvos[t.id] = { dx: dx, dy: dy, nome: nome, versao: 10 };
         try { localStorage.setItem('atlas-novas-terras-territorios',
           JSON.stringify(salvos)); } catch (e) {}
       }
@@ -718,6 +761,7 @@
     document.addEventListener('DOMContentLoaded', iniciar);
   } else { iniciar(); }
 
-  window.AtlasNovasTerras = { PHI: PHI, R_ATLAS: R, R_NOVAS_TERRAS: R_FORA,
+  window.AtlasNovasTerras = { PHI: PHI, R_ATLAS: R,
+    R_ANEL_INTERMEDIARIO_PHI: R_PHI, R_NOVAS_TERRAS: R_FORA,
     CENTRO_ATLAS: [CX, CY], CENTRO_NOVAS_TERRAS: [OX, OY] };
 })();

@@ -975,6 +975,73 @@
     });
   }
 
+  /* Egrégora visual por tradição (2027-01-01 17:05, Yank): cada aba com
+     cor e referência própria no fundo da sub-aba, animação coloridinha
+     discreta. Desenho próprio em SVG simples (sem copiar imagem de
+     terceiro), só no painel — nada disso vai para o mapa, sem poluir e
+     sem texto interno no mapa. Seleção continua azulzinha. */
+  var EGREGORES = {
+    zodiaco:
+      "<circle cx='258' cy='58' r='40'/><circle cx='258' cy='58' r='29' " +
+      "stroke-dasharray='2 13'/><circle cx='258' cy='58' r='3' fill='currentColor'/>" +
+      "<path d='M258 10v14M258 92v14M210 58h14M292 58h14M224 24l10 10M282 82l10 10M292 24L282 34M234 82l-10 10'/>" +
+      "<circle cx='196' cy='34' r='2' fill='currentColor'/><circle cx='306' cy='128' r='2' fill='currentColor'/>" +
+      "<circle cx='222' cy='140' r='2' fill='currentColor'/><path d='M176 104l3 8 8 3-8 3-3 8-3-8-8-3 8-3z'/>",
+    ocidental:
+      "<circle cx='262' cy='62' r='42' stroke-dasharray='3 9'/>" +
+      "<path d='M262 16v92M234 52h56'/>" +
+      "<path d='M262 16l-7-9M262 16l7-9M234 52l-11-5M290 52l11-5'/>" +
+      "<path d='M214 122q48-20 96 0M226 140q36-14 72 0'/>",
+    hindu:
+      "<text x='252' y='58' font-size='38' fill='currentColor' stroke='none'>ॐ</text>" +
+      "<path d='M214 138q14-30 34-34-2 22-14 34zM306 138q-14-30-34-34 2 22 14 34z" +
+      "M260 146q-16-34 0-52 16 18 0 52zM226 146q34 14 68 0-10 16-34 16t-34-16z'/>" +
+      "<circle cx='212' cy='52' r='3' fill='currentColor'/><circle cx='308' cy='40' r='2' fill='currentColor'/>",
+    chines:
+      "<path d='M138 142c34-8 30-44 58-50 24-5 34 22 58 14 20-7 18-34 34-46'/>" +
+      "<path d='M288 60q22-14 30 2-8 12-24 10M292 50l-4-16M300 54l8-14'/>" +
+      "<circle cx='296' cy='58' r='3' fill='currentColor'/>" +
+      "<path d='M310 74q14 4 18 14M306 82q12 10 10 22'/>" +
+      "<path d='M176 104q10 10 22 4M214 92q10 12 24 8M252 104q12 8 24 0'/>" +
+      "<path d='M188 122l-8 16M188 138l-10 2M188 138l-2 10M262 116l2 18M264 134l-10 6M264 134l4 10'/>" +
+      "<circle cx='300' cy='128' r='11'/><circle cx='300' cy='128' r='4'/>" +
+      "<path d='M150 44q14-12 26 0-12 8-26 0zM196 28q12-10 22 0-10 7-22 0z'/>",
+    tupi:
+      "<path d='M286 14q26 22 16 52-28-8-30-38 6-12 14-14zM272 66q4-26 14-52'/>" +
+      "<path d='M158 128q16-12 30-4l14-16M202 108l10-4-6 10M176 132l-4 22M190 132l6 22'/>" +
+      "<path d='M222 150q4-20 24-20t24 20zM232 132v18M246 130v20M260 132v18M214 154h64'/>" +
+      "<path d='M118 96q-14-18-6-34 14 10 14 28M126 90q16-16 32-12-6 16-24 18'/>" +
+      "<circle cx='140' cy='132' r='3' fill='currentColor'/>" +
+      /* veado (galhada), beija-flor e anta: bichos do calendário */
+      "<path d='M84 158v-24M84 140l-12-14M84 140l12-14M76 132l-10-4M92 132l10-4'/>" +
+      "<path d='M252 96q14-4 20 6-12 8-22 2zM272 102l16-4M258 106q-2 12-12 16M262 104q8 8 6 18'/>" +
+      "<path d='M28 150q6-18 30-18h22q14 0 16 12l10 4-4 8H84l-4 10M44 156l-2 10M88 156l4 10'/>" +
+      "<path d='M96 168q60-12 120 0t104-4'/>",
+    maia:
+      "<path d='M228 150h84M238 150v-16h64v16M248 134v-16h44v16M258 118v-16h24v16'/>" +
+      "<path d='M270 84l14 18h-28z'/><circle cx='270' cy='96' r='3' fill='currentColor'/>" +
+      "<path stroke='#2dd4bf' d='M196 62l16 24h-32z'/><circle cx='196' cy='74' r='3' fill='#2dd4bf' stroke='none'/>" +
+      "<path stroke='#f87171' d='M132 116l14 20h-28z'/><circle cx='132' cy='127' r='3' fill='#f87171' stroke='none'/>" +
+      "<path stroke='#4ade80' d='M300 34l12 18h-24z'/><circle cx='300' cy='44' r='3' fill='#4ade80' stroke='none'/>" +
+      "<path d='M158 30a22 22 0 1 0 14 38 26 26 0 1 1-14-38z'/>" +
+      "<circle cx='216' cy='158' r='3' fill='currentColor'/><circle cx='228' cy='158' r='3' fill='currentColor'/>" +
+      "<path d='M206 168h44'/>"
+  };
+  function setEgregore(box, view) {
+    if (!box || box.dataset.egre === view) return;
+    box.dataset.egre = view;
+    var old = box.querySelector(".zp-egre");
+    if (old) old.remove();
+    var egre = document.createElement("div");
+    egre.className = "zp-egre";
+    egre.setAttribute("aria-hidden", "true");
+    egre.innerHTML = "<svg viewBox='0 0 320 180' " +
+      "preserveAspectRatio='xMidYMid slice' fill='none' " +
+      "stroke='currentColor' stroke-width='2' stroke-linecap='round' " +
+      "stroke-linejoin='round'>" + (EGREGORES[view] || "") + "</svg>";
+    box.prepend(egre);
+  }
+
   function buildPanel() {
     var host = $("reZodiac");
     if (!host || $("zodiacoPacotePanel")) return false;
@@ -985,9 +1052,23 @@
       "border:1px solid var(--line,#445);border-radius:9px;padding:7px 10px;" +
       "min-height:38px;background:var(--soft,transparent);color:var(--ink,inherit)}" +
       ".zp-tabs button{flex:1 1 auto;white-space:normal;line-height:1.25}" +
-      ".zp-tabs button{border-top:3px solid var(--zp-c,#6ecbff)}" +
+      ".zp-tabs button{border-top:3px solid var(--zp-c,#6ecbff);" +
+      "background:linear-gradient(160deg,color-mix(in srgb,var(--zp-c,#6ecbff) 24%,transparent),transparent 68%)}" +
       ".zp-dot-tab{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--zp-c,#6ecbff);margin-right:6px;box-shadow:0 0 5px var(--zp-c,#6ecbff)}" +
-      ".zp-sub{border:1px solid var(--zp-c,#445);border-left:4px solid var(--zp-c,#6ecbff);border-radius:10px;padding:8px;margin:6px 0}" +
+      ".zp-ico{display:inline-block;margin-right:6px;color:var(--zp-c,#6ecbff);" +
+      "font-size:14px;line-height:1;text-shadow:0 0 7px var(--zp-c,#6ecbff)}" +
+      ".zp-sub{position:relative;overflow:hidden;border:1px solid var(--zp-c,#445);border-left:4px solid var(--zp-c,#6ecbff);border-radius:10px;padding:8px;margin:6px 0;" +
+      "background:radial-gradient(120% 90% at 88% 0%,color-mix(in srgb,var(--zp-c,#6ecbff) 17%,transparent),transparent 62%)}" +
+      ".zp-sub>:not(.zp-egre){position:relative;z-index:1}" +
+      /* Egrégora da tradição: desenho próprio discreto no fundo da
+         sub-aba (não vai para o mapa), animação coloridinha lenta. */
+      ".zp-egre{position:absolute;inset:0;z-index:0;pointer-events:none;" +
+      "opacity:.17;color:var(--zp-c,#6ecbff)}" +
+      ".zp-egre svg{width:100%;height:100%;display:block;" +
+      "animation:zpEgreDrift 16s ease-in-out infinite alternate}" +
+      "@keyframes zpEgreDrift{from{transform:translate(6px,2px) scale(1.02)}" +
+      "to{transform:translate(-8px,-4px) scale(1.07)}}" +
+      "@media (prefers-reduced-motion:reduce){.zp-egre svg{animation:none}}" +
       ".zp-tabs button[aria-pressed=true]{border-color:#6ecbff;color:#bfe9ff;" +
       "background:rgba(110,203,255,.18);box-shadow:0 0 0 1px #6ecbff inset}" +
       ".zp-info{display:block;width:100%;text-align:left;margin:4px 0;" +
@@ -1037,12 +1118,12 @@
        tradição, cada uma com sua cor; seleção continua azulzinha.
        Clicar abre as sub-opções daquela aba logo abaixo. */
     var VIEWS = [
-      ["zodiaco", "Zodíaco", "#c4a1f0"],
-      ["ocidental", "Ocidental · tropical", "#6ecbff"],
-      ["hindu", "Hindu · védico", "#ffb86b"],
-      ["chines", "Chinês", "#ff8a8a"],
-      ["tupi", "Tupi-Guarani", "#7cfc9a"],
-      ["maia", "Maia · Tzolk’in", "#ffe58a"]
+      ["zodiaco", "Zodíaco", "#c4a1f0", "✦"],
+      ["ocidental", "Ocidental · tropical", "#6ecbff", "✚"],
+      ["hindu", "Hindu · védico", "#ffb86b", "ॐ"],
+      ["chines", "Chinês", "#ff8a8a", "龍"],
+      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"],
+      ["maia", "Maia · Tzolk’in", "#ffe58a", "▲"]
     ];
     var tabs = document.createElement("div");
     tabs.className = "zp-tabs";
@@ -1050,9 +1131,10 @@
       var b = document.createElement("button");
       b.type = "button"; b.dataset.view = t[0];
       b.style.setProperty("--zp-c", t[2]);
-      var dot = document.createElement("span");
-      dot.className = "zp-dot-tab";
-      b.append(dot, document.createTextNode(t[1]));
+      var ico = document.createElement("span");
+      ico.className = "zp-ico"; ico.setAttribute("aria-hidden", "true");
+      ico.textContent = t[3];
+      b.append(ico, document.createTextNode(t[1]));
       b.setAttribute("aria-pressed", String(state.view === t[0]));
       b.onclick = function () {
         state.view = t[0];
@@ -1088,6 +1170,7 @@
     var zBox = document.createElement("div");
     zBox.className = "zp-sub"; zBox.id = "zpZodiacoBox";
     zBox.style.setProperty("--zp-c", "#c4a1f0");
+    setEgregore(zBox, "zodiaco");
     zBox.appendChild(note("Opções do Zodíaco — valem para o céu inteiro. " +
       "Ligou, aparece; clicou de novo, desseleciona e sai."));
     zBox.appendChild(toggleGrid(["ecliptica", "arte", "asterismo", "glifos"]));
@@ -1115,6 +1198,7 @@
        quadradinho antigo duplicado do núcleo). */
     var tBox = document.createElement("div");
     tBox.className = "zp-sub"; tBox.id = "zpTradBox";
+    setEgregore(tBox, state.trad);
     var ocBox = document.createElement("div");
     ocBox.id = "zpOcidentalBox";
     ocBox.appendChild(note("Opções do Ocidental · tropical:"));
@@ -1136,7 +1220,9 @@
   function syncPanel() {
     if (!panel) return;
     panel.querySelectorAll("[data-view]").forEach(function (b) {
-      b.setAttribute("aria-pressed", String(state.view === b.dataset.view));
+      var active = state.view === b.dataset.view;
+      b.setAttribute("aria-pressed", String(active));
+      b.setAttribute("aria-expanded", String(active));
     });
     var zBox = $("zpZodiacoBox"), tBox = $("zpTradBox"),
       ocBox = $("zpOcidentalBox");
@@ -1146,6 +1232,7 @@
       var colors = { ocidental: "#6ecbff", hindu: "#ffb86b",
         chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
       tBox.style.setProperty("--zp-c", colors[state.trad] || "#6ecbff");
+      setEgregore(tBox, state.trad);
     }
     if (ocBox) ocBox.hidden = state.trad !== "ocidental";
     panel.querySelectorAll("[data-zp-toggle]").forEach(function (box) {

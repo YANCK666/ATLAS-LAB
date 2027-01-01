@@ -1063,18 +1063,22 @@
     refresh();
   }
   function toggleSelect(id) {
-    if (state.selected.has(id)) state.selected.delete(id);
+    var on = !state.selected.has(id);
+    if (!on) state.selected.delete(id);
     else {
       state.selected.add(id);
       if (id === "axis:ASC") setNative("rbSigns", true);
     }
     refresh();
+    consultOnToggle("select", id, on);
   }
 
   function toggleItem(id) {
-    if (state.items.has(id)) state.items.delete(id);
+    var on = !state.items.has(id);
+    if (!on) state.items.delete(id);
     else state.items.add(id);
     refresh();
+    consultOnToggle("item", id, on);
   }
   function itemButton(id, label) {
     var on = state.items.has(id);
@@ -1106,7 +1110,8 @@
     syncPanel(); /* só recolhe/mostra opções: céu intocado */
   }
   function toggleTradition(trad) {
-    if (state.compare.has(trad)) {
+    var on = !state.compare.has(trad);
+    if (!on) {
       state.compare.delete(trad);
     } else {
       state.compare.add(trad);
@@ -1114,6 +1119,7 @@
       layerKeys(trad).forEach(function (k) { state.openLayers.add(k); });
     }
     refresh();
+    consultOnToggle("trad", trad, on);
   }
 
   function infoButton(id, label) {
@@ -1517,6 +1523,479 @@
     if (interpBoxLunar) interpBoxLunar.textContent = text;
   }
 
+  /* ---------- Cartão de consulta (Yank 17:31) ----------
+     Na barrinha de consulta: ao buscar, cada resultado já mostra a
+     fotinha/desenho esquemático próprio; ao selecionar (busca, item,
+     signo/corpo ou tradição), abre o cartão com desenho, nome,
+     símbolo, características curtas (luz/sombra quando cabe) e onde
+     está no céu — localização honesta, sem posição inventada e sem
+     copiar texto/imagem de terceiros. Desclicar fecha o cartão. */
+  var MAYA_ART = [
+    "M10 70 Q30 58 58 60 L86 52 L94 62 L84 70 Q60 78 34 76 L18 84 M34 76 l-4 10 M62 76 l2 10 M84 58 h.1",
+    "M16 34 Q44 20 62 34 Q76 45 62 54 Q50 61 44 50 M14 58 Q40 46 66 56 M20 78 Q48 68 78 76",
+    "M24 86 V44 L50 24 L76 44 V86 M40 86 V62 h20 v24 M66 30 a9 9 0 1 0 6 16 a11 11 0 1 1-6-16",
+    "M50 88 V52 M50 52 Q30 50 24 28 Q46 30 50 52 Q54 30 76 28 Q70 50 50 52 M38 70 q12 8 24 0",
+    "M16 80 C36 72 30 46 52 42 C72 38 78 56 90 44 M90 44 l8-10 M90 44 l12 2 M52 42 q-4-14 8-20",
+    "M50 16 a22 20 0 1 1 .1 0 M40 44 h.1 M60 44 h.1 M50 52 v10 M38 78 h24 M44 68 v12 M56 68 v12",
+    "M30 88 V52 M30 52 L16 30 M30 52 L44 30 M22 40 L10 34 M38 40 L50 34 M44 66 h34 l10-14 M58 66 l-4 22 M76 66 l6 22",
+    "M50 12 L58 40 L88 40 L64 58 L73 88 L50 70 L27 88 L36 58 L12 40 L42 40 Z",
+    "M14 36 q12-12 24 0 q12 12 24 0 q12-12 24 0 M14 58 q12-12 24 0 q12 12 24 0 q12-12 24 0 M14 80 q12-12 24 0 q12 12 24 0",
+    "M24 62 Q20 40 42 36 L70 34 L86 44 L78 56 L58 56 L56 84 L46 84 L44 62 L34 62 L32 84 L22 84 Z M70 34 l4-14 M78 48 h.1",
+    "M38 30 a14 14 0 1 1 .1 0 M24 26 a8 8 0 1 1 .1 0 M52 26 a8 8 0 1 1 .1 0 M38 48 V72 M20 58 Q38 66 62 52 M62 52 q16-4 18-20 M28 88 L38 72 L50 88",
+    "M50 90 C34 70 66 58 50 40 C38 27 52 16 62 10 M28 90 h44 M36 74 h28",
+    "M50 90 V34 M50 34 Q34 30 30 12 Q48 16 50 34 Q52 16 70 12 Q66 30 50 34 M36 62 h28 M40 90 l-8 0 M60 90 l8 0",
+    "M22 66 Q18 42 42 38 L68 36 L86 46 L76 58 L58 56 L56 84 L46 84 L44 60 L32 60 L30 84 L20 84 Z M68 36 l6-14 M76 48 h.1 M22 66 Q8 58 12 42",
+    "M50 84 L34 52 Q16 58 12 34 Q32 34 44 44 L50 24 L56 44 Q68 34 88 34 Q84 58 66 52 Z M50 60 v14 M42 88 l8-14 8 14",
+    "M50 18 a26 30 0 1 1 .1 0 M38 42 a8 8 0 1 1 .1 0 M62 42 a8 8 0 1 1 .1 0 M44 64 l6 6 6-6 M34 84 l-6 8 M66 84 l6 8",
+    "M14 82 Q34 62 50 74 Q66 86 86 66 M14 62 Q34 44 50 54 Q66 64 86 46 M50 20 a10 10 0 1 1 .1 0",
+    "M50 10 L78 50 L50 90 L22 50 Z M50 30 L64 50 L50 70 L36 50 Z",
+    "M58 14 L34 54 h18 L42 88 L72 42 H52 Z M20 78 q14-8 28 0 M62 84 q12-6 22 0",
+    "M50 34 a16 16 0 1 1 .1 0 M50 8 v12 M50 80 v12 M8 50 h12 M80 50 h12 M20 20 l9 9 M71 71 l9 9 M80 20 l-9 9 M29 71 l-9 9"
+  ];
+  var CHINESE_TRAITS = [
+    ["esperto, atento e bom de guardar recursos", "ansiedade e desconfiança quando exagera"],
+    ["constante, paciente e trabalhador", "teimosia e lentidão para mudar"],
+    ["corajoso, intenso e protetor", "impulsividade e gosto por dominar"],
+    ["gentil, diplomático e sensível ao clima", "fuga de conflito e indecisão"],
+    ["carismático, enérgico e feito para liderar", "orgulho e excesso de fogo"],
+    ["sábio, intuitivo e misterioso", "ciúme e segredo que isola"],
+    ["livre, rápido e cheio de movimento", "impaciência e dificuldade de parar"],
+    ["criativo, calmo e ligado à arte", "preocupação e dependência de aprovação"],
+    ["inventivo, brincalhão e adaptável", "dispersão e deboche sem medida"],
+    ["preciso, observador e franco", "crítica dura e vaidade"],
+    ["leal, justo e companheiro", "preocupação excessiva e teimosia"],
+    ["generoso, prazeroso e de bom coração", "excesso, preguiça e ingenuidade"]
+  ];
+  var TUPI_TRAITS = [
+    "âncora sazonal: o velho no céu, da cabeça nas Plêiades à perna em Rigel",
+    "o camarão do período calculado após o Homem Velho",
+    "a canoa que atravessa o céu da estação",
+    "âncora sazonal: o veado marca a virada do período",
+    "o beija-flor Mainamy, pequeno e rápido",
+    "o jabuti, passo lento e casco firme",
+    "âncora sazonal: a ema, figura grande do céu austral",
+    "a siriema Azim, ave de perna longa",
+    "o colibri Maino'i, outro beija-flor do ciclo",
+    "âncora sazonal: a anta do norte no céu da estação",
+    "a arapuca, armadilha de caça virada constelação",
+    "a queixada da anta junto do Eixu (Plêiades)"
+  ];
+  var BODY_TRAITS = {
+    Sun: ["centro, vitalidade e direção do ano", "ego que queima quem está perto"],
+    Moon: ["ritmo, memória e maré emocional", "humor que muda sem avisar"],
+    Mercury: ["palavra, troca e aprendizado", "dispersão e conversa sem pouso"],
+    Venus: ["afeto, beleza e valor", "vaidade e apego ao conforto"],
+    Mars: ["impulso, coragem e ação", "briga e pressa sem freio"],
+    Jupiter: ["expansão, sentido e sorte grande", "excesso e promessa maior que a perna"],
+    Saturn: ["tempo, limite e estrutura — a cruz e a foice", "rigidez e medo de errar"],
+    Uranus: ["ruptura, invenção e liberdade", "rebeldia só pelo choque"],
+    Neptune: ["sonho, imaginação e dissolução", "fuga da realidade"],
+    Pluto: ["profundidade, morte e renascimento", "controle e obsessão"]
+  };
+  var TRAD_INFO = {
+    ocidental: ["Ocidental · tropical", "✚",
+      "Zodíaco tropical de 12 signos de 30° sobre a eclíptica, com casas e aspectos.",
+      "Glifos e anéis nos centroides das constelações; corpos e ascendente onde estão agora."],
+    hindu: ["Hindu · védico", "ॐ",
+      "Zodíaco sideral amarrado nas constelações reais, com ayanamsa de Lahiri aproximado.",
+      "Glifos siderais acima dos centroides, com os fios das constelações."],
+    chines: ["China · Chinês", "龍",
+      "Calendário lunissolar: animais do ano, parte lunar e parte solar (jieqi).",
+      "Selo do animal em volta da Lua e fio Sol–Lua; sem constelação inventada."],
+    tupi: ["Tupi-Guarani", "❧",
+      "Reconstrução moderna a partir de Germano Afonso: 4 âncoras sazonais documentadas e 8 encaixes calculados.",
+      "Homem Velho nas linhas conferidas; demais períodos como selo sazonal honesto."],
+    maia: ["Maia · Tzolk’in", "▲",
+      "Engrenagem de ciclos: 13 números × 20 nomes = 260 dias, ligada a Lua, Vênus, Marte e ao Haab’ solar.",
+      "Polígono Sol–Lua–Vênus–Marte onde os corpos estão; o bicho é do dia, não de uma constelação."],
+    mesopotamia: ["Mesopotâmia · Enki/Ea", "𒀭",
+      "Três caminhos do céu (Enlil, Anu no Equador, Ea/Enki ao sul) e os catálogos MUL.APIN.",
+      "Círculos de declinação ±17° e estrelas dos itens fora do zodíaco."],
+    egito: ["Egito · decanos", "☥",
+      "36 decanos marcando períodos de 10 dias e horas da noite; Sirius era Sopdet.",
+      "Anel esquemático de 36 × 10° sobre a eclíptica; estrela exata de cada decano é proposta."],
+    lugares: ["Lugares de observação", "◎",
+      "Pontos reais de observação do céu de várias culturas, cada um na sua cor.",
+      "Lat/lon na projeção do próprio Atlas."]
+  };
+  var consultCardEl = null, consultCardId = null;
+  function ensureConsultStyle() {
+    if ($("zodiacoConsultStyle")) return;
+    var style = document.createElement("style");
+    style.id = "zodiacoConsultStyle";
+    style.textContent =
+      ".zp-consult{position:fixed;z-index:9999;width:min(340px,calc(100vw - 24px));" +
+      "max-height:72vh;overflow:auto;border:2px solid var(--zp-c,#6ecbff);" +
+      "border-radius:14px;padding:12px;color:#eef4ff;" +
+      "background:rgba(7,9,20,.96);box-shadow:0 12px 36px rgba(0,0,0,.55)," +
+      "0 0 18px color-mix(in srgb,var(--zp-c,#6ecbff) 45%,transparent);" +
+      "font-size:13px;line-height:1.45}" +
+      ".zp-consult-head{display:flex;gap:10px;align-items:flex-start}" +
+      ".zp-consult-art{flex:0 0 92px;width:92px;height:92px;border-radius:12px;" +
+      "border:1px solid color-mix(in srgb,var(--zp-c,#6ecbff) 60%,transparent);" +
+      "background:radial-gradient(120% 120% at 50% 20%,rgba(110,203,255,.14),rgba(4,6,16,.9));" +
+      "display:flex;align-items:center;justify-content:center;color:var(--zp-c,#6ecbff)}" +
+      ".zp-consult-art svg{width:84px;height:84px}" +
+      ".zp-consult h3{margin:0;font-size:17px;line-height:1.25;color:#fff}" +
+      ".zp-consult-sub{margin:3px 0;color:#bfe9ff;font-size:12px}" +
+      ".zp-consult-glyph{font-size:22px;color:var(--zp-c,#6ecbff);" +
+      "text-shadow:0 0 8px var(--zp-c,#6ecbff)}" +
+      ".zp-consult p{margin:7px 0}" +
+      ".zp-consult .zp-luz{color:#ffe9b8}.zp-consult .zp-sombra{color:#c9b8f2}" +
+      ".zp-consult-loc{border-top:1px solid rgba(255,255,255,.16);padding-top:7px}" +
+      ".zp-consult-close{margin-left:auto;flex:0 0 auto;width:34px;height:34px;" +
+      "border-radius:50%;border:1px solid var(--zp-c,#6ecbff);cursor:pointer;" +
+      "background:rgba(110,203,255,.16);color:#fff;font-size:16px}" +
+      ".zp-consult .zp-vigesimal{margin-top:6px}" +
+      ".zp-hit-art{flex:0 0 46px;width:46px;height:46px;border-radius:9px;" +
+      "display:flex;align-items:center;justify-content:center;" +
+      "background:rgba(4,6,16,.75);border:1px solid rgba(255,255,255,.18)}" +
+      ".zp-hit-art svg{width:40px;height:40px}";
+    document.head.appendChild(style);
+  }
+  function chainArtInner(chains) {
+    var pts = [], seen = {};
+    (chains || []).forEach(function (chain) {
+      chain.forEach(function (name) {
+        var p = starPoint(name);
+        if (p && !seen[name]) { seen[name] = true; pts.push(p); }
+      });
+    });
+    if (pts.length < 2)
+      return "<path d='M50 12 L58 40 L88 40 L64 58 L73 88 L50 70 L27 88 L36 58 L12 40 L42 40 Z'/>";
+    var xs = pts.map(function (p) { return p.x; }),
+      ys = pts.map(function (p) { return p.y; });
+    var minX = Math.min.apply(null, xs), maxX = Math.max.apply(null, xs),
+      minY = Math.min.apply(null, ys), maxY = Math.max.apply(null, ys);
+    var sx = 76 / Math.max(1, maxX - minX), sy = 76 / Math.max(1, maxY - minY);
+    var s = Math.min(sx, sy);
+    var proj = function (p) {
+      return [12 + (p.x - minX) * s + (76 - (maxX - minX) * s) / 2,
+              12 + (p.y - minY) * s + (76 - (maxY - minY) * s) / 2];
+    };
+    var out = "";
+    (chains || []).forEach(function (chain) {
+      var cps = chain.map(starPoint).filter(Boolean).map(proj);
+      if (cps.length > 1)
+        out += "<polyline points='" + cps.map(function (p) {
+          return p[0].toFixed(1) + "," + p[1].toFixed(1);
+        }).join(" ") + "'/>";
+    });
+    pts.map(proj).forEach(function (p) {
+      out += "<circle cx='" + p[0].toFixed(1) + "' cy='" + p[1].toFixed(1) +
+        "' r='3.2' fill='currentColor' stroke='none'/>";
+    });
+    return out;
+  }
+  function consultSvg(card) {
+    var inner, viewBox = "0 0 100 100";
+    if (card.art && card.art.inner) {
+      inner = card.art.inner; viewBox = card.art.viewBox || viewBox;
+    } else if (card.art && card.art.chains) inner = chainArtInner(card.art.chains);
+    else inner = "<path d='" + ((card.art && card.art.path) ||
+      SCHEMATIC_ART.animal) + "'/>";
+    return "<svg viewBox='" + viewBox + "' fill='none' stroke='currentColor' " +
+      "stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' " +
+      "aria-hidden='true'>" + inner + "</svg>";
+  }
+  function hideConsult(id) {
+    if (id && consultCardId !== id) return;
+    if (consultCardEl) consultCardEl.remove();
+    consultCardEl = null; consultCardId = null;
+  }
+  function showConsult(card) {
+    if (!card) return;
+    ensureConsultStyle();
+    hideConsult();
+    consultCardId = card.id;
+    var el = document.createElement("section");
+    el.className = "zp-consult";
+    el.id = "zodiacoConsultCard";
+    el.setAttribute("aria-live", "polite");
+    el.setAttribute("aria-label", "Cartão de consulta: " + card.title);
+    el.style.setProperty("--zp-c", card.color || "#6ecbff");
+    var head = document.createElement("div");
+    head.className = "zp-consult-head";
+    var art = document.createElement("div");
+    art.className = "zp-consult-art";
+    art.innerHTML = consultSvg(card);
+    var titles = document.createElement("div");
+    var h = document.createElement("h3"); h.textContent = card.title;
+    var sub = document.createElement("p");
+    sub.className = "zp-consult-sub";
+    sub.textContent = card.subtitle || "";
+    titles.append(h, sub);
+    if (card.glyph) {
+      var gl = document.createElement("div");
+      gl.className = "zp-consult-glyph"; gl.textContent = card.glyph;
+      titles.appendChild(gl);
+    }
+    if (card.number) titles.appendChild(vigesimal(card.number));
+    var close = document.createElement("button");
+    close.type = "button"; close.className = "zp-consult-close";
+    close.textContent = "×";
+    close.setAttribute("aria-label", "Fechar cartão de consulta");
+    close.onclick = function () { hideConsult(); };
+    head.append(art, titles, close);
+    el.appendChild(head);
+    (card.traits || []).forEach(function (t) {
+      var p = document.createElement("p"); p.textContent = t;
+      el.appendChild(p);
+    });
+    if (card.luz) {
+      var luz = document.createElement("p");
+      luz.className = "zp-luz"; luz.textContent = "☀ Lado luz — " + card.luz;
+      el.appendChild(luz);
+    }
+    if (card.sombra) {
+      var sombra = document.createElement("p");
+      sombra.className = "zp-sombra";
+      sombra.textContent = "☾ Lado sombra — " + card.sombra;
+      el.appendChild(sombra);
+    }
+    if (card.location) {
+      var loc = document.createElement("p");
+      loc.className = "zp-consult-loc";
+      loc.textContent = "📍 Onde está no céu — " + card.location;
+      el.appendChild(loc);
+    }
+    var noteEl = document.createElement("p");
+    noteEl.className = "zp-note";
+    noteEl.textContent = card.note ||
+      "Desenho esquemático próprio do Atlas (fotinha do bicho), sem copiar imagem de terceiros. Leitura tradicional simbólica, não previsão.";
+    el.appendChild(noteEl);
+    document.body.appendChild(el);
+    consultCardEl = el;
+    var input = $("atlasQuery"), left = 12, top = 12;
+    if (input && input.getBoundingClientRect) {
+      var r = input.getBoundingClientRect();
+      left = Math.max(12, Math.min(r.left, window.innerWidth - 364));
+      top = Math.min(r.bottom + 8, window.innerHeight - 120);
+    }
+    el.style.left = left + "px";
+    el.style.top = Math.max(12, top) + "px";
+  }
+  function bodiesSummary(ids) {
+    return ids.map(function (id) {
+      var b = bodyById(id);
+      return b ? bodyLabel(b) : null;
+    }).filter(Boolean).join(" · ");
+  }
+  function mayaCard(dayIndex, searched) {
+    var date = simulatedDate(), my = mayaInfo(date);
+    var isToday = dayIndex === my.dayIndex;
+    var arch = MAYA_ARCH[dayIndex];
+    if (!state.bodies.length) compute(date);
+    return {
+      id: "trad:maia", color: TRAD_COLORS.maia, glyph: "▲",
+      number: isToday ? my.number : null,
+      title: (isToday ? my.number + " " : "") + MAYA_DAYS[dayIndex] +
+        " — " + arch[0],
+      subtitle: "Maia · Tzolk’in" + (isToday
+        ? " · bicho de hoje, dia " + my.tzolkinPos + " de 260 · Haab’ " +
+          my.haabDay + " " + MAYA_MONTHS[my.haabMonth]
+        : " · nahual buscado; hoje é " + my.number + " " +
+          MAYA_DAYS[my.dayIndex]),
+      art: { path: MAYA_ART[dayIndex] },
+      luz: arch[1], sombra: arch[2],
+      location: "o bicho é do dia no calendário, não de uma constelação; " +
+        "a engrenagem acende Sol, Lua, Vênus e Marte onde estão: " +
+        bodiesSummary(["body:Sun", "body:Moon", "body:Venus", "body:Mars"]) + ".",
+      note: "Número em pontos e barras (ponto = 1, barra = 5). Frases próprias a partir das características tradicionais; desenho esquemático próprio."
+    };
+  }
+  function consultForTrad(trad, labelHint) {
+    if (trad === "maia") {
+      var date = simulatedDate(), my = mayaInfo(date), idx = my.dayIndex;
+      if (labelHint) MAYA_DAYS.forEach(function (name, i) {
+        if (labelHint.indexOf(name) >= 0) idx = i;
+      });
+      return mayaCard(idx, true);
+    }
+    var info = TRAD_INFO[trad];
+    if (!info) return null;
+    if (!state.bodies.length) compute(simulatedDate());
+    var extra = "";
+    if (trad === "chines") {
+      var cy = chineseYear(simulatedDate());
+      var animals = CHINESE_ANIMALS.map(function (a) { return a[0]; });
+      extra = " Ano chinês atual: " + cy.year + ", " +
+        animals[((cy.year - 4) % 12 + 12) % 12] + ".";
+    }
+    if (trad === "tupi") {
+      var d = simulatedDate(), md = (d.getMonth() + 1) * 100 + d.getDate();
+      TUPI.forEach(function (t, i) {
+        var next = TUPI[(i + 1) % 12];
+        var start = t[1] * 100 + t[2], end = next[1] * 100 + next[2];
+        if (start < end ? (md >= start && md < end)
+          : (md >= start || md < end))
+          extra = " Período atual: " + t[0] + ".";
+      });
+    }
+    return {
+      id: "trad:" + trad, color: TRAD_COLORS[trad], glyph: info[1],
+      title: info[0], subtitle: "Tradição selecionada · sobreposta no mapa",
+      art: { inner: (typeof EGREGORES !== "undefined" && EGREGORES[trad]) ||
+        "", viewBox: "0 0 320 180" },
+      traits: [info[2] + extra], location: info[3]
+    };
+  }
+  function consultForItem(id) {
+    var parts = id.split(":");
+    if (!state.bodies.length) compute(simulatedDate());
+    if (parts[1] === "chines") {
+      var ai = CHINESE_ANIMALS.findIndex(function (a) {
+        return normText(a[0]) === parts[2];
+      });
+      if (ai < 0) return null;
+      var a = CHINESE_ANIMALS[ai], cy = chineseYear(simulatedDate());
+      var cur = CHINESE_ANIMALS[((cy.year - 4) % 12 + 12) % 12][0];
+      return {
+        id: id, color: TRAD_COLORS.chines, glyph: a[1] + " · " + a[2],
+        title: a[0] + " · Chinês",
+        subtitle: "Animal do ciclo de 12" +
+          (a[0] === cur ? " · ano atual (" + cy.year + ")" : ""),
+        art: { path: a[0] === "Dragão" ? SCHEMATIC_ART.dragao
+          : SCHEMATIC_ART.animal },
+        luz: CHINESE_TRAITS[ai][0] + ".",
+        sombra: CHINESE_TRAITS[ai][1] + ".",
+        location: "selo em volta da Lua (parte lunar do ciclo lunissolar), " +
+          "posição esquemática por animal — sem constelação inventada. " +
+          bodiesSummary(["body:Moon", "body:Sun"]) + "."
+      };
+    }
+    if (parts[1] === "tupi" && TUPI[+parts[2]]) {
+      var ti = +parts[2], t = TUPI[ti], next = TUPI[(ti + 1) % 12];
+      return {
+        id: id, color: TRAD_COLORS.tupi, glyph: "❧",
+        title: t[0] + " · Tupi-Guarani",
+        subtitle: (t[3] ? "★ âncora sazonal documentada (Germano Afonso)"
+          : "encaixe calculado da reconstrução moderna") +
+          " · período " + t[2] + "/" + t[1] + " a " + (next[2] - 1) +
+          "/" + next[1],
+        art: ti === 0 ? { chains: EXTRA_CHAINS.slice(0, 3) }
+          : { path: SCHEMATIC_ART.folha },
+        traits: [TUPI_TRAITS[ti] + "."],
+        location: ti === 0
+          ? "cadeia conferida: Plêiades (Alcyone), Aldebaran, Betelgeuse, " +
+            "Bellatrix, Três Marias (joelho em Alnilam), Saiph e Rigel."
+          : "selo verde no centroide de " + SIGNS[t[1] % 12] +
+            ", signo da estação do período; desenho próprio desta " +
+            "constelação ainda está na fila, sem inventar estrelas."
+      };
+    }
+    if (parts[1] === "mesopotamia") {
+      var mi = MESO_ITEMS.filter(function (x) { return x[0] === parts[2]; })[0];
+      if (!mi) return null;
+      return {
+        id: id, color: TRAD_COLORS.mesopotamia, glyph: "𒀭",
+        title: mi[1], subtitle: "Mesopotâmia · Enki/Ea",
+        art: mi[3] ? { chains: mi[3] } : { path: SCHEMATIC_ART.zigurate },
+        traits: [mi[2] + "."],
+        location: mi[3]
+          ? "nas estrelas nomeadas: " +
+            mi[3].map(function (c) { return c.join(", "); }).join(" · ") + "."
+          : "círculos de declinação: Enlil acima de +17°, Anu entre " +
+            "−17° e +17° (faixa do Equador), Ea/Enki abaixo de −17°."
+      };
+    }
+    if (parts[1] === "egito") {
+      var dn = +parts[2];
+      return {
+        id: id, color: TRAD_COLORS.egito, glyph: "☥",
+        title: "Decano " + (dn + 1) + " de 36 · Egito",
+        subtitle: "Relógio estelar dos períodos de 10 dias",
+        art: { path: SCHEMATIC_ART.piramide },
+        traits: ["Um dos 36 grupos de estrelas que marcavam as horas " +
+          "da noite e os 36 períodos de 10 dias do ano civil egípcio."],
+        location: "marca esquemática de 10° sobre a eclíptica, no trecho " +
+          "de " + SIGNS[Math.floor(dn / 3)] + "; qual estrela exata é " +
+          "este decano é proposta de estudiosos, não fato fechado."
+      };
+    }
+    if (parts[1] === "lugar") {
+      var place = PLACES.filter(function (x) { return x[0] === parts[2]; })[0];
+      if (!place) return null;
+      return {
+        id: id, color: place[5], glyph: place[6],
+        title: place[1], subtitle: "Lugar de observação do céu",
+        art: { path: SCHEMATIC_ART.marco },
+        traits: [place[2] + "."],
+        location: "ponto real no mapa em lat " + fmt(place[3]) + "°, lon " +
+          fmt(place[4]) + "°, na projeção do próprio Atlas."
+      };
+    }
+    return null;
+  }
+  function consultForSelect(id) {
+    if (!state.bodies.length) compute(simulatedDate());
+    if (id.indexOf("sign:") === 0) {
+      var i = +id.slice(5), theme = THEMES[i].split(" / ");
+      var inSign = state.bodies.filter(function (b) {
+        return Math.floor(b.lon / 30) === i;
+      }).map(function (b) { return b.glyph + " " + b.name; });
+      return {
+        id: id, color: "#c4a1f0", glyph: SIGN_GLYPH[i],
+        title: SIGNS[i], subtitle: "Constelação zodiacal · signo tropical",
+        art: { path: ART[i] },
+        luz: theme[0] + ".", sombra: (theme[1] || "") + ".",
+        location: "constelação ancorada nas estrelas " +
+          CHAINS[i].join(", ") + "; segmento tropical de " + (i * 30) +
+          "° a " + ((i + 1) * 30) + "° da eclíptica" +
+          (inSign.length ? "; corpos agora neste signo: " +
+            inSign.join(", ") : "; nenhum corpo neste signo agora") + "."
+      };
+    }
+    if (id.indexOf("body:") === 0) {
+      var b = bodyById(id);
+      if (!b) return null;
+      var traits = BODY_TRAITS[id.slice(5)] || ["", ""];
+      return {
+        id: id, color: "#ffe9b8", glyph: b.glyph,
+        title: b.name, subtitle: "Astro selecionado no céu",
+        art: { path: "M50 34 a16 16 0 1 1 .1 0 M14 78 Q50 58 86 78 " +
+          "M22 24 q6-8 14-6 M78 24 q-6-8-14-6" },
+        luz: traits[0] + ".", sombra: traits[1] + ".",
+        location: bodyLabel(b) + " na data da Máquina do Tempo."
+      };
+    }
+    if (id === "axis:ASC" && state.asc !== null) {
+      var ai = Math.floor(norm(state.asc) / 30);
+      return {
+        id: id, color: "#6ecbff", glyph: "ASC",
+        title: "Ascendente em " + SIGNS[ai],
+        subtitle: "Eixo do horizonte na data e lugar escolhidos",
+        art: { path: ART[ai] },
+        traits: ["Leitura tradicional: " + THEMES[ai] + "."],
+        location: "ponto da eclíptica nascendo no horizonte, a " +
+          fmt(norm(state.asc) % 30) + "° de " + SIGNS[ai] + "."
+      };
+    }
+    return null;
+  }
+  function consultForEntry(entry) {
+    if (!entry) return null;
+    if (entry.tradId) return consultForTrad(entry.tradId, entry.label);
+    if (entry.itemId) return consultForItem(entry.itemId);
+    if (entry.selectId) return consultForSelect(entry.selectId);
+    return {
+      id: entry.id, color: entry.color || "#6ecbff", glyph: "✦",
+      title: entry.label, subtitle: entry.type,
+      art: { chains: entry.chains || [] },
+      traits: ["Recorte próprio deste termo, brilhando nas estrelas " +
+        "nomeadas dele — sem misturar com outro recorte parecido."],
+      location: "estrelas ligadas: " +
+        (entry.chains || []).map(function (c) {
+          return c.join(", ");
+        }).join(" · ") + "."
+    };
+  }
+  function consultOnToggle(kind, id, on) {
+    if (!on) { hideConsult(kind === "trad" ? "trad:" + id : id); return; }
+    showConsult(kind === "trad" ? consultForTrad(id)
+      : kind === "item" ? consultForItem(id) : consultForSelect(id));
+  }
+
   /* ---------- Busca com brilhinho ---------- */
   function normText(v) {
     return String(v || "").normalize("NFD")
@@ -1708,17 +2187,23 @@
     ensureStarsOn();
     if (entry.tradId) {
       toggleTradition(entry.tradId);
+      /* Nahual buscado pelo nome: cartão daquele bicho, não só o de hoje. */
+      if (state.compare.has(entry.tradId))
+        showConsult(consultForEntry(entry));
     } else if (entry.itemId) {
       toggleItem(entry.itemId);
     } else if (entry.selectId) {
       state.searchGlow = null;
       if (!state.selected.has(entry.selectId)) toggleSelect(entry.selectId);
-      else refresh();
+      else { refresh(); showConsult(consultForEntry(entry)); }
     } else {
-      /* Clicar de novo no mesmo termo apaga o brilho. */
-      state.searchGlow = state.searchGlow &&
-        state.searchGlow.id === entry.id ? null : entry;
+      /* Clicar de novo no mesmo termo apaga o brilho e fecha o cartão. */
+      var turningOff = state.searchGlow &&
+        state.searchGlow.id === entry.id;
+      state.searchGlow = turningOff ? null : entry;
       refresh();
+      if (turningOff) hideConsult(entry.id);
+      else showConsult(consultForEntry(entry));
     }
     var results = $("atlasResults");
     if (results) delete results.dataset.zpSig;
@@ -1760,8 +2245,19 @@
       var b = document.createElement("button");
       b.type = "button";
       b.className = "zp-search-hit";
-      b.style.cssText = "border-color:" + (entry.color || "#6ecbff") +
+      b.style.cssText = "display:flex;gap:9px;align-items:center;" +
+        "text-align:left;border-color:" + (entry.color || "#6ecbff") +
         ";box-shadow:0 0 0 1px " + (entry.color || "#6ecbff") + " inset";
+      /* Fotinha do bicho já na barrinha de consulta (Yank 17:31):
+         desenho esquemático próprio ao lado de cada resultado. */
+      ensureConsultStyle();
+      var thumb = document.createElement("span");
+      thumb.className = "zp-hit-art";
+      thumb.style.color = entry.color || "#6ecbff";
+      thumb.setAttribute("aria-hidden", "true");
+      var thumbCard = consultForEntry(entry);
+      thumb.innerHTML = thumbCard ? consultSvg(thumbCard) : "";
+      var texts = document.createElement("span");
       var n = document.createElement("strong");
       n.textContent = "✦ " + entry.label;
       var t = document.createElement("small");
@@ -1772,8 +2268,9 @@
       b.setAttribute("aria-pressed", String(!!active));
       t.textContent = entry.type + (active
         ? " · aceso — clique de novo para apagar"
-        : " · clique para brilhar no mapa");
-      b.append(n, t);
+        : " · clique para brilhar e ver o cartão");
+      texts.append(n, document.createElement("br"), t);
+      b.append(thumb, texts);
       b.onclick = function () { pickSearch(entry); };
       results.prepend(b);
     });
@@ -2144,7 +2641,7 @@
     clear.title = "Apaga seleções do céu; as camadas abertas continuam abertas";
     clear.onclick = function () {
       state.selected.clear(); state.searchGlow = null;
-      state.compare.clear(); state.items.clear(); refresh();
+      state.compare.clear(); state.items.clear(); hideConsult(); refresh();
     };
     actions.append(all, clear);
     zBox.appendChild(actions);
@@ -2336,6 +2833,8 @@
     chineseYear: function (date) { return chineseYear(date || simulatedDate()); },
     searchGlow: function () {
       return state.searchGlow ? state.searchGlow.label : null;
-    }
+    },
+    consult: function () { return consultCardId; },
+    consultCard: function (entry) { return consultForEntry(entry); }
   };
 })();

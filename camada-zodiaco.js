@@ -232,6 +232,38 @@
     for (var k in attrs) e.setAttribute(k, attrs[k]);
     return e;
   }
+  /* Relógio antigo (#revbSigns / rbSigns): os símbolos e raios dele
+     duplicavam os glifos novos e ficavam desalinhados das constelações.
+     Mantemos só os arcos como risquinho — o círculo entre os signos —
+     e ocultamos textos/linhas do núcleo sem apagar nada dele. O
+     controle nativo duplicado também some do painel; quem manda é o
+     toggle "Eclíptica" da camada nova, sincronizado com ele. */
+  function ensureDedupStyle() {
+    if ($("zodiacoDedupStyle")) return;
+    var style = document.createElement("style");
+    style.id = "zodiacoDedupStyle";
+    style.textContent =
+      "#revbSigns text,#revbSigns line{display:none!important}" +
+      "#revbSigns polyline{stroke-width:1.15px;opacity:.58;" +
+      "stroke-linecap:round}" +
+      "label:has(> #rbSigns){display:none!important}";
+    document.head.appendChild(style);
+  }
+  function pruneOldClock() {
+    ensureDedupStyle();
+    var g = $("revbSigns");
+    if (!g) return;
+    Array.from(g.children).forEach(function (el) {
+      var tag = el.tagName.toLowerCase();
+      if (tag === "text" || tag === "line") el.remove();
+      else if (tag === "polyline") {
+        el.setAttribute("stroke-width", "1.15");
+        el.setAttribute("opacity", ".58");
+        el.setAttribute("stroke-linecap", "round");
+      }
+    });
+  }
+
   function ensureSvg() {
     if (gArt) return true;
     var sky = $("skyGroup");
@@ -263,6 +295,7 @@
   }
 
   function drawSvg() {
+    pruneOldClock();
     if (!ensureSvg()) return;
     gFios.replaceChildren();
     gArt.replaceChildren(); gGlyph.replaceChildren();
@@ -388,7 +421,8 @@
   var panel, infoBox, interpBox;
   /* [chave, rótulo curto que cabe no painel, controle nativo, nome completo] */
   var TOGGLES = [
-    ["ecliptica", "Eclíptica", "rbSigns", "Eclíptica e signos"],
+    ["ecliptica", "Eclíptica", "rbSigns",
+     "Eclíptica (círculo entre os signos, sem o relógio antigo)"],
     ["arte", "Arte do bicho", null, "Arte da constelação (desenho do animal)"],
     ["asterismo", "Asterismo", "zLines", "Asterismo (fios entre as estrelas)"],
     ["glifos", "Glifos", null, "Glifos (símbolos dos signos e planetas)"],
@@ -830,6 +864,7 @@
     syncPanel();
   }
   function tick() {
+    pruneOldClock();
     if (!buildPanel()) return;
     var first = document.querySelector("#stars circle");
     var sig = [($("inputYear") || {}).value, ($("inputMonth") || {}).value,

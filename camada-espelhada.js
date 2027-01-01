@@ -59,6 +59,14 @@
 //   embaixo de "Trópicos", no mesmo padrão dos toggles vizinhos
 //   (Trópicos, Céu Estelar, Visual/radial verde), sincronizada nos
 //   dois sentidos com o bloco do painel Novas Terras φ.
+// - ADENDO 3 (2027-01-01): o Yank não quer textos internos escritos
+//   no mapa ("bolinha", valores, provisório) — são informação
+//   interna, ficam só nas notas e em window.AtlasNovasTerrasMedida.
+//   E a linha não é reta nem sai pela África: vira ESPIRAL ÁUREA
+//   logarítmica tipo concha de caracol (raio ×φ a cada quarto de
+//   volta), saindo do Mar Morto, girando pelo norte/oeste (lado
+//   cheio das Américas; Austrália no lado aberto) e fechando na
+//   bolinha/tangência do círculo Novas Terras.
 // - Os novos territórios entram como camada EDITÁVEL por cima, só na
 //   faixa externa: arrastar para mover, duplo clique para renomear,
 //   posições salvas no navegador e exportáveis em JSON, para mexerem
@@ -148,16 +156,8 @@
     }
     g.appendChild(marcas);
 
-    // Rótulos
-    var rotulo = el('text', { x: OX, y: OY - R_FORA - 14, 'text-anchor': 'middle',
-      fill: '#c4a1f0', 'font-size': 34, 'font-weight': 'bold',
-      'letter-spacing': 6, 'pointer-events': 'none' });
-    rotulo.textContent = 'NOVAS TERRAS';
-    g.appendChild(rotulo);
-    var sub = el('text', { x: OX, y: OY + R_FORA + 40, 'text-anchor': 'middle',
-      fill: '#a996c0', 'font-size': 19, 'pointer-events': 'none' });
-    sub.textContent = 'ampliação φ — Atlas × 1,618 (espaço ainda sem mapa)';
-    g.appendChild(sub);
+    // Sem textos escritos nesta camada (pedido do Yank): nada de
+    // título, subtítulo ou rótulos internos desenhados no mapa.
 
     // Ponto de tangência inferior-direito (âncora dos dois círculos)
     var ancora = el('g', { id: 'novasTerrasAncoraCratera',
@@ -168,12 +168,6 @@
         fill: i === 2 ? '#4ade80' : 'none',
         stroke: '#4ade80', 'stroke-width': 2.5 }));
     });
-    var rotAncora = el('text', { x: CX + R * DIR_X - 12,
-      y: CY + R * DIR_Y + 34, 'text-anchor': 'end', fill: '#4ade80',
-      'font-size': 16, 'font-family': 'monospace',
-      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-    rotAncora.textContent = 'bolinha / cratera — âncora φ';
-    ancora.appendChild(rotAncora);
     g.appendChild(ancora);
 
     // Pontinho do continente pelas medidas do Atlas (lat/lon, mesma
@@ -200,81 +194,83 @@
     }
     var phiPonto = phiGiro(continente);
     var bolinhaSul = [CX + R * DIR_X, CY + R * DIR_Y]; // tangência
-    g.appendChild(el('polyline', {
-      points: [continente, phiPonto, bolinhaSul]
-        .map(function (q) { return q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join(' '),
-      fill: 'none', stroke: '#4ade80', 'stroke-width': 2.5,
-      'stroke-dasharray': '7 5', 'pointer-events': 'none' }));
-    g.appendChild(el('circle', { cx: continente[0], cy: continente[1], r: 6,
-      fill: '#4ade80', stroke: '#fff', 'stroke-width': 2, 'pointer-events': 'none' }));
-    g.appendChild(el('circle', { cx: phiPonto[0], cy: phiPonto[1], r: 5,
-      fill: 'none', stroke: '#4ade80', 'stroke-width': 2.5, 'pointer-events': 'none' }));
-    var rotCont = el('text', { x: continente[0] + 11, y: continente[1] - 9,
-      fill: '#4ade80', 'font-size': 15, 'font-family': 'monospace',
-      'pointer-events': 'none',
-      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-    rotCont.textContent = 'Mar Morto (Israel) — início φ → bolinha/cratera';
-    g.appendChild(rotCont);
-    // Medida do adendo: Mar Morto -> bolinha vermelha (caneta/Paint).
+    // Medida (interna, sem texto no mapa): Mar Morto -> bolinha
+    // vermelha marcada com caneta no Paint.
     var distMedida = Math.hypot(bolinhaSul[0] - continente[0],
       bolinhaSul[1] - continente[1]);
     var erroPhi = Math.hypot(bolinhaSul[0] - phiPonto[0],
       bolinhaSul[1] - phiPonto[1]);
+
+    // ESPIRAL ÁUREA logarítmica (concha de caracol): o raio cresce
+    // ×φ a cada quarto de volta (90°). Sai do Mar Morto — ponto
+    // certo na projeção do Atlas (lat 31,5, lon 35,5 -> ~519/420,
+    // borda Ásia/África, sem nascer dentro da África) — gira pelo
+    // norte e pelo oeste (lado cheio das Américas; a Austrália fica
+    // no lado aberto) e fecha na bolinha/tangência do círculo das
+    // Novas Terras. A varredura é o caminho longo entre as direções
+    // dos dois pontos vistas do centro do Atlas (360° - 18,94° =
+    // 341,06°, ~0,95 volta); o polo da espiral é resolvido para os
+    // dois extremos fecharem exatos com φ por quarto de volta:
+    //   v = razão · Rot(giro) · u,  razão = φ^(varredura/90),
+    // onde u = MarMorto - polo e v = bolinha - polo.
+    // HONESTO: com extremos exatos e φ/quarto, o raio final da
+    // espiral (~307 px em torno do polo) não é o raio do círculo
+    // grande (601,9) — ela fecha NO ponto de tangência desse
+    // círculo, sem fingir que o arco inteiro coincide com ele.
+    var giroGraus = giro * 180 / Math.PI; // +18,94°
+    var varreduraGraus = 360 - giroGraus; // 341,06° pelo norte/oeste
+    var razaoEspiral = Math.pow(PHI, varreduraGraus / 90); // ~6,19
+    var aMat = razaoEspiral * Math.cos(giro) - 1;
+    var bMat = razaoEspiral * Math.sin(giro);
+    var detMat = aMat * aMat + bMat * bMat;
+    var dvx = bolinhaSul[0] - continente[0];
+    var dvy = bolinhaSul[1] - continente[1];
+    var ux = (aMat * dvx + bMat * dvy) / detMat;
+    var uy = (-bMat * dvx + aMat * dvy) / detMat;
+    var polo = [continente[0] - ux, continente[1] - uy]; // ~471/407
+    var raioInicial = Math.hypot(ux, uy); // ~49,6 px
+    var angInicial = Math.atan2(uy, ux);
+    var pontosEspiral = [];
+    for (var passo = 0; passo <= varreduraGraus; passo += 2) {
+      var rrEsp = raioInicial * Math.pow(PHI, passo / 90);
+      var aaEsp = angInicial - passo * Math.PI / 180; // norte/oeste
+      pontosEspiral.push((polo[0] + rrEsp * Math.cos(aaEsp)).toFixed(1) +
+        ',' + (polo[1] + rrEsp * Math.sin(aaEsp)).toFixed(1));
+    }
+    // Último ponto cravado na bolinha (fechamento exato).
+    pontosEspiral.push(bolinhaSul[0].toFixed(1) + ',' +
+      bolinhaSul[1].toFixed(1));
+
     var medida = el('g', { id: 'novasTerrasMedida',
       'pointer-events': 'none' });
+    medida.appendChild(el('polyline', {
+      points: pontosEspiral.join(' '), fill: 'none',
+      stroke: '#ff5a5a', 'stroke-width': 2.5,
+      'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+    // Início discreto no ponto certo (Mar Morto) e fecho na bolinha.
     medida.appendChild(el('circle', { cx: continente[0],
-      cy: continente[1], r: distMedida.toFixed(2), fill: 'none',
-      stroke: 'rgba(255,90,90,.55)', 'stroke-width': 2,
-      'stroke-dasharray': '3 7' }));
-    medida.appendChild(el('line', { x1: continente[0],
-      y1: continente[1], x2: bolinhaSul[0], y2: bolinhaSul[1],
-      stroke: '#ff5a5a', 'stroke-width': 2.5 }));
-    var rotMedida = el('text', {
-      x: (continente[0] + bolinhaSul[0]) / 2 + 14,
-      y: (continente[1] + bolinhaSul[1]) / 2 - 12,
-      fill: '#ff8a8a', 'font-size': 15, 'font-family': 'monospace',
-      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-    rotMedida.textContent = 'medida Mar Morto → bolinha: ' +
-      distMedida.toFixed(1).replace('.', ',') + ' px = ' +
-      (distMedida / R).toFixed(2).replace('.', ',') + '·R Atlas';
-    medida.appendChild(rotMedida);
-    var rotErro = el('text', { x: phiPonto[0] + 12, y: phiPonto[1] + 26,
-      fill: '#ff8a8a', 'font-size': 14, 'font-family': 'monospace',
-      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-    rotErro.textContent = 'ponto φ radial: ' +
-      erroPhi.toFixed(1).replace('.', ',') + ' px antes da bolinha';
-    medida.appendChild(rotErro);
+      cy: continente[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
+      'stroke-width': 2 }));
+    medida.appendChild(el('circle', { cx: bolinhaSul[0],
+      cy: bolinhaSul[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
+      'stroke-width': 2 }));
     g.appendChild(medida);
     window.AtlasNovasTerrasMedida = {
       marMorto: continente, bolinha: bolinhaSul,
       distanciaPx: distMedida, distanciaEmR: distMedida / R,
       pontoPhiRadial: phiPonto, erroPhiPx: erroPhi,
-      raioAtlas: R, raioNovasTerras: R_FORA, phi: PHI };
-    // Continentes de referência transformados com φ + giro travado,
-    // do mesmo lado (sem espelhar): África com África, Austrália com
-    // Austrália.
-    [['África (mesmo lado)', 8, 20], ['Austrália (mesmo lado)', -25, 134]]
-    .forEach(function (ref) {
-      var q = phiGiro(pontoAtlas(ref[1], ref[2]));
-      g.appendChild(el('circle', { cx: q[0], cy: q[1], r: 6,
-        fill: '#2e2340', stroke: '#c4a1f0', 'stroke-width': 2.5,
-        'pointer-events': 'none' }));
-      var rt = el('text', { x: q[0] + 11, y: q[1] - 9, fill: '#c4a1f0',
-        'font-size': 15, 'font-family': 'monospace',
-        'pointer-events': 'none',
-        style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-      rt.textContent = ref[0]; g.appendChild(rt);
-    });
+      raioAtlas: R, raioNovasTerras: R_FORA, phi: PHI,
+      espiral: { polo: polo, raioInicialPx: raioInicial,
+        raioFinalPx: raioInicial * razaoEspiral,
+        varreduraGraus: varreduraGraus,
+        voltas: varreduraGraus / 360, razaoTotal: razaoEspiral,
+        crescimentoPorQuartoDeVolta: PHI, sentido: 'norte-oeste-sul',
+        fechaEm: bolinhaSul } };
 
     // Referência: árvore central / eixo estrutural no centro do Atlas.
     // Anel transparente ao redor — não cobre nem apaga a árvore.
     var anelArvore = circulo(g, 18, 'rgba(196,161,240,.9)', 2, '4 4');
     anelArvore.setAttribute('cx', CX); anelArvore.setAttribute('cy', CY);
-    var rotArvore = el('text', { x: CX + 24, y: CY - 20, fill: '#c4a1f0',
-      'font-size': 15, 'pointer-events': 'none',
-      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-    rotArvore.textContent = 'árvore central (preservada)';
-    g.appendChild(rotArvore);
 
     // Territórios novos EDITÁVEIS, só na faixa externa (fora do Atlas).
     // Arrastar = mover; duplo clique = renomear; salva no navegador.
@@ -297,6 +293,11 @@
       var salvo = salvos[t.id] || {};
       var dx = salvo.dx || 0, dy = salvo.dy || 0;
       var nome = salvo.nome || t.nome;
+      // Nome provisório/interno não aparece escrito no mapa; só um
+      // nome que o usuário realmente renomeou é mostrado. A edição
+      // (arrastar/renomear) continua igual.
+      var nomeVisivel = (salvo.nome &&
+        salvo.nome.indexOf('(provisório)') === -1) ? salvo.nome : '';
       // blob orgânico fechado (placeholder editável, sem referência ainda)
       var pts = [];
       for (var i = 0; i < 10; i++) {
@@ -317,7 +318,7 @@
         fill: '#f0e9fb', 'font-size': 17, 'font-weight': 'bold',
         'pointer-events': 'none',
         style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
-      rot.textContent = nome;
+      rot.textContent = nomeVisivel;
       var grupo = el('g', { 'data-territorio-grupo': t.id,
         transform: 'translate(' + dx + ' ' + dy + ')' });
       grupo.appendChild(forma); grupo.appendChild(rot);
@@ -420,8 +421,8 @@
       var lab = document.createElement('label');
       lab.className = rotulo.className || 'layeritem';
       lab.setAttribute('data-medida-phi-item', '1');
-      lab.title = 'Linha e círculo de medida: Mar Morto → bolinha ' +
-        'vermelha (cratera), visíveis ao ampliar as Novas Terras φ';
+      lab.title = 'Espiral áurea do Mar Morto até a bolinha ' +
+        'vermelha (cratera), visível ao ampliar as Novas Terras φ';
       var toggle = document.createElement('input');
       toggle.type = 'checkbox';
       toggle.checked = medidaLigada();

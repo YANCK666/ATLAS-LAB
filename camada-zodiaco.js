@@ -955,7 +955,7 @@
       var hindu = state.compare.has("hindu");
       var ocidental = state.compare.has("ocidental");
       var zodiaco = state.compare.has("zodiaco");
-      if (!state.arte && !sel && !hindu && !ocidental && !zodiaco) return;
+      if (!sel && !hindu && !ocidental && !zodiaco) return;
       var s = Math.max(38, Math.min(120, c.spread * 1.5));
       var transform = "translate(" + c.x + " " + c.y + ") scale(" +
         (s / 100) + ") translate(-50 -50)";
@@ -2332,8 +2332,8 @@
     /* O céu pode redesenhar ao ligar as estrelas: reacende em seguida. */
     setTimeout(refresh, 80);
     setTimeout(refresh, 400);
-    var panelEl = $("universalSearch");
-    if (panelEl) panelEl.hidden = true;
+    /* Mantém a busca aberta: o mesmo resultado mostra ✓ e o segundo
+       clique apaga o brilho (Três Marias/Órion/Homem Velho/Dragão). */
   }
   function injectSearchHits() {
     var input = $("atlasQuery"), results = $("atlasResults");
@@ -2380,7 +2380,7 @@
       thumb.innerHTML = thumbCard ? consultSvg(thumbCard) : "";
       var texts = document.createElement("span");
       var n = document.createElement("strong");
-      n.textContent = "✦ " + entry.label;
+      n.textContent = ((entry.tradId && state.compare.has(entry.tradId)) || (entry.itemId && state.items.has(entry.itemId)) || (state.searchGlow && state.searchGlow.id === entry.id) || (entry.selectId && state.selected.has(entry.selectId)) ? "✓ " : "✦ ") + entry.label;
       var t = document.createElement("small");
       var active = (entry.tradId && state.compare.has(entry.tradId)) ||
         (entry.itemId && state.items.has(entry.itemId)) ||
@@ -2398,8 +2398,8 @@
     var status = $("atlasSearchStatus");
     if (status && hits.length) {
       var base = status.textContent
-        .replace(/^\d+ no céu com brilhinho · /, "");
-      status.textContent = hits.length + " no céu com brilhinho · " + base;
+        .replace(/^\d+ (no céu com brilhinho|para acender no céu) · /, "");
+      status.textContent = hits.length + " para acender no céu · " + base;
     }
   }
   function hookSearch() {
@@ -2764,7 +2764,7 @@
     };
     var clear = document.createElement("button");
     clear.type = "button"; clear.textContent = "Limpar seleção";
-    clear.title = "Apaga seleções do céu; as camadas abertas continuam abertas";
+    clear.title = "Apaga seleções do céu; grade/Novas Terras é camada separada e continua como está"; clear.textContent = "Limpar seleção (grade fica)";
     clear.onclick = function () {
       state.selected.clear(); state.searchGlow = null;
       state.compare.clear(); state.items.clear(); hideConsult(); refresh();

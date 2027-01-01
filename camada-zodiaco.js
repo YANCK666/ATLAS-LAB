@@ -2908,7 +2908,6 @@
     renderLayerInfos(date);
     renderInterp();
     syncPanel();
-    if (consultCardId === "trad:maia") showConsult(consultForTrad("maia"));
   }
   function tick() {
     pruneOldClock();

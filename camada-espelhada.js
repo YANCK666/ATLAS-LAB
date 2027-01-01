@@ -100,6 +100,16 @@
 // volta, corte exato na barreira do círculo grande (R·φ).
 // Distância mínima a SC ~49,6 px (sem forçar), registrada em
 // window.AtlasNovasTerrasMedida.
+//
+// ADENDO 6 (2027-01-01, v9): Yank pediu as outras terras com
+// característica de continente, na mesma proporção das referências.
+// Os blocos provisórios viram costas irregulares naturais
+// (penínsulas, baías, cabos, ilhotas costeiras) no estilo do Atlas,
+// mantendo posição/tamanho geral/alongamento de cada território
+// (arco O/NO/N, lado da Austrália mais aberto). Desenho genérico
+// gerado por harmônicas — NÃO copia o design do mapa de referência,
+// que segue só como proporção/quais terras existem. Editável/
+// renomeável como antes; sem textos internos.
 (function () {
   'use strict';
   var PHI = (1 + Math.sqrt(5)) / 2; // 1,6180339887 — cravado
@@ -305,15 +315,62 @@
     var salvos = {};
     try { salvos = JSON.parse(localStorage.getItem(
       'atlas-novas-terras-territorios') || '{}'); } catch (e) { salvos = {}; }
-    // Formas PROVISÓRIAS (interpretação): no mapa de referência as
-    // terras extras formam um arco externo a oeste/noroeste/norte do
-    // disco interno. Só posição/porte geral vêm daí; o desenho é no
-    // estilo do Atlas, sem copiar o design de referência.
+    // Terras extras em arco externo a oeste/noroeste/norte do disco
+    // interno (lado das Américas cheio; lado da Austrália aberto).
+    // Só posição/porte geral vêm das referências combinadas; o
+    // desenho é genérico, no estilo do Atlas, sem copiar o design
+    // do mapa de referência. ang/dist/tam/alonga = mesma proporção
+    // dos blocos anteriores — não mudar sem o Yank pedir.
     var molde = [
-      { id: 'territorio-1', nome: 'Terra externa NO (provisório)', ang: -118, dist: 505, tam: 105, alonga: 1.7 },
-      { id: 'territorio-2', nome: 'Terra externa O (provisório)', ang: -168, dist: 515, tam: 88, alonga: 1.5 },
-      { id: 'territorio-3', nome: 'Terra externa N (provisório)', ang: -68,  dist: 510, tam: 76, alonga: 1.4 }
+      { id: 'territorio-1', nome: 'Terra externa NO (provisório)', ang: -118, dist: 505, tam: 105, alonga: 1.7, semente: 1.7 },
+      { id: 'territorio-2', nome: 'Terra externa O (provisório)', ang: -168, dist: 515, tam: 88, alonga: 1.5, semente: 4.3 },
+      { id: 'territorio-3', nome: 'Terra externa N (provisório)', ang: -68,  dist: 510, tam: 76, alonga: 1.4, semente: 7.9 }
     ];
+
+    // Costa de continente: raio modulado por harmônicas de várias
+    // frequências (cabos/baías grandes + recorte fino) e saliências
+    // localizadas (penínsulas) e reentrâncias (golfos) genéricas.
+    // Envelope igual ao bloco antigo: fator ~0,45–1,02 do tam, com
+    // o mesmo alongamento tangencial — mesma proporção geral.
+    function fatorCosta(t, aa) {
+      var s = t.semente;
+      var f = 0.74
+        + 0.13 * Math.sin(aa * 3 + s)
+        + 0.09 * Math.sin(aa * 5 + s * 2.1)
+        + 0.055 * Math.sin(aa * 8 + s * 3.7)
+        + 0.035 * Math.sin(aa * 13 + s * 5.3)
+        + 0.02 * Math.sin(aa * 21 + s * 7.1);
+      // Penínsulas (saliências estreitas) e baías (recortes).
+      var feicoes = [
+        [0.4 + s, 0.16, 0.16], [2.5 + s, 0.13, 0.20],
+        [4.4 + s, 0.15, 0.14], [1.5 + s, -0.15, 0.22],
+        [3.6 + s, -0.13, 0.18], [5.6 + s, -0.11, 0.24]
+      ];
+      feicoes.forEach(function (fe) {
+        var d = Math.atan2(Math.sin(aa - fe[0]), Math.cos(aa - fe[0]));
+        f += fe[1] * Math.exp(-(d * d) / (2 * fe[2] * fe[2]));
+      });
+      return Math.max(0.42, Math.min(1.02, f));
+    }
+    // Ponto da costa já no referencial do mapa: alonga tangencial
+    // (arco externo) e gira para acompanhar a faixa, como antes.
+    function pontoCosta(t, cx, cy, a, aa, escala) {
+      var rr = t.tam * fatorCosta(t, aa) * (escala || 1);
+      var ex = rr * Math.cos(aa) * (t.alonga || 1);
+      var ey = rr * Math.sin(aa) * 0.72;
+      var ca = Math.cos(a + Math.PI / 2), sa = Math.sin(a + Math.PI / 2);
+      return [cx + ex * ca - ey * sa, cy + ex * sa + ey * ca];
+    }
+    function caminhoCosta(t, cx, cy, a, escala) {
+      var N = 72, d = '';
+      for (var i = 0; i <= N; i++) {
+        var p = pontoCosta(t, cx, cy, a, i / N * Math.PI * 2, escala);
+        d += (i === 0 ? 'M' : 'L') + p[0].toFixed(1) + ' ' +
+          p[1].toFixed(1);
+      }
+      return d + 'Z';
+    }
+
     molde.forEach(function (t) {
       var a = t.ang * Math.PI / 180;
       var cx = OX + t.dist * Math.cos(a), cy = OY + t.dist * Math.sin(a);
@@ -325,22 +382,33 @@
       // (arrastar/renomear) continua igual.
       var nomeVisivel = (salvo.nome &&
         salvo.nome.indexOf('(provisório)') === -1) ? salvo.nome : '';
-      // blob orgânico fechado (placeholder editável, sem referência ainda)
-      var pts = [];
-      for (var i = 0; i < 10; i++) {
-        var aa = i / 10 * Math.PI * 2;
-        var rr = t.tam * (0.72 + 0.28 * Math.sin(aa * 3 + t.tam));
-        // alonga tangencialmente (arco externo), gira p/ acompanhar
-        var ex = rr * Math.cos(aa) * (t.alonga || 1);
-        var ey = rr * Math.sin(aa) * 0.72;
-        var ca = Math.cos(a + Math.PI / 2), sa = Math.sin(a + Math.PI / 2);
-        pts.push((cx + ex * ca - ey * sa).toFixed(1) + ',' +
-                 (cy + ex * sa + ey * ca).toFixed(1));
-      }
-      var forma = el('polygon', { points: pts.join(' '),
+      // Continente editável: costa irregular (72 pontos), mesmo
+      // centro/tamanho geral do bloco anterior, estilo do Atlas.
+      var forma = el('path', { d: caminhoCosta(t, cx, cy, a, 1),
         fill: '#2e2340', stroke: '#c4a1f0',
-        'stroke-width': 2.5, 'data-territorio': t.id,
+        'stroke-width': 2.5, 'stroke-linejoin': 'round',
+        'data-territorio': t.id,
         style: 'cursor:move' });
+      // Relevo discreto: contorno interno seguindo a costa (só
+      // textura de terra, sem texto) e ilhotas costeiras dentro do
+      // mesmo envelope geral. Não recebem clique: arrastar é na
+      // forma principal e o grupo inteiro se move junto.
+      var relevo = el('path', { d: caminhoCosta(t, cx, cy, a, 0.68),
+        fill: 'none', stroke: 'rgba(196,161,240,.35)',
+        'stroke-width': 1.5, 'stroke-linejoin': 'round',
+        'pointer-events': 'none' });
+      var ilhotas = el('g', { 'pointer-events': 'none' });
+      [[0.9, 1.12, 9], [2.9, 1.08, 7], [5.1, 1.14, 6]].forEach(
+        function (ilha) {
+          var p = pontoCosta(t, cx, cy, a, ilha[0] + t.semente,
+            ilha[1]);
+          var mini = { tam: ilha[2], alonga: 1.3,
+            semente: t.semente + ilha[0] };
+          ilhotas.appendChild(el('path', {
+            d: caminhoCosta(mini, p[0], p[1], a, 1),
+            fill: '#2e2340', stroke: '#c4a1f0',
+            'stroke-width': 1.8, 'stroke-linejoin': 'round' }));
+        });
       var rot = el('text', { x: cx, y: cy, 'text-anchor': 'middle',
         fill: '#f0e9fb', 'font-size': 17, 'font-weight': 'bold',
         'pointer-events': 'none',
@@ -348,7 +416,8 @@
       rot.textContent = nomeVisivel;
       var grupo = el('g', { 'data-territorio-grupo': t.id,
         transform: 'translate(' + dx + ' ' + dy + ')' });
-      grupo.appendChild(forma); grupo.appendChild(rot);
+      grupo.appendChild(forma); grupo.appendChild(relevo);
+      grupo.appendChild(ilhotas); grupo.appendChild(rot);
       territorios.appendChild(grupo);
 
       function salvar() {

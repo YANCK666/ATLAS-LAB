@@ -476,7 +476,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
                 <circle class="ring" cx="400" cy="400" r="370" />
               </g>
 
-              <g id="camadaEspelhada" pointer-events="none"></g>
+              <g id="camadaEspelhada" pointer-events="none" style="display:none"></g>
               <g id="clockLayer">
                 <circle cx="400" cy="400" r="385" fill="none" stroke="var(--line)" stroke-width="1.5" />
                 <g id="clockTicks"></g>
@@ -6952,7 +6952,7 @@ const ns='http://www.w3.org/2000/svg',R=372,C=400;
 const g=document.createElementNS(ns,'g');g.id='atlasExpansionArea';g.setAttribute('pointer-events','none');whole.prepend(g);
 const layer={visible:false};
 const tools=wrap.querySelector('.a84-tools');
-const button=document.createElement('button');button.type='button';button.title='Expansão territorial experimental';button.setAttribute('aria-label',button.title);button.setAttribute('aria-pressed','false');button.textContent='◎';button.style.cssText='color:#b298d9;font-size:22px';
+const button=document.createElement('button');button.type='button';button.title='Expansão territorial experimental 150% (diferente das Novas Terras φ)';button.setAttribute('aria-label',button.title);button.setAttribute('aria-pressed','false');button.textContent='◌';button.style.cssText='color:#b298d9;font-size:22px';
 if(tools)tools.insertBefore(button,tools.lastElementChild);else{button.style.cssText+=';position:absolute;right:12px;bottom:80px;z-index:4500';wrap.append(button);}
 const controls=document.createElement('div');controls.style.cssText='position:absolute;right:58px;bottom:60px;z-index:4500;padding:12px;background:#151d2b;color:#dce5ed;border:1px solid #9ca8bd;border-radius:8px;font:12px system-ui;width:210px';
 controls.innerHTML='<strong>Expansão territorial</strong><p>Raio externo: <output>150%</output></p><input aria-label="Raio externo experimental" type="range" min="125" max="300" step="25" value="150" style="width:100%"><small>Área sem dados geográficos · visão superior</small>';
@@ -6991,6 +6991,6 @@ const sync=document.createElement('label');sync.innerHTML='<input type="checkbox
 const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);timer=null;play.textContent='▶';}play.onclick=()=>{if(timer){stop();return;}if(sc.checked||sel.options.length<2)return;play.textContent='■';timer=setInterval(()=>{sel.selectedIndex=(sel.selectedIndex+1)%sel.options.length;render();},1800);};b.onclick=()=>{p.hidden=!p.hidden;b.setAttribute('aria-pressed',String(!p.hidden));g.style.display=p.hidden?'none':'';if(p.hidden)stop();};}
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
-<script src="./camada-espelhada.js"></script>
+<script src="./camada-espelhada.js?v=2"></script>
 </body>
 </html>

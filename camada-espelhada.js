@@ -314,28 +314,123 @@
       (giro * 180 / Math.PI).toFixed(2) + ' ' + OX + ' ' + OY + ')');
   }
 
+  // Controle original (único): o espelho de camadas pode clonar o
+  // checkbox, então nunca usar querySelector genérico aqui.
+  function caixaOriginal() {
+    return document.querySelector(
+      '#novasTerrasControles [data-layer="espelhada"]') ||
+      document.querySelector('#layerControls [data-layer="espelhada"]');
+  }
+  function sincronizarEspelhos(ligada) {
+    document.querySelectorAll(
+      '[data-layer="espelhada"], [data-atlas-control="layer.espelhada"]'
+    ).forEach(function (c) { if (c.checked !== ligada) c.checked = ligada; });
+  }
+
   function aplicarEstado() {
-    var caixa = document.querySelector('[data-layer="espelhada"]');
+    var caixa = caixaOriginal();
     var g = document.getElementById('camadaEspelhada');
     var svg = document.getElementById('map');
     if (!caixa || !g) return;
     var ligada = caixa.checked;
-    g.style.display = ligada ? '' : 'none';
+    // Começa desligada e só aparece ao ampliar/marcar. !important
+    // para nenhum outro módulo reexibir a camada por engano.
+    if (ligada) { g.style.removeProperty('display'); }
+    else { g.style.setProperty('display', 'none', 'important'); }
+    g.setAttribute('aria-hidden', String(!ligada));
+    sincronizarEspelhos(ligada);
     var botao = document.getElementById('btnNovasTerras');
     if (botao) {
       botao.setAttribute('aria-pressed', String(ligada));
       botao.textContent = ligada
-        ? '◎ Desampliar — voltar ao Atlas'
-        : '◎ Ampliar — Novas Terras φ';
+        ? 'φ Desampliar — voltar ao Atlas'
+        : 'φ Ampliar — Novas Terras';
+      botao.title = 'Novas Terras φ: abre espaço fora do Atlas ' +
+        '(diferente da expansão experimental ◌ de 150%)';
+      botao.setAttribute('aria-label', botao.title);
     }
-    // Só o enquadramento muda; o Atlas em si não é tocado.
+    // Só o enquadramento muda; o Atlas em si não é tocado e fica
+    // sempre centrado.
     if (svg) svg.setAttribute('viewBox', ligada ? VIEWBOX_AMPLIADO : VIEWBOX_ORIGINAL);
   }
 
+  // Move botão + checkbox (os originais, sem duplicar IDs) para o
+  // painel visível de camadas; se ele ainda não existir, usa a
+  // janela Superfície; em último caso, um cartão sobre o mapa.
+  // A seção abaixo do mapa é inalcançável no shell em tela cheia.
+  function moverControles() {
+    var caixa = caixaOriginal();
+    var botao = document.getElementById('btnNovasTerras');
+    if (!caixa || !botao) return false;
+    var rotulo = caixa.closest('label') || caixa.parentElement;
+    var caixa2 = document.getElementById('novasTerrasControles');
+    if (!caixa2) {
+      caixa2 = document.createElement('div');
+      caixa2.id = 'novasTerrasControles';
+      caixa2.setAttribute('role', 'group');
+      caixa2.setAttribute('aria-label', 'Novas Terras φ — ampliação');
+      caixa2.style.cssText = 'display:grid;gap:6px;margin:8px 0;' +
+        'padding:10px;border:1px solid var(--accent,#c4a1f0);' +
+        'border-radius:8px;background:var(--soft,#221a2e)';
+      var titulo = document.createElement('strong');
+      titulo.textContent = 'Superfície · Novas Terras φ';
+      titulo.style.cssText = 'font-size:12px;color:var(--accent,#c4a1f0)';
+      var dica = document.createElement('small');
+      dica.textContent = 'Ampliar abre espaço fora do Atlas, sem ' +
+        'mexer no mapa que já existe.';
+      dica.style.cssText = 'color:var(--muted,#a996c0);font-size:11px';
+      caixa2.append(titulo, dica);
+    }
+    if (rotulo && rotulo.parentElement !== caixa2) caixa2.append(rotulo);
+    if (botao.parentElement !== caixa2) caixa2.append(botao);
+    botao.style.marginTop = '0';
+    botao.style.width = '100%';
+
+    var painel = document.getElementById('atlasLayerPanel');
+    var espelho = document.getElementById('atlasLayerMirror');
+    if (painel) {
+      if (caixa2.parentElement !== painel) {
+        if (espelho && espelho.parentElement === painel) {
+          painel.insertBefore(caixa2, espelho);
+        } else { painel.append(caixa2); }
+      }
+      return true;
+    }
+    var superficie = document.querySelector('#a84-superficie .a84-body');
+    if (superficie) {
+      if (caixa2.parentElement !== superficie) superficie.prepend(caixa2);
+      return true;
+    }
+    var wrap = document.getElementById('mapwrap');
+    if (wrap && caixa2.parentElement !== wrap) {
+      caixa2.style.position = 'absolute';
+      caixa2.style.left = '12px';
+      caixa2.style.bottom = '12px';
+      caixa2.style.zIndex = '4500';
+      caixa2.style.maxWidth = '240px';
+      wrap.append(caixa2);
+    }
+    return false;
+  }
+
   function iniciar() {
+    var caixa = caixaOriginal();
+    // Estado inicial sempre desligado, mesmo se algum preset ou
+    // espelho tiver marcado o checkbox antes deste script.
+    if (caixa) caixa.checked = false;
     desenhar();
-    var caixa = document.querySelector('[data-layer="espelhada"]');
+    moverControles();
     if (caixa) caixa.addEventListener('change', aplicarEstado);
+    // Espelhos/clones do painel de camadas sincronizam com o original.
+    document.addEventListener('change', function (ev) {
+      var t = ev.target;
+      if (!t || t === caixa || !caixa) return;
+      if (t.dataset && (t.dataset.layer === 'espelhada' ||
+          t.dataset.atlasControl === 'layer.espelhada')) {
+        caixa.checked = t.checked;
+        aplicarEstado();
+      }
+    });
     var botao = document.getElementById('btnNovasTerras');
     if (botao && caixa) botao.addEventListener('click', function () {
       caixa.checked = !caixa.checked;
@@ -343,6 +438,18 @@
       aplicarEstado();
     });
     aplicarEstado();
+    // O shell monta os painéis no load: tenta de novo até o botão
+    // estar no painel visível (sem duplicar controles).
+    var tentativas = 0;
+    var relogio = setInterval(function () {
+      tentativas++;
+      if (moverControles() || tentativas >= 20) clearInterval(relogio);
+      aplicarEstado();
+    }, 500);
+    window.addEventListener('load', function () {
+      moverControles();
+      aplicarEstado();
+    }, { once: true });
   }
 
   if (document.readyState === 'loading') {

@@ -219,7 +219,18 @@
 
   var state = {
     trad: "ocidental",
-    view: "ocidental", /* "zodiaco" = opções gerais; senão a tradição */
+    /* Hierarquia (Yank 17:08): topo Mapas Astrais -> sub-abas Zodíaco,
+       Ocidental, Hindu, Chinês, Tupi-Guarani. Maia/Tzolk'in fica no
+       Lunar (tudo lunar lá). Chinês é lunissolar: aparece nos dois,
+       mesmo estado — selecionar num lugar acende azul no outro. */
+    mapTrad: "ocidental",   /* tradição ativa em Mapas Astrais */
+    lunarTrad: "maia",      /* sub-aba ativa no Lunar: maia | chines */
+    view: "ocidental", /* "zodiaco" = opções gerais; senão a tradição em foco */
+    /* Comparação/sobreposição (Yank 17:10): clicar numa tradição puxa
+       ela; clicar em outra sobrepõe na cor dela sem apagar a primeira;
+       clicar de novo tira só aquela. Começa vazio: nada aparece no
+       mapa até selecionar. Chinês é o mesmo id em Mapas e no Lunar. */
+    compare: new Set(),
     arte: false,   /* só aparece ao ativar o toggle ou selecionar */
     glifos: false, /* idem */
     selected: new Set(),
@@ -310,7 +321,9 @@
   }
 
   /* ---------- SVG da camada ---------- */
-  var gFios, gArt, gGlyph, gLink, gHi;
+  var gFios, gCompare, gArt, gGlyph, gLink, gHi;
+  var TRAD_COLORS = { ocidental: "#6ecbff", hindu: "#ffb86b",
+    chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
   function svgEl(tag, attrs) {
     var e = document.createElementNS(NS, tag);
     for (var k in attrs) e.setAttribute(k, attrs[k]);
@@ -330,7 +343,8 @@
       "#revbSigns text,#revbSigns line{display:none!important}" +
       "#revbSigns polyline{stroke-width:1.15px;opacity:.58;" +
       "stroke-linecap:round}" +
-      "label:has(> #rbSigns),label:has(> #rbHouses),label:has(> #rbAspects){display:none!important}";
+      "label:has(> #rbSigns),label:has(> #rbHouses),label:has(> #rbAspects){display:none!important}" +
+      "#reZodiac>.layergrid{display:none!important}";
     document.head.appendChild(style);
   }
   function pruneOldClock() {
@@ -354,11 +368,12 @@
     if (!sky) return false;
     var g = svgEl("g", { id: "zodiacoPacote" });
     gFios = svgEl("g", { id: "zodiacoFios", "pointer-events": "none" });
+    gCompare = svgEl("g", { id: "zodiacoComparacao", "pointer-events": "none" });
     gArt = svgEl("g", { id: "zodiacoArte" });
     gGlyph = svgEl("g", { id: "zodiacoGlifos", "pointer-events": "none" });
     gLink = svgEl("g", { id: "zodiacoLigacoes", "pointer-events": "none" });
     gHi = svgEl("g", { id: "zodiacoDestaque", "pointer-events": "none" });
-    g.append(gFios, gArt, gGlyph, gLink, gHi);
+    g.append(gFios, gCompare, gArt, gGlyph, gLink, gHi);
     sky.appendChild(g);
     return true;
   }
@@ -376,6 +391,92 @@
       if (p) pts.push({ id: id, x: p.x, y: p.y });
     });
     return pts;
+  }
+
+  /* Sobreposição por tradição, cada uma na sua cor, sem texto interno
+     no mapa (só glifos/anéis/fios). Âncoras reais: centroides das
+     constelações zodiacais, Sol/Lua/planetas desenhados e, no Tupi,
+     a cadeia conferida do Homem Velho. Chinês/Maia não ganham posição
+     inventada: marcam os corpos dos ciclos deles (Sol-Lua lunissolar;
+     Sol-Lua-Vênus-Marte da engrenagem maia). */
+  function compareRing(p, r, color, dash) {
+    if (!p) return;
+    gCompare.appendChild(svgEl("circle", {
+      cx: p.x, cy: p.y, r: r, fill: "none", stroke: color,
+      "stroke-width": 2.2, "stroke-dasharray": dash || "none", opacity: .95,
+      style: "filter:drop-shadow(0 0 5px " + color + ")"
+    }));
+  }
+  function compareGlyph(p, glyph, color, dy) {
+    if (!p) return;
+    var t = svgEl("text", {
+      x: p.x, y: p.y + dy, "text-anchor": "middle", "font-size": 19,
+      fill: color,
+      style: "font-family:Georgia,serif;filter:drop-shadow(0 0 5px " + color + ")"
+    });
+    t.textContent = glyph;
+    gCompare.appendChild(t);
+  }
+  function compareChain(names, color, width) {
+    var pts = names.map(starPoint).filter(Boolean);
+    if (pts.length < 2) return;
+    gCompare.appendChild(svgEl("polyline", {
+      points: pts.map(function (p) { return p.x + "," + p.y; }).join(" "),
+      fill: "none", stroke: color, "stroke-width": width || 2.4,
+      "stroke-linejoin": "round", "stroke-linecap": "round", opacity: .95,
+      style: "filter:drop-shadow(0 0 4px " + color + ")"
+    }));
+    pts.forEach(function (p) { compareRing(p, 6, color); });
+  }
+  function drawCompare() {
+    if (!gCompare) return;
+    gCompare.replaceChildren();
+    state.compare.forEach(function (trad) {
+      var color = TRAD_COLORS[trad];
+      if (!color) return;
+      if (trad === "ocidental" || trad === "hindu") {
+        /* Ocidental: glifo tropical embaixo do centroide. Hindu:
+           glifo sideral em cima + fios das constelações, porque lá o
+           signo é amarrado na constelação. Sobrepostos, dá para ver
+           os dois sem um apagar o outro. */
+        if (trad === "hindu")
+          CHAINS.forEach(function (chain) { compareChain(chain, color, 1.8); });
+        state.signPts.forEach(function (c, i) {
+          if (!c) return;
+          compareRing(c, trad === "hindu" ? 25 : 18, color,
+            trad === "hindu" ? "5 4" : null);
+          compareGlyph(c, SIGN_GLYPH[i], color, trad === "hindu" ? -30 : 42);
+        });
+        state.bodies.forEach(function (b) {
+          compareRing(bodyPoint(b.name), trad === "hindu" ? 15 : 11, color,
+            trad === "hindu" ? "4 3" : null);
+        });
+        if (trad === "ocidental") compareRing(ascPoint(), 13, color);
+      } else if (trad === "chines") {
+        var sun = bodyPoint("Sol"), moon = bodyPoint("Lua");
+        if (sun && moon) gCompare.appendChild(svgEl("line", {
+          x1: sun.x, y1: sun.y, x2: moon.x, y2: moon.y, stroke: color,
+          "stroke-width": 2.2, "stroke-dasharray": "7 5", opacity: .9,
+          style: "filter:drop-shadow(0 0 4px " + color + ")"
+        }));
+        compareRing(sun, 21, color); compareRing(moon, 21, color, "5 4");
+        compareGlyph(moon, "龍", color, -28);
+      } else if (trad === "tupi") {
+        EXTRA_CHAINS.slice(0, 3).forEach(function (chain) {
+          compareChain(chain, color, 2.6);
+        });
+      } else if (trad === "maia") {
+        var pts = ["Sol", "Lua", "Vênus", "Marte"].map(bodyPoint).filter(Boolean);
+        if (pts.length > 2) gCompare.appendChild(svgEl("polygon", {
+          points: pts.map(function (p) { return p.x + "," + p.y; }).join(" "),
+          fill: "none", stroke: color, "stroke-width": 2,
+          "stroke-dasharray": "3 6", "stroke-linejoin": "round", opacity: .9,
+          style: "filter:drop-shadow(0 0 4px " + color + ")"
+        }));
+        pts.forEach(function (p) { compareRing(p, 27, color, "2 5"); });
+        compareGlyph(bodyPoint("Lua"), "▲", color, -34);
+      }
+    });
   }
 
   function drawSvg() {
@@ -396,6 +497,7 @@
         pts: pts
       };
     });
+    drawCompare();
     {
       /* Fios das 12 zodiacais + complementares, estrela a estrela.
          Todos só com o Asterismo ativado; a cadeia do signo selecionado
@@ -539,7 +641,7 @@
   }
 
   /* ---------- Painel ---------- */
-  var panel, infoBox, interpBox;
+  var panel, infoBox, interpBox, infoBoxLunar, interpBoxLunar;
   /* [chave, rótulo curto que cabe no painel, controle nativo, nome completo] */
   var TOGGLES = [
     ["ecliptica", "Eclíptica", "rbSigns",
@@ -572,6 +674,39 @@
     else {
       state.selected.add(id);
       if (id === "axis:ASC") setNative("rbSigns", true);
+    }
+    refresh();
+  }
+
+  /* Física da comparação: clicável = desclicável, seleção múltipla.
+     Adicionar foca a tradição (abre a sub-aba dela); tirar a focada
+     devolve o foco para outra sobreposta ou para o Zodíaco geral.
+     Chinês sincroniza Mapas Astrais <-> Lunar pelo mesmo id. */
+  function toggleTradition(trad) {
+    var mapTrads = ["ocidental", "hindu", "chines", "tupi"];
+    if (state.compare.has(trad)) {
+      state.compare.delete(trad);
+      if (state.view === trad) {
+        var rest = mapTrads.filter(function (t) {
+          return state.compare.has(t);
+        });
+        if (rest.length) {
+          state.view = rest[rest.length - 1];
+          state.mapTrad = state.view;
+        } else state.view = "zodiaco";
+      }
+      if (trad === "chines" && state.lunarTrad === "chines" &&
+          state.compare.has("maia")) state.lunarTrad = "maia";
+      if (trad === "maia" && state.lunarTrad === "maia" &&
+          state.compare.has("chines")) state.lunarTrad = "chines";
+    } else {
+      state.compare.add(trad);
+      state.trad = trad;
+      if (mapTrads.indexOf(trad) >= 0) {
+        state.view = trad;
+        state.mapTrad = trad;
+      }
+      if (trad === "chines" || trad === "maia") state.lunarTrad = trad;
     }
     refresh();
   }
@@ -649,10 +784,10 @@
       fmt(b.lon % 30) + "°" + (b.house ? " · Casa " + b.house : "");
   }
 
-  function renderInfo(date) {
+  function renderInfoInto(infoBox, trad, date) {
     if (!infoBox) return;
     infoBox.replaceChildren();
-    if (state.trad === "ocidental") {
+    if (trad === "ocidental") {
       if (!state.bodies.length) {
         infoBox.appendChild(note("Motor astronômico indisponível nesta data."));
         return;
@@ -676,7 +811,7 @@
       infoBox.appendChild(grid);
       infoBox.appendChild(note("Clique para acender no mapa; clique em vários " +
         "para ver a ligação entre eles."));
-    } else if (state.trad === "hindu") {
+    } else if (trad === "hindu") {
       var ayan = 24.2 + (date.getFullYear() - 2025) * 0.01397;
       infoBox.appendChild(note("Zodíaco sideral (védico), amarrado nas " +
         "constelações. Ayanamsa de Lahiri aproximado: " + fmt(ayan) + "°."));
@@ -688,7 +823,7 @@
       });
       infoBox.appendChild(note("Compare com a aba Ocidental: a diferença é o " +
         "desencontro entre signo tropical e constelação. Nakshatras e dashas: fila."));
-    } else if (state.trad === "chines") {
+    } else if (trad === "chines") {
       var animals = ["Rato", "Boi", "Tigre", "Coelho", "Dragão", "Serpente",
         "Cavalo", "Cabra", "Macaco", "Galo", "Cão", "Porco"];
       var elements = ["Madeira", "Fogo", "Terra", "Metal", "Água"];
@@ -699,7 +834,16 @@
       infoBox.appendChild(note("Aproximação pelo ano civil: o ano chinês vira " +
         "no Ano Novo Chinês (jan/fev), não em 1º de janeiro. Pilares de mês, " +
         "dia e hora (Ba Zi) com calendário lunissolar: fila."));
-    } else if (state.trad === "tupi") {
+      infoBox.appendChild(note("Calendário lunissolar: parte lunar (meses " +
+        "pela Lua, Ano Novo Chinês) e parte solar (termos solares/jieqi, " +
+        "solstícios e equinócios). Por isso o Chinês mora em Mapas Astrais " +
+        "e também no Lunar, linkado: é o mesmo estado, selecionar num " +
+        "lugar acende azulzinho no outro, sem duplicar controle."));
+      ["body:Sun", "body:Moon"].forEach(function (id) {
+        var b = bodyById(id);
+        if (b) infoBox.appendChild(infoButton(b.id, bodyLabel(b)));
+      });
+    } else if (trad === "tupi") {
       infoBox.appendChild(note("Constelações Tupi-Guarani — reconstrução " +
         "moderna a partir de Germano Afonso. ★ = âncora sazonal documentada; " +
         "os demais são encaixe calculado. Não é zodíaco tupi histórico."));
@@ -823,11 +967,10 @@
         repeat.getFullYear() + ". Clique em Sol, Lua, Vênus ou Marte para " +
         "acender no mapa e ver a ligação entre eles."));
     }
-    renderInterp();
   }
 
   function renderInterp() {
-    if (!interpBox) return;
+    if (!interpBox && !interpBoxLunar) return;
     var lines = [];
     state.selected.forEach(function (id) {
       if (id === "axis:ASC" && state.asc !== null) {
@@ -851,9 +994,11 @@
     if (state.searchGlow)
       lines.push("✦ " + state.searchGlow.label + " aceso pela busca — " +
         state.searchGlow.type + ".");
-    interpBox.textContent = lines.length
+    var text = lines.length
       ? lines.join("\n") + "\nLeitura tradicional simbólica, não previsão factual."
       : "";
+    if (interpBox) interpBox.textContent = text;
+    if (interpBoxLunar) interpBoxLunar.textContent = text;
   }
 
   /* ---------- Busca com brilhinho ---------- */
@@ -1045,6 +1190,14 @@
   function buildPanel() {
     var host = $("reZodiac");
     if (!host || $("zodiacoPacotePanel")) return false;
+    /* Topo da Máquina do Tempo: Relógio | Mapas Astrais | Lunar |
+       Registros. O antigo botão "Zodíaco" vira a aba-mãe; Zodíaco
+       passa a ser sub-aba dentro dela, junto das tradições. */
+    var topBtn = document.querySelector('#reModes [data-mode="zodiac"]');
+    if (topBtn && topBtn.textContent !== "Mapas Astrais") {
+      topBtn.textContent = "Mapas Astrais";
+      topBtn.title = "Mapas Astrais: Zodíaco, Ocidental, Hindu, Chinês, Tupi-Guarani";
+    }
     var style = document.createElement("style");
     style.textContent =
       ".zp-tabs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}" +
@@ -1108,22 +1261,22 @@
       ".zp-archname{font-size:15px;margin:2px 0;color:#ffe9b8}" +
       ".zp-luz{font-size:12px;margin:6px 0;color:#ffe9b8}" +
       ".zp-sombra{font-size:12px;margin:6px 0;color:#b49bdc}" +
-      "#zodiacoInterp{white-space:pre-wrap;font-size:12px;margin-top:6px}";
+      "#zodiacoInterp,.zp-interp{white-space:pre-wrap;font-size:12px;margin-top:6px}";
     document.head.appendChild(style);
 
     panel = document.createElement("div");
     panel.id = "zodiacoPacotePanel";
-    /* Abas principais selecionáveis, igual às de cima (Superfície,
-       Atmosfera): Zodíaco com as opções gerais dele e uma aba por
-       tradição, cada uma com sua cor; seleção continua azulzinha.
-       Clicar abre as sub-opções daquela aba logo abaixo. */
+    /* Sub-abas de Mapas Astrais, selecionáveis igual às de cima
+       (Superfície, Atmosfera): Zodíaco com as opções gerais dele e
+       uma sub-aba por tradição, cada uma com sua cor/egrégora;
+       seleção continua azulzinha. Maia/Tzolk'in não fica aqui:
+       mora no Lunar. Chinês aparece aqui e no Lunar, linkado. */
     var VIEWS = [
       ["zodiaco", "Zodíaco", "#c4a1f0", "✦"],
       ["ocidental", "Ocidental · tropical", "#6ecbff", "✚"],
       ["hindu", "Hindu · védico", "#ffb86b", "ॐ"],
       ["chines", "Chinês", "#ff8a8a", "龍"],
-      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"],
-      ["maia", "Maia · Tzolk’in", "#ffe58a", "▲"]
+      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"]
     ];
     var tabs = document.createElement("div");
     tabs.className = "zp-tabs";
@@ -1135,15 +1288,22 @@
       ico.className = "zp-ico"; ico.setAttribute("aria-hidden", "true");
       ico.textContent = t[3];
       b.append(ico, document.createTextNode(t[1]));
-      b.setAttribute("aria-pressed", String(state.view === t[0]));
+      b.setAttribute("aria-pressed",
+        String(t[0] === "zodiaco" ? state.view === "zodiaco"
+          : state.compare.has(t[0])));
+      b.title = t[0] === "zodiaco" ? "Opções gerais do Zodíaco"
+        : "Clique para sobrepor " + t[1] + " no mapa; clique em outra " +
+          "para comparar sem apagar esta; clique de novo para tirar";
       b.onclick = function () {
-        state.view = t[0];
-        if (t[0] !== "zodiaco") state.trad = t[0];
-        refresh();
+        if (t[0] === "zodiaco") { state.view = "zodiaco"; refresh(); }
+        else toggleTradition(t[0]);
       };
       tabs.appendChild(b);
     });
     panel.appendChild(tabs);
+    panel.appendChild(note("Comparar tradições: clique numa para puxar " +
+      "só ela; clique em outra para sobrepor na cor dela, sem apagar a " +
+      "primeira; clique de novo numa selecionada para tirar só ela."));
 
     function toggleGrid(keys) {
       var grid = document.createElement("div");
@@ -1187,7 +1347,8 @@
     var clear = document.createElement("button");
     clear.type = "button"; clear.textContent = "Limpar seleção";
     clear.onclick = function () {
-      state.selected.clear(); state.searchGlow = null; refresh();
+      state.selected.clear(); state.searchGlow = null;
+      state.compare.clear(); refresh();
     };
     actions.append(all, clear);
     zBox.appendChild(actions);
@@ -1198,7 +1359,7 @@
        quadradinho antigo duplicado do núcleo). */
     var tBox = document.createElement("div");
     tBox.className = "zp-sub"; tBox.id = "zpTradBox";
-    setEgregore(tBox, state.trad);
+    setEgregore(tBox, state.mapTrad);
     var ocBox = document.createElement("div");
     ocBox.id = "zpOcidentalBox";
     ocBox.appendChild(note("Opções do Ocidental · tropical:"));
@@ -1211,6 +1372,52 @@
     tBox.appendChild(interpBox);
     panel.appendChild(tBox);
 
+    /* Lunar: tudo que é lunar mora aqui. Sub-abas Maia · Tzolk'in e
+       Chinês (lunissolar, linkado com Mapas Astrais: mesmo estado,
+       seleção azul sincronizada, sem duplicar controle). */
+    var lunarHost = $("reLunar");
+    if (lunarHost && !$("zodiacoLunarPanel")) {
+      var lunarPanel = document.createElement("div");
+      lunarPanel.id = "zodiacoLunarPanel";
+      lunarPanel.appendChild(note("Lunar — ciclos da Lua e calendários " +
+        "lunares/lunissolares. Maia · Tzolk’in mora aqui; o Chinês, por " +
+        "ser lunissolar (parte lunar, parte solar), também aparece aqui, " +
+        "linkado com Mapas Astrais."));
+      var lunarTabs = document.createElement("div");
+      lunarTabs.className = "zp-tabs";
+      [["maia", "Maia · Tzolk’in", "#ffe58a", "▲"],
+       ["chines", "Chinês · lunissolar", "#ff8a8a", "龍"]]
+        .forEach(function (t) {
+          var b = document.createElement("button");
+          b.type = "button"; b.dataset.lunarView = t[0];
+          b.style.setProperty("--zp-c", t[2]);
+          var ico = document.createElement("span");
+          ico.className = "zp-ico"; ico.setAttribute("aria-hidden", "true");
+          ico.textContent = t[3];
+          b.append(ico, document.createTextNode(t[1]));
+          b.setAttribute("aria-pressed", String(state.compare.has(t[0])));
+          b.title = "Clique para sobrepor " + t[1] + " no mapa; clique " +
+            "de novo para tirar. Chinês é o mesmo estado em Mapas Astrais.";
+          b.onclick = function () { toggleTradition(t[0]); };
+          lunarTabs.appendChild(b);
+        });
+      lunarPanel.appendChild(lunarTabs);
+      var lunarBox = document.createElement("div");
+      lunarBox.className = "zp-sub"; lunarBox.id = "zpLunarBox";
+      lunarBox.style.setProperty("--zp-c", "#ffe58a");
+      setEgregore(lunarBox, state.lunarTrad);
+      infoBoxLunar = document.createElement("div");
+      lunarBox.appendChild(infoBoxLunar);
+      interpBoxLunar = document.createElement("div");
+      interpBoxLunar.className = "zp-interp";
+      lunarBox.appendChild(interpBoxLunar);
+      lunarPanel.appendChild(lunarBox);
+      var nativeLunar = $("rcLunar");
+      if (nativeLunar && nativeLunar.parentNode === lunarHost)
+        lunarHost.insertBefore(lunarPanel, nativeLunar);
+      else lunarHost.appendChild(lunarPanel);
+    }
+
     var astral = $("rbAstral");
     if (astral && astral.parentNode === host) host.insertBefore(panel, astral);
     else host.appendChild(panel);
@@ -1220,21 +1427,37 @@
   function syncPanel() {
     if (!panel) return;
     panel.querySelectorAll("[data-view]").forEach(function (b) {
-      var active = state.view === b.dataset.view;
-      b.setAttribute("aria-pressed", String(active));
-      b.setAttribute("aria-expanded", String(active));
+      var v = b.dataset.view;
+      /* Azulzinho = tradição sobreposta (seleção múltipla); expandido
+         = sub-aba em foco. Zodíaco geral não é tradição sobreposta. */
+      b.setAttribute("aria-pressed",
+        String(v === "zodiaco" ? state.view === "zodiaco"
+          : state.compare.has(v)));
+      b.setAttribute("aria-expanded", String(state.view === v));
     });
     var zBox = $("zpZodiacoBox"), tBox = $("zpTradBox"),
       ocBox = $("zpOcidentalBox");
     if (zBox) zBox.hidden = state.view !== "zodiaco";
+    var colors = { ocidental: "#6ecbff", hindu: "#ffb86b",
+      chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
     if (tBox) {
       tBox.hidden = state.view === "zodiaco";
-      var colors = { ocidental: "#6ecbff", hindu: "#ffb86b",
-        chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
-      tBox.style.setProperty("--zp-c", colors[state.trad] || "#6ecbff");
-      setEgregore(tBox, state.trad);
+      tBox.style.setProperty("--zp-c", colors[state.mapTrad] || "#6ecbff");
+      setEgregore(tBox, state.mapTrad);
     }
-    if (ocBox) ocBox.hidden = state.trad !== "ocidental";
+    if (ocBox) ocBox.hidden = state.mapTrad !== "ocidental";
+    /* Lunar: sub-aba ativa azulzinha; Chinês sincronizado com Mapas. */
+    document.querySelectorAll("[data-lunar-view]").forEach(function (b) {
+      var v = b.dataset.lunarView;
+      b.setAttribute("aria-pressed", String(state.compare.has(v)));
+      b.setAttribute("aria-expanded", String(state.lunarTrad === v));
+    });
+    var lunarBox = $("zpLunarBox");
+    if (lunarBox) {
+      lunarBox.style.setProperty("--zp-c",
+        colors[state.lunarTrad] || "#ffe58a");
+      setEgregore(lunarBox, state.lunarTrad);
+    }
     panel.querySelectorAll("[data-zp-toggle]").forEach(function (box) {
       box.checked = toggleValue(box.dataset.zpToggle);
     });
@@ -1245,7 +1468,9 @@
     var date = simulatedDate();
     compute(date);
     drawSvg();
-    renderInfo(date);
+    renderInfoInto(infoBox, state.mapTrad, date);
+    renderInfoInto(infoBoxLunar, state.lunarTrad, date);
+    renderInterp();
     syncPanel();
   }
   function tick() {
@@ -1273,6 +1498,8 @@
     refresh: refresh,
     selected: function () { return Array.from(state.selected); },
     select: toggleSelect,
+    compare: function () { return Array.from(state.compare); },
+    toggleTradition: toggleTradition,
     maya: function (date) { return mayaInfo(date || simulatedDate()); },
     search: function (term) {
       var hits = searchMatches(term);

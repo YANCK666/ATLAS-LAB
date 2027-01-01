@@ -65,6 +65,88 @@
     ["Dubhe", "Merak", "Phecda", "Megrez", "Alioth", "Mizar", "Alkaid"],
     ["Megrez", "Dubhe"]
   ];
+  /* Busca com brilhinho (2027-01-01 16:57): termos populares de estrela/
+     constelação/asterismo pesquisáveis na barra existente, sem acento,
+     PT/EN. Recorte distinto por termo/tradição, sem misturar: "Três
+     Marias" acende só o cinturão; "Órion" só Órion (outra cor, linkado
+     às Três Marias mas recorte maior); "Homem Velho" acende a
+     constelação indígena inteira (outra cor). Só desenha estrela que
+     existir no céu desenhado; cadeia parcial desenha o trecho real. */
+  var SEARCH_SKY = [
+    { id: "tres-marias", label: "Três Marias",
+      type: "Asterismo · cinturão de Órion (Mintaka, Alnilam, Alnitak)",
+      color: "#6ecbff",
+      aliases: ["tres marias", "as tres marias", "cinturao de orion",
+        "cinto de orion", "orion belt", "orions belt", "belt of orion"],
+      chains: [["Mintaka", "Alnilam", "Alnitak"]] },
+    { id: "orion", label: "Órion",
+      type: "Constelação · o Caçador (inclui as Três Marias)",
+      color: "#ffd166",
+      aliases: ["orion", "o cacador", "cacador", "hunter"],
+      chains: [["Betelgeuse", "Bellatrix", "Mintaka", "Alnilam", "Alnitak",
+        "Saiph", "Rigel", "Betelgeuse"],
+        ["Bellatrix", "Alnitak"], ["Betelgeuse", "Mintaka"]] },
+    { id: "homem-velho", label: "Homem Velho",
+      type: "Constelação Tupi-Guarani · inteira (Plêiades à perna em Rigel)",
+      color: "#7cfc9a",
+      aliases: ["homem velho", "tuya", "constelacao do homem velho"],
+      chains: [["Alcyone", "Aldebaran", "Betelgeuse", "Bellatrix", "Mintaka",
+        "Alnilam", "Alnitak", "Saiph", "Rigel"],
+        ["Betelgeuse", "Alnitak"], ["Bellatrix", "Mintaka"]] },
+    { id: "pleiades", label: "Plêiades",
+      type: "Aglomerado · Sete Irmãs (cabeça do Homem Velho)",
+      color: "#6ecbff",
+      aliases: ["pleiades", "sete irmas", "as sete irmas", "seven sisters",
+        "m45", "eichu", "eixu"],
+      chains: [["Electra", "Maia", "Alcyone", "Merope", "Taygeta",
+        "Pleione", "Atlas"]] },
+    { id: "hiades", label: "Híades",
+      type: "Aglomerado · V de Touro",
+      color: "#6ecbff",
+      aliases: ["hiades", "hyades", "v de touro"],
+      chains: [["Ain", "Aldebaran", "Hyadum I", "Hyadum II"]] },
+    { id: "cruzeiro-do-sul", label: "Cruzeiro do Sul",
+      type: "Constelação · Crux",
+      color: "#6ecbff",
+      aliases: ["cruzeiro do sul", "crux", "southern cross", "cruz del sur",
+        "curuxu"],
+      chains: [["Gacrux", "Acrux"], ["Mimosa", "Imai"]] },
+    { id: "ursa-maior", label: "Ursa Maior",
+      type: "Constelação · Carroça / Big Dipper",
+      color: "#6ecbff",
+      aliases: ["ursa maior", "carroca", "big dipper", "great bear",
+        "osa mayor", "ursa major"],
+      chains: [["Dubhe", "Merak", "Phecda", "Megrez", "Alioth", "Mizar",
+        "Alkaid"], ["Megrez", "Dubhe"]] },
+    { id: "ursa-menor", label: "Ursa Menor",
+      type: "Constelação · Little Dipper",
+      color: "#6ecbff",
+      aliases: ["ursa menor", "little dipper", "little bear", "osa menor",
+        "ursa minor"],
+      chains: [["Polaris", "Yildun", "Epsilon Ursae Minoris",
+        "Zeta Ursae Minoris", "Beta Ursae Minoris", "Gamma Ursae Minoris",
+        "Kochab"]] },
+    { id: "triangulo-verao", label: "Triângulo de Verão",
+      type: "Asterismo · Vega, Deneb e Altair",
+      color: "#6ecbff",
+      aliases: ["triangulo de verao", "summer triangle"],
+      chains: [["Vega", "Deneb", "Altair", "Vega"]] },
+    { id: "triangulo-inverno", label: "Triângulo de Inverno",
+      type: "Asterismo · Betelgeuse, Sirius e Procyon",
+      color: "#6ecbff",
+      aliases: ["triangulo de inverno", "winter triangle"],
+      chains: [["Betelgeuse", "Sirius", "Procyon", "Betelgeuse"]] },
+    { id: "quadrado-pegaso", label: "Quadrado de Pégaso",
+      type: "Asterismo · Great Square of Pegasus",
+      color: "#6ecbff",
+      aliases: ["quadrado de pegaso", "great square", "pegasus square"],
+      chains: [["Markab", "Scheat", "Alpheratz", "Algenib", "Markab"]] },
+    { id: "estrela-polar", label: "Estrela Polar",
+      type: "Estrela · Polaris",
+      color: "#6ecbff",
+      aliases: ["estrela polar", "polaris", "north star", "estrela do norte"],
+      chains: [["Polaris"]] }
+  ];
   var BODIES = [
     ["Sun", "Sol", "☉"], ["Moon", "Lua", "☽"], ["Mercury", "Mercúrio", "☿"],
     ["Venus", "Vênus", "♀"], ["Mars", "Marte", "♂"], ["Jupiter", "Júpiter", "♃"],
@@ -140,6 +222,7 @@
     arte: false,   /* só aparece ao ativar o toggle ou selecionar */
     glifos: false, /* idem */
     selected: new Set(),
+    searchGlow: null, /* termo da busca aceso no mapa, ou null */
     bodies: [],       /* {id,name,glyph,lon,house} */
     asc: null,
     signPts: []       /* centroide de cada constelação no mapa, ou null */
@@ -370,6 +453,43 @@
         });
         t.textContent = b.glyph;
         gGlyph.appendChild(t);
+      });
+    }
+    if (state.searchGlow) {
+      /* Brilhinho da busca: linha ligando + estrelas em destaque, na cor
+         do recorte (azul asterismo, dourado Órion, verde Tupi). */
+      var glow = state.searchGlow, seen = {};
+      glow.chains.forEach(function (chain) {
+        var cps = chain.map(function (name) {
+          var p = starPoint(name);
+          if (p && !seen[name]) { seen[name] = p; }
+          return p;
+        }).filter(Boolean);
+        if (cps.length > 1) {
+          gHi.appendChild(svgEl("polyline", {
+            points: cps.map(function (p) { return p.x + "," + p.y; }).join(" "),
+            fill: "none", stroke: "rgba(20,10,40,.75)", "stroke-width": 6,
+            "stroke-linejoin": "round", "stroke-linecap": "round"
+          }));
+          gHi.appendChild(svgEl("polyline", {
+            points: cps.map(function (p) { return p.x + "," + p.y; }).join(" "),
+            fill: "none", stroke: glow.color, "stroke-width": 3,
+            "stroke-linejoin": "round", "stroke-linecap": "round",
+            style: "filter:drop-shadow(0 0 5px " + glow.color + ")"
+          }));
+        }
+      });
+      Object.keys(seen).forEach(function (name) {
+        var p = seen[name];
+        gHi.appendChild(svgEl("circle", {
+          cx: p.x, cy: p.y, r: 8, fill: "rgba(255,255,255,.25)",
+          stroke: glow.color, "stroke-width": 2.2,
+          style: "filter:drop-shadow(0 0 7px " + glow.color + ")"
+        }));
+        gHi.appendChild(svgEl("circle", {
+          cx: p.x, cy: p.y, r: 3, fill: "#ffffff",
+          style: "filter:drop-shadow(0 0 6px " + glow.color + ")"
+        }));
       });
     }
     var pts = selectedPoints();
@@ -727,9 +847,131 @@
         }
       }
     });
+    if (state.searchGlow)
+      lines.push("✦ " + state.searchGlow.label + " aceso pela busca — " +
+        state.searchGlow.type + ".");
     interpBox.textContent = lines.length
       ? lines.join("\n") + "\nLeitura tradicional simbólica, não previsão factual."
       : "";
+  }
+
+  /* ---------- Busca com brilhinho ---------- */
+  function normText(v) {
+    return String(v || "").normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "").toLowerCase().trim()
+      .replace(/\s+/g, " ");
+  }
+  function searchMatches(query) {
+    var q = normText(query);
+    if (q.length < 3) return [];
+    var out = [];
+    SEARCH_SKY.forEach(function (entry) {
+      var names = [entry.label].concat(entry.aliases).map(normText);
+      var rank = names.indexOf(q) >= 0 ? 0
+        : names.some(function (n) { return n.indexOf(q) === 0; }) ? 1
+        : names.some(function (n) { return n.indexOf(q) >= 0; }) ? 2 : -1;
+      if (rank >= 0) out.push({ entry: entry, rank: rank });
+    });
+    /* Signos e corpos pelo nome/apelido: acendem pela seleção azul. */
+    SIGNS.forEach(function (name, i) {
+      if (normText(name).indexOf(q) === 0)
+        out.push({ rank: normText(name) === q ? 0 : 1, entry: {
+          id: "sign:" + i, label: SIGN_GLYPH[i] + " " + name,
+          type: "Constelação zodiacal · brilha na seleção",
+          selectId: "sign:" + i } });
+    });
+    BODIES.forEach(function (bd) {
+      var names = [bd[1], bd[0]].map(normText);
+      if (bd[1] === "Vênus") names.push("estrela dalva", "estrela d'alva",
+        "estrela da manha", "estrela da tarde", "morning star",
+        "evening star");
+      if (names.some(function (n) { return n.indexOf(q) === 0; }))
+        out.push({ rank: names.indexOf(q) >= 0 ? 0 : 1, entry: {
+          id: "body:" + bd[0], label: bd[2] + " " + bd[1],
+          type: "Astro · brilha na seleção", selectId: "body:" + bd[0] } });
+    });
+    /* Qualquer estrela nomeada do céu desenhado, pelo nome exato. */
+    document.querySelectorAll("#stars circle[data-atlas-name]")
+      .forEach(function (el) {
+        var name = el.getAttribute("data-atlas-name");
+        if (normText(name) === q && !out.some(function (o) {
+          return normText(o.entry.label) === q;
+        })) out.push({ rank: 0, entry: {
+          id: "star:" + name, label: name, type: "Estrela · brilha no mapa",
+          color: "#6ecbff", chains: [[name]] } });
+      });
+    return out.sort(function (a, b) { return a.rank - b.rank; })
+      .slice(0, 6).map(function (o) { return o.entry; });
+  }
+  function ensureStarsOn() {
+    var box = document.querySelector('[data-layer="stars"]');
+    if (box && !box.checked) {
+      box.checked = true;
+      box.dispatchEvent(new Event("change", { bubbles: true }));
+      box.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+  }
+  function pickSearch(entry) {
+    ensureStarsOn();
+    if (entry.selectId) {
+      state.searchGlow = null;
+      if (!state.selected.has(entry.selectId)) toggleSelect(entry.selectId);
+      else refresh();
+    } else {
+      /* Clicar de novo no mesmo termo apaga o brilho. */
+      state.searchGlow = state.searchGlow &&
+        state.searchGlow.id === entry.id ? null : entry;
+      refresh();
+    }
+    /* O céu pode redesenhar ao ligar as estrelas: reacende em seguida. */
+    setTimeout(refresh, 80);
+    setTimeout(refresh, 400);
+    var panelEl = $("universalSearch");
+    if (panelEl) panelEl.hidden = true;
+  }
+  function injectSearchHits() {
+    var input = $("atlasQuery"), results = $("atlasResults");
+    if (!input || !results) return;
+    var hits = searchMatches(input.value);
+    if (!hits.length) return;
+    /* Remove duplicado nativo do mesmo nome: fica só o com brilhinho. */
+    Array.from(results.querySelectorAll("button")).forEach(function (b) {
+      var strong = b.querySelector("strong");
+      if (strong && hits.some(function (h) {
+        return normText(strong.textContent) === normText(h.label) ||
+          (h.aliases || []).map(normText)
+            .indexOf(normText(strong.textContent)) >= 0;
+      })) b.remove();
+    });
+    hits.slice().reverse().forEach(function (entry) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "zp-search-hit";
+      b.style.cssText = "border-color:" + (entry.color || "#6ecbff") +
+        ";box-shadow:0 0 0 1px " + (entry.color || "#6ecbff") + " inset";
+      var n = document.createElement("strong");
+      n.textContent = "✦ " + entry.label;
+      var t = document.createElement("small");
+      t.textContent = entry.type + " · clique para brilhar no mapa";
+      b.append(n, t);
+      b.onclick = function () { pickSearch(entry); };
+      results.prepend(b);
+    });
+    var status = $("atlasSearchStatus");
+    if (status && hits.length)
+      status.textContent = hits.length + " no céu com brilhinho · " +
+        status.textContent;
+  }
+  function hookSearch() {
+    var input = $("atlasQuery");
+    if (!input || input.dataset.zpGlow) return;
+    input.dataset.zpGlow = "1";
+    /* Depois do renderSearch nativo (listener registrado antes). */
+    ["input", "focus"].forEach(function (ev) {
+      input.addEventListener(ev, function () {
+        setTimeout(injectSearchHits, 0);
+      });
+    });
   }
 
   function buildPanel() {
@@ -829,7 +1071,9 @@
     };
     var clear = document.createElement("button");
     clear.type = "button"; clear.textContent = "Limpar seleção";
-    clear.onclick = function () { state.selected.clear(); refresh(); };
+    clear.onclick = function () {
+      state.selected.clear(); state.searchGlow = null; refresh();
+    };
     actions.append(all, clear);
     panel.appendChild(actions);
 
@@ -865,6 +1109,7 @@
   }
   function tick() {
     pruneOldClock();
+    hookSearch();
     if (!buildPanel()) return;
     var first = document.querySelector("#stars circle");
     var sig = [($("inputYear") || {}).value, ($("inputMonth") || {}).value,
@@ -887,6 +1132,14 @@
     refresh: refresh,
     selected: function () { return Array.from(state.selected); },
     select: toggleSelect,
-    maya: function (date) { return mayaInfo(date || simulatedDate()); }
+    maya: function (date) { return mayaInfo(date || simulatedDate()); },
+    search: function (term) {
+      var hits = searchMatches(term);
+      if (hits.length) pickSearch(hits[0]);
+      return hits.map(function (h) { return h.label; });
+    },
+    searchGlow: function () {
+      return state.searchGlow ? state.searchGlow.label : null;
+    }
   };
 })();

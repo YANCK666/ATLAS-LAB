@@ -303,6 +303,7 @@
   function fmt(v) { return v.toFixed(1).replace(".", ","); }
 
   function simulatedDate() {
+    if (window.__atlasSimDate) return new Date(window.__atlasSimDate);
     /* A data completa da Máquina do Tempo manda: trocar 01/01 para
        02/01 tem que trocar o animal maia junto (falha testada v10). */
     var ymd = [($("inputYear") || {}).value, ($("inputMonth") || {}).value, ($("inputDay") || {}).value];
@@ -2923,7 +2924,7 @@
       document.querySelectorAll("#planetLayer circle").length, ($("reDateSummary")||{}).textContent||"", ($("rcLunarOut")||{}).textContent||"",
       TOGGLES.map(function (t) { return toggleValue(t[0]) ? 1 : 0; }).join("")
     ].join("|");
-    if (sig !== lastSig) { lastSig = sig; refresh(); }
+    if (sig !== lastSig) { lastSig = sig; refresh(); } else { renderLayerInfos(simulatedDate()); }
   }
 
   document.addEventListener("change", function () { lastSig = ""; });

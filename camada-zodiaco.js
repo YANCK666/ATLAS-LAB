@@ -71,6 +71,61 @@
     ["Saturn", "Saturno", "♄"], ["Uranus", "Urano", "♅"],
     ["Neptune", "Netuno", "♆"], ["Pluto", "Plutão", "♇"]
   ];
+  /* Maia: mesmos 20 nomes do painel Lunar do núcleo (rcExtras), mesma
+     contagem GMT 584283. Tzolk'in não é zodíaco: é engrenagem de ciclos. */
+  var MAYA_DAYS = ["Imix", "Ik’", "Ak’bal", "K’an", "Chikchan", "Kimi",
+    "Manik’", "Lamat", "Muluk", "Ok", "Chuwen", "Eb’", "B’en", "Ix", "Men",
+    "Kib’", "Kab’an", "Etz’nab’", "Kawak", "Ajaw"];
+  var MAYA_MONTHS = ["Pop", "Wo", "Sip", "Sotz’", "Sek", "Xul", "Yaxk’in",
+    "Mol", "Ch’en", "Yax", "Sak", "Keh", "Mak", "K’ank’in", "Muwan", "Pax",
+    "K’ayab", "Kumk’u", "Wayeb’"];
+
+  /* Arquétipos dos 20 nahuais: frases próprias (não copiar tzolkin.io),
+     a partir das características tradicionais, na linguagem do Protocolo
+     Violeta: fato separado de leitura, luz e sombra lado a lado.
+     Leitura tradicional simbólica, não fato nem previsão. */
+  var MAYA_ARCH = [
+    ["Crocodilo · água primordial", "Quem abre o ciclo: nutre, protege e faz nascer. Como a água que gera vida em várias culturas, pode acolher e dar começo ao que importa.", "Quando vira pântano parado: apego, ciúme e medo de sair do lugar; a proteção vira prisão."],
+    ["Vento · sopro", "Quem traz a palavra e move o ar parado: comunica, inspira e limpa o ambiente. O sopro que anima aparece em muitas tradições.", "Quando vira ventania: fala sem escutar, dispersa, promete e some; a palavra perde peso."],
+    ["Noite · casa escura", "Quem guarda o silêncio e o sonho: introspecção, intuição e descanso que reorganiza por dentro.", "Quando a noite não acaba: isolamento, medo do escuro próprio e desgosto com a vida; fecha a porta para tudo."],
+    ["Semente · milho", "Quem planta: potencial, paciência e colheita. Sabe que transcender é processo contadinho, dia após dia.", "Quando a semente não germina: preguiça, desperdício e espera eterna pelo momento perfeito."],
+    ["Serpente", "Quem troca de pele: instinto, energia e renovação. Como a serpente de outras culturas, liga terra e céu pelo corpo.", "Quando morde a própria cauda: obsessão, veneno na palavra e desejo que comanda a pessoa."],
+    ["Morte · passagem", "Quem fecha ciclos sem drama: desapego, perdão e recomeço. Entende que fim também é engrenagem.", "Quando só vê fim: frieza, luto preso e vontade de apagar tudo, inclusive o que ainda vive."],
+    ["Cervo · mão que faz", "Quem realiza com as mãos e anda leve na mata: habilidade, cura prática e generosidade.", "Quando a mão aperta demais: controle, teimosia e ajuda que cobra preço escondido."],
+    ["Estrela · Vênus", "Quem brilha e orienta: harmonia, arte e abundância. A estrela da manhã guiou povos em vários céus.", "Quando o brilho cega: vaidade, comparação e busca de aprovação; a luz vira vitrine."],
+    ["Água · oferta", "Quem sente fundo e oferece: emoção, memória e purificação. Como a Lua, move marés por dentro.", "Quando transborda: drama, mágoa guardada e cobrança emocional; afoga quem está perto."],
+    ["Cão", "Quem é leal e guarda a trilha: amizade, justiça e coração que acompanha até o fim.", "Quando a lealdade vira coleira: ciúme, submissão e briga por território pequeno."],
+    ["Macaco · artesão", "Quem cria brincando: arte, humor e invenção. O artesão que ri do erro e faz de novo, melhor.", "Quando a brincadeira domina: deboche, fuga da responsabilidade e talento jogado fora."],
+    ["Caminho · erva", "Quem anda e abre estrada: destino, serviço e passo firme. Sabe que caminho se faz andando.", "Quando anda em círculo: rotina sem sentido, cansaço e medo de mudar de rota."],
+    ["Junco · pé de milho", "Quem sustenta a casa e a comunidade: firmeza, autoridade serena e crescimento reto.", "Quando endurece: autoritarismo, orgulho e rigidez; o pilar vira parede."],
+    ["Jaguar", "Quem enxerga no escuro: coragem, mistério e força da terra. O jaguar é guardião em culturas das Américas.", "Quando caça sem fome: agressividade, segredo que isola e poder usado para assustar."],
+    ["Águia", "Quem vê de cima o mapa inteiro: visão, estratégia e liberdade. Enxerga a engrenagem completa.", "Quando voa alto demais: distanciamento, frieza e desprezo por quem está no chão."],
+    ["Coruja · cera da abelha", "Quem guarda sabedoria antiga: memória, conselho e luz pequena na noite. A coruja aparece como sábia em vários povos.", "Quando só guarda: ressentimento, culpa e medo de perdoar; a memória vira peso."],
+    ["Terra · tremor", "Quem sente o chão mexer: intuição corporal, mudança e verdade que sacode para acordar.", "Quando tudo treme sem parar: ansiedade, instabilidade e destruição por impulso."],
+    ["Sílex · espelho de pedra", "Quem corta o falso e mostra a verdade: clareza, precisão e palavra que cura porque é exata.", "Quando a lâmina vira arma: crueldade, crítica que fere e verdade usada para humilhar."],
+    ["Tempestade", "Quem limpa o céu com chuva forte: renovação, energia coletiva e recomeço depois do trovão.", "Quando a tempestade não passa: caos, explosão emocional e desgosto que inunda tudo."],
+    ["Sol · senhor", "Quem ilumina e fecha o ciclo com honra: liderança, clareza e exemplo. O Sol como centro aparece em quase todas as culturas.", "Quando o sol queima: ego, autoritarismo e necessidade de ser o centro; a luz vira sombra dos outros."]
+  ];
+  /* Glifo do número em notação vigesimal maia: ponto = 1, barra = 5. */
+  function vigesimal(n) {
+    var wrap = document.createElement("div");
+    wrap.className = "zp-vigesimal";
+    wrap.setAttribute("role", "img");
+    wrap.setAttribute("aria-label", "Número " + n + " em pontos e barras: " +
+      (n % 5) + " ponto(s) e " + Math.floor(n / 5) + " barra(s)");
+    var dots = document.createElement("div");
+    dots.className = "zp-dots";
+    for (var i = 0; i < n % 5; i++) {
+      var d = document.createElement("span"); d.className = "zp-dot";
+      dots.appendChild(d);
+    }
+    wrap.appendChild(dots);
+    for (var b = 0; b < Math.floor(n / 5); b++) {
+      var bar = document.createElement("div"); bar.className = "zp-bar";
+      wrap.appendChild(bar);
+    }
+    return wrap;
+  }
   var TUPI = [
     ["Homem Velho", 12, 16, true], ["Potim (o Camarão)", 1, 16, false],
     ["Canoa", 2, 16, false], ["Veado", 3, 16, true],
@@ -355,6 +410,64 @@
     return p;
   }
 
+  function mod(x, n) { return ((x % n) + n) % n; }
+  /* Mesma conta do painel Lunar existente (rcExtras, GMT 584283):
+     d=0 -> 4 Ajaw 8 Kumk’u. Haab’: 348 = 17*20+8. */
+  function mayaInfo(date) {
+    var jdn = Math.floor(date.getTime() / 86400000 + 2440587.5 + 0.5);
+    var d = jdn - 584283;
+    var haab = mod(d + 348, 365);
+    var round = mod(d, 18980);
+    var lc = null;
+    if (d >= 0) {
+      var units = [144000, 7200, 360, 20, 1], rest = d, parts = [];
+      units.forEach(function (u) {
+        parts.push(Math.floor(rest / u)); rest %= u;
+      });
+      lc = parts.join(".");
+    }
+    return {
+      d: d, jdn: jdn,
+      number: mod(d + 3, 13) + 1,
+      dayIndex: mod(d + 19, 20),
+      tzolkinPos: mod(d + 159, 260) + 1,
+      haabDay: haab % 20,
+      haabMonth: Math.floor(haab / 20),
+      haabPos: haab + 1,
+      roundPos: round + 1,
+      roundLeft: 18980 - round,
+      longCount: lc
+    };
+  }
+  function nextSeason(date) {
+    var A = window.Astronomy;
+    if (!A || !A.Seasons) return null;
+    var names = [["mar_equinox", "Equinócio de março"],
+      ["jun_solstice", "Solstício de junho"],
+      ["sep_equinox", "Equinócio de setembro"],
+      ["dec_solstice", "Solstício de dezembro"]];
+    var found = null;
+    [date.getFullYear(), date.getFullYear() + 1].forEach(function (y) {
+      try {
+        var s = A.Seasons(y);
+        names.forEach(function (n) {
+          var when = s[n[0]] && s[n[0]].date;
+          if (when && when > date && (!found || when < found.when))
+            found = { name: n[1], when: when };
+        });
+      } catch (e) { /* ano fora do alcance do motor */ }
+    });
+    return found;
+  }
+  function bodyById(id) {
+    return state.bodies.filter(function (b) { return b.id === id; })[0];
+  }
+  function bodyLabel(b) {
+    var i = Math.floor(b.lon / 30);
+    return b.glyph + " " + b.name + " em " + SIGNS[i] + " " +
+      fmt(b.lon % 30) + "°" + (b.house ? " · Casa " + b.house : "");
+  }
+
   function renderInfo(date) {
     if (!infoBox) return;
     infoBox.replaceChildren();
@@ -405,7 +518,7 @@
       infoBox.appendChild(note("Aproximação pelo ano civil: o ano chinês vira " +
         "no Ano Novo Chinês (jan/fev), não em 1º de janeiro. Pilares de mês, " +
         "dia e hora (Ba Zi) com calendário lunissolar: fila."));
-    } else {
+    } else if (state.trad === "tupi") {
       infoBox.appendChild(note("Constelações Tupi-Guarani — reconstrução " +
         "moderna a partir de Germano Afonso. ★ = âncora sazonal documentada; " +
         "os demais são encaixe calculado. Não é zodíaco tupi histórico."));
@@ -422,6 +535,112 @@
       });
       infoBox.appendChild(note("Desenhar cada constelação no céu: fila " +
         "(Homem Velho já tem linhas conferidas)."));
+    } else {
+      /* Maia · Tzolk'in: engrenagem de ciclos ao lado do céu, sem bicho
+         em constelação e sem texto novo no mapa. */
+      var my = mayaInfo(date);
+      var big = document.createElement("p");
+      big.className = "zp-big";
+      big.textContent = my.number + " " + MAYA_DAYS[my.dayIndex] + " · " +
+        my.haabDay + " " + MAYA_MONTHS[my.haabMonth];
+      infoBox.appendChild(big);
+      var arch = MAYA_ARCH[my.dayIndex];
+      var card = document.createElement("div");
+      card.className = "zp-arch";
+      var glyphRow = document.createElement("div");
+      glyphRow.className = "zp-glyphrow";
+      glyphRow.appendChild(vigesimal(my.number));
+      var archTitle = document.createElement("div");
+      var archName = document.createElement("p");
+      archName.className = "zp-archname";
+      archName.textContent = my.number + " " + MAYA_DAYS[my.dayIndex] +
+        " — " + arch[0];
+      var archSub = document.createElement("p");
+      archSub.className = "zp-note";
+      archSub.textContent = "Glifo do número em pontos e barras " +
+        "(ponto = 1, barra = 5), como os maias contavam. Pesquise outra " +
+        "data na Máquina do Tempo e o animal do dia muda junto.";
+      archTitle.append(archName, archSub);
+      glyphRow.appendChild(archTitle);
+      card.appendChild(glyphRow);
+      var luz = document.createElement("p");
+      luz.className = "zp-luz";
+      luz.textContent = "☀ Lado luz — " + arch[1];
+      var sombra = document.createElement("p");
+      sombra.className = "zp-sombra";
+      sombra.textContent = "☾ Lado sombra — " + arch[2];
+      card.append(luz, sombra);
+      card.appendChild(note("Frases próprias, reinterpretadas das " +
+        "características tradicionais dos 20 nahuais na linguagem do " +
+        "Protocolo Violeta. Leitura tradicional simbólica, não fato nem " +
+        "previsão: luz e sombra são o mesmo arquétipo em dois sentidos."));
+      infoBox.appendChild(card);
+      infoBox.appendChild(note("Tzolk’in: 13 números × 20 nomes = 260 dias " +
+        "(hoje é o dia " + my.tzolkinPos + " de 260). Haab’: ano civil de " +
+        "365 dias (dia " + my.haabPos + " de 365" +
+        (my.haabMonth === 18 ? ", nos 5 dias Wayeb’" : "") + "). " +
+        "Mesma contagem GMT 584283 do painel Lunar do Atlas" +
+        (my.longCount ? "; Conta Longa " + my.longCount : "") + "."));
+      var gridDays = document.createElement("div");
+      gridDays.className = "zp-days";
+      MAYA_DAYS.forEach(function (name, i) {
+        var s = document.createElement("span");
+        s.textContent = name;
+        if (i === my.dayIndex) s.className = "zp-current";
+        gridDays.appendChild(s);
+      });
+      infoBox.appendChild(gridDays);
+      var season = nextSeason(date);
+      var sun = bodyById("body:Sun");
+      infoBox.appendChild(note("Sol e estações entram pelo Haab’ e pelo Sol " +
+        "de verdade: o Haab’ não tem bissexto e desliza ~1 dia a cada 4 anos " +
+        "contra as estações." + (season
+          ? " Próximo marco: " + season.name.toLowerCase() + " em " +
+            season.when.toLocaleDateString("pt-BR") + "."
+          : "")));
+      if (sun) infoBox.appendChild(infoButton(sun.id, bodyLabel(sun)));
+      var moon = bodyById("body:Moon");
+      if (moon) {
+        var moonText = bodyLabel(moon);
+        try {
+          var phase = window.Astronomy.MoonPhase(date);
+          var illum = window.Astronomy.Illumination("Moon", date);
+          moonText += " · " + ["Nova", "Crescente", "Quarto crescente",
+            "Gibosa crescente", "Cheia", "Gibosa minguante",
+            "Quarto minguante", "Minguante"][
+            Math.floor((phase + 22.5) / 45) % 8] + ", " +
+            Math.round(illum.phase_fraction * 100) + "% iluminada, idade ~" +
+            fmt(phase / 360 * 29.53) + " dias";
+        } catch (e) { /* fase indisponível nesta data */ }
+        infoBox.appendChild(infoButton(moon.id, moonText));
+      }
+      infoBox.appendChild(note("Lua: 46 Tzolk’ins ≈ 405 lunações " +
+        "(11.960 dias) — a fase volta quase no mesmo dia Tzolk’in."));
+      [["body:Venus", "Vênus: ciclo sinódico de ~584 dias, tabelado no " +
+          "Códice de Dresden; 5 ciclos ≈ 8 anos."],
+       ["body:Mars", "Marte: ciclo sinódico de ~780 dias = 3 Tzolk’ins; " +
+          "oposição quando a elongação chega perto de 180°."]]
+        .forEach(function (item) {
+          var b = bodyById(item[0]);
+          if (!b) return;
+          var label = bodyLabel(b);
+          try {
+            var el = window.Astronomy.Elongation(
+              item[0].slice(5), date);
+            label += " · elongação " + fmt(el.elongation) + "° (" +
+              (el.visibility === "morning" ? "estrela da manhã"
+                : el.visibility === "evening" ? "estrela da tarde"
+                : el.visibility) + ")";
+          } catch (e) { /* elongação indisponível nesta data */ }
+          infoBox.appendChild(infoButton(b.id, label));
+          infoBox.appendChild(note(item[1]));
+        });
+      var repeat = new Date(date.getTime() + my.roundLeft * 86400000);
+      infoBox.appendChild(note("Calendar Round: Tzolk’in + Haab’ só repetem " +
+        "a mesma combinação a cada 18.980 dias (52 anos Haab’). Hoje é o " +
+        "dia " + my.roundPos + " de 18.980; esta combinação volta em ~" +
+        repeat.getFullYear() + ". Clique em Sol, Lua, Vênus ou Marte para " +
+        "acender no mapa e ver a ligação entre eles."));
     }
     renderInterp();
   }
@@ -470,6 +689,22 @@
       ".zp-note{font-size:11px;color:var(--muted,#99a);margin:6px 0}" +
       ".zp-current{color:#ffe58a}" +
       ".zp-toggles{display:grid;grid-template-columns:1fr 1fr;gap:3px}" +
+      ".zp-big{font-size:18px;margin:6px 0;color:#ffe9b8}" +
+      ".zp-days{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;" +
+      "font-size:11px;color:var(--muted,#99a);margin:6px 0}" +
+      ".zp-arch{border:1px solid var(--line,#445);border-radius:10px;" +
+      "padding:8px;margin:6px 0}" +
+      ".zp-glyphrow{display:flex;gap:10px;align-items:center}" +
+      ".zp-vigesimal{display:flex;flex-direction:column;align-items:center;" +
+      "gap:3px;min-width:44px}" +
+      ".zp-dots{display:flex;gap:4px;min-height:9px}" +
+      ".zp-dot{width:9px;height:9px;border-radius:50%;background:#ffe58a;" +
+      "box-shadow:0 0 5px rgba(255,229,138,.9)}" +
+      ".zp-bar{width:42px;height:7px;border-radius:4px;background:#ffe58a;" +
+      "box-shadow:0 0 5px rgba(255,229,138,.7)}" +
+      ".zp-archname{font-size:15px;margin:2px 0;color:#ffe9b8}" +
+      ".zp-luz{font-size:12px;margin:6px 0;color:#ffe9b8}" +
+      ".zp-sombra{font-size:12px;margin:6px 0;color:#b49bdc}" +
       "#zodiacoInterp{white-space:pre-wrap;font-size:12px;margin-top:6px}";
     document.head.appendChild(style);
 
@@ -478,7 +713,8 @@
     var tabs = document.createElement("div");
     tabs.className = "zp-tabs";
     [["ocidental", "Ocidental · tropical"], ["hindu", "Hindu · védico"],
-     ["chines", "Chinês"], ["tupi", "Tupi-Guarani"]].forEach(function (t) {
+     ["chines", "Chinês"], ["tupi", "Tupi-Guarani"],
+     ["maia", "Maia · Tzolk’in"]].forEach(function (t) {
       var b = document.createElement("button");
       b.type = "button"; b.textContent = t[1]; b.dataset.trad = t[0];
       b.setAttribute("aria-pressed", String(state.trad === t[0]));
@@ -569,6 +805,7 @@
   window.AtlasZodiaco = {
     refresh: refresh,
     selected: function () { return Array.from(state.selected); },
-    select: toggleSelect
+    select: toggleSelect,
+    maya: function (date) { return mayaInfo(date || simulatedDate()); }
   };
 })();

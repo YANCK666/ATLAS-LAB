@@ -1180,12 +1180,13 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
   }
 
   function updateReadouts(date) {
-    const refDate = new Date(Date.UTC(2000, 0, 1));
-    const diffDays = Math.floor((date - refDate) / 86400000);
-    const kin = ((diffDays % 260) + 260) % 260;
-    const number = (kin % 13) + 1;
-    const signs = ["Imix", "Ik'", "Ak'bal", "K'an", "Chikchan", "Kimi", "Manik'", "Lamat", "Muluk", "Ok", "Chuwen", "Eb", "Ben", "Ix", "Men", "Kib'", "Kaban", "Etz'nab", "Kawak", "Ahau"];
-    const sign = signs[kin % 20];
+    /* GMT 584283, mesma conta do painel Lunar (rcExtras) e da aba Maia. */
+    const jdnTz = Math.floor(date.getTime() / 86400000 + 2440587.5 + 0.5);
+    const dTz = jdnTz - 584283;
+    const modTz = (x, n) => ((x % n) + n) % n;
+    const number = modTz(dTz + 3, 13) + 1;
+    const signs = ["Imix", "Ik’", "Ak’bal", "K’an", "Chikchan", "Kimi", "Manik’", "Lamat", "Muluk", "Ok", "Chuwen", "Eb’", "B’en", "Ix", "Men", "Kib’", "Kab’an", "Etz’nab’", "Kawak", "Ajaw"];
+    const sign = signs[modTz(dTz + 19, 20)];
     readTzolkin.textContent = `${number} ${sign}`;
 
     const jd = date.getTime() / 86400000 + 2440587.5;

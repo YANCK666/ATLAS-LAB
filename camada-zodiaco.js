@@ -965,7 +965,7 @@
       var hindu = state.compare.has("hindu");
       var ocidental = state.compare.has("ocidental");
       var zodiaco = state.compare.has("zodiaco");
-      if (!sel && !hindu && !ocidental && !zodiaco) return;
+      if (!state.arte) return; /* Yank: arte só na aba Arte */
       var s = Math.max(38, Math.min(120, c.spread * 1.5));
       var transform = "translate(" + c.x + " " + c.y + ") scale(" +
         (s / 100) + ") translate(-50 -50)";

@@ -125,6 +125,18 @@
 // a nova barreirinha R·φ² (varredura ~390,2°, saída ~39,7°).
 // Posições salvas antigas (dx/dy da v9) são migradas ×φ e
 // limitadas ao anel novo; salvamentos novos gravam versao:10.
+//
+// ADENDO 8 (2027-01-01, v11): Yank pediu uma segunda espiral de
+// proporção áurea saindo do centro norte do mapa, em outra cor,
+// para comparar com a vermelha espelhada do Mar Morto. Espiral
+// logarítmica dourada/âmbar (#f2c14e), centrada no Atlas
+// (400,400), ×φ a cada quarto de volta, mesmo sentido crescente
+// da existente, início bem perto do centro/polo norte (r0=12 px,
+// direção norte -90°, ponto 400/388) e corte exato na barreira
+// externa R·φ²=973,9 (varredura ~822,3°, ~2,28 voltas, razão
+// ~81,16, saída direção ~12,3° ESE). Toggle próprio embaixo de
+// Trópicos + bloco sincronizado no painel; sem textos internos,
+// camada desligada ao entrar e ativa ao Ampliar, como antes.
 (function () {
   'use strict';
   var PHI = (1 + Math.sqrt(5)) / 2; // 1,6180339887 — cravado
@@ -305,6 +317,45 @@
       cy: pontoBarreira[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
       'stroke-width': 2 }));
     g.appendChild(medida);
+
+    // SEGUNDA ESPIRAL ÁUREA (v11): dourada/âmbar, saindo do
+    // centro norte para comparar com a vermelha do Mar Morto.
+    // Logarítmica centrada no Atlas, ×φ/quarto de volta, mesmo
+    // sentido crescente, início r0=12 px direção norte (-90°),
+    // corte exato na barreira R·φ². Sem textos no mapa.
+    var raioNorte0 = 12;
+    var angNorte0 = -Math.PI / 2; // norte
+    var varreduraNorte = 90 * Math.log(R_FORA / raioNorte0) /
+      Math.log(PHI); // ~822,3°
+    var razaoNorte = R_FORA / raioNorte0; // ~81,16
+    var pontosNorte = [];
+    for (var passoN = 0; passoN < varreduraNorte; passoN += 2) {
+      var rrN = raioNorte0 * Math.pow(PHI, passoN / 90);
+      var aaN = angNorte0 + passoN * Math.PI / 180;
+      pontosNorte.push((CX + rrN * Math.cos(aaN)).toFixed(1) + ',' +
+        (CY + rrN * Math.sin(aaN)).toFixed(1));
+    }
+    var angNorteFinal = angNorte0 + varreduraNorte * Math.PI / 180;
+    var pontoNorteInicial = [CX + raioNorte0 * Math.cos(angNorte0),
+      CY + raioNorte0 * Math.sin(angNorte0)]; // (400, 388)
+    var pontoNorteBarreira = [CX + R_FORA * Math.cos(angNorteFinal),
+      CY + R_FORA * Math.sin(angNorteFinal)];
+    pontosNorte.push(pontoNorteBarreira[0].toFixed(1) + ',' +
+      pontoNorteBarreira[1].toFixed(1));
+    var espiralNorte = el('g', { id: 'novasTerrasEspiralNorte',
+      'pointer-events': 'none' });
+    espiralNorte.appendChild(el('polyline', {
+      points: pontosNorte.join(' '), fill: 'none',
+      stroke: '#f2c14e', 'stroke-width': 2.5,
+      'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+    espiralNorte.appendChild(el('circle', {
+      cx: pontoNorteInicial[0], cy: pontoNorteInicial[1], r: 5,
+      fill: '#f2c14e', stroke: '#fff', 'stroke-width': 2 }));
+    espiralNorte.appendChild(el('circle', {
+      cx: pontoNorteBarreira[0], cy: pontoNorteBarreira[1], r: 5,
+      fill: '#f2c14e', stroke: '#fff', 'stroke-width': 2 }));
+    g.appendChild(espiralNorte);
+
     window.AtlasNovasTerrasMedida = {
       marMorto: continente, bolinha: bolinhaSul,
       distanciaPx: distMedida, distanciaEmR: distMedida / R,
@@ -324,7 +375,20 @@
         voltas: varreduraGraus / 360, razaoTotal: razaoEspiral,
         crescimentoPorQuartoDeVolta: PHI,
         sentido: 'espelhada crescente: leste-sul-oeste-norte-NE',
-        fechaEm: pontoBarreira } };
+        fechaEm: pontoBarreira },
+      espiralCentroNorte: { polo: [CX, CY],
+        raioInicialPx: raioNorte0,
+        inicio: 'centro norte (polo norte, r=12px, direção -90°)',
+        pontoInicial: pontoNorteInicial,
+        anguloInicialGraus: -90,
+        raioFinalPx: R_FORA, pontoBarreira: pontoNorteBarreira,
+        anguloFinalGraus: angNorteFinal * 180 / Math.PI,
+        varreduraGraus: varreduraNorte,
+        voltas: varreduraNorte / 360, razaoTotal: razaoNorte,
+        crescimentoPorQuartoDeVolta: PHI,
+        cor: '#f2c14e',
+        sentido: 'crescente (mesmo da espelhada do Mar Morto)',
+        fechaEm: pontoNorteBarreira } };
 
     // Referência: árvore central / eixo estrutural no centro do Atlas.
     // Anel transparente ao redor — não cobre nem apaga a árvore.
@@ -540,6 +604,21 @@
     ).forEach(function (c) { if (c.checked !== ligada) c.checked = ligada; });
   }
 
+  // Estado único da espiral centro norte (v11): bloco do painel,
+  // toggle da lista principal e clones/espelhos.
+  function norteLigada() {
+    var alvo = document.getElementById('novasTerrasEspiralNorte');
+    return !alvo || alvo.style.display !== 'none';
+  }
+  function aplicarNorte(ligada) {
+    var alvo = document.getElementById('novasTerrasEspiralNorte');
+    if (alvo) alvo.style.display = ligada ? '' : 'none';
+    document.querySelectorAll(
+      '[data-novas-terras-bloco="novasTerrasEspiralNorte"], ' +
+      '[data-espiral-norte-toggle]'
+    ).forEach(function (c) { if (c.checked !== ligada) c.checked = ligada; });
+  }
+
   // Insere "Espiral φ — Mar Morto (espelhada)" embaixo do item
   // Trópicos, onde ele existir: lista principal (#layerControls) e
   // clones/espelhos do shell (painel visível de camadas). Mesmo
@@ -575,6 +654,49 @@
       lab.append(toggle, swatch,
         document.createTextNode('Espiral φ — Mar Morto (espelhada)'));
       rotulo.parentElement.insertBefore(lab, rotulo.nextSibling);
+      inseriu = true;
+    });
+    return inseriu;
+  }
+
+  // Insere "Espiral φ — Centro norte" logo depois do toggle do
+  // Mar Morto (ambos embaixo de Trópicos); se ele ainda não
+  // existir, logo embaixo de Trópicos. Mesmo padrão, sem IDs.
+  function inserirToggleNorte() {
+    var ancoras = document.querySelectorAll(
+      '#layerControls [data-layer="tropics"], ' +
+      '[data-atlas-control="layer.tropics"]');
+    var inseriu = false;
+    ancoras.forEach(function (cb) {
+      var rotulo = cb.closest('label') || cb.parentElement;
+      if (!rotulo || !rotulo.parentElement) return;
+      var seguinte = rotulo.nextElementSibling;
+      var ancora = rotulo;
+      if (seguinte && seguinte.hasAttribute('data-medida-phi-item')) {
+        ancora = seguinte;
+        seguinte = seguinte.nextElementSibling;
+      }
+      if (seguinte && seguinte.hasAttribute('data-espiral-norte-item')) {
+        inseriu = true; return;
+      }
+      var lab = document.createElement('label');
+      lab.className = rotulo.className || 'layeritem';
+      lab.setAttribute('data-espiral-norte-item', '1');
+      lab.title = 'Espiral áurea dourada saindo do centro norte ' +
+        'até a barreira das Novas Terras φ';
+      var toggle = document.createElement('input');
+      toggle.type = 'checkbox';
+      toggle.checked = norteLigada();
+      toggle.setAttribute('data-espiral-norte-toggle', '1');
+      toggle.addEventListener('change', function () {
+        aplicarNorte(toggle.checked);
+      });
+      var swatch = document.createElement('i');
+      swatch.className = 'swatch';
+      swatch.style.setProperty('--swatch', '#f2c14e');
+      lab.append(toggle, swatch,
+        document.createTextNode('Espiral φ — Centro norte'));
+      ancora.parentElement.insertBefore(lab, ancora.nextSibling);
       inseriu = true;
     });
     return inseriu;
@@ -641,6 +763,7 @@
       caixa2.append(titulo, dica);
       // Blocos liga/desliga no padrão das camadas do Atlas.
       [['novasTerrasMedida', 'Espiral φ (Mar Morto, espelhada)'],
+       ['novasTerrasEspiralNorte', 'Espiral φ (Centro norte)'],
        ['novasTerrasTerritorios', 'Territórios novos (editáveis)'],
        ['novasTerrasMarcas', 'Marcas φ (12)']].forEach(function (bloco) {
         var lab = document.createElement('label');
@@ -653,6 +776,10 @@
         cb.addEventListener('change', function () {
           if (bloco[0] === 'novasTerrasMedida') {
             aplicarMedida(cb.checked); // sincroniza lista principal
+            return;
+          }
+          if (bloco[0] === 'novasTerrasEspiralNorte') {
+            aplicarNorte(cb.checked); // sincroniza lista principal
             return;
           }
           var alvo = document.getElementById(bloco[0]);
@@ -702,6 +829,7 @@
     desenhar();
     moverControles();
     inserirToggleMedida();
+    inserirToggleNorte();
     if (caixa) caixa.addEventListener('change', aplicarEstado);
     // Espelhos/clones do painel de camadas sincronizam com o original.
     document.addEventListener('change', function (ev) {
@@ -711,6 +839,10 @@
       // mandam no mesmo estado único.
       if (t.hasAttribute && t.hasAttribute('data-medida-phi-toggle')) {
         aplicarMedida(t.checked);
+        return;
+      }
+      if (t.hasAttribute && t.hasAttribute('data-espiral-norte-toggle')) {
+        aplicarNorte(t.checked);
         return;
       }
       if (t === caixa || !caixa) return;
@@ -734,12 +866,14 @@
       tentativas++;
       var pronto = moverControles();
       inserirToggleMedida();
+      inserirToggleNorte();
       if (pronto || tentativas >= 20) clearInterval(relogio);
       aplicarEstado();
     }, 500);
     window.addEventListener('load', function () {
       moverControles();
       inserirToggleMedida();
+      inserirToggleNorte();
       aplicarEstado();
     }, { once: true });
     // Se o shell remontar a lista de camadas (espelho), o toggle
@@ -752,6 +886,7 @@
         setTimeout(function () {
           pendente = false;
           inserirToggleMedida();
+      inserirToggleNorte();
         }, 300);
       }).observe(document.body, { childList: true, subtree: true });
     }

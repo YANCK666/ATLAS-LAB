@@ -268,6 +268,14 @@
        clicar de novo tira só aquela. Começa vazio: nada aparece no
        mapa até selecionar. Chinês é o mesmo id em Mapas e no Lunar. */
     compare: new Set(),
+    /* Camadas sanfona (Yank 17:23): abrir/fechar é gesto separado de
+       selecionar/desselecionar. Abrir mostra as opções sem selecionar
+       nada no céu; fechar recolhe sem desselecionar o que está aceso.
+       Chaves: tradição em Mapas Astrais; "lunar:<trad>" no Lunar
+       (abrir o Chinês num painel não abre no outro; a seleção, sim,
+       continua sincronizada). Começa com Ocidental e Maia abertos,
+       nenhum selecionado. */
+    openLayers: new Set(["ocidental", "lunar:maia"]),
     /* Itens individuais persistentes (Yank 17:11): subpasta dentro de
        cada tradição. Selecionar só o Dragão no Chinês, voltar e somar
        uma constelação Tupi ou um signo do Zodíaco não apaga o Dragão.
@@ -933,36 +941,28 @@
     return b;
   }
 
-  /* Física da comparação: clicável = desclicável, seleção múltipla.
-     Adicionar foca a tradição (abre a sub-aba dela); tirar a focada
-     devolve o foco para outra sobreposta ou para o Zodíaco geral.
-     Chinês sincroniza Mapas Astrais <-> Lunar pelo mesmo id. */
+  /* Física da comparação + sanfona: selecionar/desselecionar (azul)
+     é gesto separado de abrir/fechar (barrinha ▸/▾). Selecionar abre
+     a camada para mostrar as opções; abrir sozinho NÃO seleciona;
+     fechar NÃO desseleciona o que está no céu; desselecionar não
+     fecha a camada. Chinês sincroniza a seleção Mapas <-> Lunar. */
+  function layerKeys(trad) {
+    if (trad === "maia") return ["lunar:maia"];
+    if (trad === "chines") return ["chines", "lunar:chines"];
+    return [trad];
+  }
+  function toggleLayerOpen(key) {
+    if (state.openLayers.has(key)) state.openLayers.delete(key);
+    else state.openLayers.add(key);
+    syncPanel(); /* só recolhe/mostra opções: céu intocado */
+  }
   function toggleTradition(trad) {
-    var mapTrads = ["ocidental", "hindu", "chines", "tupi",
-      "mesopotamia", "egito", "lugares"];
     if (state.compare.has(trad)) {
       state.compare.delete(trad);
-      if (state.view === trad) {
-        var rest = mapTrads.filter(function (t) {
-          return state.compare.has(t);
-        });
-        if (rest.length) {
-          state.view = rest[rest.length - 1];
-          state.mapTrad = state.view;
-        } else state.view = "zodiaco";
-      }
-      if (trad === "chines" && state.lunarTrad === "chines" &&
-          state.compare.has("maia")) state.lunarTrad = "maia";
-      if (trad === "maia" && state.lunarTrad === "maia" &&
-          state.compare.has("chines")) state.lunarTrad = "chines";
     } else {
       state.compare.add(trad);
       state.trad = trad;
-      if (mapTrads.indexOf(trad) >= 0) {
-        state.view = trad;
-        state.mapTrad = trad;
-      }
-      if (trad === "chines" || trad === "maia") state.lunarTrad = trad;
+      layerKeys(trad).forEach(function (k) { state.openLayers.add(k); });
     }
     refresh();
   }
@@ -1777,6 +1777,25 @@
       "@media (prefers-reduced-motion:reduce){.zp-egre svg{animation:none}}" +
       ".zp-tabs button[aria-pressed=true]{border-color:#6ecbff;color:#bfe9ff;" +
       "background:rgba(110,203,255,.18);box-shadow:0 0 0 1px #6ecbff inset}" +
+      /* Camadas sanfona: uma embaixo da outra; barrinha de
+         abrir/fechar separada do botão de selecionar (azul). */
+      ".zp-layers{display:flex;flex-direction:column;gap:6px;margin:8px 0}" +
+      ".zp-layer{border:1px solid var(--line,#445);border-radius:10px;overflow:hidden}" +
+      ".zp-layer-head{display:flex;align-items:stretch;gap:0}" +
+      ".zp-layer-sel{flex:1 1 auto;text-align:left;font:inherit;font-size:13px;" +
+      "cursor:pointer;border:0;border-top:3px solid var(--zp-c,#6ecbff);" +
+      "padding:9px 10px;min-height:42px;color:var(--ink,inherit);" +
+      "background:linear-gradient(160deg,color-mix(in srgb,var(--zp-c,#6ecbff) 24%,transparent),transparent 68%)}" +
+      ".zp-layer-sel.zp-sel{color:#dff3ff!important;font-weight:700;" +
+      "background:rgba(110,203,255,.32)!important;" +
+      "box-shadow:0 0 0 2px #6ecbff inset,0 0 9px rgba(110,203,255,.55)!important}" +
+      ".zp-check{display:inline-block;width:18px;color:#6ecbff;font-weight:700}" +
+      ".zp-layer-open{flex:0 0 46px;font:inherit;font-size:16px;cursor:pointer;" +
+      "border:0;border-left:1px solid var(--line,#445);border-top:3px solid var(--zp-c,#6ecbff);" +
+      "background:var(--soft,transparent);color:var(--ink,inherit);min-height:42px}" +
+      ".zp-layer-open:hover{background:rgba(110,203,255,.14)}" +
+      ".zp-layer-body{margin:0;border:0;border-top:1px solid var(--line,#445);" +
+      "border-radius:0}" +
       ".zp-info{display:block;width:100%;text-align:left;margin:4px 0;" +
       "line-height:1.35;overflow-wrap:break-word}" +
       /* Azulzinho do item selecionado (Tigre, Rato, constelação…):
@@ -1828,48 +1847,65 @@
 
     panel = document.createElement("div");
     panel.id = "zodiacoPacotePanel";
-    /* Sub-abas de Mapas Astrais, selecionáveis igual às de cima
-       (Superfície, Atmosfera): Zodíaco com as opções gerais dele e
-       uma sub-aba por tradição, cada uma com sua cor/egrégora;
-       seleção continua azulzinha. Maia/Tzolk'in não fica aqui:
-       mora no Lunar. Chinês aparece aqui e no Lunar, linkado. */
-    var VIEWS = [
-      ["zodiaco", "Zodíaco", "#c4a1f0", "✦"],
-      ["ocidental", "Ocidental · tropical", "#6ecbff", "✚"],
-      ["hindu", "Hindu · védico", "#ffb86b", "ॐ"],
-      ["chines", "Chinês", "#ff8a8a", "龍"],
-      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"],
-      ["mesopotamia", "Mesopotâmia · Enki/Ea", "#2dd4bf", "𒀭"],
-      ["egito", "Egito · decanos", "#f2c14e", "☥"],
-      ["lugares", "Lugares de observação", "#e3adff", "◎"]
-    ];
-    var tabs = document.createElement("div");
-    tabs.className = "zp-tabs";
-    VIEWS.forEach(function (t) {
-      var b = document.createElement("button");
-      b.type = "button"; b.dataset.view = t[0];
-      b.style.setProperty("--zp-c", t[2]);
+    /* Camadas sanfona (Yank 17:23): tradições uma embaixo da outra,
+       por camada. Cada camada tem dois gestos separados:
+       - botão do nome (✓/○): selecionar/desselecionar no céu, azul;
+       - barrinha ▸/▾: abrir/fechar as opções, sem selecionar nada.
+       Fechar não desseleciona; abrir não seleciona. Maia mora no
+       Lunar; Chinês aparece nos dois, seleção sincronizada. */
+    function layerRow(key, tradId, label, color, icon) {
+      var wrap = document.createElement("div");
+      wrap.className = "zp-layer";
+      wrap.style.setProperty("--zp-c", color);
+      var head = document.createElement("div");
+      head.className = "zp-layer-head";
+      var sel;
+      if (tradId) {
+        sel = document.createElement("button");
+        sel.type = "button";
+        sel.className = "zp-layer-sel";
+        sel.dataset.layerSelect = tradId;
+        sel.setAttribute("aria-pressed", String(state.compare.has(tradId)));
+        sel.title = "Selecionar/desselecionar " + label + " no céu " +
+          "(azul = selecionado). Sobrepõe sem apagar as outras.";
+        sel.onclick = function () { toggleTradition(tradId); };
+        var check = document.createElement("span");
+        check.className = "zp-check"; check.dataset.check = tradId;
+        check.setAttribute("aria-hidden", "true");
+        check.textContent = state.compare.has(tradId) ? "✓" : "○";
+        sel.appendChild(check);
+      } else {
+        sel = document.createElement("div");
+        sel.className = "zp-layer-sel";
+        sel.title = "Opções gerais do Zodíaco (a seleção fica nos " +
+          "toggles e signos dentro da camada)";
+      }
       var ico = document.createElement("span");
       ico.className = "zp-ico"; ico.setAttribute("aria-hidden", "true");
-      ico.textContent = t[3];
-      b.append(ico, document.createTextNode(t[1]));
-      b.setAttribute("aria-pressed",
-        String(t[0] === "zodiaco" ? state.view === "zodiaco"
-          : state.compare.has(t[0])));
-      b.title = t[0] === "zodiaco" ? "Opções gerais do Zodíaco"
-        : "Clique para sobrepor " + t[1] + " no mapa; clique em outra " +
-          "para comparar sem apagar esta; clique de novo para tirar";
-      b.onclick = function () {
-        if (t[0] === "zodiaco") { state.view = "zodiaco"; refresh(); }
-        else toggleTradition(t[0]);
-      };
-      tabs.appendChild(b);
-    });
-    panel.appendChild(tabs);
-    panel.appendChild(note("Comparar tradições: clique numa para puxar " +
-      "só ela; clique em outra para sobrepor na cor dela, sem apagar a " +
-      "primeira; clique de novo numa selecionada para tirar só ela."));
-
+      ico.textContent = icon;
+      sel.append(ico, document.createTextNode(label));
+      var open = document.createElement("button");
+      open.type = "button";
+      open.className = "zp-layer-open";
+      open.dataset.layerOpen = key;
+      open.setAttribute("aria-expanded",
+        String(state.openLayers.has(key)));
+      open.setAttribute("aria-label",
+        "Abrir/fechar opções de " + label);
+      open.title = "Abrir/fechar as opções de " + label +
+        " — abrir não seleciona, fechar não desseleciona";
+      open.textContent = state.openLayers.has(key) ? "▾" : "▸";
+      open.onclick = function () { toggleLayerOpen(key); };
+      head.append(sel, open);
+      var body = document.createElement("div");
+      body.className = "zp-sub zp-layer-body";
+      body.dataset.layerBody = key;
+      body.style.setProperty("--zp-c", color);
+      body.hidden = !state.openLayers.has(key);
+      setEgregore(body, tradId || "zodiaco");
+      wrap.append(head, body);
+      return { wrap: wrap, body: body };
+    }
     function toggleGrid(keys) {
       var grid = document.createElement("div");
       grid.className = "zp-toggles";
@@ -1891,11 +1927,17 @@
       return grid;
     }
 
-    /* Sub-aba Zodíaco: opções gerais do céu zodiacal. */
-    var zBox = document.createElement("div");
-    zBox.className = "zp-sub"; zBox.id = "zpZodiacoBox";
-    zBox.style.setProperty("--zp-c", "#c4a1f0");
-    setEgregore(zBox, "zodiaco");
+    panel.appendChild(note("Camadas: o botão do nome seleciona/" +
+      "desseleciona no céu (azulzinho); a barrinha ▸/▾ só abre/fecha " +
+      "as opções — abrir não seleciona e fechar não apaga o que está " +
+      "aceso. Sobreponha quantas quiser para comparar."));
+    var layers = document.createElement("div");
+    layers.className = "zp-layers";
+    panel.appendChild(layers);
+
+    /* Camada Zodíaco: opções gerais do céu zodiacal. */
+    var zLayer = layerRow("zodiaco", null, "Zodíaco", "#c4a1f0", "✦");
+    var zBox = zLayer.body; zBox.id = "zpZodiacoBox";
     zBox.appendChild(note("Opções do Zodíaco — valem para o céu inteiro. " +
       "Ligou, aparece; clicou de novo, desseleciona e sai."));
     zBox.appendChild(toggleGrid(["ecliptica", "arte", "asterismo", "glifos"]));
@@ -1925,79 +1967,74 @@
     };
     var clear = document.createElement("button");
     clear.type = "button"; clear.textContent = "Limpar seleção";
+    clear.title = "Apaga seleções do céu; as camadas abertas continuam abertas";
     clear.onclick = function () {
       state.selected.clear(); state.searchGlow = null;
       state.compare.clear(); state.items.clear(); refresh();
     };
     actions.append(all, clear);
     zBox.appendChild(actions);
-    panel.appendChild(zBox);
+    layers.appendChild(zLayer.wrap);
 
-    /* Sub-aba da tradição: Ocidental/Tropical traz Casas iguais e
-       Aspectos no mesmo padrão visual dos toggles novos (sem o
-       quadradinho antigo duplicado do núcleo). */
-    var tBox = document.createElement("div");
-    tBox.className = "zp-sub"; tBox.id = "zpTradBox";
-    setEgregore(tBox, state.mapTrad);
-    var ocBox = document.createElement("div");
-    ocBox.id = "zpOcidentalBox";
-    ocBox.appendChild(note("Opções do Ocidental · tropical:"));
-    ocBox.appendChild(toggleGrid(["casas", "aspectos"]));
-    tBox.appendChild(ocBox);
-    infoBox = document.createElement("div");
-    tBox.appendChild(infoBox);
-    interpBox = document.createElement("div");
-    interpBox.id = "zodiacoInterp";
-    tBox.appendChild(interpBox);
-    panel.appendChild(tBox);
-    /* Comparação expandida (falha testada v10): Hindu + Chinês têm
-       que ficar os dois abertos no painel, cada um na sua cor, não
-       só a última tradição clicada. As demais selecionadas ganham
-       caixa própria empilhada aqui. */
-    var compareBoxes = document.createElement("div");
-    compareBoxes.id = "zpCompareBoxes";
-    panel.appendChild(compareBoxes);
+    /* Uma camada sanfona por tradição, cada uma com suas opções
+       dentro dela (Hindu + Chinês abertos juntos, sem recolher). */
+    [["ocidental", "Ocidental · tropical", "#6ecbff", "✚"],
+     ["hindu", "Hindu · védico", "#ffb86b", "ॐ"],
+     ["chines", "Chinês", "#ff8a8a", "龍"],
+     ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"],
+     ["mesopotamia", "Mesopotâmia · Enki/Ea", "#2dd4bf", "𒀭"],
+     ["egito", "Egito · decanos", "#f2c14e", "☥"],
+     ["lugares", "Lugares de observação", "#e3adff", "◎"]]
+      .forEach(function (t) {
+        var layer = layerRow(t[0], t[0], t[1], t[2], t[3]);
+        if (t[0] === "ocidental") {
+          var ocBox = document.createElement("div");
+          ocBox.id = "zpOcidentalBox";
+          ocBox.appendChild(note("Opções do Ocidental · tropical:"));
+          ocBox.appendChild(toggleGrid(["casas", "aspectos"]));
+          layer.body.appendChild(ocBox);
+        }
+        var info = document.createElement("div");
+        info.dataset.layerInfo = t[0];
+        layer.body.appendChild(info);
+        if (t[0] === "ocidental") {
+          infoBox = info;
+          interpBox = document.createElement("div");
+          interpBox.id = "zodiacoInterp";
+          layer.body.appendChild(interpBox);
+        }
+        layers.appendChild(layer.wrap);
+      });
 
-    /* Lunar: tudo que é lunar mora aqui. Sub-abas Maia · Tzolk'in e
-       Chinês (lunissolar, linkado com Mapas Astrais: mesmo estado,
-       seleção azul sincronizada, sem duplicar controle). */
+    /* Lunar: tudo que é lunar mora aqui, também em camadas sanfona.
+       Maia · Tzolk'in e Chinês lunissolar (linkado com Mapas
+       Astrais: mesma seleção azul, abrir/fechar independente). */
     var lunarHost = $("reLunar");
     if (lunarHost && !$("zodiacoLunarPanel")) {
       var lunarPanel = document.createElement("div");
       lunarPanel.id = "zodiacoLunarPanel";
       lunarPanel.appendChild(note("Lunar — ciclos da Lua e calendários " +
-        "lunares/lunissolares. Maia · Tzolk’in mora aqui; o Chinês, por " +
-        "ser lunissolar (parte lunar, parte solar), também aparece aqui, " +
-        "linkado com Mapas Astrais."));
-      var lunarTabs = document.createElement("div");
-      lunarTabs.className = "zp-tabs";
+        "lunares/lunissolares, em camadas: nome seleciona no céu, " +
+        "barrinha ▸/▾ abre/fecha as opções. Maia · Tzolk’in mora aqui; " +
+        "o Chinês, lunissolar, também, linkado com Mapas Astrais."));
+      var lunarLayers = document.createElement("div");
+      lunarLayers.className = "zp-layers";
+      lunarPanel.appendChild(lunarLayers);
       [["maia", "Maia · Tzolk’in", "#ffe58a", "▲"],
        ["chines", "Chinês · lunissolar", "#ff8a8a", "龍"]]
         .forEach(function (t) {
-          var b = document.createElement("button");
-          b.type = "button"; b.dataset.lunarView = t[0];
-          b.style.setProperty("--zp-c", t[2]);
-          var ico = document.createElement("span");
-          ico.className = "zp-ico"; ico.setAttribute("aria-hidden", "true");
-          ico.textContent = t[3];
-          b.append(ico, document.createTextNode(t[1]));
-          b.setAttribute("aria-pressed", String(state.compare.has(t[0])));
-          b.title = "Clique para sobrepor " + t[1] + " no mapa; clique " +
-            "de novo para tirar. Chinês é o mesmo estado em Mapas Astrais.";
-          b.onclick = function () { toggleTradition(t[0]); };
-          lunarTabs.appendChild(b);
+          var layer = layerRow("lunar:" + t[0], t[0], t[1], t[2], t[3]);
+          var info = document.createElement("div");
+          info.dataset.layerInfo = t[0];
+          layer.body.appendChild(info);
+          if (t[0] === "maia") {
+            infoBoxLunar = info;
+            interpBoxLunar = document.createElement("div");
+            interpBoxLunar.className = "zp-interp";
+            layer.body.appendChild(interpBoxLunar);
+          }
+          lunarLayers.appendChild(layer.wrap);
         });
-      lunarPanel.appendChild(lunarTabs);
-      var lunarBox = document.createElement("div");
-      lunarBox.className = "zp-sub"; lunarBox.id = "zpLunarBox";
-      lunarBox.style.setProperty("--zp-c", "#ffe58a");
-      setEgregore(lunarBox, state.lunarTrad);
-      infoBoxLunar = document.createElement("div");
-      lunarBox.appendChild(infoBoxLunar);
-      interpBoxLunar = document.createElement("div");
-      interpBoxLunar.className = "zp-interp";
-      lunarBox.appendChild(interpBoxLunar);
-      lunarPanel.appendChild(lunarBox);
       var nativeLunar = $("rcLunar");
       if (nativeLunar && nativeLunar.parentNode === lunarHost)
         lunarHost.insertBefore(lunarPanel, nativeLunar);
@@ -2012,39 +2049,24 @@
 
   function syncPanel() {
     if (!panel) return;
-    panel.querySelectorAll("[data-view]").forEach(function (b) {
-      var v = b.dataset.view;
-      /* Azulzinho = tradição sobreposta (seleção múltipla); expandido
-         = sub-aba em foco. Zodíaco geral não é tradição sobreposta. */
-      b.setAttribute("aria-pressed",
-        String(v === "zodiaco" ? state.view === "zodiaco"
-          : state.compare.has(v)));
-      b.setAttribute("aria-expanded", String(state.view === v));
+    /* Sanfona: azul/✓ = selecionado no céu; ▾/▸ = opções abertas.
+       Os dois estados são independentes, em Mapas e no Lunar. */
+    document.querySelectorAll("[data-layer-select]").forEach(function (b) {
+      var on = state.compare.has(b.dataset.layerSelect);
+      b.classList.toggle("zp-sel", on);
+      b.setAttribute("aria-pressed", String(on));
     });
-    var zBox = $("zpZodiacoBox"), tBox = $("zpTradBox"),
-      ocBox = $("zpOcidentalBox");
-    if (zBox) zBox.hidden = state.view !== "zodiaco";
-    var colors = { ocidental: "#6ecbff", hindu: "#ffb86b",
-      chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a",
-      mesopotamia: "#2dd4bf", egito: "#f2c14e", lugares: "#e3adff" };
-    if (tBox) {
-      tBox.hidden = state.view === "zodiaco";
-      tBox.style.setProperty("--zp-c", colors[state.mapTrad] || "#6ecbff");
-      setEgregore(tBox, state.mapTrad);
-    }
-    if (ocBox) ocBox.hidden = state.mapTrad !== "ocidental";
-    /* Lunar: sub-aba ativa azulzinha; Chinês sincronizado com Mapas. */
-    document.querySelectorAll("[data-lunar-view]").forEach(function (b) {
-      var v = b.dataset.lunarView;
-      b.setAttribute("aria-pressed", String(state.compare.has(v)));
-      b.setAttribute("aria-expanded", String(state.lunarTrad === v));
+    document.querySelectorAll("[data-check]").forEach(function (c) {
+      c.textContent = state.compare.has(c.dataset.check) ? "✓" : "○";
     });
-    var lunarBox = $("zpLunarBox");
-    if (lunarBox) {
-      lunarBox.style.setProperty("--zp-c",
-        colors[state.lunarTrad] || "#ffe58a");
-      setEgregore(lunarBox, state.lunarTrad);
-    }
+    document.querySelectorAll("[data-layer-open]").forEach(function (b) {
+      var open = state.openLayers.has(b.dataset.layerOpen);
+      b.setAttribute("aria-expanded", String(open));
+      b.textContent = open ? "▾" : "▸";
+    });
+    document.querySelectorAll("[data-layer-body]").forEach(function (body) {
+      body.hidden = !state.openLayers.has(body.dataset.layerBody);
+    });
     panel.querySelectorAll("[data-zp-sign]").forEach(function (b) {
       var on = state.selected.has("sign:" + b.dataset.zpSign);
       b.classList.toggle("zp-sel", on);
@@ -2055,7 +2077,7 @@
     });
     /* Itens individuais (animais, constelações, lugares…): azul e
        aria-pressed sempre sincronizados com o estado, em qualquer
-       painel/caixa de comparação onde o botão estiver. */
+       camada onde o botão estiver. */
     document.querySelectorAll("[data-zp-item]").forEach(function (b) {
       var id = b.dataset.zpItem;
       var on = state.items.has(id) || state.selected.has(id);
@@ -2064,32 +2086,11 @@
     });
   }
 
-  function renderCompareBoxes(date) {
-    var host = $("zpCompareBoxes");
-    if (!host) return;
-    host.replaceChildren();
-    var mapTrads = ["ocidental", "hindu", "chines", "tupi",
-      "mesopotamia", "egito", "lugares"];
-    var labels = { ocidental: "Ocidental · tropical", hindu: "Hindu · védico",
-      chines: "Chinês", tupi: "Tupi-Guarani",
-      mesopotamia: "Mesopotâmia · Enki/Ea", egito: "Egito · decanos",
-      lugares: "Lugares de observação" };
-    mapTrads.forEach(function (trad) {
-      if (!state.compare.has(trad)) return;
-      if (trad === state.mapTrad && state.view !== "zodiaco") return;
-      var box = document.createElement("div");
-      box.className = "zp-sub";
-      box.style.setProperty("--zp-c", TRAD_COLORS[trad]);
-      setEgregore(box, trad);
-      var head = document.createElement("p");
-      head.className = "zp-archname";
-      head.style.color = TRAD_COLORS[trad];
-      head.textContent = labels[trad] + " · sobreposto";
-      box.appendChild(head);
-      var info = document.createElement("div");
-      box.appendChild(info);
-      renderInfoInto(info, trad, date);
-      host.appendChild(box);
+  /* Opções de cada camada renderizadas dentro dela (aberta ou
+     fechada): abrir/fechar só mostra/recolhe, sem redesenhar o céu. */
+  function renderLayerInfos(date) {
+    document.querySelectorAll("[data-layer-info]").forEach(function (info) {
+      renderInfoInto(info, info.dataset.layerInfo, date);
     });
   }
   var lastSig = "";
@@ -2097,9 +2098,7 @@
     var date = simulatedDate();
     compute(date);
     drawSvg();
-    renderInfoInto(infoBox, state.mapTrad, date);
-    renderCompareBoxes(date);
-    renderInfoInto(infoBoxLunar, state.lunarTrad, date);
+    renderLayerInfos(date);
     renderInterp();
     syncPanel();
   }
@@ -2136,6 +2135,8 @@
     select: toggleSelect,
     compare: function () { return Array.from(state.compare); },
     toggleTradition: toggleTradition,
+    openLayers: function () { return Array.from(state.openLayers); },
+    toggleLayerOpen: toggleLayerOpen,
     items: function () { return Array.from(state.items); },
     toggleItem: toggleItem,
     maya: function (date) { return mayaInfo(date || simulatedDate()); },

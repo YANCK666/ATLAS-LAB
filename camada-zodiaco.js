@@ -920,11 +920,13 @@
     refresh();
   }
   function itemButton(id, label) {
+    var on = state.items.has(id);
     var b = document.createElement("button");
     b.type = "button";
-    b.className = "zp-info" + (state.items.has(id) ? " zp-sel" : "");
-    b.setAttribute("aria-pressed", String(state.items.has(id)));
-    b.textContent = label;
+    b.className = "zp-info zp-item" + (on ? " zp-sel" : "");
+    b.dataset.zpItem = id;
+    b.setAttribute("aria-pressed", String(on));
+    b.textContent = (on ? "✓ " : "") + label;
     b.title = "Selecionar só este item e deixar ele lá; voltar e somar " +
       "outro de outra tradição não apaga este. Clique de novo para tirar.";
     b.onclick = function () { toggleItem(id); };
@@ -966,11 +968,13 @@
   }
 
   function infoButton(id, label) {
+    var on = state.selected.has(id);
     var b = document.createElement("button");
     b.type = "button";
-    b.className = "zp-info" + (state.selected.has(id) ? " zp-sel" : "");
-    b.setAttribute("aria-pressed", String(state.selected.has(id)));
-    b.textContent = label;
+    b.className = "zp-info zp-item" + (on ? " zp-sel" : "");
+    b.dataset.zpItem = id;
+    b.setAttribute("aria-pressed", String(on));
+    b.textContent = (on ? "✓ " : "") + label;
     b.onclick = function () { toggleSelect(id); };
     return b;
   }
@@ -1578,7 +1582,8 @@
     var hits = searchMatches(input.value);
     var sig = normText(input.value) + "|" + hits.map(function (h) {
       return h.id + (((h.tradId && state.compare.has(h.tradId)) ||
-        (h.itemId && state.items.has(h.itemId))) ||
+        (h.itemId && state.items.has(h.itemId)) ||
+        (h.selectId && state.selected.has(h.selectId))) ||
         (state.searchGlow && state.searchGlow.id === h.id) ? "*" : "");
     }).join(",");
     if (results.dataset.zpSig === sig &&
@@ -1774,8 +1779,17 @@
       "background:rgba(110,203,255,.18);box-shadow:0 0 0 1px #6ecbff inset}" +
       ".zp-info{display:block;width:100%;text-align:left;margin:4px 0;" +
       "line-height:1.35;overflow-wrap:break-word}" +
-      ".zp-info.zp-sel{border-color:#6ecbff;color:#bfe9ff;" +
-      "background:rgba(110,203,255,.20);box-shadow:0 0 0 1px #6ecbff inset}" +
+      /* Azulzinho do item selecionado (Tigre, Rato, constelação…):
+         especificidade alta + !important porque regras nativas de
+         botão do painel venciam a classe simples e o item
+         selecionava sem ficar azul (adendo Yank 17:22). */
+      "#zodiacoPacotePanel .zp-info.zp-sel,#zodiacoLunarPanel .zp-info.zp-sel," +
+      ".zp-info[aria-pressed=true]{border:2px solid #6ecbff!important;" +
+      "color:#dff3ff!important;background:rgba(110,203,255,.32)!important;" +
+      "box-shadow:0 0 0 1px #6ecbff inset,0 0 9px rgba(110,203,255,.55)!important;" +
+      "font-weight:700}" +
+      ".zp-search-hit[aria-pressed=true]{background:rgba(110,203,255,.30)!important;" +
+      "color:#dff3ff!important}" +
       ".zp-signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));" +
       "gap:4px;margin-top:6px}" +
       ".zp-signs .zp-info{margin:0}" +
@@ -2038,6 +2052,15 @@
     });
     panel.querySelectorAll("[data-zp-toggle]").forEach(function (box) {
       box.checked = toggleValue(box.dataset.zpToggle);
+    });
+    /* Itens individuais (animais, constelações, lugares…): azul e
+       aria-pressed sempre sincronizados com o estado, em qualquer
+       painel/caixa de comparação onde o botão estiver. */
+    document.querySelectorAll("[data-zp-item]").forEach(function (b) {
+      var id = b.dataset.zpItem;
+      var on = state.items.has(id) || state.selected.has(id);
+      b.classList.toggle("zp-sel", on);
+      b.setAttribute("aria-pressed", String(on));
     });
   }
 

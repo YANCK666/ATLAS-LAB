@@ -305,6 +305,15 @@
   function simulatedDate() {
     /* A data completa da Máquina do Tempo manda: trocar 01/01 para
        02/01 tem que trocar o animal maia junto (falha testada v10). */
+    var ymd = [($("inputYear") || {}).value, ($("inputMonth") || {}).value, ($("inputDay") || {}).value];
+    if (ymd.every(function(v){return v !== undefined && v !== ""; })) {
+      var baseYmd = new Date(0);
+      baseYmd.setFullYear(+ymd[0], +ymd[1] - 1, +ymd[2]);
+      var hYmd = parseFloat(($("timeSlider") || {}).value) || 0;
+      var sYmd = Math.round(hYmd * 3600);
+      baseYmd.setHours(Math.floor(sYmd / 3600), Math.floor(sYmd / 60) % 60, sYmd % 60, 0);
+      return baseYmd;
+    }
     var full = ($("inputFullDate") || {}).value;
     var mFull = /^(-?\d+)-(\d{1,2})-(\d{1,2})/.exec(full || "");
     if (mFull) {

@@ -141,6 +141,12 @@
       color: "#6ecbff",
       aliases: ["quadrado de pegaso", "great square", "pegasus square"],
       chains: [["Markab", "Scheat", "Alpheratz", "Algenib", "Markab"]] },
+    { id: "draco", label: "Draco",
+      type: "Constelação · o Dragão do céu do norte (diferente do Dragão chinês)",
+      color: "#6ecbff",
+      aliases: ["draco", "dragao", "dragon", "constelacao do dragao"],
+      chains: [["Thuban", "Edasich", "Aldhibah", "Altais", "Rastaban",
+        "Eltanin", "Grumium", "Kuma"]] },
     { id: "estrela-polar", label: "Estrela Polar",
       type: "Estrela · Polaris",
       color: "#6ecbff",
@@ -217,6 +223,37 @@
     ["Arapuca", 10, 16, false], ["Queixada da Anta e Eixu", 11, 16, false]
   ];
 
+  /* Referências antigas que Yank não conhecia (2027-01-01 17:16):
+     só fato documentado, reconstrução/aproximação rotulada no painel.
+     Mesopotâmia: céu em três caminhos — Enlil ao norte (declinação
+     > +17°), Anu na faixa do Equador (±17°) e Ea/Enki ao sul
+     (< −17°), nos catálogos Three Stars Each e MUL.APIN, que listam
+     dezenas de estrelas/constelações fora dos 12 signos. Egito: 36
+     decanos, grupos de estrelas dos períodos de 10 dias e das horas
+     da noite (tabelas diagonais em tampas de sarcófago, c. 2100 a.C.);
+     qual estrela é qual decano é proposta de estudiosos, não fato
+     fechado — por isso o anel aqui é esquemático (36 × 10°), sem
+     constelação inventada. Lugares de observação bem documentados
+     entram como pontos lat/lon na projeção do próprio Atlas. */
+  var MESO_ITEMS = [
+    ["caminhos", "Três caminhos do céu", "Enlil norte · Anu Equador ±17° · Ea/Enki sul", null],
+    ["pleiades", "MUL.MUL · Plêiades", "aglomerado no caminho de Anu", [["Electra", "Maia", "Alcyone", "Merope", "Taygeta", "Pleione", "Atlas"]]],
+    ["orion", "SIPA.AN.NA · Órion", "o Pastor Verdadeiro de Anu", [["Betelgeuse", "Bellatrix", "Mintaka", "Alnilam", "Alnitak", "Saiph", "Rigel", "Betelgeuse"]]],
+    ["sirius", "KAK.SI.SA · Sirius", "a Flecha", [["Sirius"]]],
+    ["aguia", "Águia · Altair", "constelação fora do zodíaco", [["Tarazed", "Altair", "Alshain"]]],
+    ["corvo", "Corvo", "constelação fora do zodíaco", [["Alchiba", "Gienah", "Algorab", "Kraz"]]],
+    ["iku", "IKU · Quadrado de Pégaso", "o Campo", [["Markab", "Scheat", "Alpheratz", "Algenib", "Markab"]]]
+  ];
+  var PLACES = [
+    ["eridu", "Eridu", "Mesopotâmia · templo E-Abzu de Enki/Ea", 30.815, 46.003, "#2dd4bf", "𒀭"],
+    ["babilonia", "Babilônia", "Mesopotâmia · catálogos MUL.APIN e zodíaco de 12", 32.536, 44.420, "#2dd4bf", "𒀭"],
+    ["nabta", "Nabta Playa", "Egito pré-dinástico · círculo e linhas megalíticas (alinhamentos propostos)", 22.510, 30.730, "#f2c14e", "☥"],
+    ["dendera", "Dendera", "Egito · teto com zodíaco e decanos (c. 50 a.C.)", 26.142, 32.670, "#f2c14e", "☥"],
+    ["copan", "Copán", "Maia clássico · calendário solar e estelas datadas", 14.838, -89.142, "#ffe58a", "▲"],
+    ["chichen", "Chichén Itzá", "Maia · El Caracol e os extremos de Vênus", 20.683, -88.568, "#ffe58a", "▲"],
+    ["stonehenge", "Stonehenge", "Britânia neolítica · eixo do solstício", 51.179, -1.826, "#c4a1f0", "◎"]
+  ];
+
   var state = {
     trad: "ocidental",
     /* Hierarquia (Yank 17:08): topo Mapas Astrais -> sub-abas Zodíaco,
@@ -250,6 +287,19 @@
   function fmt(v) { return v.toFixed(1).replace(".", ","); }
 
   function simulatedDate() {
+    /* A data completa da Máquina do Tempo manda: trocar 01/01 para
+       02/01 tem que trocar o animal maia junto (falha testada v10). */
+    var full = ($("inputFullDate") || {}).value;
+    var mFull = /^(-?\d+)-(\d{1,2})-(\d{1,2})/.exec(full || "");
+    if (mFull) {
+      var hFull = parseFloat(($("timeSlider") || {}).value) || 0;
+      var dFull = new Date(0);
+      dFull.setFullYear(+mFull[1], +mFull[2] - 1, +mFull[3]);
+      var sFull = Math.round(hFull * 3600);
+      dFull.setHours(Math.floor(sFull / 3600),
+        Math.floor(sFull / 60) % 60, sFull % 60, 0);
+      return dFull;
+    }
     var y = parseInt(($("inputYear") || {}).value, 10);
     if (!Number.isFinite(y)) y = new Date().getFullYear();
     var m = (parseInt(($("inputMonth") || {}).value, 10) || 1) - 1;
@@ -329,7 +379,8 @@
   /* ---------- SVG da camada ---------- */
   var gFios, gCompare, gItems, gArt, gGlyph, gLink, gHi;
   var TRAD_COLORS = { ocidental: "#6ecbff", hindu: "#ffb86b",
-    chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
+    chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a",
+    mesopotamia: "#2dd4bf", egito: "#f2c14e", lugares: "#e3adff" };
   function svgEl(tag, attrs) {
     var e = document.createElementNS(NS, tag);
     for (var k in attrs) e.setAttribute(k, attrs[k]);
@@ -350,11 +401,21 @@
       "#revbSigns polyline{stroke-width:1.15px;opacity:.58;" +
       "stroke-linecap:round}" +
       "label:has(> #rbSigns),label:has(> #rbHouses),label:has(> #rbAspects){display:none!important}" +
-      "#reZodiac>.layergrid{display:none!important}";
+      "#reZodiac .layergrid{display:none!important}";
     document.head.appendChild(style);
   }
   function pruneOldClock() {
     ensureDedupStyle();
+    /* Quadradinhos antigos duplicados (falha testada v10): clones do
+       shell de Casas iguais/Aspectos/Relógio acima das abas somem;
+       os controles nativos seguem no DOM, sincronizados por baixo.
+       Os toggles novos da camada (dentro do painel) ficam. */
+    document.querySelectorAll("#reZodiac label").forEach(function (label) {
+      if (label.closest("#zodiacoPacotePanel")) return;
+      var txt = label.textContent.trim();
+      if (/^(Casas iguais|Aspectos|Relógio e símbolos)/.test(txt))
+        label.style.display = "none";
+    });
     var g = $("revbSigns");
     if (!g) return;
     Array.from(g.children).forEach(function (el) {
@@ -435,6 +496,79 @@
     }));
     pts.forEach(function (p) { compareRing(p, 6, color); });
   }
+  /* Ponto geográfico na projeção do próprio Atlas (azimutal
+     equidistante, polo norte no centro, R=372): usa o d3 da página
+     com os mesmos parâmetros do núcleo. Sem d3, não inventa ponto. */
+  var geoProj = null;
+  function geoPoint(lat, lon) {
+    if (!window.d3 || !window.d3.geoAzimuthalEquidistant) return null;
+    if (!geoProj) geoProj = window.d3.geoAzimuthalEquidistant()
+      .rotate([0, -90]).scale(372 / Math.PI).translate([400, 400])
+      .clipAngle(180).angle(45);
+    var p = geoProj([lon, lat]);
+    return p && isFinite(p[0]) && isFinite(p[1]) ? { x: p[0], y: p[1] } : null;
+  }
+  /* Três caminhos: declinação vira raio na projeção polar do Atlas
+     (r = 372·(90−dec)/180), então ±17° são círculos concêntricos.
+     Anu é a faixa do Equador entre eles; Enlil dentro; Ea fora. */
+  function drawThreePaths(target) {
+    var keep = gCompare; gCompare = target;
+    var rAnuN = 372 * (90 - 17) / 180, rAnuS = 372 * (90 + 17) / 180;
+    gCompare.appendChild(svgEl("circle", { cx: 400, cy: 400, r: rAnuS,
+      fill: "rgba(45,212,191,.07)", stroke: "none" }));
+    gCompare.appendChild(svgEl("circle", { cx: 400, cy: 400, r: rAnuN,
+      fill: "rgba(110,203,255,.10)", stroke: "none" }));
+    [rAnuN, 372 * 90 / 180, rAnuS].forEach(function (r, i) {
+      gCompare.appendChild(svgEl("circle", { cx: 400, cy: 400, r: r,
+        fill: "none", stroke: TRAD_COLORS.mesopotamia,
+        "stroke-width": i === 1 ? 1.2 : 2.2,
+        "stroke-dasharray": i === 1 ? "2 7" : "7 5", opacity: .9,
+        style: "filter:drop-shadow(0 0 4px " + TRAD_COLORS.mesopotamia + ")" }));
+    });
+    gCompare = keep;
+  }
+  /* Decano n (0..35) sobre a eclíptica desenhada: interpola nos arcos
+     do núcleo, 3 decanos de 10° por signo. Anel esquemático. */
+  function decanPoint(n) {
+    var arcs = document.querySelectorAll("#revbSigns polyline");
+    if (arcs.length !== 12) return null;
+    var sign = Math.floor(n / 3), f = ((n % 3) + 0.5) / 3;
+    var pts = arcs[sign].getAttribute("points").trim().split(/\s+/)
+      .map(function (p) { var a = p.split(","); return { x: +a[0], y: +a[1] }; });
+    if (!pts.length) return null;
+    var pos = f * (pts.length - 1), a = pts[Math.floor(pos)],
+      b = pts[Math.min(pts.length - 1, Math.ceil(pos))];
+    return { x: a.x + (b.x - a.x) * (pos % 1),
+             y: a.y + (b.y - a.y) * (pos % 1) };
+  }
+  function drawDecans(target, only) {
+    var keep = gCompare; gCompare = target;
+    for (var n = 0; n < 36; n++) {
+      if (only !== null && only !== undefined && n !== only) continue;
+      var p = decanPoint(n);
+      if (!p) continue;
+      var big = only === n;
+      gCompare.appendChild(svgEl("path", {
+        d: "M" + p.x + " " + (p.y - (big ? 13 : 7)) + " L" +
+          (p.x + (big ? 9 : 5)) + " " + p.y + " L" + p.x + " " +
+          (p.y + (big ? 13 : 7)) + " L" + (p.x - (big ? 9 : 5)) + " " +
+          p.y + " Z",
+        fill: big ? TRAD_COLORS.egito : "rgba(242,193,78,.35)",
+        stroke: TRAD_COLORS.egito, "stroke-width": big ? 2.4 : 1.4,
+        style: "filter:drop-shadow(0 0 5px " + TRAD_COLORS.egito + ")" }));
+      if (big) compareRing(p, 20, TRAD_COLORS.egito);
+    }
+    gCompare = keep;
+  }
+  function drawPlace(target, place, bright) {
+    var p = geoPoint(place[3], place[4]);
+    if (!p) return;
+    var keep = gCompare; gCompare = target;
+    compareRing(p, bright ? 17 : 10, place[5], bright ? null : "4 4");
+    compareRing(p, bright ? 8 : 5, place[5]);
+    if (bright) compareGlyph(p, place[6], place[5], -22);
+    gCompare = keep;
+  }
   function drawCompare() {
     if (!gCompare) return;
     gCompare.replaceChildren();
@@ -472,6 +606,24 @@
         EXTRA_CHAINS.slice(0, 3).forEach(function (chain) {
           compareChain(chain, color, 2.6);
         });
+      } else if (trad === "mesopotamia") {
+        drawThreePaths(gCompare);
+        MESO_ITEMS.slice(1).forEach(function (item) {
+          (item[3] || []).forEach(function (chain) {
+            compareChain(chain, color, 1.9);
+          });
+        });
+        compareGlyph(bodyPoint("Lua"), "𒀭", color, -30);
+      } else if (trad === "egito") {
+        drawDecans(gCompare, null);
+        compareRing(bodyPoint("Sol"), 24, color, "3 6");
+        var sirius = starPoint("Sirius");
+        if (sirius) { compareRing(sirius, 15, color); compareGlyph(sirius, "☥", color, -20); }
+      } else if (trad === "lugares") {
+        PLACES.forEach(function (place) {
+          drawPlace(gCompare, place,
+            state.items.has("item:lugar:" + place[0]));
+        });
       } else if (trad === "maia") {
         var pts = ["Sol", "Lua", "Vênus", "Marte"].map(bodyPoint).filter(Boolean);
         if (pts.length > 2) gCompare.appendChild(svgEl("polygon", {
@@ -486,10 +638,16 @@
     });
   }
 
+  /* [nome PT, hanzi tradicional, pinyin, hanzi simplificado] —
+     busca multilíngue: dragão = long = 龍 = 龙, sem confundir com
+     a constelação Draco, que é outro recorte. */
   var CHINESE_ANIMALS = [
-    ["Rato", "鼠"], ["Boi", "牛"], ["Tigre", "虎"], ["Coelho", "兔"],
-    ["Dragão", "龍"], ["Serpente", "蛇"], ["Cavalo", "馬"], ["Cabra", "羊"],
-    ["Macaco", "猴"], ["Galo", "雞"], ["Cão", "狗"], ["Porco", "豬"]
+    ["Rato", "鼠", "shu", "鼠"], ["Boi", "牛", "niu", "牛"],
+    ["Tigre", "虎", "hu", "虎"], ["Coelho", "兔", "tu", "兔"],
+    ["Dragão", "龍", "long", "龙"], ["Serpente", "蛇", "she", "蛇"],
+    ["Cavalo", "馬", "ma", "马"], ["Cabra", "羊", "yang", "羊"],
+    ["Macaco", "猴", "hou", "猴"], ["Galo", "雞", "ji", "鸡"],
+    ["Cão", "狗", "gou", "狗"], ["Porco", "豬", "zhu", "猪"]
   ];
   /* Itens individuais sobrepostos, cada um na cor da tradição, sem
      texto interno no mapa. Chinês não ganha constelação inventada:
@@ -534,6 +692,24 @@
           }
         }
         gCompare = keep;
+      } else if (parts[1] === "mesopotamia") {
+        var mi = MESO_ITEMS.filter(function (x) {
+          return x[0] === parts[2];
+        })[0];
+        if (!mi) return;
+        if (mi[0] === "caminhos") drawThreePaths(gItems);
+        else (mi[3] || []).forEach(function (chain) {
+          gCompare = gItems;
+          compareChain(chain, TRAD_COLORS.mesopotamia, 3);
+          gCompare = keep;
+        });
+      } else if (parts[1] === "egito") {
+        drawDecans(gItems, +parts[2]);
+      } else if (parts[1] === "lugar") {
+        var place = PLACES.filter(function (x) {
+          return x[0] === parts[2];
+        })[0];
+        if (place) drawPlace(gItems, place, true);
       }
     });
   }
@@ -618,19 +794,6 @@
         gGlyph.appendChild(t);
       });
     }
-    state.items.forEach(function (id) {
-      var parts = id.split(":");
-      if (parts[1] === "chines") {
-        var a = CHINESE_ANIMALS.filter(function (x) {
-          return normText(x[0]) === parts[2];
-        })[0];
-        if (a) lines.push(a[1] + " " + a[0] + " (Chinês) selecionado — " +
-          "fica lá ao somar itens de outras tradições.");
-      } else if (parts[1] === "tupi" && TUPI[+parts[2]]) {
-        lines.push("❧ " + TUPI[+parts[2]][0] + " (Tupi-Guarani) " +
-          "selecionada — fica lá ao somar itens de outras tradições.");
-      }
-    });
     if (state.searchGlow) {
       /* Brilhinho da busca: linha ligando + estrelas em destaque, na cor
          do recorte (azul asterismo, dourado Órion, verde Tupi). */
@@ -644,12 +807,12 @@
         if (cps.length > 1) {
           gHi.appendChild(svgEl("polyline", {
             points: cps.map(function (p) { return p.x + "," + p.y; }).join(" "),
-            fill: "none", stroke: "rgba(20,10,40,.75)", "stroke-width": 6,
+            fill: "none", stroke: "rgba(255,255,255,.85)", "stroke-width": 7.5,
             "stroke-linejoin": "round", "stroke-linecap": "round"
           }));
           gHi.appendChild(svgEl("polyline", {
             points: cps.map(function (p) { return p.x + "," + p.y; }).join(" "),
-            fill: "none", stroke: glow.color, "stroke-width": 3,
+            fill: "none", stroke: glow.color, "stroke-width": 4.2,
             "stroke-linejoin": "round", "stroke-linecap": "round",
             style: "filter:drop-shadow(0 0 5px " + glow.color + ")"
           }));
@@ -773,7 +936,8 @@
      devolve o foco para outra sobreposta ou para o Zodíaco geral.
      Chinês sincroniza Mapas Astrais <-> Lunar pelo mesmo id. */
   function toggleTradition(trad) {
-    var mapTrads = ["ocidental", "hindu", "chines", "tupi"];
+    var mapTrads = ["ocidental", "hindu", "chines", "tupi",
+      "mesopotamia", "egito", "lugares"];
     if (state.compare.has(trad)) {
       state.compare.delete(trad);
       if (state.view === trad) {
@@ -874,6 +1038,24 @@
       fmt(b.lon % 30) + "°" + (b.house ? " · Casa " + b.house : "");
   }
 
+  /* Ano Novo Chinês (fronteira lunissolar): antes dele vale o ano
+     anterior. Ex.: 01/01/2027 ainda é Cavalo de Fogo (2026), não
+     Cabra — a Cabra só entra em 06/02/2027. Tabela de datas
+     conhecidas; fora dela, aproximação pelo ano civil rotulada. */
+  var CNY = { 2020: "01-25", 2021: "02-12", 2022: "02-01", 2023: "01-22",
+    2024: "02-10", 2025: "01-29", 2026: "02-17", 2027: "02-06",
+    2028: "01-26", 2029: "02-13", 2030: "02-03", 2031: "01-23",
+    2032: "02-11", 2033: "01-31", 2034: "02-19", 2035: "02-08",
+    2036: "01-28" };
+  function chineseYear(date) {
+    var y = date.getFullYear(), cny = CNY[y];
+    if (!cny) return { year: y, approx: true, cny: null };
+    var md = ("0" + (date.getMonth() + 1)).slice(-2) + "-" +
+      ("0" + date.getDate()).slice(-2);
+    return { year: md < cny ? y - 1 : y, approx: false,
+      cny: cny.split("-").reverse().join("/") + "/" + y };
+  }
+
   function renderInfoInto(infoBox, trad, date) {
     if (!infoBox) return;
     infoBox.replaceChildren();
@@ -916,13 +1098,13 @@
     } else if (trad === "chines") {
       var animals = CHINESE_ANIMALS.map(function (a) { return a[0]; });
       var elements = ["Madeira", "Fogo", "Terra", "Metal", "Água"];
-      var y = date.getFullYear();
-      infoBox.appendChild(note("Horóscopo chinês — ano de " + y + ": " +
+      var cy = chineseYear(date), y = cy.year;
+      infoBox.appendChild(note("Horóscopo chinês — ano chinês de " + y + ": " +
         animals[((y - 4) % 12 + 12) % 12] + " de " +
         elements[Math.floor((((y - 4) % 10) + 10) % 10 / 2)] + "."));
-      infoBox.appendChild(note("Aproximação pelo ano civil: o ano chinês vira " +
-        "no Ano Novo Chinês (jan/fev), não em 1º de janeiro. Pilares de mês, " +
-        "dia e hora (Ba Zi) com calendário lunissolar: fila."));
+      infoBox.appendChild(note(cy.approx
+        ? "Fora da tabela de Anos Novos Chineses: aproximação pelo ano civil. Pilares de mês, dia e hora (Ba Zi): fila."
+        : "Fronteira lunissolar respeitada: o ano chinês vira no Ano Novo Chinês (" + cy.cny + "), não em 1º de janeiro. Pilares de mês, dia e hora (Ba Zi): fila."));
       infoBox.appendChild(note("Calendário lunissolar: parte lunar (meses " +
         "pela Lua, Ano Novo Chinês) e parte solar (termos solares/jieqi, " +
         "solstícios e equinócios). Por isso o Chinês mora em Mapas Astrais " +
@@ -966,6 +1148,52 @@
         "apagar. Homem Velho acende as linhas conferidas; as demais " +
         "ganham selo verde na estação do período até o desenho de cada " +
         "constelação sair da fila."));
+    } else if (trad === "mesopotamia") {
+      infoBox.appendChild(note("Mesopotâmia · Enki/Ea — o céu era maior " +
+        "que o zodíaco: três caminhos dividiam a abóbada, Enlil ao norte " +
+        "(declinação acima de +17°), Anu na faixa do Equador (±17°) e " +
+        "Ea, o Enki, ao sul (abaixo de −17°). Os catálogos Three Stars " +
+        "Each e MUL.APIN listam dezenas de estrelas e constelações fora " +
+        "dos 12 signos; o zodíaco de 12 veio depois, dessa tradição."));
+      infoBox.appendChild(note("Enki, depois Ea, era o deus das águas " +
+        "doces subterrâneas (Abzu), da sabedoria e dos ofícios, com culto " +
+        "em Eridu e depois Babilônia e Assíria. Não é deus egípcio: no " +
+        "Egito, águas e sabedoria eram Nun, Ptah e Thoth."));
+      MESO_ITEMS.forEach(function (item) {
+        infoBox.appendChild(itemButton("item:mesopotamia:" + item[0],
+          "𒀭 " + item[1] + " — " + item[2]));
+      });
+      infoBox.appendChild(note("Selecione um item e deixe ele lá; somar " +
+        "outra tradição não apaga. Só desenha estrela que existir no " +
+        "céu desenhado."));
+    } else if (trad === "egito") {
+      infoBox.appendChild(note("Egito · 36 decanos — grupos de estrelas " +
+        "que marcavam os 36 períodos de 10 dias do ano civil e as horas " +
+        "da noite, nas tabelas diagonais pintadas em tampas de sarcófago " +
+        "(c. 2100 a.C.) e nos tetos astronômicos. Sirius era Sopdet, " +
+        "cujo nascimento helíaco anunciava a cheia do Nilo."));
+      infoBox.appendChild(note("Honesto: qual estrela exata é cada decano " +
+        "é proposta de estudiosos, não fato fechado. Por isso o anel no " +
+        "mapa é esquemático — 36 marcas de 10° sobre a eclíptica — sem " +
+        "constelação inventada. Em Dendera (c. 50 a.C.) decanos e signos " +
+        "já aparecem juntos."));
+      var decGrid = document.createElement("div");
+      decGrid.className = "zp-signs";
+      for (var dn = 0; dn < 36; dn++) {
+        decGrid.appendChild(itemButton("item:egito:" + dn,
+          "☥ Decano " + (dn + 1)));
+      }
+      infoBox.appendChild(decGrid);
+    } else if (trad === "lugares") {
+      infoBox.appendChild(note("Lugares de observação do céu — pontos " +
+        "reais na projeção do Atlas, cada cultura na sua cor. Selecione " +
+        "um para brilhar forte; selecionar a aba mostra todos. " +
+        "Alinhamentos são os documentados/propostos na literatura, " +
+        "rotulados como tal."));
+      PLACES.forEach(function (place) {
+        infoBox.appendChild(itemButton("item:lugar:" + place[0],
+          place[6] + " " + place[1] + " — " + place[2]));
+      });
     } else {
       /* Maia · Tzolk'in: engrenagem de ciclos ao lado do céu, sem bicho
          em constelação e sem texto novo no mapa. */
@@ -1097,6 +1325,31 @@
         }
       }
     });
+    state.items.forEach(function (id) {
+      var parts = id.split(":");
+      if (parts[1] === "chines") {
+        var a = CHINESE_ANIMALS.filter(function (x) {
+          return normText(x[0]) === parts[2];
+        })[0];
+        if (a) lines.push(a[1] + " " + a[0] + " (Chinês) selecionado — " +
+          "fica lá ao somar itens de outras tradições.");
+      } else if (parts[1] === "tupi" && TUPI[+parts[2]]) {
+        lines.push("❧ " + TUPI[+parts[2]][0] + " (Tupi-Guarani) " +
+          "selecionada — fica lá ao somar itens de outras tradições.");
+      } else if (parts[1] === "mesopotamia") {
+        var mi = MESO_ITEMS.filter(function (x) {
+          return x[0] === parts[2];
+        })[0];
+        if (mi) lines.push("𒀭 " + mi[1] + " (Mesopotâmia) — " + mi[2] + ".");
+      } else if (parts[1] === "egito") {
+        lines.push("☥ Decano " + (+parts[2] + 1) + " de 36 (Egito) — " +
+          "anel esquemático de 10°; estrela exata é proposta, não fato.");
+      } else if (parts[1] === "lugar") {
+        var pl = PLACES.filter(function (x) { return x[0] === parts[2]; })[0];
+        if (pl) lines.push(pl[6] + " " + pl[1] + " — " + pl[2] +
+          " (" + fmt(pl[3]) + "°, " + fmt(pl[4]) + "°).");
+      }
+    });
     if (state.searchGlow)
       lines.push("✦ " + state.searchGlow.label + " aceso pela busca — " +
         state.searchGlow.type + ".");
@@ -1110,12 +1363,15 @@
   /* ---------- Busca com brilhinho ---------- */
   function normText(v) {
     return String(v || "").normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "").toLowerCase().trim()
+      .replace(/[\u0300-\u036f]/g, "").replace(/[’'`]/g, "")
+      .toLowerCase().trim()
       .replace(/\s+/g, " ");
   }
   function searchMatches(query) {
     var q = normText(query);
-    if (q.length < 3) return [];
+    /* Hanzi e glifo valem com 1 caractere: 龍, ♈, ☥. */
+    if (q.length < 3 && !/[^\x00-\x7F]/.test(q)) return [];
+    if (!q) return [];
     var out = [];
     SEARCH_SKY.forEach(function (entry) {
       var names = [entry.label].concat(entry.aliases).map(normText);
@@ -1125,9 +1381,13 @@
       if (rank >= 0) out.push({ entry: entry, rank: rank });
     });
     /* Signos e corpos pelo nome/apelido: acendem pela seleção azul. */
+    var SIGN_EN = ["aries", "taurus", "gemini", "cancer", "leo", "virgo",
+      "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces"];
     SIGNS.forEach(function (name, i) {
-      if (normText(name).indexOf(q) === 0)
-        out.push({ rank: normText(name) === q ? 0 : 1, entry: {
+      if (normText(name).indexOf(q) === 0 || SIGN_EN[i].indexOf(q) === 0 ||
+          SIGN_GLYPH[i] === q)
+        out.push({ rank: normText(name) === q || SIGN_EN[i] === q ||
+          SIGN_GLYPH[i] === q ? 0 : 1, entry: {
           id: "sign:" + i, label: SIGN_GLYPH[i] + " " + name,
           type: "Constelação zodiacal · brilha na seleção",
           selectId: "sign:" + i } });
@@ -1146,21 +1406,120 @@
        Tupi pelo nome acendem como item persistente, sem apagar os
        outros itens já selecionados. */
     CHINESE_ANIMALS.forEach(function (a) {
-      if (normText(a[0]).indexOf(q) === 0)
-        out.push({ rank: normText(a[0]) === q ? 0 : 1, entry: {
+      var names = [normText(a[0]), a[1], a[2], a[3]];
+      /* Dragão/Draco/龍/long: mesmo resultado relacionado, recortes
+         distintos — item chinês aqui, constelação Draco no SEARCH_SKY. */
+      if (a[0] === "Dragão")
+        names = names.concat(["draco", "dragon"]);
+      if (names.some(function (n) { return n === q || n.indexOf(q) === 0; }))
+        out.push({ rank: names.indexOf(q) >= 0 ? 0 : 1, entry: {
           id: "item:chines:" + normText(a[0]),
-          label: a[1] + " " + a[0] + " · Chinês",
-          type: "Animal chinês · item que fica selecionado",
+          label: a[1] + " " + a[0] + " · Chinês (" + a[2] + ")",
+          type: "Animal chinês · item que fica selecionado" +
+            (a[0] === "Dragão" ? " (diferente da constelação Draco)" : ""),
           color: TRAD_COLORS.chines,
           itemId: "item:chines:" + normText(a[0]) } });
     });
+    if (["draco", "dragon", "long", "龍", "龙"].indexOf(q) >= 0) {
+      var draco = SEARCH_SKY.filter(function (e) {
+        return e.id === "draco";
+      })[0];
+      if (draco) out.push({ rank: q === "draco" ? 0 : 1, entry: draco });
+    }
+    var TUPI_ALIASES = { 1: ["potim", "camarao"], 4: ["mainamy", "beija flor"],
+      7: ["azim", "seriema"], 8: ["mainoi", "colibri"],
+      11: ["queixada", "eixu", "eichu"] };
     TUPI.forEach(function (t, i) {
-      if (normText(t[0]).indexOf(q) === 0 && i !== 0)
+      if ((normText(t[0]).indexOf(q) === 0 ||
+          (TUPI_ALIASES[i] || []).some(function (n) {
+            return n.indexOf(q) === 0;
+          })) && i !== 0)
         out.push({ rank: normText(t[0]) === q ? 0 : 1, entry: {
           id: "item:tupi:" + i, label: "❧ " + t[0] + " · Tupi-Guarani",
           type: "Constelação Tupi-Guarani · item que fica selecionado",
           color: TRAD_COLORS.tupi, itemId: "item:tupi:" + i } });
     });
+    /* Referências antigas e lugares de observação pelo nome. */
+    PLACES.forEach(function (place) {
+      if (normText(place[1]).indexOf(q) === 0)
+        out.push({ rank: normText(place[1]) === q ? 0 : 1, entry: {
+          id: "item:lugar:" + place[0],
+          label: place[6] + " " + place[1],
+          type: place[2] + " · ponto que brilha no mapa",
+          color: place[5], itemId: "item:lugar:" + place[0] } });
+    });
+    [["enki", "item:mesopotamia:caminhos", "𒀭 Enki/Ea · Mesopotâmia",
+      "Três caminhos do céu: Enlil, Anu (Equador) e Ea", "#2dd4bf"],
+     ["ea", "item:mesopotamia:caminhos", "𒀭 Ea/Enki · Mesopotâmia",
+      "Caminho sul do céu mesopotâmico", "#2dd4bf"],
+     ["mesopotamia", "item:mesopotamia:caminhos", "𒀭 Mesopotâmia",
+      "Três caminhos do céu e constelações MUL.APIN", "#2dd4bf"],
+     ["mul.apin", "item:mesopotamia:caminhos", "𒀭 MUL.APIN",
+      "Catálogo mesopotâmico de estrelas", "#2dd4bf"],
+     ["egito", "item:egito:0", "☥ Egito · decanos",
+      "36 decanos, relógio estelar", "#f2c14e"],
+     ["decano", "item:egito:0", "☥ Decanos egípcios",
+      "36 grupos de estrelas, períodos de 10 dias", "#f2c14e"],
+     ["decanos", "item:egito:0", "☥ Decanos egípcios",
+      "36 grupos de estrelas, períodos de 10 dias", "#f2c14e"]]
+      .forEach(function (r) {
+        if (r[0].indexOf(q) === 0 || q === r[0])
+          out.push({ rank: r[0] === q ? 0 : 1, entry: {
+            id: r[1], label: r[2], type: r[3], color: r[4],
+            itemId: r[1] } });
+      });
+    MESO_ITEMS.slice(1).forEach(function (item) {
+      if (normText(item[1]).indexOf(q) >= 0)
+        out.push({ rank: 1, entry: {
+          id: "item:mesopotamia:" + item[0],
+          label: "𒀭 " + item[1], type: item[2] + " · Mesopotâmia",
+          color: TRAD_COLORS.mesopotamia,
+          itemId: "item:mesopotamia:" + item[0] } });
+    });
+    /* Tradições e termos na língua original/EN/PT: selecionar acende
+       a tradição inteira sobreposta, desclicar tira. */
+    [["ocidental", ["western", "tropical", "ocidente"], "Ocidental · tropical"],
+     ["hindu", ["vedico", "vedic", "jyotisha", "nakshatra", "ayanamsa",
+       "hinduismo"], "Hindu · védico"],
+     ["chines", ["chinese", "zhongguo", "china", "bazi", "ba zi"],
+       "Chinês · lunissolar"],
+     ["tupi", ["guarani", "tupi-guarani", "indigena"], "Tupi-Guarani"],
+     ["maia", ["maya", "tzolkin", "tzolk'in", "haab", "nahual", "nahuais"],
+       "Maia · Tzolk'in"],
+     ["mesopotamia", ["sumer", "sumeria", "babilonia", "babylon",
+       "assiria", "assyria", "enuma"], "Mesopotâmia · Enki/Ea"],
+     ["egito", ["egypt", "kemet", "egipcio", "dendera"], "Egito · decanos"],
+     ["lugares", ["observatorio", "observatorios", "observatory",
+       "arqueoastronomia"], "Lugares de observação"]]
+      .forEach(function (r) {
+        var names = [r[0]].concat(r[1]);
+        if (names.some(function (n) { return n.indexOf(q) === 0; }))
+          out.push({ rank: names.indexOf(q) >= 0 ? 0 : 1, entry: {
+            id: "trad:" + r[0], label: r[2],
+            type: "Tradição · sobrepor no mapa (clique de novo para tirar)",
+            color: TRAD_COLORS[r[0]], tradId: r[0] } });
+      });
+    MAYA_DAYS.forEach(function (name) {
+      if (normText(name) === q)
+        out.push({ rank: 0, entry: {
+          id: "trad:maia", label: "▲ " + name + " · Maia",
+          type: "Nahual do Tzolk'in · abre/sobrepõe a tradição Maia",
+          color: TRAD_COLORS.maia, tradId: "maia" } });
+    });
+    [["sopdet", "Sirius", "☥ Sopdet · Sirius", "Egito: nascimento helíaco e a cheia do Nilo"],
+     ["sothis", "Sirius", "☥ Sothis · Sirius", "Egito: nascimento helíaco e a cheia do Nilo"],
+     ["sah", "Órion", "☥ Sah · Órion", "Egito: Sah no lugar de Órion"]]
+      .forEach(function (r) {
+        if (r[0].indexOf(q) === 0) {
+          var base = SEARCH_SKY.filter(function (e) {
+            return e.label === r[1];
+          })[0];
+          out.push({ rank: r[0] === q ? 0 : 1, entry: {
+            id: "alias:" + r[0], label: r[2], type: r[3],
+            color: TRAD_COLORS.egito,
+            chains: base ? base.chains : [[r[1]]] } });
+        }
+      });
     /* Qualquer estrela nomeada do céu desenhado, pelo nome exato. */
     document.querySelectorAll("#stars circle[data-atlas-name]")
       .forEach(function (el) {
@@ -1171,8 +1530,14 @@
           id: "star:" + name, label: name, type: "Estrela · brilha no mapa",
           color: "#6ecbff", chains: [[name]] } });
       });
+    var seenIds = {};
     return out.sort(function (a, b) { return a.rank - b.rank; })
-      .slice(0, 6).map(function (o) { return o.entry; });
+      .filter(function (o) {
+        if (seenIds[o.entry.id]) return false;
+        seenIds[o.entry.id] = true;
+        return true;
+      })
+      .slice(0, 8).map(function (o) { return o.entry; });
   }
   function ensureStarsOn() {
     var box = document.querySelector('[data-layer="stars"]');
@@ -1184,7 +1549,9 @@
   }
   function pickSearch(entry) {
     ensureStarsOn();
-    if (entry.itemId) {
+    if (entry.tradId) {
+      toggleTradition(entry.tradId);
+    } else if (entry.itemId) {
       toggleItem(entry.itemId);
     } else if (entry.selectId) {
       state.searchGlow = null;
@@ -1196,6 +1563,9 @@
         state.searchGlow.id === entry.id ? null : entry;
       refresh();
     }
+    var results = $("atlasResults");
+    if (results) delete results.dataset.zpSig;
+    setTimeout(injectSearchHits, 0);
     /* O céu pode redesenhar ao ligar as estrelas: reacende em seguida. */
     setTimeout(refresh, 80);
     setTimeout(refresh, 400);
@@ -1206,6 +1576,18 @@
     var input = $("atlasQuery"), results = $("atlasResults");
     if (!input || !results) return;
     var hits = searchMatches(input.value);
+    var sig = normText(input.value) + "|" + hits.map(function (h) {
+      return h.id + (((h.tradId && state.compare.has(h.tradId)) ||
+        (h.itemId && state.items.has(h.itemId))) ||
+        (state.searchGlow && state.searchGlow.id === h.id) ? "*" : "");
+    }).join(",");
+    if (results.dataset.zpSig === sig &&
+        results.querySelector(".zp-search-hit")) return;
+    results.dataset.zpSig = sig;
+    /* Deduplicar (falha testada v10): resultados e contador não
+       podem multiplicar a cada tecla/foco. */
+    Array.from(results.querySelectorAll(".zp-search-hit"))
+      .forEach(function (b) { b.remove(); });
     if (!hits.length) return;
     /* Remove duplicado nativo do mesmo nome: fica só o com brilhinho. */
     Array.from(results.querySelectorAll("button")).forEach(function (b) {
@@ -1225,15 +1607,24 @@
       var n = document.createElement("strong");
       n.textContent = "✦ " + entry.label;
       var t = document.createElement("small");
-      t.textContent = entry.type + " · clique para brilhar no mapa";
+      var active = (entry.tradId && state.compare.has(entry.tradId)) ||
+        (entry.itemId && state.items.has(entry.itemId)) ||
+        (state.searchGlow && state.searchGlow.id === entry.id) ||
+        (entry.selectId && state.selected.has(entry.selectId));
+      b.setAttribute("aria-pressed", String(!!active));
+      t.textContent = entry.type + (active
+        ? " · aceso — clique de novo para apagar"
+        : " · clique para brilhar no mapa");
       b.append(n, t);
       b.onclick = function () { pickSearch(entry); };
       results.prepend(b);
     });
     var status = $("atlasSearchStatus");
-    if (status && hits.length)
-      status.textContent = hits.length + " no céu com brilhinho · " +
-        status.textContent;
+    if (status && hits.length) {
+      var base = status.textContent
+        .replace(/^\d+ no céu com brilhinho · /, "");
+      status.textContent = hits.length + " no céu com brilhinho · " + base;
+    }
   }
   function hookSearch() {
     var input = $("atlasQuery");
@@ -1242,9 +1633,23 @@
     /* Depois do renderSearch nativo (listener registrado antes). */
     ["input", "focus"].forEach(function (ev) {
       input.addEventListener(ev, function () {
-        setTimeout(injectSearchHits, 0);
+        /* A busca nativa pode renderizar depois (assíncrona) e apagar
+           o injetado — ex.: "dragao" só mostrava Draco. Reinjeta em
+           tempos curtos, sempre deduplicando. */
+        [0, 60, 200, 600].forEach(function (ms) {
+          setTimeout(injectSearchHits, ms);
+        });
       });
     });
+    var results = $("atlasResults");
+    if (results && window.MutationObserver) {
+      var pending = false;
+      new MutationObserver(function () {
+        if (pending) return;
+        pending = true;
+        setTimeout(function () { pending = false; injectSearchHits(); }, 30);
+      }).observe(results, { childList: true });
+    }
   }
 
   /* Egrégora visual por tradição (2027-01-01 17:05, Yank): cada aba com
@@ -1297,7 +1702,23 @@
       "<path stroke='#4ade80' d='M300 34l12 18h-24z'/><circle cx='300' cy='44' r='3' fill='#4ade80' stroke='none'/>" +
       "<path d='M158 30a22 22 0 1 0 14 38 26 26 0 1 1-14-38z'/>" +
       "<circle cx='216' cy='158' r='3' fill='currentColor'/><circle cx='228' cy='158' r='3' fill='currentColor'/>" +
-      "<path d='M206 168h44'/>"
+      "<path d='M206 168h44'/>",
+    mesopotamia:
+      "<path d='M216 150h96M228 150v-18h72v18M240 132v-18h48v18M252 114v-18h24v18'/>" +
+      "<path d='M264 96V74M252 84h24'/><circle cx='264' cy='62' r='8'/>" +
+      "<path d='M150 138q18-22 40-14l18 10q-6 16-26 16t-32-12zM196 120q10-16 26-18'/>" +
+      "<path d='M132 60h56M132 76h56M132 92h56' stroke-dasharray='3 9'/>" +
+      "<circle cx='306' cy='44' r='2' fill='currentColor'/>",
+    egito:
+      "<circle cx='264' cy='52' r='16'/><path d='M264 68v72M240 88h48'/>" +
+      "<path d='M150 150l54-64 54 64zM204 86v64'/>" +
+      "<circle cx='306' cy='128' r='3' fill='currentColor'/>" +
+      "<path d='M118 44l3 8 8 3-8 3-3 8-3-8-8-3 8-3z'/>",
+    lugares:
+      "<circle cx='258' cy='84' r='46'/><circle cx='258' cy='84' r='30' stroke-dasharray='2 12'/>" +
+      "<path d='M258 30v18M258 120v18M204 84h18M294 84h18'/>" +
+      "<path d='M150 150v-34M138 150v-24M162 150v-24M132 116h36'/>" +
+      "<circle cx='258' cy='84' r='3' fill='currentColor'/>"
   };
   function setEgregore(box, view) {
     if (!box || box.dataset.egre === view) return;
@@ -1403,7 +1824,10 @@
       ["ocidental", "Ocidental · tropical", "#6ecbff", "✚"],
       ["hindu", "Hindu · védico", "#ffb86b", "ॐ"],
       ["chines", "Chinês", "#ff8a8a", "龍"],
-      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"]
+      ["tupi", "Tupi-Guarani", "#7cfc9a", "❧"],
+      ["mesopotamia", "Mesopotâmia · Enki/Ea", "#2dd4bf", "𒀭"],
+      ["egito", "Egito · decanos", "#f2c14e", "☥"],
+      ["lugares", "Lugares de observação", "#e3adff", "◎"]
     ];
     var tabs = document.createElement("div");
     tabs.className = "zp-tabs";
@@ -1512,6 +1936,13 @@
     interpBox.id = "zodiacoInterp";
     tBox.appendChild(interpBox);
     panel.appendChild(tBox);
+    /* Comparação expandida (falha testada v10): Hindu + Chinês têm
+       que ficar os dois abertos no painel, cada um na sua cor, não
+       só a última tradição clicada. As demais selecionadas ganham
+       caixa própria empilhada aqui. */
+    var compareBoxes = document.createElement("div");
+    compareBoxes.id = "zpCompareBoxes";
+    panel.appendChild(compareBoxes);
 
     /* Lunar: tudo que é lunar mora aqui. Sub-abas Maia · Tzolk'in e
        Chinês (lunissolar, linkado com Mapas Astrais: mesmo estado,
@@ -1580,7 +2011,8 @@
       ocBox = $("zpOcidentalBox");
     if (zBox) zBox.hidden = state.view !== "zodiaco";
     var colors = { ocidental: "#6ecbff", hindu: "#ffb86b",
-      chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a" };
+      chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a",
+      mesopotamia: "#2dd4bf", egito: "#f2c14e", lugares: "#e3adff" };
     if (tBox) {
       tBox.hidden = state.view === "zodiaco";
       tBox.style.setProperty("--zp-c", colors[state.mapTrad] || "#6ecbff");
@@ -1609,12 +2041,41 @@
     });
   }
 
+  function renderCompareBoxes(date) {
+    var host = $("zpCompareBoxes");
+    if (!host) return;
+    host.replaceChildren();
+    var mapTrads = ["ocidental", "hindu", "chines", "tupi",
+      "mesopotamia", "egito", "lugares"];
+    var labels = { ocidental: "Ocidental · tropical", hindu: "Hindu · védico",
+      chines: "Chinês", tupi: "Tupi-Guarani",
+      mesopotamia: "Mesopotâmia · Enki/Ea", egito: "Egito · decanos",
+      lugares: "Lugares de observação" };
+    mapTrads.forEach(function (trad) {
+      if (!state.compare.has(trad)) return;
+      if (trad === state.mapTrad && state.view !== "zodiaco") return;
+      var box = document.createElement("div");
+      box.className = "zp-sub";
+      box.style.setProperty("--zp-c", TRAD_COLORS[trad]);
+      setEgregore(box, trad);
+      var head = document.createElement("p");
+      head.className = "zp-archname";
+      head.style.color = TRAD_COLORS[trad];
+      head.textContent = labels[trad] + " · sobreposto";
+      box.appendChild(head);
+      var info = document.createElement("div");
+      box.appendChild(info);
+      renderInfoInto(info, trad, date);
+      host.appendChild(box);
+    });
+  }
   var lastSig = "";
   function refresh() {
     var date = simulatedDate();
     compute(date);
     drawSvg();
     renderInfoInto(infoBox, state.mapTrad, date);
+    renderCompareBoxes(date);
     renderInfoInto(infoBoxLunar, state.lunarTrad, date);
     renderInterp();
     syncPanel();
@@ -1624,7 +2085,9 @@
     hookSearch();
     if (!buildPanel()) return;
     var first = document.querySelector("#stars circle");
-    var sig = [($("inputYear") || {}).value, ($("inputMonth") || {}).value,
+    var sig = [($("inputFullDate") || {}).value,
+      ($("inputExactTime") || {}).value,
+      ($("inputYear") || {}).value, ($("inputMonth") || {}).value,
       ($("inputDay") || {}).value, ($("timeSlider") || {}).value,
       ($("observerLat") || {}).value, ($("observerLon") || {}).value,
       first ? first.getAttribute("cx") : "",
@@ -1635,6 +2098,10 @@
   }
 
   document.addEventListener("change", function () { lastSig = ""; });
+  document.addEventListener("input", function (e) {
+    if (e.target && /input(FullDate|ExactTime|Year|Month|Day)|timeSlider/
+      .test(e.target.id || "")) { lastSig = ""; setTimeout(tick, 0); }
+  });
   if (document.readyState === "loading")
     document.addEventListener("DOMContentLoaded", tick);
   else tick();
@@ -1654,6 +2121,12 @@
       if (hits.length) pickSearch(hits[0]);
       return hits.map(function (h) { return h.label; });
     },
+    references: function () {
+      return { mesopotamia: MESO_ITEMS.map(function (i) { return i[1]; }),
+        decanos: 36,
+        lugares: PLACES.map(function (i) { return i[1]; }) };
+    },
+    chineseYear: function (date) { return chineseYear(date || simulatedDate()); },
     searchGlow: function () {
       return state.searchGlow ? state.searchGlow.label : null;
     }

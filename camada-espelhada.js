@@ -44,6 +44,16 @@
 //   nomeada no Atlas, então entra pelas coordenadas na projeção dele).
 //   A proporção parte dali, aplica φ no raio a partir do centro e sai
 //   certinha na bolinha/cratera grifada de vermelho (tangência).
+// - ADENDO (2027-01-01): medida Mar Morto -> bolinha vermelha marcada
+//   com caneta no Paint desenhada e rotulada com as medidas reais
+//   (260,6 px = 0,70·R; círculo de raio igual a essa distância,
+//   centrado no Mar Morto, passa pela bolinha). HONESTO: essa
+//   distância NÃO é φ·R (601,9) nem fecha o φ radial do Mar Morto
+//   (ponto φ cai 176,4 px antes da bolinha, ângulo fechado pelo
+//   giro). Os círculos do Atlas/Novas Terras seguem R e R·φ com
+//   tangência na bolinha; a medida é referência, sem ajuste escondido.
+// - Blocos liga/desliga (padrão das camadas do Atlas) para: medida
+//   Mar Morto->bolinha, territórios novos e marcas φ.
 // - Os novos territórios entram como camada EDITÁVEL por cima, só na
 //   faixa externa: arrastar para mover, duplo clique para renomear,
 //   posições salvas no navegador e exportáveis em JSON, para mexerem
@@ -200,6 +210,41 @@
       style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
     rotCont.textContent = 'Mar Morto (Israel) — início φ → bolinha/cratera';
     g.appendChild(rotCont);
+    // Medida do adendo: Mar Morto -> bolinha vermelha (caneta/Paint).
+    var distMedida = Math.hypot(bolinhaSul[0] - continente[0],
+      bolinhaSul[1] - continente[1]);
+    var erroPhi = Math.hypot(bolinhaSul[0] - phiPonto[0],
+      bolinhaSul[1] - phiPonto[1]);
+    var medida = el('g', { id: 'novasTerrasMedida',
+      'pointer-events': 'none' });
+    medida.appendChild(el('circle', { cx: continente[0],
+      cy: continente[1], r: distMedida.toFixed(2), fill: 'none',
+      stroke: 'rgba(255,90,90,.55)', 'stroke-width': 2,
+      'stroke-dasharray': '3 7' }));
+    medida.appendChild(el('line', { x1: continente[0],
+      y1: continente[1], x2: bolinhaSul[0], y2: bolinhaSul[1],
+      stroke: '#ff5a5a', 'stroke-width': 2.5 }));
+    var rotMedida = el('text', {
+      x: (continente[0] + bolinhaSul[0]) / 2 + 14,
+      y: (continente[1] + bolinhaSul[1]) / 2 - 12,
+      fill: '#ff8a8a', 'font-size': 15, 'font-family': 'monospace',
+      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
+    rotMedida.textContent = 'medida Mar Morto → bolinha: ' +
+      distMedida.toFixed(1).replace('.', ',') + ' px = ' +
+      (distMedida / R).toFixed(2).replace('.', ',') + '·R Atlas';
+    medida.appendChild(rotMedida);
+    var rotErro = el('text', { x: phiPonto[0] + 12, y: phiPonto[1] + 26,
+      fill: '#ff8a8a', 'font-size': 14, 'font-family': 'monospace',
+      style: 'paint-order:stroke;stroke:rgba(0,0,0,.65);stroke-width:3px' });
+    rotErro.textContent = 'ponto φ radial: ' +
+      erroPhi.toFixed(1).replace('.', ',') + ' px antes da bolinha';
+    medida.appendChild(rotErro);
+    g.appendChild(medida);
+    window.AtlasNovasTerrasMedida = {
+      marMorto: continente, bolinha: bolinhaSul,
+      distanciaPx: distMedida, distanciaEmR: distMedida / R,
+      pontoPhiRadial: phiPonto, erroPhiPx: erroPhi,
+      raioAtlas: R, raioNovasTerras: R_FORA, phi: PHI };
     // Continentes de referência transformados com φ + giro travado,
     // do mesmo lado (sem espelhar): África com África, Austrália com
     // Austrália.
@@ -232,10 +277,14 @@
     var salvos = {};
     try { salvos = JSON.parse(localStorage.getItem(
       'atlas-novas-terras-territorios') || '{}'); } catch (e) { salvos = {}; }
+    // Formas PROVISÓRIAS (interpretação): no mapa de referência as
+    // terras extras formam um arco externo a oeste/noroeste/norte do
+    // disco interno. Só posição/porte geral vêm daí; o desenho é no
+    // estilo do Atlas, sem copiar o design de referência.
     var molde = [
-      { id: 'territorio-1', nome: 'Território novo 1', ang: -115, dist: 500, tam: 95 },
-      { id: 'territorio-2', nome: 'Território novo 2', ang: -165, dist: 510, tam: 80 },
-      { id: 'territorio-3', nome: 'Território novo 3', ang: -70,  dist: 505, tam: 72 }
+      { id: 'territorio-1', nome: 'Terra externa NO (provisório)', ang: -118, dist: 505, tam: 105, alonga: 1.7 },
+      { id: 'territorio-2', nome: 'Terra externa O (provisório)', ang: -168, dist: 515, tam: 88, alonga: 1.5 },
+      { id: 'territorio-3', nome: 'Terra externa N (provisório)', ang: -68,  dist: 510, tam: 76, alonga: 1.4 }
     ];
     molde.forEach(function (t) {
       var a = t.ang * Math.PI / 180;
@@ -248,8 +297,12 @@
       for (var i = 0; i < 10; i++) {
         var aa = i / 10 * Math.PI * 2;
         var rr = t.tam * (0.72 + 0.28 * Math.sin(aa * 3 + t.tam));
-        pts.push((cx + rr * Math.cos(aa)).toFixed(1) + ',' +
-                 (cy + rr * Math.sin(aa)).toFixed(1));
+        // alonga tangencialmente (arco externo), gira p/ acompanhar
+        var ex = rr * Math.cos(aa) * (t.alonga || 1);
+        var ey = rr * Math.sin(aa) * 0.72;
+        var ca = Math.cos(a + Math.PI / 2), sa = Math.sin(a + Math.PI / 2);
+        pts.push((cx + ex * ca - ey * sa).toFixed(1) + ',' +
+                 (cy + ex * sa + ey * ca).toFixed(1));
       }
       var forma = el('polygon', { points: pts.join(' '),
         fill: '#2e2340', stroke: '#c4a1f0',
@@ -380,6 +433,24 @@
         'mexer no mapa que já existe.';
       dica.style.cssText = 'color:var(--muted,#a996c0);font-size:11px';
       caixa2.append(titulo, dica);
+      // Blocos liga/desliga no padrão das camadas do Atlas.
+      [['novasTerrasMedida', 'Medida Mar Morto → bolinha'],
+       ['novasTerrasTerritorios', 'Territórios novos (editáveis)'],
+       ['novasTerrasMarcas', 'Marcas φ (12)']].forEach(function (bloco) {
+        var lab = document.createElement('label');
+        lab.className = 'layeritem';
+        lab.style.cssText = 'display:flex;gap:6px;align-items:center;' +
+          'font-size:12px;cursor:pointer';
+        var cb = document.createElement('input');
+        cb.type = 'checkbox'; cb.checked = true;
+        cb.dataset.novasTerrasBloco = bloco[0];
+        cb.addEventListener('change', function () {
+          var alvo = document.getElementById(bloco[0]);
+          if (alvo) alvo.style.display = cb.checked ? '' : 'none';
+        });
+        lab.append(cb, document.createTextNode(bloco[1]));
+        caixa2.append(lab);
+      });
     }
     if (rotulo && rotulo.parentElement !== caixa2) caixa2.append(rotulo);
     if (botao.parentElement !== caixa2) caixa2.append(botao);

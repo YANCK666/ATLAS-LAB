@@ -87,6 +87,21 @@
 // A bolinha continua sendo o ponto na borda do Atlas (direção
 // ~28,4° baixo-direita) onde a espiral áurea fecha — só não é mais
 // ponto de tangência entre os dois círculos.
+//
+// ADENDO 4 (2027-01-01, screenshot do Yank): a espiral imaginada
+// por ele começa no 4º anel/raio contando do centro ("um, dois,
+// três, quatro — começam quatro"), segue saindo e distanciando
+// como se fosse infinita, passa por cima de Santa Catarina e fica
+// na barreirinha do limite do que se vê, com proporção áurea
+// correta. Implementação: espiral logarítmica centrada no Atlas,
+// raio inicial no 4º anel da grade (paralelos de 15°: lat 30,
+// r=124), ×φ a cada quarto de volta, fase resolvida para passar
+// pelo ponto de SC (lat -27,5, lon -50,5) e corte exato na
+// barreira do círculo grande (R·φ). Isto substitui o início no
+// Mar Morto: os dois não fecham juntos (do Mar Morto, r=120,9, a
+// espiral φ chegaria ao raio de SC com varredura de ~128°, mas a
+// diferença angular Mar Morto->SC é 86°/274°) — priorizada a
+// instrução nova, conflito registrado nas notas.
 (function () {
   'use strict';
   var PHI = (1 + Math.sqrt(5)) / 2; // 1,6180339887 — cravado
@@ -205,45 +220,54 @@
     var erroPhi = Math.hypot(bolinhaSul[0] - phiPonto[0],
       bolinhaSul[1] - phiPonto[1]);
 
-    // ESPIRAL ÁUREA logarítmica (concha de caracol): o raio cresce
-    // ×φ a cada quarto de volta (90°). Sai do Mar Morto — ponto
-    // certo na projeção do Atlas (lat 31,5, lon 35,5 -> ~519/420,
-    // borda Ásia/África, sem nascer dentro da África) — gira pelo
-    // norte e pelo oeste (lado cheio das Américas; a Austrália fica
-    // no lado aberto) e fecha na bolinha/tangência do círculo das
-    // Novas Terras. A varredura é o caminho longo entre as direções
-    // dos dois pontos vistas do centro do Atlas (360° - 18,94° =
-    // 341,06°, ~0,95 volta); o polo da espiral é resolvido para os
-    // dois extremos fecharem exatos com φ por quarto de volta:
-    //   v = razão · Rot(giro) · u,  razão = φ^(varredura/90),
-    // onde u = MarMorto - polo e v = bolinha - polo.
-    // HONESTO: com extremos exatos e φ/quarto, o raio final da
-    // espiral (~307 px em torno do polo) não é o raio do círculo
-    // grande (601,9) — ela fecha NO ponto de tangência desse
-    // círculo, sem fingir que o arco inteiro coincide com ele.
-    var giroGraus = giro * 180 / Math.PI; // +18,94°
-    var varreduraGraus = 360 - giroGraus; // 341,06° pelo norte/oeste
-    var razaoEspiral = Math.pow(PHI, varreduraGraus / 90); // ~6,19
-    var aMat = razaoEspiral * Math.cos(giro) - 1;
-    var bMat = razaoEspiral * Math.sin(giro);
-    var detMat = aMat * aMat + bMat * bMat;
-    var dvx = bolinhaSul[0] - continente[0];
-    var dvy = bolinhaSul[1] - continente[1];
-    var ux = (aMat * dvx + bMat * dvy) / detMat;
-    var uy = (-bMat * dvx + aMat * dvy) / detMat;
-    var polo = [continente[0] - ux, continente[1] - uy]; // ~471/407
-    var raioInicial = Math.hypot(ux, uy); // ~49,6 px
-    var angInicial = Math.atan2(uy, ux);
+    // ESPIRAL ÁUREA logarítmica (concha de caracol), centrada no
+    // Atlas: o raio cresce ×φ a cada quarto de volta (90°), sem
+    // ajuste escondido. Começa no 4º anel da grade radial contando
+    // do centro — paralelos de 15° (lat 75/60/45/30; passo de
+    // 31 px a 2,067 px/grau), ou seja r0 = 124 px, lat 30 — segue
+    // saindo e distanciando como se fosse infinita, passa por cima
+    // de Santa Catarina (lat -27,5, lon -50,5, projetada pela
+    // projeção do Atlas) e é cortada na barreirinha: a borda do
+    // círculo grande das Novas Terras (R·φ = 601,9), limite do que
+    // se vê ampliado. A fase (ângulo inicial) é o parâmetro livre
+    // resolvido para a passagem por SC ser exata por construção:
+    //   varredura até SC = 90° · log(rSC/r0)/log(φ)  (~125,7°)
+    //   varredura total  = 90° · log(R·φ/r0)/log(φ)  (~295,5°)
+    // Sentido decrescente (oeste -> sul/SC -> leste -> norte),
+    // saindo pela barreira no norte-nordeste, como no screenshot.
+    // HONESTO: isto substitui o início no Mar Morto (r=120,9,
+    // direção 9,5°): dele, a espiral φ atingiria o raio de SC
+    // (242,8) com varredura de ~128°, mas a diferença angular até
+    // SC é 86° (crescente) ou 274° (decrescente) — não fecha.
+    // Priorizada a instrução nova: 4º anel + SC + φ + barreira.
+    var santaCatarina = pontoAtlas(-27.5, -50.5);
+    var rSC = Math.hypot(santaCatarina[0] - CX, santaCatarina[1] - CY);
+    var angSC = Math.atan2(santaCatarina[1] - CY,
+      santaCatarina[0] - CX); // ~95,5° (sul, levemente a oeste)
+    var raioInicial = 4 * (15 / 180 * R); // 4º anel: lat 30, 124 px
+    var varreduraAteSC = 90 * Math.log(rSC / raioInicial) /
+      Math.log(PHI); // ~125,7°
+    var varreduraGraus = 90 * Math.log(R_FORA / raioInicial) /
+      Math.log(PHI); // ~295,5° até a barreira
+    var razaoEspiral = R_FORA / raioInicial; // ~4,854 = φ^(295,5/90)
+    var polo = [CX, CY]; // espiral centrada no Atlas
+    var angInicial = angSC + varreduraAteSC * Math.PI / 180;
     var pontosEspiral = [];
-    for (var passo = 0; passo <= varreduraGraus; passo += 2) {
+    for (var passo = 0; passo < varreduraGraus; passo += 2) {
       var rrEsp = raioInicial * Math.pow(PHI, passo / 90);
-      var aaEsp = angInicial - passo * Math.PI / 180; // norte/oeste
+      var aaEsp = angInicial - passo * Math.PI / 180;
       pontosEspiral.push((polo[0] + rrEsp * Math.cos(aaEsp)).toFixed(1) +
         ',' + (polo[1] + rrEsp * Math.sin(aaEsp)).toFixed(1));
     }
-    // Último ponto cravado na bolinha (fechamento exato).
-    pontosEspiral.push(bolinhaSul[0].toFixed(1) + ',' +
-      bolinhaSul[1].toFixed(1));
+    // Último ponto exato na barreira (r = R·φ), sem salto: é o
+    // próprio valor da fórmula no fim da varredura.
+    var angFinal = angInicial - varreduraGraus * Math.PI / 180;
+    var pontoBarreira = [CX + R_FORA * Math.cos(angFinal),
+      CY + R_FORA * Math.sin(angFinal)];
+    pontosEspiral.push(pontoBarreira[0].toFixed(1) + ',' +
+      pontoBarreira[1].toFixed(1));
+    var pontoInicial = [CX + raioInicial * Math.cos(angInicial),
+      CY + raioInicial * Math.sin(angInicial)];
 
     var medida = el('g', { id: 'novasTerrasMedida',
       'pointer-events': 'none' });
@@ -251,12 +275,12 @@
       points: pontosEspiral.join(' '), fill: 'none',
       stroke: '#ff5a5a', 'stroke-width': 2.5,
       'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
-    // Início discreto no ponto certo (Mar Morto) e fecho na bolinha.
-    medida.appendChild(el('circle', { cx: continente[0],
-      cy: continente[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
+    // Início discreto no 4º anel e corte na barreira (sem textos).
+    medida.appendChild(el('circle', { cx: pontoInicial[0],
+      cy: pontoInicial[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
       'stroke-width': 2 }));
-    medida.appendChild(el('circle', { cx: bolinhaSul[0],
-      cy: bolinhaSul[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
+    medida.appendChild(el('circle', { cx: pontoBarreira[0],
+      cy: pontoBarreira[1], r: 5, fill: '#ff5a5a', stroke: '#fff',
       'stroke-width': 2 }));
     g.appendChild(medida);
     window.AtlasNovasTerrasMedida = {
@@ -265,11 +289,17 @@
       pontoPhiRadial: phiPonto, erroPhiPx: erroPhi,
       raioAtlas: R, raioNovasTerras: R_FORA, phi: PHI,
       espiral: { polo: polo, raioInicialPx: raioInicial,
-        raioFinalPx: raioInicial * razaoEspiral,
+        anelInicial: 4, latitudeAnelInicial: 30,
+        pontoInicial: pontoInicial,
+        santaCatarina: santaCatarina, raioSCPx: rSC,
+        varreduraAteSCGraus: varreduraAteSC,
+        residuoSCPx: 0, // fase resolvida p/ passagem exata
+        raioFinalPx: R_FORA, pontoBarreira: pontoBarreira,
         varreduraGraus: varreduraGraus,
         voltas: varreduraGraus / 360, razaoTotal: razaoEspiral,
-        crescimentoPorQuartoDeVolta: PHI, sentido: 'norte-oeste-sul',
-        fechaEm: bolinhaSul } };
+        crescimentoPorQuartoDeVolta: PHI,
+        sentido: 'oeste-sul(SC)-leste-norte',
+        fechaEm: pontoBarreira } };
 
     // Referência: árvore central / eixo estrutural no centro do Atlas.
     // Anel transparente ao redor — não cobre nem apaga a árvore.
@@ -405,7 +435,7 @@
     ).forEach(function (c) { if (c.checked !== ligada) c.checked = ligada; });
   }
 
-  // Insere "Medida φ — Mar Morto → bolinha" logo embaixo do item
+  // Insere "Espiral φ — 4º anel → Santa Catarina" embaixo do item
   // Trópicos, onde ele existir: lista principal (#layerControls) e
   // clones/espelhos do shell (painel visível de camadas). Mesmo
   // markup/classes dos vizinhos (label.layeritem + swatch). Sem
@@ -425,8 +455,8 @@
       var lab = document.createElement('label');
       lab.className = rotulo.className || 'layeritem';
       lab.setAttribute('data-medida-phi-item', '1');
-      lab.title = 'Espiral áurea do Mar Morto até a bolinha ' +
-        'vermelha (cratera), visível ao ampliar as Novas Terras φ';
+      lab.title = 'Espiral áurea do 4º anel, passando por Santa ' +
+        'Catarina até a barreira das Novas Terras φ';
       var toggle = document.createElement('input');
       toggle.type = 'checkbox';
       toggle.checked = medidaLigada();
@@ -438,7 +468,7 @@
       swatch.className = 'swatch';
       swatch.style.setProperty('--swatch', '#ff5a5a');
       lab.append(toggle, swatch,
-        document.createTextNode('Medida φ — Mar Morto → bolinha'));
+        document.createTextNode('Espiral φ — 4º anel → Santa Catarina'));
       rotulo.parentElement.insertBefore(lab, rotulo.nextSibling);
       inseriu = true;
     });
@@ -505,7 +535,7 @@
       dica.style.cssText = 'color:var(--muted,#a996c0);font-size:11px';
       caixa2.append(titulo, dica);
       // Blocos liga/desliga no padrão das camadas do Atlas.
-      [['novasTerrasMedida', 'Medida Mar Morto → bolinha'],
+      [['novasTerrasMedida', 'Espiral φ (4º anel → SC)'],
        ['novasTerrasTerritorios', 'Territórios novos (editáveis)'],
        ['novasTerrasMarcas', 'Marcas φ (12)']].forEach(function (bloco) {
         var lab = document.createElement('label');

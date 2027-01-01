@@ -54,6 +54,11 @@
 //   tangência na bolinha; a medida é referência, sem ajuste escondido.
 // - Blocos liga/desliga (padrão das camadas do Atlas) para: medida
 //   Mar Morto->bolinha, territórios novos e marcas φ.
+// - ADENDO 2 (2027-01-01): a opção de ativar/desativar a linha de
+//   medida também fica na lista principal "Camadas do Atlas", logo
+//   embaixo de "Trópicos", no mesmo padrão dos toggles vizinhos
+//   (Trópicos, Céu Estelar, Visual/radial verde), sincronizada nos
+//   dois sentidos com o bloco do painel Novas Terras φ.
 // - Os novos territórios entram como camada EDITÁVEL por cima, só na
 //   faixa externa: arrastar para mover, duplo clique para renomear,
 //   posições salvas no navegador e exportáveis em JSON, para mexerem
@@ -380,6 +385,61 @@
     ).forEach(function (c) { if (c.checked !== ligada) c.checked = ligada; });
   }
 
+  // Estado único da medida: bloco do painel Novas Terras φ, toggle
+  // da lista principal (embaixo de Trópicos) e clones/espelhos.
+  function medidaLigada() {
+    var alvo = document.getElementById('novasTerrasMedida');
+    return !alvo || alvo.style.display !== 'none';
+  }
+  function aplicarMedida(ligada) {
+    var alvo = document.getElementById('novasTerrasMedida');
+    if (alvo) alvo.style.display = ligada ? '' : 'none';
+    document.querySelectorAll(
+      '[data-novas-terras-bloco="novasTerrasMedida"], ' +
+      '[data-medida-phi-toggle]'
+    ).forEach(function (c) { if (c.checked !== ligada) c.checked = ligada; });
+  }
+
+  // Insere "Medida φ — Mar Morto → bolinha" logo embaixo do item
+  // Trópicos, onde ele existir: lista principal (#layerControls) e
+  // clones/espelhos do shell (painel visível de camadas). Mesmo
+  // markup/classes dos vizinhos (label.layeritem + swatch). Sem
+  // data-layer para não cair no handler genérico de camadas.
+  function inserirToggleMedida() {
+    var ancoras = document.querySelectorAll(
+      '#layerControls [data-layer="tropics"], ' +
+      '[data-atlas-control="layer.tropics"]');
+    var inseriu = false;
+    ancoras.forEach(function (cb) {
+      var rotulo = cb.closest('label') || cb.parentElement;
+      if (!rotulo || !rotulo.parentElement) return;
+      var seguinte = rotulo.nextElementSibling;
+      if (seguinte && seguinte.hasAttribute('data-medida-phi-item')) {
+        inseriu = true; return;
+      }
+      var lab = document.createElement('label');
+      lab.className = rotulo.className || 'layeritem';
+      lab.setAttribute('data-medida-phi-item', '1');
+      lab.title = 'Linha e círculo de medida: Mar Morto → bolinha ' +
+        'vermelha (cratera), visíveis ao ampliar as Novas Terras φ';
+      var toggle = document.createElement('input');
+      toggle.type = 'checkbox';
+      toggle.checked = medidaLigada();
+      toggle.setAttribute('data-medida-phi-toggle', '1');
+      toggle.addEventListener('change', function () {
+        aplicarMedida(toggle.checked);
+      });
+      var swatch = document.createElement('i');
+      swatch.className = 'swatch';
+      swatch.style.setProperty('--swatch', '#ff5a5a');
+      lab.append(toggle, swatch,
+        document.createTextNode('Medida φ — Mar Morto → bolinha'));
+      rotulo.parentElement.insertBefore(lab, rotulo.nextSibling);
+      inseriu = true;
+    });
+    return inseriu;
+  }
+
   function aplicarEstado() {
     var caixa = caixaOriginal();
     var g = document.getElementById('camadaEspelhada');
@@ -445,6 +505,10 @@
         cb.type = 'checkbox'; cb.checked = true;
         cb.dataset.novasTerrasBloco = bloco[0];
         cb.addEventListener('change', function () {
+          if (bloco[0] === 'novasTerrasMedida') {
+            aplicarMedida(cb.checked); // sincroniza lista principal
+            return;
+          }
           var alvo = document.getElementById(bloco[0]);
           if (alvo) alvo.style.display = cb.checked ? '' : 'none';
         });
@@ -491,11 +555,19 @@
     if (caixa) caixa.checked = false;
     desenhar();
     moverControles();
+    inserirToggleMedida();
     if (caixa) caixa.addEventListener('change', aplicarEstado);
     // Espelhos/clones do painel de camadas sincronizam com o original.
     document.addEventListener('change', function (ev) {
       var t = ev.target;
-      if (!t || t === caixa || !caixa) return;
+      if (!t) return;
+      // Clones do toggle de medida (sem listener próprio) também
+      // mandam no mesmo estado único.
+      if (t.hasAttribute && t.hasAttribute('data-medida-phi-toggle')) {
+        aplicarMedida(t.checked);
+        return;
+      }
+      if (t === caixa || !caixa) return;
       if (t.dataset && (t.dataset.layer === 'espelhada' ||
           t.dataset.atlasControl === 'layer.espelhada')) {
         caixa.checked = t.checked;
@@ -514,13 +586,29 @@
     var tentativas = 0;
     var relogio = setInterval(function () {
       tentativas++;
-      if (moverControles() || tentativas >= 20) clearInterval(relogio);
+      var pronto = moverControles();
+      inserirToggleMedida();
+      if (pronto || tentativas >= 20) clearInterval(relogio);
       aplicarEstado();
     }, 500);
     window.addEventListener('load', function () {
       moverControles();
+      inserirToggleMedida();
       aplicarEstado();
     }, { once: true });
+    // Se o shell remontar a lista de camadas (espelho), o toggle
+    // volta para embaixo de Trópicos, sem duplicar.
+    if (window.MutationObserver && document.body) {
+      var pendente = false;
+      new MutationObserver(function () {
+        if (pendente) return;
+        pendente = true;
+        setTimeout(function () {
+          pendente = false;
+          inserirToggleMedida();
+        }, 300);
+      }).observe(document.body, { childList: true, subtree: true });
+    }
   }
 
   if (document.readyState === 'loading') {

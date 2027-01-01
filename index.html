@@ -6991,6 +6991,6 @@ const sync=document.createElement('label');sync.innerHTML='<input type="checkbox
 const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);timer=null;play.textContent='▶';}play.onclick=()=>{if(timer){stop();return;}if(sc.checked||sel.options.length<2)return;play.textContent='■';timer=setInterval(()=>{sel.selectedIndex=(sel.selectedIndex+1)%sel.options.length;render();},1800);};b.onclick=()=>{p.hidden=!p.hidden;b.setAttribute('aria-pressed',String(!p.hidden));g.style.display=p.hidden?'none':'';if(p.hidden)stop();};}
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
-<script src="./camada-espelhada.js?v=3"></script>
+<script src="./camada-espelhada.js?v=4"></script>
 </body>
 </html>

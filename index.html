@@ -476,6 +476,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
                 <circle class="ring" cx="400" cy="400" r="370" />
               </g>
 
+              <g id="camadaEspelhada" pointer-events="none"></g>
               <g id="clockLayer">
                 <circle cx="400" cy="400" r="385" fill="none" stroke="var(--line)" stroke-width="1.5" />
                 <g id="clockTicks"></g>
@@ -508,7 +509,9 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
           <label class="layeritem"><input type="checkbox" data-layer="moon" checked><i class="swatch" style="--swatch:#e0e0e0"></i>Lua</label>
           <label class="layeritem"><input type="checkbox" data-layer="timezones" checked><i class="swatch" style="--swatch:#a996c0"></i>Fusos Horários</label>
           <label class="layeritem"><input type="checkbox" data-layer="sunMove" checked><i class="swatch" style="--swatch:#ffaa00"></i>Tempo Real</label>
+          <label class="layeritem"><input type="checkbox" data-layer="espelhada"><i class="swatch" style="--swatch:#c4a1f0"></i>Novas Terras φ (ampliação)</label>
         </div>
+        <button type="button" id="btnNovasTerras" aria-pressed="false" title="Ampliar ou não ampliar: expansão Novas Terras φ" style="margin-top:10px;padding:8px 12px;border:1px solid var(--accent);border-radius:8px;background:var(--soft);color:var(--ink);font:inherit;font-size:12px;cursor:pointer;">◎ Ampliar — Novas Terras φ</button>
         <div class="shadow-control">
           <strong>Sombra:</strong>
           <div class="shadow-switch" role="group" aria-label="Modo da sombra">
@@ -6988,5 +6991,6 @@ const sync=document.createElement('label');sync.innerHTML='<input type="checkbox
 const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);timer=null;play.textContent='▶';}play.onclick=()=>{if(timer){stop();return;}if(sc.checked||sel.options.length<2)return;play.textContent='■';timer=setInterval(()=>{sel.selectedIndex=(sel.selectedIndex+1)%sel.options.length;render();},1800);};b.onclick=()=>{p.hidden=!p.hidden;b.setAttribute('aria-pressed',String(!p.hidden));g.style.display=p.hidden?'none':'';if(p.hidden)stop();};}
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
+<script src="./camada-espelhada.js"></script>
 </body>
 </html>

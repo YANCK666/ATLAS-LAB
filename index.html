@@ -1179,7 +1179,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
     }
   }
 
-  function updateReadouts(date) { window.__atlasSimDate=date.getTime();
+  function updateReadouts(date) {
     /* GMT 584283, mesma conta do painel Lunar (rcExtras) e da aba Maia. */
     const jdnTz = Math.floor(date.getTime() / 86400000 + 2440587.5 + 0.5);
     const dTz = jdnTz - 584283;
@@ -1313,7 +1313,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
       drawStars(date);
       updateAstronomy(date);
       if(document.getElementById("atlasCalc22").dataset.ready)refreshCalc22(date);
-      if(document.getElementById("rbAstral").dataset.ready){refreshRevB(date);rcExtras(date);}
+      if(document.getElementById("rbAstral").dataset.ready){refreshRevB(date);} rcExtras(date);
       updateReadouts(date);
       updateClock(date);if(mode3&&rfFirst)rfLayout();
       for(const layer of [...atlasRegistry.values()].sort((a,b)=>Number(a.id)-Number(b.id)))if(layer.refresh)layer.refresh(date);
@@ -6993,6 +6993,6 @@ const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);t
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
 <script src="./camada-espelhada.js?v=11"></script>
-<script src="./camada-zodiaco.js?v=25"></script>
+<script src="./camada-zodiaco.js?v=26"></script>
 </body>
 </html>

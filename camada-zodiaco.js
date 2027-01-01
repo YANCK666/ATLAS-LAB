@@ -394,7 +394,7 @@
 
   /* ---------- SVG da camada ---------- */
   var gFios, gCompare, gItems, gArt, gNames, gGlyph, gLink, gHi;
-  var TRAD_COLORS = { ocidental: "#6ecbff", hindu: "#ffb86b",
+  var TRAD_COLORS = { zodiaco: "#c4a1f0", ocidental: "#6ecbff", hindu: "#ffb86b",
     chines: "#ff8a8a", tupi: "#7cfc9a", maia: "#ffe58a",
     mesopotamia: "#2dd4bf", egito: "#f2c14e", lugares: "#e3adff" };
   function svgEl(tag, attrs) {
@@ -492,9 +492,13 @@
      discreto para ponto/corpo sem desenho (Sol, Lua, planeta, lugar,
      estrela solta): pontinho preenchido, sem voltinha. */
   function compareRing(p, r, color) {
+    /* Marcador de ponto/corpo sem desenho: losanguinho na cor, não
+       bolinha genérica (Yank 17:39 — Ocidental cheio de bolinha). */
     if (!p) return;
-    gCompare.appendChild(svgEl("circle", {
-      cx: p.x, cy: p.y, r: Math.max(2.6, Math.min(4.2, r * .22)),
+    var d = Math.max(3.4, Math.min(5.4, r * .3));
+    gCompare.appendChild(svgEl("path", {
+      d: "M" + p.x + " " + (p.y - d) + " L" + (p.x + d) + " " + p.y +
+        " L" + p.x + " " + (p.y + d) + " L" + (p.x - d) + " " + p.y + " Z",
       fill: color, opacity: .95,
       style: "filter:drop-shadow(0 0 6px " + color + ")"
     }));
@@ -534,13 +538,8 @@
       "stroke-linecap": "round", opacity: 1,
       style: "filter:drop-shadow(0 0 5px " + color + ")"
     }));
-    pts.forEach(function (p) {
-      target.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 3.2, fill: "#ffffff", stroke: color,
-        "stroke-width": 1.6,
-        style: "filter:drop-shadow(0 0 6px " + color + ")"
-      }));
-    });
+    /* Sem bolinha em cada estrela (Yank 17:39): quem aparece é a
+       forma/fios da constelação inteiros na cor. */
   }
   /* Camada Símbolos: com o toggle Símbolos ligado, ou forçado quando
      o item/tradição está selecionado — aí o símbolo inteiro entra na
@@ -707,7 +706,7 @@
     state.compare.forEach(function (trad) {
       var color = TRAD_COLORS[trad];
       if (!color) return;
-      if (trad === "ocidental" || trad === "hindu") {
+      if (trad === "zodiaco" || trad === "ocidental" || trad === "hindu") {
         /* Ocidental/Hindu (Yank 17:36): nada de voltinha amarela/
            laranja em volta do signo — os fios da constelação e o
            desenho do bicho (em drawSvg) entram inteiros na cor da
@@ -721,13 +720,15 @@
         state.signPts.forEach(function (c, i) {
           if (!c) return;
           compareGlyph(c, SIGN_GLYPH[i], color,
-            trad === "hindu" ? -30 : 42, true);
-          drawName(c, SIGNS[i], color, trad === "hindu" ? -46 : 60, 13);
+            trad === "hindu" ? -30 : trad === "zodiaco" ? 6 : 42, true);
+          drawName(c, SIGNS[i], color,
+            trad === "hindu" ? -46 : trad === "zodiaco" ? -40 : 60, 13);
         });
         state.bodies.forEach(function (b) {
-          compareRing(bodyPoint(b.name), 11, color);
+          compareGlyph(bodyPoint(b.name), b.glyph, color, -10, true);
         });
-        if (trad === "ocidental") compareRing(ascPoint(), 13, color);
+        if (trad === "ocidental")
+          compareGlyph(ascPoint(), "ASC", color, -10, true);
       } else if (trad === "chines") {
         var sun = bodyPoint("Sol"), moon = bodyPoint("Lua");
         if (sun && moon) gCompare.appendChild(svgEl("line", {
@@ -735,7 +736,7 @@
           "stroke-width": 2.2, "stroke-dasharray": "7 5", opacity: .9,
           style: "filter:drop-shadow(0 0 4px " + color + ")"
         }));
-        compareRing(sun, 21, color); compareRing(moon, 21, color);
+        compareGlyph(sun, "☉", color, -12, true); compareGlyph(moon, "☽", color, -12, true);
         compareGlyph(moon, "龍", color, -28, true);
         drawName(moon, "China", color, -46, 15);
         if (moon) schematicArt({ x: moon.x + 52, y: moon.y - 44 },
@@ -763,10 +764,9 @@
           "zigurate", color, 52, true);
       } else if (trad === "egito") {
         drawDecans(gCompare, null);
-        compareRing(bodyPoint("Sol"), 24, color);
+        compareGlyph(bodyPoint("Sol"), "☉", color, -12, true);
         var sirius = starPoint("Sirius");
         if (sirius) {
-          compareRing(sirius, 15, color);
           compareGlyph(sirius, "☥", color, -20, true);
           drawName(sirius, "Sopdet · Sirius", color, -36, 13);
           schematicArt({ x: sirius.x + 44, y: sirius.y + 30 },
@@ -787,7 +787,7 @@
         }));
         /* Corpos da engrenagem: marcador discreto; quem entra inteiro
            na cor é o polígono dos ciclos e a pirâmide. */
-        pts.forEach(function (p) { compareRing(p, 27, color); });
+        ["☉", "☽", "♀", "♂"].forEach(function (g, gi) { if (pts[gi]) compareGlyph(pts[gi], g, color, -12, true); });
         compareGlyph(bodyPoint("Lua"), "▲", color, -34, true);
         var myDay = mayaInfo(simulatedDate());
         drawName(bodyPoint("Lua"),
@@ -926,7 +926,10 @@
          desselecionar. */
       var fiosTodos = toggleValue("asterismo");
       CHAINS.concat(EXTRA_CHAINS).forEach(function (chain, ci) {
-        var selChain = ci < 12 && state.selected.has("sign:" + ci);
+        var signLayerOn = state.compare.has("zodiaco") ||
+          state.compare.has("ocidental") || state.compare.has("hindu");
+        var selChain = ci < 12 && state.selected.has("sign:" + ci) &&
+          !signLayerOn;
         if (!fiosTodos && !selChain) return;
         var pts = chain.map(starPoint).filter(Boolean);
         if (pts.length < 2) return;
@@ -951,20 +954,31 @@
       var sel = state.selected.has("sign:" + i);
       var hindu = state.compare.has("hindu");
       var ocidental = state.compare.has("ocidental");
-      if (!state.arte && !sel && !hindu && !ocidental) return;
+      var zodiaco = state.compare.has("zodiaco");
+      if (!state.arte && !sel && !hindu && !ocidental && !zodiaco) return;
       var s = Math.max(38, Math.min(120, c.spread * 1.5));
       var transform = "translate(" + c.x + " " + c.y + ") scale(" +
         (s / 100) + ") translate(-50 -50)";
-      if (sel) {
+      if (hindu || ocidental || zodiaco) {
+        /* Desenho inteiro na cor de cada camada ativa, sobreposto
+           sem um apagar o outro (grosso embaixo, fino em cima). */
+        var layersOn = [];
+        if (hindu) layersOn.push(TRAD_COLORS.hindu);
+        if (zodiaco) layersOn.push(TRAD_COLORS.zodiaco);
+        if (ocidental) layersOn.push(TRAD_COLORS.ocidental);
+        layersOn.forEach(function (col, li) {
+          var path = glowPath(gArt, ART[i], transform, col,
+            li === layersOn.length - 1 ? 2.6 : 4.4);
+          path.style.cursor = "pointer";
+          path.addEventListener("click", function () {
+            toggleSelect("sign:" + i);
+          });
+        });
+      } else if (sel) {
         glowPath(gArt, ART[i], transform, "#6ecbff", 3.2)
           .addEventListener("click", function () {
             toggleSelect("sign:" + i);
           });
-      } else if (hindu || ocidental) {
-        if (hindu) glowPath(gArt, ART[i], transform,
-          TRAD_COLORS.hindu, ocidental ? 4.4 : 3.2);
-        if (ocidental) glowPath(gArt, ART[i], transform,
-          TRAD_COLORS.ocidental, 2.6);
       } else {
         var path = svgEl("path", {
           d: ART[i], fill: "#e3adff", "fill-opacity": .12,
@@ -1008,7 +1022,7 @@
     /* Camada Nomes dos signos/corpos: só com Nomes ligado. Quando uma
        tradição já nomeia os signos (Ocidental/Hindu), não duplica. */
     if (state.nomes) {
-      if (!state.compare.has("ocidental") && !state.compare.has("hindu"))
+      if (!state.compare.has("zodiaco") && !state.compare.has("ocidental") && !state.compare.has("hindu"))
         state.signPts.forEach(function (c, i) {
           drawName(c, SIGNS[i],
             state.selected.has("sign:" + i) ? "#6ecbff" : "#f2d8ff", -34, 13);
@@ -1044,17 +1058,12 @@
       });
       /* Estrelas do recorte: pontinho luminoso na cor, sem anel —
          quem contorna é o fio do asterismo acima. */
-      Object.keys(seen).forEach(function (name) {
-        var p = seen[name];
-        gHi.appendChild(svgEl("circle", {
-          cx: p.x, cy: p.y, r: 3.4, fill: "#ffffff", stroke: glow.color,
-          "stroke-width": 1.8,
-          style: "filter:drop-shadow(0 0 7px " + glow.color + ")"
-        }));
-      });
+      /* Sem bolinha nas estrelas: só o fio contornando a forma. */
     }
     var pts = selectedPoints();
-    for (var i = 0; i + 1 < pts.length; i++) {
+    var layerAllOn = state.compare.has("zodiaco") ||
+      state.compare.has("ocidental") || state.compare.has("hindu");
+    for (var i = 0; !layerAllOn && i + 1 < pts.length; i++) {
       /* Halo escuro por baixo + fio claro por cima: a ligação continua
          visível sobre a grade verde e sobre as constelações. */
       gLink.appendChild(svgEl("line", {
@@ -1068,27 +1077,19 @@
         "stroke-linecap": "round", opacity: 1,
         style: "filter:drop-shadow(0 0 4px rgba(110,203,255,1))"
       }));
-      gLink.appendChild(svgEl("circle", {
-        cx: (pts[i].x + pts[i + 1].x) / 2, cy: (pts[i].y + pts[i + 1].y) / 2,
-        r: 3.4, fill: "#6ecbff", stroke: "rgba(20,10,40,.8)",
-        "stroke-width": 1.4,
-        style: "filter:drop-shadow(0 0 4px rgba(110,203,255,1))"
-      }));
     }
     pts.forEach(function (p) {
       if (p.id.indexOf("sign:") === 0) {
-        /* Signo selecionado: desenho inteiro azul (em gArt) + fios da
-           constelação contornados aqui. Sem círculo em volta. */
+        /* Signo selecionado sozinho: fios contornados aqui. Com a
+           camada inteira ativa, a forma já vem na cor da camada
+           (drawCompare/gArt) — sem duplicar azul nem bolinha. */
+        if (layerAllOn) return;
         var c = state.signPts[+p.id.slice(5)];
         if (c) glowChain(gHi, c.pts, "#6ecbff", 2.6);
         return;
       }
       /* Corpo/ascendente sem desenho próprio: marcador discreto +
          símbolo inteiro na cor da seleção, contornado luminoso. */
-      gHi.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 4, fill: "#6ecbff",
-        style: "filter:drop-shadow(0 0 8px rgba(110,203,255,1))"
-      }));
       var body = state.bodies.filter(function (b) {
         return b.id === p.id;
       })[0];
@@ -1178,6 +1179,7 @@
      fechar NÃO desseleciona o que está no céu; desselecionar não
      fecha a camada. Chinês sincroniza a seleção Mapas <-> Lunar. */
   function layerKeys(trad) {
+    if (trad === "zodiaco") return ["zodiaco"];
     if (trad === "maia") return ["lunar:maia"];
     if (trad === "chines") return ["chines", "lunar:chines"];
     return [trad];
@@ -1187,13 +1189,51 @@
     else state.openLayers.add(key);
     syncPanel(); /* só recolhe/mostra opções: céu intocado */
   }
+  /* Camada inteira (Yank 17:38): clicar no nome seleciona TUDO
+     daquela camada no céu; clicar de novo desliga tudo dela. A
+     seta ▸/▾ só abre/fecha as opções, sem selecionar — item
+     específico é abrindo e escolhendo um. Vale para todas:
+     Zodíaco/Ocidental/Hindu (12 signos), Chinês (12 animais),
+     Tupi (12 períodos), Mesopotâmia (itens MUL.APIN), Egito
+     (36 decanos), Lugares (todos os pontos); Maia é a engrenagem
+     de ciclos inteira (não tem item individual de céu). */
+  function layerAllIds(trad) {
+    var sel = [], items = [], i;
+    if (trad === "zodiaco" || trad === "ocidental" || trad === "hindu")
+      for (i = 0; i < 12; i++) sel.push("sign:" + i);
+    else if (trad === "chines")
+      CHINESE_ANIMALS.forEach(function (a) {
+        items.push("item:chines:" + normText(a[0]));
+      });
+    else if (trad === "tupi")
+      TUPI.forEach(function (t, ti) { items.push("item:tupi:" + ti); });
+    else if (trad === "mesopotamia")
+      MESO_ITEMS.forEach(function (m) {
+        items.push("item:mesopotamia:" + m[0]);
+      });
+    else if (trad === "egito")
+      for (i = 0; i < 36; i++) items.push("item:egito:" + i);
+    else if (trad === "lugares")
+      PLACES.forEach(function (pl) { items.push("item:lugar:" + pl[0]); });
+    return { sel: sel, items: items };
+  }
   function toggleTradition(trad) {
     var on = !state.compare.has(trad);
+    var all = layerAllIds(trad);
     if (!on) {
       state.compare.delete(trad);
+      /* Signos são compartilhados Zodíaco/Ocidental/Hindu: só
+         desseleciona se nenhuma outra camada de signos ficar. */
+      var signLayerLeft = ["zodiaco", "ocidental", "hindu"].some(
+        function (t) { return state.compare.has(t); });
+      if (!signLayerLeft)
+        all.sel.forEach(function (id) { state.selected.delete(id); });
+      all.items.forEach(function (id) { state.items.delete(id); });
     } else {
       state.compare.add(trad);
       state.trad = trad;
+      all.sel.forEach(function (id) { state.selected.add(id); });
+      all.items.forEach(function (id) { state.items.add(id); });
       layerKeys(trad).forEach(function (k) { state.openLayers.add(k); });
     }
     refresh();
@@ -1671,6 +1711,9 @@
     Pluto: ["profundidade, morte e renascimento", "controle e obsessão"]
   };
   var TRAD_INFO = {
+    zodiaco: ["Zodíaco", "✦",
+      "Os 12 signos/constelações inteiros, forma e fios na cor violeta.",
+      "Desenho e asterismo de cada constelação zodiacal onde as estrelas estão."],
     ocidental: ["Ocidental · tropical", "✚",
       "Zodíaco tropical de 12 signos de 30° sobre a eclíptica, com casas e aspectos.",
       "Glifos e anéis nos centroides das constelações; corpos e ascendente onde estão agora."],
@@ -2608,8 +2651,9 @@
         sel.className = "zp-layer-sel";
         sel.dataset.layerSelect = tradId;
         sel.setAttribute("aria-pressed", String(state.compare.has(tradId)));
-        sel.title = "Selecionar/desselecionar " + label + " no céu " +
-          "(azul = selecionado). Sobrepõe sem apagar as outras.";
+        sel.title = "Selecionar/desselecionar TUDO de " + label +
+          " no céu (azul = selecionado). Para um item só, abra na " +
+          "seta ▸ e escolha. Sobrepõe sem apagar as outras.";
         sel.onclick = function () { toggleTradition(tradId); };
         var check = document.createElement("span");
         check.className = "zp-check"; check.dataset.check = tradId;
@@ -2647,7 +2691,7 @@
       body.dataset.layerBody = key;
       body.style.setProperty("--zp-c", color);
       body.hidden = !state.openLayers.has(key);
-      setEgregore(body, tradId || "zodiaco");
+      setEgregore(body, tradId);
       wrap.append(head, body);
       return { wrap: wrap, body: body };
     }
@@ -2672,16 +2716,17 @@
       return grid;
     }
 
-    panel.appendChild(note("Camadas: o botão do nome seleciona/" +
-      "desseleciona no céu (azulzinho); a barrinha ▸/▾ só abre/fecha " +
-      "as opções — abrir não seleciona e fechar não apaga o que está " +
-      "aceso. Sobreponha quantas quiser para comparar."));
+    panel.appendChild(note("Camadas: clicar no nome seleciona TUDO " +
+      "daquela camada no céu, desenho inteiro na cor (azulzinho); " +
+      "clicar de novo desliga tudo dela. A seta ▸/▾ só abre/fecha as " +
+      "opções, sem selecionar — item específico é abrindo e " +
+      "escolhendo um. Sobreponha quantas quiser para comparar."));
     var layers = document.createElement("div");
     layers.className = "zp-layers";
     panel.appendChild(layers);
 
     /* Camada Zodíaco: opções gerais do céu zodiacal. */
-    var zLayer = layerRow("zodiaco", null, "Zodíaco", "#c4a1f0", "✦");
+    var zLayer = layerRow("zodiaco", "zodiaco", "Zodíaco", "#c4a1f0", "✦");
     var zBox = zLayer.body; zBox.id = "zpZodiacoBox";
     zBox.appendChild(note("Opções do Zodíaco — valem para o céu inteiro. " +
       "Três camadas separadas: Nomes (rótulo), Símbolos (glifo) e Arte " +

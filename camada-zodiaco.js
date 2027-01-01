@@ -137,8 +137,8 @@
 
   var state = {
     trad: "ocidental",
-    arte: true,
-    glifos: true,
+    arte: false,   /* só aparece ao ativar o toggle ou selecionar */
+    glifos: false, /* idem */
     selected: new Set(),
     bodies: [],       /* {id,name,glyph,lon,house} */
     asc: null,
@@ -279,25 +279,33 @@
         pts: pts
       };
     });
-    if (toggleValue("asterismo")) {
-      /* Fios das 12 zodiacais + complementares, estrela a estrela. */
-      CHAINS.concat(EXTRA_CHAINS).forEach(function (chain) {
+    {
+      /* Fios das 12 zodiacais + complementares, estrela a estrela.
+         Todos só com o Asterismo ativado; a cadeia do signo selecionado
+         aparece azulzinha mesmo com o toggle desligado, e sai ao
+         desselecionar. */
+      var fiosTodos = toggleValue("asterismo");
+      CHAINS.concat(EXTRA_CHAINS).forEach(function (chain, ci) {
+        var selChain = ci < 12 && state.selected.has("sign:" + ci);
+        if (!fiosTodos && !selChain) return;
         var pts = chain.map(starPoint).filter(Boolean);
         if (pts.length < 2) return;
         gFios.appendChild(svgEl("polyline", {
           points: pts.map(function (p) { return p.x + "," + p.y; }).join(" "),
-          fill: "none", stroke: "#b49bdc", "stroke-width": 1.3, opacity: 0.85,
+          fill: "none", stroke: selChain ? "#6ecbff" : "#b49bdc",
+          "stroke-width": selChain ? 2.4 : 1.3, opacity: selChain ? 1 : 0.85,
           "stroke-linejoin": "round",
           style: "filter:drop-shadow(0 0 2px rgba(180,155,220,.8))"
         }));
       });
     }
-    if (state.arte) state.signPts.forEach(function (c, i) {
+    state.signPts.forEach(function (c, i) {
       if (!c) return;
+      if (!state.arte && !state.selected.has("sign:" + i)) return;
       var s = Math.max(38, Math.min(120, c.spread * 1.5));
       var path = svgEl("path", {
         d: ART[i], fill: "none",
-        stroke: state.selected.has("sign:" + i) ? "#ffe58a" : "#e3adff",
+        stroke: state.selected.has("sign:" + i) ? "#6ecbff" : "#e3adff",
         "stroke-width": 2.2, "stroke-linecap": "round", "stroke-linejoin": "round",
         opacity: state.selected.has("sign:" + i) ? 0.95 : 0.5,
         transform: "translate(" + c.x + " " + c.y + ") scale(" + (s / 100) + ") translate(-50 -50)",
@@ -306,22 +314,25 @@
       path.addEventListener("click", function () { toggleSelect("sign:" + i); });
       gArt.appendChild(path);
     });
-    if (state.glifos) {
+    {
       state.signPts.forEach(function (c, i) {
         if (!c) return;
+        if (!state.glifos && !state.selected.has("sign:" + i)) return;
         var t = svgEl("text", {
           x: c.x, y: c.y + 30, "text-anchor": "middle", "font-size": 20,
-          fill: "#f2d8ff",
+          fill: state.selected.has("sign:" + i) ? "#6ecbff" : "#f2d8ff",
           style: "font-family:Georgia,serif;filter:drop-shadow(0 0 4px rgba(196,161,240,.95))"
         });
         t.textContent = SIGN_GLYPH[i];
         gGlyph.appendChild(t);
       });
       state.bodies.forEach(function (b) {
+        if (!state.glifos && !state.selected.has(b.id)) return;
         var p = bodyPoint(b.name);
         if (!p) return;
         var t = svgEl("text", {
-          x: p.x + 11, y: p.y - 9, "font-size": 17, fill: "#ffe9b8",
+          x: p.x + 11, y: p.y - 9, "font-size": 17,
+          fill: state.selected.has(b.id) ? "#6ecbff" : "#ffe9b8",
           style: "font-family:Georgia,serif;filter:drop-shadow(0 0 4px rgba(255,205,110,.95))"
         });
         t.textContent = b.glyph;
@@ -339,15 +350,15 @@
       }));
       gLink.appendChild(svgEl("line", {
         x1: pts[i].x, y1: pts[i].y, x2: pts[i + 1].x, y2: pts[i + 1].y,
-        stroke: "#ffe58a", "stroke-width": 2.6, "stroke-dasharray": "8 4",
+        stroke: "#6ecbff", "stroke-width": 2.6, "stroke-dasharray": "8 4",
         "stroke-linecap": "round", opacity: 1,
-        style: "filter:drop-shadow(0 0 4px rgba(255,229,138,1))"
+        style: "filter:drop-shadow(0 0 4px rgba(110,203,255,1))"
       }));
       gLink.appendChild(svgEl("circle", {
         cx: (pts[i].x + pts[i + 1].x) / 2, cy: (pts[i].y + pts[i + 1].y) / 2,
-        r: 3.4, fill: "#ffe58a", stroke: "rgba(20,10,40,.8)",
+        r: 3.4, fill: "#6ecbff", stroke: "rgba(20,10,40,.8)",
         "stroke-width": 1.4,
-        style: "filter:drop-shadow(0 0 4px rgba(255,229,138,1))"
+        style: "filter:drop-shadow(0 0 4px rgba(110,203,255,1))"
       }));
     }
     pts.forEach(function (p) {
@@ -355,19 +366,19 @@
         var c = state.signPts[+p.id.slice(5)];
         if (c) c.pts.forEach(function (sp) {
           gHi.appendChild(svgEl("circle", {
-            cx: sp.x, cy: sp.y, r: 6, fill: "rgba(255,229,138,.35)",
-            stroke: "#ffe58a", "stroke-width": 1.6,
-            style: "filter:drop-shadow(0 0 5px rgba(255,229,138,1))"
+            cx: sp.x, cy: sp.y, r: 6, fill: "rgba(110,203,255,.35)",
+            stroke: "#6ecbff", "stroke-width": 1.6,
+            style: "filter:drop-shadow(0 0 5px rgba(110,203,255,1))"
           }));
         });
       }
       gHi.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 15, fill: "none", stroke: "#ffe58a",
+        cx: p.x, cy: p.y, r: 15, fill: "none", stroke: "#6ecbff",
         "stroke-width": 2.4,
-        style: "filter:drop-shadow(0 0 6px rgba(255,229,138,1))"
+        style: "filter:drop-shadow(0 0 6px rgba(110,203,255,1))"
       }));
       gHi.appendChild(svgEl("circle", {
-        cx: p.x, cy: p.y, r: 21, fill: "none", stroke: "rgba(255,229,138,.45)",
+        cx: p.x, cy: p.y, r: 21, fill: "none", stroke: "rgba(110,203,255,.45)",
         "stroke-width": 1.2
       }));
     });
@@ -697,12 +708,12 @@
       "border:1px solid var(--line,#445);border-radius:9px;padding:7px 10px;" +
       "min-height:38px;background:var(--soft,transparent);color:var(--ink,inherit)}" +
       ".zp-tabs button{flex:1 1 auto;white-space:normal;line-height:1.25}" +
-      ".zp-tabs button[aria-pressed=true]{border-color:#c4a1f0;color:#e3adff;" +
-      "background:rgba(196,161,240,.14)}" +
+      ".zp-tabs button[aria-pressed=true]{border-color:#6ecbff;color:#bfe9ff;" +
+      "background:rgba(110,203,255,.18);box-shadow:0 0 0 1px #6ecbff inset}" +
       ".zp-info{display:block;width:100%;text-align:left;margin:4px 0;" +
       "line-height:1.35;overflow-wrap:break-word}" +
-      ".zp-info.zp-sel{border-color:#ffe58a;color:#ffe58a;" +
-      "background:rgba(255,229,138,.10)}" +
+      ".zp-info.zp-sel{border-color:#6ecbff;color:#bfe9ff;" +
+      "background:rgba(110,203,255,.20);box-shadow:0 0 0 1px #6ecbff inset}" +
       ".zp-signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));" +
       "gap:4px;margin-top:6px}" +
       ".zp-signs .zp-info{margin:0}" +
@@ -715,11 +726,11 @@
       "padding:7px 9px;border:1px solid var(--line,#445);border-radius:9px;" +
       "background:var(--bg,transparent);font-size:12.5px;line-height:1.3;cursor:pointer}" +
       ".zp-toggle input{width:18px;height:18px;margin:0;flex:0 0 auto;" +
-      "accent-color:#c4a1f0;cursor:pointer}" +
+      "accent-color:#6ecbff;cursor:pointer}" +
       ".zp-toggle span{flex:1 1 auto;min-width:0;overflow-wrap:break-word;" +
       "white-space:normal}" +
-      ".zp-toggle:has(input:checked){border-color:#c4a1f0;" +
-      "background:rgba(196,161,240,.12)}" +
+      ".zp-toggle:has(input:checked){border-color:#6ecbff;color:#bfe9ff;" +
+      "background:rgba(110,203,255,.16);box-shadow:0 0 0 1px #6ecbff inset}" +
       ".zp-big{font-size:18px;margin:6px 0;color:#ffe9b8}" +
       ".zp-days{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;" +
       "font-size:11px;color:var(--muted,#99a);margin:6px 0}" +

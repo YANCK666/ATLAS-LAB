@@ -614,7 +614,7 @@
   function drawTupiArt(c,ti){
     if(!c||!gArt||!TUPI_ART[ti])return;
     var tr="translate("+c.x+" "+c.y+") scale(1.6) translate(-50 -50)";
-    gHi.appendChild(svgEl("path",{d:TUPI_ART[ti],transform:tr,fill:"none",stroke:"#ffd75e","stroke-width":3,"stroke-linecap":"round","stroke-linejoin":"round",style:"filter:drop-shadow(0 0 5px #ffd75e)"}));
+    var TUPI_IMG=["homem-velho","potim","canoa","veado","beija-flor","jabuti","ema","siriema","colibri","anta","arapuca","queixada"]; gHi.appendChild(svgEl("image",{href:"tupi/"+TUPI_IMG[ti]+".png",x:c.x-85,y:c.y-62,width:170,height:124,style:"filter:drop-shadow(0 0 8px #ffd75e)"}));
     var pts=[[-34,-28],[-12,-38],[16,-34],[36,-18],[28,14],[0,34],[-26,8]];
     gFios.appendChild(svgEl("polyline",{points:pts.map(function(o){return (c.x+o[0])+","+(c.y+o[1]);}).join(" "),fill:"none",stroke:"#ffe9a8","stroke-width":2,"stroke-dasharray":"5 4",style:"filter:drop-shadow(0 0 6px #ffd75e)"}));
     pts.forEach(function(o){

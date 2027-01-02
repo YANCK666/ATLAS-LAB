@@ -517,13 +517,13 @@
     /* Contorno luminoso + desenho inteiro colorido. */
     var under = {
       d: d, fill: color, "fill-opacity": .30, stroke: color,
-      "stroke-width": (width || 3) * 3.2, "stroke-linecap": "round",
+      "stroke-width": (width || 1.5) * 3.2, "stroke-linecap": "round",
       "stroke-linejoin": "round", opacity: .38,
       style: "pointer-events:none;filter:drop-shadow(0 0 7px " + color + ")"
     };
     var mainAttrs = {
       d: d, fill: color, "fill-opacity": .34, stroke: color,
-      "stroke-width": width || 3, "stroke-linecap": "round",
+      "stroke-width": width || 1.5, "stroke-linecap": "round",
       "stroke-linejoin": "round", opacity: 1,
       style: "filter:drop-shadow(0 0 8px " + color + ")"
     };
@@ -538,13 +538,13 @@
     var points = pts.map(function (p) { return p.x + "," + p.y; }).join(" ");
     target.appendChild(svgEl("polyline", {
       points: points, fill: "none", stroke: color,
-      "stroke-width": (width || 2.6) * 3, "stroke-linejoin": "round",
+      "stroke-width": (width || 1.3) * 3, "stroke-linejoin": "round",
       "stroke-linecap": "round", opacity: .30,
       style: "filter:drop-shadow(0 0 6px " + color + ")"
     }));
     target.appendChild(svgEl("polyline", {
       points: points, fill: "none", stroke: color,
-      "stroke-width": width || 2.6, "stroke-linejoin": "round",
+      "stroke-width": width || 1.3, "stroke-linejoin": "round",
       "stroke-linecap": "round", opacity: 1,
       style: "filter:drop-shadow(0 0 5px " + color + ")"
     }));
@@ -972,7 +972,7 @@
         gFios.appendChild(svgEl("polyline", {
           points: pts.map(function (p) { return p.x + "," + p.y; }).join(" "),
           fill: "none", stroke: selChain ? "#6ecbff" : "#b49bdc",
-          "stroke-width": selChain ? 2.4 : 1.3, opacity: selChain ? 1 : 0.85,
+          "stroke-width": selChain ? 2.4 : 0.7, opacity: selChain ? 1 : 0.85,
           "stroke-linejoin": "round",
           style: "filter:drop-shadow(0 0 2px rgba(180,155,220,.8))"
         }));

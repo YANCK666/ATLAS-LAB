@@ -258,13 +258,13 @@
     rotulo.appendChild(document.createTextNode('🌦 Previsão do tempo'));
     var ancora = null;
     container.querySelectorAll('label').forEach(function (l) {
-      if (/bandeira|divisa|fronteira/i.test(l.textContent)) ancora = l;
+      if (/Neve · modelo/.test(l.textContent)) ancora = l; else if (!ancora && /bandeira|divisa|fronteira/i.test(l.textContent)) ancora = l;
     });
     if (ancora && ancora.parentNode) {
       if (ancora.className) rotulo.className += ' ' + ancora.className;
-      var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9'; ancora.parentNode.insertBefore(secao, ancora.nextSibling); ancora.parentNode.insertBefore(rotulo, secao.nextSibling);
+      var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9' + (ancora && /Neve · modelo/.test(ancora.textContent) ? ';display:none' : ''); ancora.parentNode.insertBefore(secao, ancora.nextSibling); ancora.parentNode.insertBefore(rotulo, secao.nextSibling);
     } else {
-      var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9'; container.appendChild(secao); container.appendChild(rotulo);
+      var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9' + (ancora && /Neve · modelo/.test(ancora.textContent) ? ';display:none' : ''); container.appendChild(secao); container.appendChild(rotulo);
     }
   }
   function garantirOpcoes() {

@@ -615,7 +615,9 @@
     if(!c||!gArt||!TUPI_ART[ti])return;
     var tr="translate("+c.x+" "+c.y+") scale(1.15) translate(-50 -50)";
     glowPath(gArt,TUPI_ART[ti],tr,"#ffd75e",5);
-    [[-34,-28],[-12,-38],[16,-34],[36,-18],[-26,8],[28,14],[0,34]].forEach(function(o){
+    var pts=[[-34,-28],[-12,-38],[16,-34],[36,-18],[28,14],[0,34],[-26,8]];
+    gFios.appendChild(svgEl("polyline",{points:pts.map(function(o){return (c.x+o[0])+","+(c.y+o[1]);}).join(" "),fill:"none",stroke:"#ffe9a8","stroke-width":2,"stroke-dasharray":"5 4",style:"filter:drop-shadow(0 0 6px #ffd75e)"}));
+    pts.forEach(function(o){
       gHi.appendChild(svgEl("circle",{cx:c.x+o[0],cy:c.y+o[1],r:5,fill:"#fffbe6",style:"filter:drop-shadow(0 0 7px #fff) drop-shadow(0 0 14px #d4af37)"}));
     });
   }

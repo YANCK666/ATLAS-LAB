@@ -12,7 +12,7 @@
   var SIGNS = ["Áries", "Touro", "Gêmeos", "Câncer", "Leão", "Virgem", "Libra",
     "Escorpião", "Sagitário", "Capricórnio", "Aquário", "Peixes"];
   var SIGN_GLYPH = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"];
-  var THEMES = ["iniciativa / impulsividade", "estabilidade / rigidez",
+  var DECANS = ["Arueris","Anúbis","Hórus","Serapis","Helitomenos","Apófis","Tautus","Cyclops","Titan","Sopdet·Sirius","Sit","Chnoumis","Tifão","Epe","Phouphe","Tom","Ouestebkot","Aphoso","Souchoe","Ptechout","Chontare","Stochnene","Sesme","Sisieme","Rheouo","Sesme","Komme","Smat","Sro","Isro","Ptiau","Aeu","Ptebuou","Biou","Chontare","Ptibiou"]; var THEMES = ["iniciativa / impulsividade", "estabilidade / rigidez",
     "comunicação / dispersão", "cuidado / apego", "expressão / orgulho",
     "organização / crítica", "equilíbrio / indecisão", "transformação / controle",
     "exploração / excesso", "disciplina / rigidez", "inovação / distanciamento",
@@ -921,7 +921,7 @@
       } else if (parts[1] === "egito") {
         drawDecans(gItems, +parts[2]);
         var decP = decanPoint(+parts[2]);
-        drawName(decP, "Decano " + (+parts[2] + 1),
+        drawName(decP, DECANS[+parts[2]],
           TRAD_COLORS.egito, -30, 13);
         if (decP) schematicArt({ x: decP.x, y: decP.y + 36 },
           "piramide", TRAD_COLORS.egito, 46, true);
@@ -1498,7 +1498,7 @@
       decGrid.className = "zp-signs";
       for (var dn = 0; dn < 36; dn++) {
         decGrid.appendChild(itemButton("item:egito:" + dn,
-          "☥ Decano " + (dn + 1)));
+          "☥ " + DECANS[dn] + " · decano " + (dn + 1)));
       }
       infoBox.appendChild(decGrid);
     } else if (trad === "lugares") {
@@ -2060,8 +2060,8 @@
       var dn = +parts[2];
       return {
         id: id, color: TRAD_COLORS.egito, glyph: "☥",
-        title: "Decano " + (dn + 1) + " de 36 · Egito",
-        subtitle: "Relógio estelar dos períodos de 10 dias",
+        title: DECANS[dn] + " · decano " + (dn + 1) + " de 36",
+        subtitle: SIGNS[Math.floor(dn / 3)] + " " + ((dn % 3) * 10) + "°–" + ((dn % 3) * 10 + 10) + "° · faixa de 10°",
         art: { path: SCHEMATIC_ART.piramide },
         traits: ["Um dos 36 grupos de estrelas que marcavam as horas " +
           "da noite e os 36 períodos de 10 dias do ano civil egípcio."],
@@ -2292,7 +2292,7 @@
             type: "Tradição · sobrepor no mapa (clique de novo para tirar)",
             color: TRAD_COLORS[r[0]], tradId: r[0] } });
       });
-    MAYA_DAYS.forEach(function (name) {
+    DECANS.forEach(function(name, dn){ if(normText(name).indexOf(q) === 0) out.push({rank: 0, entry: {id: "trad:egito", label: "☥ " + name + " · decano " + (dn + 1) + " · Egito", type: "Decano do Egito · abre/sobrepõe a tradição Egito", color: TRAD_COLORS.egito, tradId: "egito"}}); }); MAYA_DAYS.forEach(function (name) {
       if (normText(name) === q)
         out.push({ rank: 0, entry: {
           id: "trad:maia", label: "▲ " + name + " · Maia",
@@ -2989,7 +2989,7 @@
     },
     references: function () {
       return { mesopotamia: MESO_ITEMS.map(function (i) { return i[1]; }),
-        decanos: 36,
+        decanos: DECANS.slice(),
         lugares: PLACES.map(function (i) { return i[1]; }) };
     },
     chineseYear: function (date) { return chineseYear(date || simulatedDate()); },

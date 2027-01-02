@@ -9,7 +9,7 @@
   var CX = 400, CY = 400, R = 372;
   var LATS = [60, 30, 0, -30, -60];
   var LONS = [-180, -150, -120, -90, -60, -30, 0, 30, 60, 90, 120, 150];
-  var on = false, cache = null, cacheAt = 0, layer = null, ultimos = null;
+  var on = false, cache = null, cacheAt = 0, layer = null, ultimos = null, abaAtual = 'clima';
 
   function corRGB(t) {
     var stops = [[-20, [90, 167, 255]], [0, [98, 199, 217]], [15, [127, 216, 164]], [25, [255, 210, 127]], [35, [255, 143, 107]]];
@@ -111,7 +111,7 @@
         '<br><span style="opacity:.85">Minas (ref.): pico ' + pico.toFixed(0) + '° em ' + fmt(ip) +
         (chega >= 0 ? ' · calor ≥30° chega ' + fmt(chega) : ' · sem ≥30° no período') + '</span></div>';
     }
-    cartao('<b style="font-size:15px">🌦 Atmosfera tempo real</b>' + legenda() + extra +
+    cartao('<b style="font-size:15px">🌦 Previsão do tempo</b>' + legenda() + extra +
       '<div style="margin-top:6px">Média da grade: <b>' + fmtNum(media(function (d) { return d.t; })) + ' °C</b> · pressão <b>' + Math.round(media(function (d) { return d.p; })) + ' hPa</b></div>' +
       '<div>Chuva média <b>' + fmtNum(media(function (d) { return d.chuva; })) + ' mm</b> · umidade <b>' + Math.round(media(function (d) { return d.umidade; })) + '%</b> · nuvens <b>' + Math.round(media(function (d) { return d.nuvens; })) + '%</b></div>' +
       '<div style="opacity:.85;font-size:12px;margin-top:6px">Como ler: cada pixel do mapa inteiro, continente e oceano, colorido pelo calor daquele lugar (sol quente ou não) em degradê contínuo — o calor atravessa o oceano até o continente. Linhas contínuas = fluxo do vento, como rio: mostram para onde vai e onde muda de caminho; fluxo frio azul, fluxo quente laranja, cortando na fronteira entre eles. A camada é um pouco transparente para ver o mapa embaixo. Passe o mouse para ver o grau daquele lugar; clique para a janelinha detalhada. Volte/avance o relógio e a atmosfera acompanha.</div>' +
@@ -210,7 +210,7 @@
 
   function buscar() {
     if (cache && Date.now() - cacheAt < 10 * 60 * 1000) { mostrarFrame(frameDoRelogio()); return; }
-    cartao('<b style="font-size:15px">🌦 Atmosfera tempo real</b><div style="margin-top:6px">Buscando previsão no Open-Meteo…</div>');
+    cartao('<b style="font-size:15px">🌦 Previsão do tempo</b><div style="margin-top:6px">Buscando previsão no Open-Meteo…</div>');
     var pts = [];
     LATS.forEach(function (lat) { LONS.forEach(function (lon) { pts.push([lat, lon]); }); });
     pts.push([-19.92, -43.94]); /* Minas, referência do resumo */
@@ -229,7 +229,7 @@
       cacheAt = Date.now();
       if (on) mostrarFrame(frameDoRelogio());
     }).catch(function () {
-      if (on) cartao('<b style="font-size:15px">🌦 Atmosfera tempo real</b><div style="margin-top:6px">Não consegui buscar o Open-Meteo agora. Destique e tique de novo em Camadas para tentar outra vez.</div>');
+      if (on) cartao('<b style="font-size:15px">🌦 Previsão do tempo</b><div style="margin-top:6px">Não consegui buscar o Open-Meteo agora. Destique e tique de novo em Camadas para tentar outra vez.</div>');
     });
   }
 
@@ -255,16 +255,16 @@
     caixa.type = 'checkbox'; caixa.checked = on;
     caixa.addEventListener('change', function () { ligar(caixa.checked); });
     rotulo.appendChild(caixa);
-    rotulo.appendChild(document.createTextNode('🌦 Atmosfera tempo real'));
+    rotulo.appendChild(document.createTextNode('🌦 Previsão do tempo'));
     var ancora = null;
     container.querySelectorAll('label').forEach(function (l) {
       if (/bandeira|divisa|fronteira/i.test(l.textContent)) ancora = l;
     });
     if (ancora && ancora.parentNode) {
       if (ancora.className) rotulo.className += ' ' + ancora.className;
-      ancora.parentNode.insertBefore(rotulo, ancora.nextSibling);
+      var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9'; ancora.parentNode.insertBefore(secao, ancora.nextSibling); ancora.parentNode.insertBefore(rotulo, secao.nextSibling);
     } else {
-      container.appendChild(rotulo);
+      var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9'; container.appendChild(secao); container.appendChild(rotulo);
     }
   }
   function garantirOpcoes() {

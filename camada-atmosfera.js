@@ -82,10 +82,10 @@
   /* Painel detalhado e hover dentro do mapa (visíveis também no Explorar/tela cheia). */
   var card = document.createElement('div');
   card.id = 'cartaoAtmosfera';
-  card.style.cssText = 'display:none;position:absolute;left:12px;bottom:12px;z-index:80;width:264px;max-width:calc(100% - 24px);max-height:66%;overflow:auto;padding:12px 14px;border-radius:14px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.9);color:#eaf2fb;font:13px/1.45 system-ui,sans-serif;backdrop-filter:blur(5px)';
+  card.style.cssText = 'display:none;position:absolute;left:12px;bottom:12px;z-index:9999;width:264px;max-width:calc(100% - 24px);max-height:66%;overflow:auto;padding:12px 14px;border-radius:14px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.9);color:#eaf2fb;font:13px/1.45 system-ui,sans-serif;backdrop-filter:blur(5px)';
   var tip = document.createElement('div');
   tip.id = 'hoverAtmosfera';
-  tip.style.cssText = 'display:none;position:absolute;z-index:81;pointer-events:none;max-width:250px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2fb;font:12px/1.4 system-ui,sans-serif';
+  tip.style.cssText = 'display:none;position:absolute;z-index:10000;pointer-events:none;max-width:250px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2fb;font:12px/1.4 system-ui,sans-serif';
   function mapaWrap() { return document.querySelector('.mapwrap') || document.body; }
   function garantirPainel() {
     var w = mapaWrap();
@@ -163,7 +163,7 @@
       if (ll && on) detalhe(pontoEm(dados, ll.lat, ll.lon), quando);
     });
   }
-  function removerCamada() {
+  /* Clique em captura: outras camadas do Atlas (céu/países) não roubam a janelinha. */   if (!window._atmosferaClique) { window._atmosferaClique = true; window.addEventListener('click', function (ev) { if (!on || !ultimos) return; if (ev.target.closest && ev.target.closest('button,input,label,select,a,#cartaoAtmosfera')) return; var fundo = document.querySelector('#camadaAtmosfera image'); if (!fundo) return; var r = fundo.getBoundingClientRect(); if (!r.width) return; var ll = latLonDeXY(CX - R + (ev.clientX - r.left) / r.width * 2 * R, CY - R + (ev.clientY - r.top) / r.height * 2 * R); if (ll) detalhe(pontoEm(ultimos.dados, ll.lat, ll.lon), ultimos.quando); }, true); }   function removerCamada() {
     var antigo = document.getElementById('camadaAtmosfera');
     if (antigo) antigo.remove();
     layer = null;

@@ -38,7 +38,7 @@
   var card = document.createElement('div');
   card.id = 'cartaoAtmosfera'; card.style.display = 'none';
   card.style.cssText += ';position:fixed;left:14px;bottom:96px;z-index:2147483647;width:262px;max-height:62vh;overflow:auto;padding:12px 14px;border-radius:14px;border:1px solid rgba(216,178,90,.35);background:rgba(8,15,24,.88);color:#eaf2f8;font:13px/1.45 system-ui,sans-serif;backdrop-filter:blur(5px)';
-  var tip = document.createElement('div'); tip.id = 'hoverAtmosfera'; tip.style.cssText = 'position:fixed;z-index:2147483647;display:none;pointer-events:none;max-width:240px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2f8;font:12px/1.45 system-ui,sans-serif'; document.body.appendChild(card); document.body.appendChild(btn); document.body.appendChild(tip); function descCor(t) { return t >= 30 ? 'vermelho/laranja — muito quente' : t >= 24 ? 'amarelado — quente' : t >= 16 ? 'verde — ameno' : t >= 5 ? 'azul-esverdeado — fresco' : 'azul — frio'; }
+  var tip = document.createElement('div'); tip.id = 'hoverAtmosfera'; tip.style.cssText = 'position:fixed;z-index:2147483647;display:none;pointer-events:none;max-width:240px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2f8;font:12px/1.45 system-ui,sans-serif'; var host = document.querySelector('.mapwrap') || document.body; host.appendChild(card); host.appendChild(btn); host.appendChild(tip); function descCor(t) { return t >= 30 ? 'vermelho/laranja — muito quente' : t >= 24 ? 'amarelado — quente' : t >= 16 ? 'verde — ameno' : t >= 5 ? 'azul-esverdeado — fresco' : 'azul — frio'; }
 
   function cartao(html) { card.innerHTML = html; card.style.display = on ? 'block' : 'none'; }
   function legenda() {
@@ -118,7 +118,7 @@
     if (on) buscar();
   });
   setInterval(function () {
-    if (!document.body.contains(btn)) { document.body.appendChild(card); document.body.appendChild(btn); document.body.appendChild(tip); } if (on && cache && (!layer || !layer.parentNode)) desenhar(dadosFrame(cache.frame), quandoFrame(cache.frame));
+    var host2 = document.querySelector('.mapwrap'); if (host2 && btn.parentNode !== host2) { host2.appendChild(card); host2.appendChild(btn); host2.appendChild(tip); } if (on && cache && (!layer || !layer.parentNode)) desenhar(dadosFrame(cache.frame), quandoFrame(cache.frame));
   }, 2000);
   window.AtlasAtmosfera = { alternar: function () { btn.click(); }, ativa: function () { return on; } };
 })();

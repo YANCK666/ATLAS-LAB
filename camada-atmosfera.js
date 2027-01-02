@@ -38,7 +38,7 @@
   var card = document.createElement('div');
   card.id = 'cartaoAtmosfera'; card.style.display = 'none';
   card.style.cssText += ';position:fixed;left:14px;bottom:96px;z-index:9999;width:262px;padding:12px 14px;border-radius:14px;border:1px solid rgba(216,178,90,.35);background:rgba(8,15,24,.88);color:#eaf2f8;font:13px/1.45 system-ui,sans-serif;backdrop-filter:blur(5px)';
-  document.body.appendChild(card); document.body.appendChild(btn);
+  var tip = document.createElement('div'); tip.id = 'hoverAtmosfera'; tip.style.cssText = 'position:fixed;z-index:10000;display:none;pointer-events:none;max-width:240px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2f8;font:12px/1.45 system-ui,sans-serif'; document.body.appendChild(card); document.body.appendChild(btn); document.body.appendChild(tip); function descCor(t) { return t >= 30 ? 'vermelho/laranja — muito quente' : t >= 24 ? 'amarelado — quente' : t >= 16 ? 'verde — ameno' : t >= 5 ? 'azul-esverdeado — fresco' : 'azul — frio'; }
 
   function cartao(html) { card.innerHTML = html; card.style.display = on ? 'block' : 'none'; }
   function legenda() {
@@ -67,7 +67,7 @@
     dados.forEach(function (d, i) {
       var p = proj(d.lat, d.lon), cor = corTemp(d.t), a = d.lon * Math.PI / 180;
       var halo = el('circle', { cx: p[0], cy: p[1], r: 46, fill: 'url(#gradAtm' + i + ')', 'pointer-events': 'all', style: 'cursor:pointer' });
-      halo.addEventListener('click', function () { detalhe(d, quando); });
+      halo.addEventListener('click', function () { detalhe(d, quando); }); halo.addEventListener('mouseenter', function (ev) { tip.innerHTML = '<b style="color:' + cor + '">● ' + descCor(d.t) + '</b><br><b>' + d.t.toFixed(1).replace('.', ',') + ' °C</b> · ' + d.lat + '°, ' + d.lon + '°<br>Vento ' + Math.round(d.v) + ' km/h de ' + Math.round(d.dir) + '° · chuva ' + d.chuva.toFixed(1).replace('.', ',') + ' mm<br>Pressão ' + Math.round(d.p) + ' hPa · umidade ' + Math.round(d.umidade) + '% · nuvens ' + Math.round(d.nuvens) + '%<br><span style="opacity:.75">Fonte: Open-Meteo · ' + quando + '</span>'; tip.style.display = 'block'; }); halo.addEventListener('mousemove', function (ev) { tip.style.left = Math.min(innerWidth - 255, ev.clientX + 14) + 'px'; tip.style.top = Math.max(8, ev.clientY - 70) + 'px'; }); halo.addEventListener('mouseleave', function () { tip.style.display = 'none'; });
       layer.appendChild(halo); if (d.chuva > 0) layer.appendChild(el('circle', { cx: p[0], cy: p[1], r: 13, fill: 'none', stroke: '#7cc4ff', 'stroke-width': 1.6, opacity: Math.min(0.85, 0.35 + d.chuva * 0.2) }));
       layer.appendChild(el('circle', { cx: p[0], cy: p[1], r: 3, fill: cor, opacity: 0.9 }));
       var rumo = (d.dir + 180) * Math.PI / 180;

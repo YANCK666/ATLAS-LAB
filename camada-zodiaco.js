@@ -594,6 +594,31 @@
     zigurate: "M16 86 H84 M26 86 V70 H74 V86 M36 70 V54 H64 V70 M44 54 V38 H56 V54 M50 38 V22 M42 28 H58",
     marco: "M24 86 V44 M40 86 V34 M56 86 V40 M72 86 V50 M18 44 H78 M50 16 a10 10 0 1 1 .1 0"
   };
+
+  /* Arte Tupi fiel ao pôster aprovado por Yank (2027-01-01 21:59):
+     formas douradas próprias, redesenhadas, estrela intensa ao selecionar. */
+  var TUPI_ART=[
+   "M35 18 L28 8 M42 16 L38 6 M48 18 L48 7 M38 24 a8 8 0 1 0 .1 0 M34 34 L28 58 L18 82 M40 36 L52 54 L64 82 M36 44 L58 40 L70 18 M70 18 V86 M28 58 L48 66 L64 82 M22 86 H78",
+   "M18 34 Q48 12 78 30 Q88 48 70 62 Q44 78 24 62 Q38 66 52 56 M78 30 L92 18 M78 38 L94 34 M30 62 L22 78 M44 68 L40 84 M58 64 L58 82 M24 48 Q44 34 68 42",
+   "M10 62 Q50 82 92 54 L84 70 Q50 88 18 72 Z M28 62 L38 42 L48 62 M68 58 L76 34 a6 6 0 1 0 .1 0 M76 42 L64 58 M84 54 L94 42",
+   "M30 22 L22 8 M34 20 L34 6 M30 22 Q44 28 50 42 L72 48 Q86 54 84 68 L76 68 L72 86 M58 58 L54 86 M38 54 L34 86 M50 42 L44 60 M72 48 Q88 42 90 30",
+   "M18 58 Q42 34 66 38 L92 30 L68 48 Q58 68 34 72 L18 84 L30 64 M46 40 Q54 18 78 12 Q66 34 52 46 M38 58 a3 3 0 1 0 .1 0",
+   "M18 64 Q24 38 54 34 Q82 38 86 62 L78 70 H28 Z M86 58 a8 8 0 1 0 .1 0 M34 70 L30 84 M70 70 L74 84 M34 48 Q52 40 70 48 M42 36 Q44 56 36 68 M62 36 Q60 56 68 68",
+   "M28 78 L36 52 Q34 30 52 24 L72 14 L62 30 Q74 44 64 58 L58 86 M36 52 L24 86 M52 24 a7 7 0 1 0 .1 0 M40 42 Q54 36 62 46",
+   "M34 84 L40 56 Q36 34 54 26 L78 18 L64 34 Q76 50 62 60 L56 84 M40 56 L28 84 M54 26 a7 7 0 1 0 .1 0 M44 42 Q58 38 64 48 M62 60 L78 72",
+   "M14 62 Q40 36 64 40 L94 28 L68 50 Q60 72 34 76 L16 88 L28 66 M48 42 Q58 14 86 8 Q72 34 56 48 M40 58 a3 3 0 1 0 .1 0",
+   "M16 58 Q20 40 48 38 L76 42 Q90 48 86 62 L76 62 L72 82 M58 64 L54 82 M32 64 L28 82 M76 42 Q84 30 90 34 M28 50 Q48 44 70 50",
+   "M14 84 Q50 10 86 84 M24 84 Q50 24 76 84 M34 84 Q50 38 66 84 M14 66 H86 M22 48 H78 M36 30 H64 M50 14 V84",
+   "M18 78 L38 34 L58 58 L82 22 M38 34 L66 78 L82 22 M18 78 H66 M58 58 L88 66"
+  ];
+  function drawTupiArt(c,ti){
+    if(!c||!gArt||!TUPI_ART[ti])return;
+    var tr="translate("+c.x+" "+c.y+") scale(.72) translate(-50 -50)";
+    glowPath(gArt,TUPI_ART[ti],tr,"#d4af37",3.2);
+    [[-34,-28],[-12,-38],[16,-34],[36,-18],[-26,8],[28,14],[0,34]].forEach(function(o){
+      gHi.appendChild(svgEl("circle",{cx:c.x+o[0],cy:c.y+o[1],r:3.2,fill:"#fffbe6",style:"filter:drop-shadow(0 0 7px #fff) drop-shadow(0 0 14px #d4af37)"}));
+    });
+  }
   function schematicArt(p, kind, color, scale, force) {
     if (!p || !state.arte || !gArt || !SCHEMATIC_ART[kind]) return;
     var s = scale || 44;
@@ -861,8 +886,7 @@
           var hvP = starPoint("Alnilam") || starPoint("Betelgeuse");
           drawName(hvP, TUPI[0][0], TRAD_COLORS.tupi, 34, 14);
           var aldP = starPoint("Aldebaran");
-          if (aldP) schematicArt({ x: aldP.x - 34, y: aldP.y - 30 },
-            "folha", TRAD_COLORS.tupi, 48, true);
+          if (aldP) drawTupiArt({ x: aldP.x - 34, y: aldP.y - 30 },0);
         } else if (TUPI[ti]) {
           /* Signo da estação: mês do meio do período -> centroide. */
           var midMonth = TUPI[ti][1] % 12;
@@ -872,7 +896,7 @@
           if (c) {
             drawName(c, TUPI[ti][0], TRAD_COLORS.tupi, -48, 13);
             /* Selo sazonal honesto, mas desenho inteiro na cor. */
-            schematicArt(c, "folha", TRAD_COLORS.tupi, 52, true);
+            drawTupiArt(c,ti);
           }
         } else gCompare = keep;
       } else if (parts[1] === "mesopotamia") {
@@ -912,7 +936,7 @@
     pruneOldClock();
     if (!ensureSvg()) return;
     gFios.replaceChildren();
-    gArt.replaceChildren(); gArt.style.display=state.arte?"":"none"; gNames.replaceChildren();
+    gArt.replaceChildren(); gArt.style.display=(state.arte||[...state.selected].some(function(x){return x.indexOf("item:tupi:")===0;}))?"":"none"; gNames.replaceChildren();
     gGlyph.replaceChildren();
     gLink.replaceChildren(); gHi.replaceChildren();
     state.signPts = CHAINS.map(function (chain) {

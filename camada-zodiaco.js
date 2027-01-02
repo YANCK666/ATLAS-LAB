@@ -1722,17 +1722,17 @@
   ];
   var TUPI_TRAITS = [
     "âncora sazonal: o velho no céu, da cabeça nas Plêiades à perna em Rigel",
-    "o camarão do período calculado após o Homem Velho",
-    "a canoa que atravessa o céu da estação",
-    "âncora sazonal: o veado marca a virada do período",
-    "o beija-flor Mainamy, pequeno e rápido",
-    "o jabuti, passo lento e casco firme",
-    "âncora sazonal: a ema, figura grande do céu austral",
-    "a siriema Azim, ave de perna longa",
-    "o colibri Maino'i, outro beija-flor do ciclo",
-    "âncora sazonal: a anta do norte no céu da estação",
-    "a arapuca, armadilha de caça virada constelação",
-    "a queixada da anta junto do Eixu (Plêiades)"
+    "o camarão Potim, dos rios e manguezais da costa",
+    "a canoa dos rios amazônicos e do litoral",
+    "âncora sazonal: o veado das matas e bordas de campo",
+    "o beija-flor Mainamy das flores da mata atlântica e do cerrado",
+    "o jabuti das matas e rios da Amazônia; Tembé: Coroa Boreal, Tukano: Cruzeiro do Sul",
+    "âncora sazonal: a ema dos campos e do cerrado",
+    "a siriema Azim do cerrado e dos campos",
+    "o colibri Maino'i das matas floridas",
+    "âncora sazonal: a anta das matas e rios do norte",
+    "a arapuca, armadilha de caça das aldeias da mata",
+    "a queixada da anta das matas, junto do Eixu (Plêiades)"
   ];
   var BODY_TRAITS = {
     Sun: ["centro, vitalidade e direção do ano", "ego que queima quem está perto"],

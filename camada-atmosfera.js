@@ -56,7 +56,7 @@
     cartao('<b style="font-size:15px">◒ ' + d.lat + '°, ' + d.lon + '°</b>' + legenda() +
       '<div>Temperatura <b>' + d.t.toFixed(1).replace('.', ',') + ' °C</b> · pressão <b>' + Math.round(d.p) + ' hPa</b><br>' +
       'Vento <b>' + Math.round(d.v) + ' km/h</b> de ' + Math.round(d.dir) + '°<br>Chuva <b>' + d.chuva.toFixed(1).replace('.', ',') + ' mm</b> · umidade <b>' + Math.round(d.umidade) + '%</b> · nuvens <b>' + Math.round(d.nuvens) + '%</b></div>' +
-      '<div style="opacity:.8;font-size:12px;margin-top:4px">Lugar: grade ' + d.lat + '°, ' + d.lon + '°<br>Fonte/empresa: Open-Meteo · Data: ' + quando + '</div>');
+      '<div style="opacity:.8;font-size:12px;margin-top:4px">Lugar: grade do Atlas<br>Latitude: ' + d.lat + '° · Longitude: ' + d.lon + '°<br>Empresa/órgão: Open-Meteo<br>Quando: ' + quando + ' (horário do registro/frame)<br>Como: grade leve lat/lon, busca só ao ticar, com cache<br>Onde: ponto da grade convertido ao círculo 360° do Atlas<br>Fonte/modelo: Open-Meteo Forecast (current + hourly)</div>');
   }
 
   function desenhar(dados, quando) {
@@ -118,7 +118,7 @@
     if (on) buscar();
   });
   setInterval(function () {
-    if (on && cache && (!layer || !layer.parentNode)) desenhar(cache.dados, cache.quando);
+    if (!document.body.contains(btn)) { document.body.appendChild(card); document.body.appendChild(btn); document.body.appendChild(tip); } if (on && cache && (!layer || !layer.parentNode)) desenhar(dadosFrame(cache.frame), quandoFrame(cache.frame));
   }, 2000);
   window.AtlasAtmosfera = { alternar: function () { btn.click(); }, ativa: function () { return on; } };
 })();

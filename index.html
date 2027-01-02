@@ -851,7 +851,7 @@ body.atlas-in-fullscreen #atlasPortalEntry{display:none}
   let localeMode = "br";
   let worldLocale = navigator.language || "en";
   let activeDisplayLocale = "pt-BR";
-  const MIN_ZOOM = 1, MAX_ZOOM = 100000;
+  const MIN_ZOOM = 0.15, MAX_ZOOM = 100000;
   let cameraLocked = true;
 
   function applyMapTransform() {
@@ -6993,6 +6993,6 @@ const play=p.querySelector('[data-play]');function stop(){clearInterval(timer);t
 if(document.readyState==='complete')init();else window.addEventListener('load',init,{once:true});})();
 </script>
 <script src="./camada-espelhada.js?v=12"></script>
-<script src="./camada-zodiaco.js?v=44"></script>
+<script src="./camada-zodiaco.js?v=45"></script>
 </body>
 </html>

@@ -613,10 +613,10 @@
   ];
   function drawTupiArt(c,ti){
     if(!c||!gArt||!TUPI_ART[ti])return;
-    var tr="translate("+c.x+" "+c.y+") scale(.72) translate(-50 -50)";
-    glowPath(gArt,TUPI_ART[ti],tr,"#d4af37",3.2);
+    var tr="translate("+c.x+" "+c.y+") scale(1.15) translate(-50 -50)";
+    glowPath(gArt,TUPI_ART[ti],tr,"#ffd75e",5);
     [[-34,-28],[-12,-38],[16,-34],[36,-18],[-26,8],[28,14],[0,34]].forEach(function(o){
-      gHi.appendChild(svgEl("circle",{cx:c.x+o[0],cy:c.y+o[1],r:3.2,fill:"#fffbe6",style:"filter:drop-shadow(0 0 7px #fff) drop-shadow(0 0 14px #d4af37)"}));
+      gHi.appendChild(svgEl("circle",{cx:c.x+o[0],cy:c.y+o[1],r:5,fill:"#fffbe6",style:"filter:drop-shadow(0 0 7px #fff) drop-shadow(0 0 14px #d4af37)"}));
     });
   }
   function schematicArt(p, kind, color, scale, force) {

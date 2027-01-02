@@ -267,9 +267,9 @@
       var secao = document.createElement('div'); secao.textContent = 'Atmosfera'; secao.style.cssText = 'font-weight:700;margin-top:8px;opacity:.9' + (ancora && /Neve · modelo/.test(ancora.textContent) ? ';display:none' : ''); container.appendChild(secao); container.appendChild(rotulo);
     }
   }
-  function garantirOpcoes() {
+  function inserirNaCategoriaAtmosfera() { /* Camadas > Atmosfera: logo após os itens modelo */     if (document.getElementById('opcaoAtmosferaCategoria')) return;     var ancora = null;     document.querySelectorAll('label').forEach(function (l) { if (/Neve · modelo/.test(l.textContent)) ancora = l; });     if (!ancora || !ancora.parentNode) return;     var rotulo = document.createElement('label');     rotulo.id = 'opcaoAtmosferaCategoria'; rotulo.className = 'atmosfera-tempo-real' + (ancora.className ? ' ' + ancora.className : '');     rotulo.title = 'Previsão do tempo real (Open-Meteo): só cores no mapa inteiro, seguindo o relógio/Máquina do Tempo';     rotulo.style.cssText = 'display:flex;gap:6px;align-items:center;cursor:pointer';     var caixa = document.createElement('input'); caixa.type = 'checkbox'; caixa.checked = on;     caixa.addEventListener('change', function () { ligar(caixa.checked); });     rotulo.appendChild(caixa); rotulo.appendChild(document.createTextNode('🌦 Previsão do tempo'));     ancora.parentNode.insertBefore(rotulo, ancora.nextSibling);   }   function garantirOpcoes() {
     inserirOpcao(document.getElementById('layerControls'), 'opcaoAtmosferaCamadas');
-    inserirOpcao(document.getElementById('atlasLayerMirror'), 'opcaoAtmosferaEspelho');
+    inserirOpcao(document.getElementById('atlasLayerMirror'), 'opcaoAtmosferaEspelho'); inserirNaCategoriaAtmosfera();
     garantirPainel();
     sincronizarCaixas();
   }

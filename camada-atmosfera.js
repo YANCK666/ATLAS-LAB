@@ -34,11 +34,11 @@
   btn.type = 'button'; btn.id = 'btnAtmosfera'; btn.setAttribute('aria-pressed', 'false');
   btn.textContent = '◒ Atmosfera';
   btn.title = 'Atmosfera tempo real — vento, temperatura e pressão (Open-Meteo)';
-  btn.style.cssText = 'position:fixed;left:14px;bottom:52px;z-index:9999;padding:8px 14px;border-radius:999px;border:1px solid rgba(216,178,90,.55);background:rgba(10,18,28,.82);color:#e8dcc0;font:600 13px system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(4px)';
+  btn.style.cssText = 'position:fixed;left:14px;bottom:52px;z-index:2147483647;padding:8px 14px;border-radius:999px;border:1px solid rgba(216,178,90,.55);background:rgba(10,18,28,.82);color:#e8dcc0;font:600 13px system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(4px)';
   var card = document.createElement('div');
   card.id = 'cartaoAtmosfera'; card.style.display = 'none';
-  card.style.cssText += ';position:fixed;left:14px;bottom:96px;z-index:9999;width:262px;padding:12px 14px;border-radius:14px;border:1px solid rgba(216,178,90,.35);background:rgba(8,15,24,.88);color:#eaf2f8;font:13px/1.45 system-ui,sans-serif;backdrop-filter:blur(5px)';
-  var tip = document.createElement('div'); tip.id = 'hoverAtmosfera'; tip.style.cssText = 'position:fixed;z-index:10000;display:none;pointer-events:none;max-width:240px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2f8;font:12px/1.45 system-ui,sans-serif'; document.body.appendChild(card); document.body.appendChild(btn); document.body.appendChild(tip); function descCor(t) { return t >= 30 ? 'vermelho/laranja — muito quente' : t >= 24 ? 'amarelado — quente' : t >= 16 ? 'verde — ameno' : t >= 5 ? 'azul-esverdeado — fresco' : 'azul — frio'; }
+  card.style.cssText += ';position:fixed;left:14px;bottom:96px;z-index:2147483647;width:262px;max-height:62vh;overflow:auto;padding:12px 14px;border-radius:14px;border:1px solid rgba(216,178,90,.35);background:rgba(8,15,24,.88);color:#eaf2f8;font:13px/1.45 system-ui,sans-serif;backdrop-filter:blur(5px)';
+  var tip = document.createElement('div'); tip.id = 'hoverAtmosfera'; tip.style.cssText = 'position:fixed;z-index:2147483647;display:none;pointer-events:none;max-width:240px;padding:9px 11px;border-radius:11px;border:1px solid rgba(216,178,90,.45);background:rgba(8,15,24,.92);color:#eaf2f8;font:12px/1.45 system-ui,sans-serif'; document.body.appendChild(card); document.body.appendChild(btn); document.body.appendChild(tip); function descCor(t) { return t >= 30 ? 'vermelho/laranja — muito quente' : t >= 24 ? 'amarelado — quente' : t >= 16 ? 'verde — ameno' : t >= 5 ? 'azul-esverdeado — fresco' : 'azul — frio'; }
 
   function cartao(html) { card.innerHTML = html; card.style.display = on ? 'block' : 'none'; }
   function legenda() {
